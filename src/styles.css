@@ -33,6 +33,7 @@ aside { background: var(--side); padding: 1.5rem 1rem; position: sticky; top: 0;
 .langs button[aria-pressed='true'] { background: var(--picked); border-color: var(--accent); font-weight: 650; }
 nav { margin-top: 1.25rem; display: grid; gap: 0.6rem; }
 nav section { --hue: light-dark(#1d5a4a, #8fd3bd); }
+nav [data-category='software-engineering'] { --hue: light-dark(#6d4a9c, #cbb2f5); }
 nav [data-category='frontend'] { --hue: light-dark(#b0301f, #ff9b85); }
 nav [data-category='mobile'] { --hue: light-dark(#8a5a00, #ffd66b); }
 nav [data-category='backend'] { --hue: light-dark(#1f7044, #8fd9ab); }
@@ -73,7 +74,7 @@ main > * { width: 100%; max-width: max(34rem, calc((100dvh - 14rem) * 16 / 9)); 
 .big-play svg { width: 50%; height: 50%; }
 .caption {
   display: grid; place-items: center; text-align: center; text-wrap: balance;
-  min-height: 5.25rem; padding: 0.6rem 1.25rem; font-size: clamp(1.1rem, 2.1vw, 1.45rem); line-height: 1.35;
+  min-height: 6.1rem; padding: 0.6rem 1.25rem 1.45rem; font-size: clamp(1.1rem, 2.1vw, 1.45rem); line-height: 1.35;
 }
 .scrubber { position: relative; margin: 0 1rem; height: 1.5rem; }
 .scrubber input {
@@ -83,6 +84,13 @@ main > * { width: 100%; max-width: max(34rem, calc((100dvh - 14rem) * 16 / 9)); 
 .scrubber input::-webkit-slider-thumb { appearance: none; width: 16px; height: 16px; border-radius: 50%; background: #ffd66b; }
 .scrubber input::-moz-range-thumb { width: 16px; height: 16px; border: 0; border-radius: 50%; background: #ffd66b; }
 .scrubber i { position: absolute; top: 50%; width: 3px; height: 5px; margin: -2.5px 0 0 -1.5px; background: var(--frame); pointer-events: none; }
+.scrubber output {
+  position: absolute; bottom: calc(100% - 0.4rem); --half: calc(var(--chars) * 0.4ch + 0.7rem); left: clamp(var(--half), var(--x), calc(100% - var(--half))); translate: -50% 0;
+  background: #0d1a17; border: 1px solid #48645d; border-radius: 6px; padding: 0.1rem 0.6rem;
+  pointer-events: none; white-space: nowrap; line-height: 1.4; font-weight: 650;
+}
+.scrubber output small { margin-left: 0.5rem; font-size: 0.9rem; font-weight: 450; color: #b9cec8; font-variant-numeric: tabular-nums; }
+.scrubber u { position: absolute; top: 50%; height: 9px; margin-top: -4.5px; background: #ffd66b; opacity: 0.45; pointer-events: none; }
 .player :focus-visible { outline-color: #ffd66b; }
 .controls { display: flex; align-items: center; gap: 0.25rem; padding: 0.25rem 0.75rem 0.75rem; }
 .controls button { width: 2.75rem; height: 2.75rem; display: grid; place-items: center; background: none; border: 0; border-radius: 6px; }

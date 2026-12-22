@@ -1,7 +1,7 @@
 /**
  * One small drawing per topic. `fill` is the soft color behind, `line` the pen.
  * Topics show the idea or its pizza version. Categories show what it runs on:
- * a browser, a phone, a server.
+ * a browser, a phone, a server. Software Engineering is a lab flask.
  */
 interface Drawing {
   fill?: string
@@ -11,6 +11,7 @@ interface Drawing {
 const both = (shape: string, line = ''): Drawing => ({ fill: shape, line: shape + line })
 
 export const categoryIcons: Record<string, Drawing> = {
+  'software-engineering': both('M9 3H15V8L20.5 19Q21 21 19 21H5Q3 21 3.5 19L9 8Z', 'M7.5 3H16.5M6 14.5H18M10 17.8H10.01M13.5 17.2H13.51'),
   frontend: both('M2.5 4H21.5V20H2.5Z', 'M2.5 8.5H21.5M5.5 6.25H5.51M8.2 6.25H8.21M10.9 6.25H10.91M6 12H12M6 15.5H10M15 12H18V16H15Z'),
   mobile: both('M8.5 2H15.5A2 2 0 0 1 17.5 4V20A2 2 0 0 1 15.5 22H8.5A2 2 0 0 1 6.5 20V4A2 2 0 0 1 8.5 2Z', 'M10.5 4.8H13.5M11 19H13'),
   backend: both('M3 3H21V9H3ZM3 9H21V15H3ZM3 15H21V21H3Z', 'M6.5 6H6.51M6.5 12H6.51M6.5 18H6.51M12 6H17.5M12 12H17.5M12 18H17.5'),
@@ -18,6 +19,21 @@ export const categoryIcons: Record<string, Drawing> = {
 }
 
 export const icons: Record<string, Drawing> = {
+  // Software Engineering
+  algorithm: both('M5 3H19V21H5Z', 'M8 7.5H8.01M11 7.5H16M8 12H8.01M11 12H16M8 16.5H8.01M11 16.5H16'),
+  'big-o': { fill: 'M4 20Q14 19 19 4V20Z', line: 'M4 3V20H21M4 20Q14 19 19 4M4 20L20 13' },
+  'array-linked-list': both('M3 4H21V10H3ZM3 15H8V20H3ZM16 15H21V20H16Z', 'M9 4V10M15 4V10M8 17.5H16M13.5 15L16 17.5L13.5 20'),
+  'stack-queue': both('M4 16H20V20H4ZM4 11H20V15H4Z', 'M4 9H20M12 8V2.5M9 5.2L12 2.5L15 5.2'),
+  'hash-map': both('M4 9H20L22 20H2Z', 'M12 9V6.5Q15 5.5 14 3.8Q12.5 2 10.5 3.8M9.5 12.5L8.5 17M14.5 12.5L13.5 17M8 13.8H15.5M7.5 15.8H15'),
+  'binary-search': both('M10.5 3.5A7 7 0 1 0 10.51 3.5Z', 'M15.6 15.6L21 21M10.5 3.5V17.5M13.3 10.5H15'),
+  recursion: both('M3 3H21V21H3Z', 'M7 7H17V17H7ZM10.5 10.5H13.5V13.5H10.5Z'),
+  abstraction: both('M4 4H20V20H4Z', 'M12 8A4 4 0 1 0 12.01 8ZM12 12L14.5 9.5'),
+  'coupling-cohesion': both('M3 4H10V11H3ZM14 13H21V20H14Z', 'M10 7.5H17.5V13'),
+  'dependency-injection': both('M3 9H15V21H3Z', 'M21 3L10 14M10 9.5V14H14.5'),
+  testing: both('M9 3H15V9L19.5 18.5Q20 21 17.5 21H6.5Q4 21 4.5 18.5L9 9Z', 'M7.5 3H16.5M9 15.5L11.2 17.7L15.2 13.5'),
+  'version-control': both('M6 3A2.2 2.2 0 1 0 6.01 3ZM6 16.6A2.2 2.2 0 1 0 6.01 16.6ZM18 6A2.2 2.2 0 1 0 18.01 6Z', 'M6 7.4V16.6M18 10.4Q18 14.5 6 14.5'),
+  debugging: both('M7.5 10A4.5 4.5 0 0 1 16.5 10V15A4.5 4.5 0 0 1 7.5 15Z', 'M12 10V19.5M9 6L7 3.5M15 6L17 3.5M7.5 12H3M16.5 12H21M7.7 16.5L4 19.5M16.3 16.5L20 19.5'),
+  'technical-debt': both('M3 17H21L19 21H5ZM5 12.5H19L18 17H6Z', 'M7.5 8H16.5L16 12.5H8ZM12 5V3'),
   // Frontend
   component: both('M9 3H20V16H9Z', 'M4 8V21H15M12.5 7.5H16.5M12.5 11.5H15'),
   props: both('M3 12L12 3H21V12L12 21Z', 'M16.5 7.5H16.51'),
