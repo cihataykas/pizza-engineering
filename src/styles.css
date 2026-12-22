@@ -99,6 +99,10 @@ figure { margin-bottom: 1.25rem; }
 figcaption { font-weight: 650; margin-bottom: 0.35rem; }
 pre { background: var(--side); padding: 0.9rem 1rem; border-radius: 6px; overflow-x: auto; font-size: 0.95rem; }
 
+pre .comment { color: var(--soft); }
+pre .string { color: light-dark(#8a5a00, #ffd66b); }
+pre .keyword { color: light-dark(#b0301f, #ff9b85); }
+
 @media (max-width: 900px) {
   .app { display: flex; flex-direction: column; }
   main { order: -1; padding: 0 0 1.5rem; }

@@ -1,9 +1,11 @@
 import type { ReactNode } from 'react'
-import { between, clamp, follow, mix, ramp, type Keyframe, type Lang } from '../../../engine/timeline'
-import { Axis, Bar, Board, BOARD, minuteX, Now, RowLabel } from '../../../shop/Board'
+import { between, clamp, during as visible, follow, mix, ramp, type Keyframe, type Lang } from '../../../engine/timeline'
+import { Axis, Bar, Board, BOARD, minuteX, Now, RowLabel, Track } from '../../../shop/Board'
 import {
-  Clock, Counter, COUNTER_Y, CUSTOMER_X, Oven, OVEN_SLOTS, Plate, SPOT, STAGE, Tickets, Wall,
+  Clock, Counter, COUNTER_Y, CUSTOMER_X, Oven, OVEN_SLOTS, SPOT, STAGE, Tickets, Wall,
 } from '../../../shop/Kitchen'
+import { CodeText } from '../../../shop/Code'
+import { Cut, Plate } from '../../../shop/Labels'
 import { color, minutes, orderColor } from '../../../shop/palette'
 import { Cook, Customer } from '../../../shop/People'
 import { Pizza } from '../../../shop/Pizza'
@@ -69,12 +71,11 @@ const fastMinute: Keyframe[] = [
 
 /** Moments where the kitchen starts over. A short dip hides the jump. */
 const cuts = ['again', 'one-pair-of-hands', 'parallel', 'mapping', 'speed', 'limit', 'recap'].map(at)
-const dip = (time: number) => Math.max(0, ...cuts.map((cut) => 1 - Math.abs(time - cut) / 0.35))
 
 export function Scene({ time, lang }: SceneProps) {
   const w = words[lang]
   const unit = minutes[lang]
-  const during = (from: string, to?: string) => between(time, at(from), to ? at(to) : script.duration + 1)
+  const during = (from: string, to?: string) => visible(script, time, from, to)
 
   const plan = time < at('again') ? slow : fast
   const minute = follow(plan === slow ? slowMinute : fastMinute, time)
@@ -108,7 +109,7 @@ export function Scene({ time, lang }: SceneProps) {
       <Compare opacity={during('recap')} grow={ramp(time, at('recap') + 0.4, 2)} w={w} unit={unit} />
 
       <CodePanel opacity={during('code', 'speed')} time={time - at('code')} w={w} />
-      <rect width={STAGE.width} height={STAGE.height} fill={color.paper} opacity={dip(time)} />
+      <Cut time={time} at={cuts} />
     </>
   )
 }
@@ -125,7 +126,7 @@ function Shop({ time, minute, plan, crowded, unit }: {
 
   return (
     <g>
-      <Tickets visible={crowded ? [3, 4, 5, 6, 7, 8, 9, 10] : ORDERS.filter((i) => places[i] === 'ticket')} />
+      <Tickets time={time} visible={crowded ? [3, 4, 5, 6, 7, 8, 9, 10] : ORDERS.filter((i) => places[i] === 'ticket')} />
       <Clock minute={clamp(minute, 0, plan.total)} unit={unit} />
       {ORDERS.map((i) => (
         <Customer key={i} x={CUSTOMER_X[i]} order={i} time={time} happy={places[i] === 'served' ? 1 : 0} />
@@ -143,7 +144,7 @@ function Shop({ time, minute, plan, crowded, unit }: {
         ))}
       </Oven>
       {outside.map((job) => (
-        <PizzaOutside key={job.order} job={job} minute={minute} plan={plan} />
+        <PizzaOutside key={job.order} job={job} minute={minute} plan={plan} time={time} />
       ))}
     </g>
   )
@@ -156,7 +157,7 @@ function PizzaInOven({ job, minute, plan }: { job: Job; minute: number; plan: Pl
   return <Pizza x={slotX(plan, job.order)} y={252} size={26} order={job.order} baked={progress} />
 }
 
-function PizzaOutside({ job, minute, plan }: { job: Job; minute: number; plan: Plan }) {
+function PizzaOutside({ job, minute, plan, time }: { job: Job; minute: number; plan: Plan; time: number }) {
   const { place, progress } = pizzaAt(job, minute)
   if (place === 'counter') {
     // The pizza rides along with the cook for the last steps to the oven.
@@ -179,10 +180,11 @@ function PizzaOutside({ job, minute, plan }: { job: Job; minute: number; plan: P
   return (
     <Pizza
       x={mix(slotX(plan, job.order), home, progress)}
-      y={mix(252, 300 + job.order * 7, progress) - arc}
+      y={mix(252, 296 + job.order * 2, progress) - arc}
       size={mix(26, 31, progress)}
       order={job.order}
       baked={1}
+      steam={time}
     />
   )
 }
@@ -228,6 +230,8 @@ function PlanBoard({ plan, now, w, unit, computer, children }: {
   const gaps = plan.jobs.map((job, i) => ({ from: job.bake, to: plan.jobs[i + 1]?.prep ?? plan.total }))
   return (
     <Board>
+      <Track y={392} height={30} />
+      <Track y={431} height={66} />
       <Axis unit={unit} />
       <RowLabel y={414}>{computer ? 'Thread' : w.cook}</RowLabel>
       <RowLabel y={471}>{computer ? w.databaseRow : w.oven}</RowLabel>
@@ -263,6 +267,8 @@ function Saved({ time, w }: { time: number; w: Words }) {
 function TwoCooksBoard({ now, w, unit }: { now: number; w: Words; unit: string }) {
   return (
     <Board>
+      <Track y={394} height={34} />
+      <Track y={442} height={34} />
       <Axis unit={unit} />
       <RowLabel y={418}>{w.cook1}</RowLabel>
       <RowLabel y={466}>{w.cook2}</RowLabel>
@@ -335,13 +341,7 @@ function CodePanel({ opacity, time, w }: { opacity: number; time: number; w: Wor
       <text y={82} fontSize={28} fontWeight={700} fill={color.cheese}>
         {title}
       </text>
-      <text className="code" fontSize={21} fill={color.paper} xmlSpace="preserve">
-        {source.split('\n').map((line, i) => (
-          <tspan key={i} x={0} y={136 + i * 34}>
-            {line}
-          </tspan>
-        ))}
-      </text>
+      <CodeText source={source} y={136} size={21} />
       {starts.map((start, i) => (
         <g key={i}>
           <rect y={290 + i * 48} width={18 * minute} height={34} rx={4} fill="#24453e" />

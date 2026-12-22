@@ -12,11 +12,12 @@ New episodes, better explanations, translations and drawings are all welcome. Fo
 
 ## Build one
 
-1. Copy `src/episodes/backend/concurrency` to a new folder for your concept.
+1. Copy an episode with a similar story, such as `src/episodes/backend/cache`, to a new folder for your concept.
 2. Write `script.ts` first. Each line has an id, a length in seconds, and text in English and Turkish.
 3. Draw `Scene.tsx`. It receives `time` and must not keep any state of its own. Use `script.at('cue-id')` instead of typing seconds, so the timing still works when the script changes.
 4. Reuse the parts in `src/shop`. If you need a new prop, add it there so that others can use it too.
 5. Add your episode to its concept in `src/episodes/catalog.ts`.
+6. Look at every line at once on the contact sheet. Run `npm run dev` and open `/sheet.html?ep=backend/cache&lang=en`. Add `&at=0.3` to see an earlier moment of each line.
 
 The tests in `catalog.test.tsx` pick up your episode automatically. They check that every line stays on screen long enough to read, and that every half second can be drawn.
 

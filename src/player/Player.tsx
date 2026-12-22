@@ -2,6 +2,8 @@ import { useEffect, useRef, useState } from 'react'
 import { activeAt, type Lang } from '../engine/timeline'
 import type { Entry } from '../episodes/catalog'
 import { ui } from '../i18n'
+import { highlight } from '../shop/Code'
+import { Defs } from '../shop/Defs'
 import { STAGE } from '../shop/Kitchen'
 import { Icon } from './Icon'
 import { useClock } from './useClock'
@@ -65,6 +67,7 @@ export function Player({ entry, lang, autoplay, onPrevious, onNext }: Props) {
       <div className="player" ref={frame}>
         <div className="stage" onClick={toggle}>
           <svg viewBox={`0 0 ${STAGE.width} ${STAGE.height}`} role="img" aria-label={cue.text[lang]}>
+            <Defs />
             <Scene time={time} lang={lang} />
           </svg>
           {!playing && time === 0 && (
@@ -154,7 +157,18 @@ export function Player({ entry, lang, autoplay, onPrevious, onNext }: Props) {
           {code.map((block) => (
             <figure key={block.source}>
               <figcaption>{block.title[lang]}</figcaption>
-              <pre>{block.source}</pre>
+              <pre>
+                {block.source.split('\n').map((line, i) => (
+                  <span key={i} className="line">
+                    {highlight(line).map((part, j) => (
+                      <span key={j} className={part.kind}>
+                        {part.text}
+                      </span>
+                    ))}
+                    {'\n'}
+                  </span>
+                ))}
+              </pre>
             </figure>
           ))}
         </section>
