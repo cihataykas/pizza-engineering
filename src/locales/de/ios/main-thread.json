@@ -1,0 +1,42 @@
+{
+  "question": "Warum darf nur einer ans Fenster?",
+  "code": [
+    "Weggehen, arbeiten, zurückkommen"
+  ],
+  "chapters": [
+    "Das eingefrorene Fenster",
+    "Der Koch macht die schwere Arbeit",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Nur der Kellner arbeitet am Fenster. Er antwortet den Gästen und ändert das Schild.",
+    "heavy": "Heute muss er in der Küche auch noch einen Berg Käse reiben.",
+    "freeze": "Die Gäste klopfen an die Scheibe, und nichts passiert. Das Fenster wirkt wie eingefroren.",
+    "split": "Lass den Koch den Käse reiben. Der Kellner bleibt am Fenster und antwortet auf jedes Klopfen.",
+    "back": "Ist der Käse fertig, fasst der Koch das Fenster nicht an. Er sagt dem Kellner Bescheid.",
+    "sign": "Und der Kellner schreibt es auf das Schild. Nur einer am Fenster, so kommt sich niemand in die Quere.",
+    "name": "Auch eine App hat so einen Kellner: den Main Thread. Er kümmert sich um jeden Tipp und jede Änderung im Bild.",
+    "away": "Schwere Arbeit, wie ein großes Foto oder eine lange Rechnung, geht an einen Background Thread.",
+    "return": "Das Ergebnis kommt dann zurück zum Main Thread. In Swift markiert @MainActor, was dorthin gehört.",
+    "fast": "Ein Gast kann warten. Ein Bildschirm zeigt 60 Bilder pro Sekunde oder mehr, da sieht man jeden winzigen Halt.",
+    "recap": "Main Thread in einem Satz: hier nur leichte Arbeit und jede Änderung am Bildschirm."
+  },
+  "words": {
+    "slices": "{n} Stücke",
+    "extra": "Extra Käse!",
+    "hello": "Hallo?",
+    "ready": "Käse ist fertig!",
+    "waiter": "Kellner",
+    "cook": "Koch",
+    "knocks": "Klopfen",
+    "cheese": "Käse",
+    "main": "Main",
+    "background": "Background",
+    "tap": "Tippen",
+    "heavy": "Großes Foto",
+    "show": "Zeigen",
+    "smooth": "Flüssig",
+    "stop": "Kurzer Halt"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "question": "¿Cómo sabes que la pizza es de verdad nuestra?",
+  "code": [
+    "Mira el sello y luego empaca la app"
+  ],
+  "chapters": [
+    "¿De verdad es nuestra?",
+    "Un sello en cada caja",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Llega una pizza. La caja lleva nuestro nombre, pero cualquiera puede escribir un nombre en una caja.",
+    "swap": "Por el camino, alguien la abrió y metió otra pizza.",
+    "same": "Por fuera, las dos cajas se ven iguales. ¿Cómo puede saberlo un cliente?",
+    "seal": "Así que cerramos cada caja con un sello. Solo nuestra pizzería puede ponerlo.",
+    "broken": "Si alguien abre la caja, el sello se rompe. El conserje de la puerta no la deja entrar.",
+    "taste": "Y antes de vender una pizza nueva a todos, unos pocos clientes la prueban.",
+    "name": "En las apps, el sello se llama code signing. El iPhone lo revisa antes de que la app pueda correr.",
+    "cert": "Un certificate dice de quién es el sello. Los desarrolladores reciben el suyo de Apple.",
+    "testflight": "Con TestFlight, los testers invitados prueban la app primero. Sus avisos ayudan a arreglarla.",
+    "review": "Luego viene la review: Apple mira la app antes de que entre en la App Store.",
+    "taste2": "Un sello no dice que la pizza esté rica. Una app firmada todavía puede tener errores.",
+    "recap": "Code signing en una frase: muestra quién hizo la app, y que nadie la cambió."
+  },
+  "words": {
+    "name": "Nuestra Pizza",
+    "wrote": "¿Quién lo escribió?",
+    "answers": [
+      "¿Nosotros?",
+      "¿Otra persona?"
+    ],
+    "before": "Lo que enviamos",
+    "after": "Lo que llegó",
+    "outside": "Fuera",
+    "inside": "Dentro",
+    "stamp": "Nuestro sello",
+    "others": "Otros",
+    "whole": "Sello entero",
+    "broken": "Sello roto",
+    "enter": "puede entrar",
+    "out": "se queda fuera",
+    "no": "¡La han\nabierto!",
+    "salty": "¡Muy salada!",
+    "good": "¡Muy rica!",
+    "app": "App",
+    "check": "iPhone revisa",
+    "runs": "Puede correr",
+    "from": "De",
+    "apple": "Apple",
+    "owner": "Sello de",
+    "testers": "Testers",
+    "report": "¡Se para aquí!",
+    "fix": "Lo arreglamos",
+    "reviewer": "Review",
+    "signed": "La firmamos",
+    "perfect": "Sin errores",
+    "who": "¿Quién la hizo?",
+    "changed": "¿Cambiada?",
+    "nobody": "No"
+  }
+}

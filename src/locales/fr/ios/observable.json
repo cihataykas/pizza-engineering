@@ -1,0 +1,48 @@
+{
+  "question": "Qui l’entend quand le cahier change ?",
+  "code": [
+    "Ici, on ne lit que l’argent"
+  ],
+  "chapters": [
+    "Une cloche pour tous",
+    "Une cloche par ligne",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Les trois utilisent un seul cahier. Le chef lit les pizzas, la serveuse les tables, le patron l’argent.",
+    "bell": "Quand quelque chose y change, une grosse cloche sonne, et les trois viennent voir.",
+    "waste": "Mais seul l’argent a changé. Le chef et la serveuse ont arrêté leur travail pour rien.",
+    "strings": "Alors le cahier retient qui lit quelle ligne, et attache un fil à la cloche de cette personne.",
+    "money": "Maintenant, l’argent change, et seule la cloche du patron sonne.",
+    "pizzas": "Une nouvelle commande de pizza ? Seul le chef l’entend. Les autres continuent leur travail.",
+    "name": "En Swift, un tel cahier est une class marquée @Observable. Plusieurs views peuvent partager la même.",
+    "track": "Pendant que SwiftUI dessine une view, il note les propriétés qu’elle lit. Personne n’a à s’inscrire.",
+    "update": "Si une propriété change, seules les views qui la lisent sont mises à jour.",
+    "when": "Nos gens peuvent regarder à tout moment. SwiftUI ne compte que ce qu’une view lit pendant qu’on la dessine.",
+    "recap": "Observable en une phrase : un cahier partagé qui ne prévient que ceux qui lisent cette ligne."
+  },
+  "words": {
+    "book": "Cahier",
+    "lines": [
+      "Pizzas",
+      "Tables",
+      "Argent"
+    ],
+    "people": [
+      "Chef",
+      "Serveuse",
+      "Patron"
+    ],
+    "view": "View {n}",
+    "looks": "vient voir",
+    "works": "continue",
+    "updated": "mise à jour",
+    "same": "pas touchée",
+    "drawing": "Pendant le dessin",
+    "later": "Plus tard",
+    "counts": "compte",
+    "not": "ne compte pas",
+    "reads": "lit"
+  }
+}

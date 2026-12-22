@@ -1,0 +1,49 @@
+{
+  "question": "Wie passen die Tische in jeden Raum?",
+  "code": [
+    "Ein Schritt von jeder Wand"
+  ],
+  "chapters": [
+    "Mit dem Lineal gemessen",
+    "Regeln statt feste Plätze",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Das ist unser Gastraum von oben. Jeder Tisch hat einen festen Platz, gemessen von der linken Wand.",
+    "small": "Wir eröffnen einen zweiten Laden mit demselben Plan. Der Raum ist kleiner, und ein Tisch steckt in der Wand.",
+    "wide": "Der dritte Raum ist breiter. Alles passt, aber eine Seite bleibt leer.",
+    "rules": "Also schreiben wir Regeln. Ein Schritt von jeder Wand, ein Schritt zwischen den Tischen, beide gleich breit.",
+    "fit": "Jetzt verschieb die Wand. Die Tische finden in jedem Raum selbst ihren Platz.",
+    "fight": "Aber Regeln dürfen nicht streiten. „Ein Schritt von beiden Wänden“ und „2 Schritte breit“ geht hier nicht zusammen.",
+    "name": "Auf dem iPhone heißt das Auto Layout. Eine Regel heißt Constraint.",
+    "solve": "Aus den Constraints berechnet iOS, wo alles hinkommt, sogar wenn du das Handy drehst.",
+    "few": "Bei zu wenigen muss iOS raten. Streiten sich zwei, ignoriert es eine und warnt den Entwickler.",
+    "stacks": "SwiftUI macht es anders, mit Stacks. Du legst Dinge nebeneinander, untereinander oder aufeinander.",
+    "ugly": "Ein Kellner sieht, wenn ein Raum komisch aussieht. iOS folgt nur den Regeln, also prüf kleine und große Handys.",
+    "recap": "Auto Layout in einem Satz: Sag, wie die Dinge zueinander stehen, nicht wo sie stehen."
+  },
+  "words": {
+    "shop": "Laden {n}",
+    "steps": "{n} Schritte",
+    "walls": "Von der Wand: 1 Schritt",
+    "gap": "Dazwischen: 1 Schritt",
+    "same": "Gleich breit",
+    "both": "1 Schritt von beiden Wänden",
+    "wide": "2 Schritte breit",
+    "rule": "Regel",
+    "places": "Jeder Platz, jede Größe",
+    "few": "Zu wenige",
+    "guess": "iOS rät",
+    "fight": "Zwei im Streit",
+    "ignore": "eine wird ignoriert",
+    "warn": "Warnung!",
+    "row": "nebeneinander",
+    "column": "untereinander",
+    "top": "aufeinander",
+    "kept": "Regeln befolgt",
+    "nice": "Sieht gut aus?",
+    "where": "6 Schritte von links",
+    "how": "1 Schritt vom Nachbarn"
+  }
+}

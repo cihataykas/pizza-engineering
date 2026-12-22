@@ -1,0 +1,49 @@
+{
+  "question": "¿Cómo caben las mesas en cualquier sala?",
+  "code": [
+    "A un paso de cada pared"
+  ],
+  "chapters": [
+    "Medido con regla",
+    "Reglas en vez de lugares",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Este es nuestro comedor visto desde arriba. Cada mesa tiene un lugar fijo, medido desde la pared izquierda.",
+    "small": "Abrimos un segundo local con el mismo plano. La sala es más pequeña, y una mesa queda metida en la pared.",
+    "wide": "La tercera sala es más ancha. Todo cabe, pero un lado se queda vacío.",
+    "rules": "Así que escribamos reglas. Un paso hasta cada pared, un paso entre las mesas, las dos igual de anchas.",
+    "fit": "Ahora mueve la pared. Las mesas encuentran solas su lugar en cada sala.",
+    "fight": "Pero las reglas no deben pelearse. “A un paso de ambas paredes” y “2 pasos de ancho” no pueden cumplirse a la vez aquí.",
+    "name": "En el iPhone esto se llama Auto Layout. Una regla se llama constraint.",
+    "solve": "Con los constraints, iOS calcula dónde va cada cosa, incluso cuando giras el teléfono.",
+    "few": "Si hay muy pocos, iOS tiene que adivinar. Si dos se pelean, ignora uno y avisa al desarrollador.",
+    "stacks": "SwiftUI tiene otra manera: los stacks. Pones las cosas en fila, en columna o una encima de otra.",
+    "ugly": "Una camarera ve cuando una sala queda rara. iOS solo sigue las reglas, así que prueba teléfonos pequeños y grandes.",
+    "recap": "Auto Layout en una frase: di cómo se relacionan las cosas, no dónde están."
+  },
+  "words": {
+    "shop": "Local {n}",
+    "steps": "{n} pasos",
+    "walls": "A las paredes: 1 paso",
+    "gap": "Entre mesas: 1 paso",
+    "same": "Igual de anchas",
+    "both": "1 paso a ambas paredes",
+    "wide": "2 pasos de ancho",
+    "rule": "Regla",
+    "places": "Cada lugar y tamaño",
+    "few": "Muy pocos",
+    "guess": "iOS adivina",
+    "fight": "Dos se pelean",
+    "ignore": "ignora uno",
+    "warn": "¡Aviso!",
+    "row": "lado a lado",
+    "column": "una debajo de otra",
+    "top": "una encima de otra",
+    "kept": "Reglas cumplidas",
+    "nice": "¿Se ve bien?",
+    "where": "a 6 pasos de la izquierda",
+    "how": "a 1 paso de la siguiente"
+  }
+}

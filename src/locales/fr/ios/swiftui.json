@@ -1,0 +1,51 @@
+{
+  "question": "Une vitrine peut-elle se construire d’après une description ?",
+  "code": [
+    "Une vitrine d’après une description"
+  ],
+  "chapters": [
+    "Étape par étape",
+    "Dis quoi, pas comment",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Le patron veut une nouvelle vitrine et crie chaque étape : panneau en haut, pizza à gauche, pizza à droite.",
+    "more": "Puis une troisième pizza arrive. Encore des étapes : déplace celle-ci, déplace celle-là, ajoutes-en une.",
+    "wrong": "Une étape a été oubliée. Il y a trois pizzas maintenant, mais le panneau dit toujours 2.",
+    "note": "Écrivons plutôt une note. Elle dit seulement à quoi la vitrine doit ressembler à la fin.",
+    "build": "Le gardien de l’immeuble lit la note et installe toute la vitrine.",
+    "change": "Une pizza de plus ? Le patron écrit une nouvelle note. Le gardien ne change que ce qui est différent.",
+    "name": "Sur l’iPhone, ça s’appelle SwiftUI. Tu décris l’écran, et le système le dessine.",
+    "views": "Chaque partie de la description est une view : un texte, une image, une ligne. Une view peut en contenir d’autres.",
+    "light": "Une view n’est qu’une description légère, pas la chose à l’écran. En faire une nouvelle coûte peu.",
+    "often": "Notre gardien lit une note une fois. SwiftUI peut la lire souvent, alors n’y mets pas de travail lent.",
+    "recap": "SwiftUI en une phrase : dis ce que l’écran doit montrer, et laisse le système le dessiner."
+  },
+  "words": {
+    "sign": "{n} pizzas",
+    "steps": [
+      "Mets le panneau",
+      "Pizza à gauche",
+      "Pizza à droite",
+      "Pousse à gauche",
+      "Pousse à droite",
+      "Ajoute une pizza",
+      "Change le panneau"
+    ],
+    "note": "Note",
+    "window": "Vitrine",
+    "newNote": "Nouvelle note",
+    "changes": "Change",
+    "screen": "Écran",
+    "view": "View",
+    "column": "Colonne",
+    "text": "Texte",
+    "row": "Ligne",
+    "picture": "Image",
+    "notes": "Descriptions",
+    "painted": "Changé à l’écran",
+    "read": "Lue",
+    "slow": "Travail lent"
+  }
+}

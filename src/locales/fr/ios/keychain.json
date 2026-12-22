@@ -1,0 +1,65 @@
+{
+  "question": "Où garde-t-on la clé du coffre ?",
+  "code": [
+    "Mets un token dans la Keychain"
+  ],
+  "chapters": [
+    "La clé dans le tiroir",
+    "De petits casiers à la cave",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Cette petite clé ouvre notre coffre. Celui qui l’a peut tout prendre.",
+    "drawer": "On la garde dans le tiroir du comptoir, à côté des menus et des stylos.",
+    "found": "Mais un tiroir n’a pas de serrure. Celui qui l’ouvre voit tout de suite la clé.",
+    "locker": "À la cave, le gardien de l’immeuble a un mur de petits casiers. Il y en a un pour nous.",
+    "neighbor": "Il ne s’ouvre que pour notre pizzeria. Le boulanger d’à côté ne reçoit rien.",
+    "face": "Pour les choses les plus importantes, le gardien regarde d’abord ton visage.",
+    "name": "Sur l’iPhone, c’est la Keychain. Elle garde de petits secrets, comme un mot de passe ou un token.",
+    "locked": "Un token est un pass qui te garde connecté. Le système le chiffre : personne d’autre ne peut le lire.",
+    "defaults": "Le tiroir ouvert s’appelle UserDefaults. Il va bien pour les réglages, mais jamais pour les secrets.",
+    "faceid": "Les apps des autres entreprises ne voient pas dedans. Et tu peux exiger Face ID avant l’ouverture.",
+    "stays": "Si notre pizzeria déménage, on vide le casier. Dans la Keychain, un secret peut rester après la fin de l’app.",
+    "recap": "Keychain en une phrase : les petits secrets vont dans le casier du système, pas dans le tiroir."
+  },
+  "words": {
+    "opens": "ouvre",
+    "all": "tout",
+    "inside": "Dans le tiroir",
+    "things": [
+      "Menus",
+      "Stylos",
+      "Clé"
+    ],
+    "who": "Qui peut l’ouvrir ?",
+    "everyone": "Tout le monde",
+    "found": "Oh, une clé !",
+    "ours": "Notre pizzeria",
+    "baker": "Le boulanger",
+    "nothing": "rien",
+    "no": "Pas à toi !",
+    "please": "Ton visage,\nmerci !",
+    "steps": [
+      "Notre pizzeria",
+      "Le bon visage",
+      "Ouvert"
+    ],
+    "secrets": [
+      "Mot de passe",
+      "Token"
+    ],
+    "pass": "Token",
+    "logged": "Toujours connecté",
+    "scrambled": "Chiffré",
+    "settings": "Réglages",
+    "secret": "Secrets",
+    "other": "Une autre app",
+    "app": "Notre app",
+    "bye": "On déménage !",
+    "gone": "App supprimée",
+    "left": "Le secret est encore là",
+    "drawer": "Tiroir",
+    "locker": "Casier"
+  }
+}

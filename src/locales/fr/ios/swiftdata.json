@@ -1,0 +1,63 @@
+{
+  "question": "Comment le téléphone retient-il les commandes ?",
+  "code": [
+    "Une fiche qui reste"
+  ],
+  "chapters": [
+    "Plus rien le matin",
+    "Une armoire pleine de fiches",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Toute la journée, les commandes traînent sur le comptoir, sur des bouts de papier.",
+    "gone": "Le soir, on nettoie le comptoir. Le matin, il ne reste plus une seule commande.",
+    "ask": "Un client demande la même pizza qu’hier. Personne ne sait plus laquelle c’était.",
+    "card": "Alors on décide à quoi ressemble une fiche. Chaque commande devient une fiche et va dans un tiroir.",
+    "board": "Un tableau au mur montre les commandes en cours. Une nouvelle fiche dans le tiroir y apparaît toute seule.",
+    "link": "Et chaque client a aussi une fiche, reliée à toutes ses commandes.",
+    "name": "Sur l’iPhone, ça s’appelle SwiftData. La fiche est un model, et elle est enregistrée sur l’appareil.",
+    "query": "Le tableau est une query : une question qui reste ouverte. Quand les données changent, l’écran suit.",
+    "migration": "Tu veux une case de plus sur la fiche ? Alors les vieilles fiches doivent changer aussi. C’est une migration.",
+    "here": "Toute l’équipe partage notre armoire. SwiftData vit sur ce seul téléphone. La synchro iCloud est en option.",
+    "recap": "SwiftData en une phrase : décris la fiche, et le téléphone la garde et la montre."
+  },
+  "words": {
+    "today": "Aujourd’hui",
+    "next": "Le lendemain",
+    "orders": "{n} commandes",
+    "yesterday": "Comme hier,\nmerci !",
+    "which": "Laquelle ?",
+    "unknown": "La pizza d’hier",
+    "card": "Commande",
+    "boxes": [
+      "Numéro",
+      "Pizza",
+      "En cours ?",
+      "Table"
+    ],
+    "open": "En cours",
+    "pizzas": [
+      "Fromage",
+      "Champignon",
+      "Olive",
+      "Tomate",
+      "Poivron"
+    ],
+    "cabinet": "Dans l’armoire",
+    "board": "Au tableau",
+    "guest": "Ada",
+    "order": "Commande {n}",
+    "saved": "Enregistré sur l’appareil",
+    "data": "Données",
+    "screen": "Écran",
+    "old": "Vieille fiche",
+    "fresh": "Nouvelle fiche",
+    "ours": "Une pour tous",
+    "phone": "Sur ce téléphone",
+    "optional": "si tu veux",
+    "describe": "Décrire",
+    "keep": "Garder",
+    "show": "Montrer"
+  }
+}

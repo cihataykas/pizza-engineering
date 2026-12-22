@@ -3204,6 +3204,591 @@
    "text": "Actors in one line: one window, one at a time, and the number stays right."
   }
  ],
+ "ios/swiftui": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The owner wants a new shop window, and calls out every step: sign up, pizza left, pizza right."
+  },
+  {
+   "id": "more",
+   "start": 8.0,
+   "text": "Then a third pizza comes. That means more steps: move this one, move that one, add one."
+  },
+  {
+   "id": "wrong",
+   "start": 15.5,
+   "text": "One step was forgotten. There are three pizzas now, but the sign still says 2."
+  },
+  {
+   "id": "note",
+   "start": 22.0,
+   "text": "Let us write a note instead. It only says how the window should look in the end."
+  },
+  {
+   "id": "build",
+   "start": 29.0,
+   "text": "The caretaker of the building reads the note and sets up the whole window."
+  },
+  {
+   "id": "change",
+   "start": 35.5,
+   "text": "One more pizza? The owner writes a new note. The caretaker changes only what is different."
+  },
+  {
+   "id": "name",
+   "start": 43.0,
+   "text": "On the iPhone this is called SwiftUI. You describe the screen, and the system draws it."
+  },
+  {
+   "id": "views",
+   "start": 50.5,
+   "text": "Every part of the description is a view: a text, a picture, a row. A view can hold other views."
+  },
+  {
+   "id": "light",
+   "start": 58.5,
+   "text": "A view is only a light description, not the thing on the screen. Making a new one costs little."
+  },
+  {
+   "id": "often",
+   "start": 66.5,
+   "text": "Our caretaker reads a note once. SwiftUI may read it many times, so keep slow work out of it."
+  },
+  {
+   "id": "recap",
+   "start": 74.5,
+   "text": "SwiftUI in one line: say what the screen should show, and let the system draw it."
+  }
+ ],
+ "ios/view-controller": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Our shop has three rooms. Nobody is in charge of any of them."
+  },
+  {
+   "id": "dark",
+   "start": 5.5,
+   "text": "Guests come into the first room, but nobody lights the candle for them."
+  },
+  {
+   "id": "waste",
+   "start": 11.5,
+   "text": "In the third room the guests left long ago, and the candle is still burning."
+  },
+  {
+   "id": "assign",
+   "start": 18.0,
+   "text": "So every room gets its own waiter, who looks after that room and no other."
+  },
+  {
+   "id": "come",
+   "start": 24.5,
+   "text": "The waiter is told: guests are coming. The candle is lit before they reach the table."
+  },
+  {
+   "id": "go",
+   "start": 31.5,
+   "text": "And the waiter is told when they have left. Then the candle goes out."
+  },
+  {
+   "id": "name",
+   "start": 37.5,
+   "text": "In UIKit, such a waiter is called a view controller. Usually there is one for each screen."
+  },
+  {
+   "id": "told",
+   "start": 45.0,
+   "text": "iOS tells it when its screen appears and when it disappears. So it knows when to start and stop."
+  },
+  {
+   "id": "both",
+   "start": 53.0,
+   "text": "UIKit is older than SwiftUI. Many apps still use it, and both can work in the same app."
+  },
+  {
+   "id": "huge",
+   "start": 60.5,
+   "text": "A waiter with too many jobs complains. A view controller just grows, until nobody understands it."
+  },
+  {
+   "id": "recap",
+   "start": 68.5,
+   "text": "View controller in one line: one manager for one screen, and for nothing else."
+  }
+ ],
+ "ios/state-binding": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The owner decides how many pizzas we bake tonight. The number is 4."
+  },
+  {
+   "id": "copy",
+   "start": 6.0,
+   "text": "The cook next door gets the number on a piece of paper. That is a copy."
+  },
+  {
+   "id": "apart",
+   "start": 12.0,
+   "text": "A big order comes in. The cook writes 6, but the owner’s number is still 4."
+  },
+  {
+   "id": "line",
+   "start": 18.5,
+   "text": "Let us run a line through the wall. The cook gets a small panel that keeps no number of its own."
+  },
+  {
+   "id": "press",
+   "start": 26.5,
+   "text": "The cook presses plus twice. The owner’s number becomes 6, and both of them see it."
+  },
+  {
+   "id": "read",
+   "start": 33.5,
+   "text": "The waiter only has to know the number. So the waiter gets a screen without buttons."
+  },
+  {
+   "id": "state",
+   "start": 40.5,
+   "text": "In SwiftUI, the owner’s number is called @State. It belongs to one view."
+  },
+  {
+   "id": "binding",
+   "start": 47.0,
+   "text": "The line is called @Binding. Through it a child view can read the value and change it."
+  },
+  {
+   "id": "follow",
+   "start": 54.5,
+   "text": "When the value changes, SwiftUI updates every view that shows it. You repaint nothing by hand."
+  },
+  {
+   "id": "who",
+   "start": 62.5,
+   "text": "Our owner can ask who pressed the button. @State cannot, so hand out bindings only where needed."
+  },
+  {
+   "id": "recap",
+   "start": 70.5,
+   "text": "In one line: @State keeps the value, and @Binding is a line to it."
+  }
+ ],
+ "ios/observable": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "All three use one notebook. The cook needs the pizzas, the waiter the tables, the owner the money."
+  },
+  {
+   "id": "bell",
+   "start": 8.0,
+   "text": "When something in it changes, one big bell rings, and all three come to look."
+  },
+  {
+   "id": "waste",
+   "start": 14.5,
+   "text": "But only the money changed. The cook and the waiter stopped their work for nothing."
+  },
+  {
+   "id": "strings",
+   "start": 21.5,
+   "text": "So the notebook remembers who reads which line, and ties a string to that person’s bell."
+  },
+  {
+   "id": "money",
+   "start": 29.0,
+   "text": "Now the money changes, and only the owner’s bell rings."
+  },
+  {
+   "id": "pizzas",
+   "start": 34.0,
+   "text": "A new pizza order? Only the cook hears it. The others keep on working."
+  },
+  {
+   "id": "name",
+   "start": 40.5,
+   "text": "In Swift, such a notebook is a class marked @Observable. Many views can share the same one."
+  },
+  {
+   "id": "track",
+   "start": 48.5,
+   "text": "While SwiftUI draws a view, it notes which properties the view reads. Nobody has to sign up."
+  },
+  {
+   "id": "update",
+   "start": 56.0,
+   "text": "If one property changes, only the views that read it are updated."
+  },
+  {
+   "id": "when",
+   "start": 62.0,
+   "text": "Our people may look at any time. SwiftUI counts only what a view reads while it is being drawn."
+  },
+  {
+   "id": "recap",
+   "start": 70.0,
+   "text": "Observable in one line: a shared notebook that tells only those who read that line."
+  }
+ ],
+ "ios/auto-layout": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "This is our dining room from above. Every table has a fixed place, measured from the left wall."
+  },
+  {
+   "id": "small",
+   "start": 8.0,
+   "text": "We open a second shop with the same plan. Its room is smaller, and one table sits in the wall."
+  },
+  {
+   "id": "wide",
+   "start": 16.0,
+   "text": "The third room is wider. Everything fits, but one side stays empty."
+  },
+  {
+   "id": "rules",
+   "start": 22.0,
+   "text": "So let us write rules. One step from each wall, one step between the tables, both equally wide."
+  },
+  {
+   "id": "fit",
+   "start": 30.0,
+   "text": "Now move the wall. The tables find their own place in every room."
+  },
+  {
+   "id": "fight",
+   "start": 36.0,
+   "text": "But rules must not fight. “One step from both walls” and “2 steps wide” cannot both be true here."
+  },
+  {
+   "id": "name",
+   "start": 44.0,
+   "text": "On the iPhone this is called Auto Layout. A rule is called a constraint."
+  },
+  {
+   "id": "solve",
+   "start": 50.5,
+   "text": "From the constraints, iOS works out where everything goes, even when you turn the phone."
+  },
+  {
+   "id": "few",
+   "start": 58.0,
+   "text": "Too few, and iOS has to guess. Two that fight, and it ignores one and warns the developer."
+  },
+  {
+   "id": "stacks",
+   "start": 65.5,
+   "text": "SwiftUI has another way: stacks. You put things in a row, in a column, or on top of each other."
+  },
+  {
+   "id": "ugly",
+   "start": 73.5,
+   "text": "A waiter sees when a room looks odd. iOS only follows the rules, so check small and big phones."
+  },
+  {
+   "id": "recap",
+   "start": 81.5,
+   "text": "Auto Layout in one line: say how things relate, not where they stand."
+  }
+ ],
+ "ios/main-thread": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Only the waiter works at the shop window. The waiter answers the guests and changes the sign."
+  },
+  {
+   "id": "heavy",
+   "start": 8.0,
+   "text": "Today the waiter also has to grate a mountain of cheese in the kitchen."
+  },
+  {
+   "id": "freeze",
+   "start": 14.0,
+   "text": "The guests knock on the glass, and nothing happens. The window looks frozen."
+  },
+  {
+   "id": "split",
+   "start": 20.5,
+   "text": "Let the cook grate the cheese. The waiter stays at the window and answers every knock."
+  },
+  {
+   "id": "back",
+   "start": 28.0,
+   "text": "When the cheese is ready, the cook does not touch the window. The waiter gets the news."
+  },
+  {
+   "id": "sign",
+   "start": 35.5,
+   "text": "And the waiter puts it on the sign. One person at the window, so nobody gets in the way."
+  },
+  {
+   "id": "name",
+   "start": 43.0,
+   "text": "An app has such a waiter too: the main thread. It handles every tap and every change on screen."
+  },
+  {
+   "id": "away",
+   "start": 51.0,
+   "text": "Heavy work, like a big photo or a long calculation, goes to a background thread."
+  },
+  {
+   "id": "return",
+   "start": 58.0,
+   "text": "The result then comes back to the main thread. In Swift, @MainActor marks what belongs there."
+  },
+  {
+   "id": "fast",
+   "start": 66.0,
+   "text": "A guest can wait. A screen shows 60 pictures a second or more, so even a tiny stop is seen."
+  },
+  {
+   "id": "recap",
+   "start": 73.5,
+   "text": "Main thread in one line: only light work here, and every change of the screen."
+  }
+ ],
+ "ios/swiftdata": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "All day the orders lie on the counter as loose notes."
+  },
+  {
+   "id": "gone",
+   "start": 5.5,
+   "text": "In the evening the counter is wiped clean. In the morning not one order is left."
+  },
+  {
+   "id": "ask",
+   "start": 12.5,
+   "text": "A guest asks for yesterday’s pizza. Nobody remembers which one it was."
+  },
+  {
+   "id": "card",
+   "start": 18.5,
+   "text": "So we decide what a card looks like. Every order becomes such a card and goes into a drawer."
+  },
+  {
+   "id": "board",
+   "start": 26.0,
+   "text": "A board on the wall shows all open orders. A new card in the drawer appears there by itself."
+  },
+  {
+   "id": "link",
+   "start": 33.5,
+   "text": "And each guest has a card too, tied to all of their orders."
+  },
+  {
+   "id": "name",
+   "start": 39.0,
+   "text": "On the iPhone this is called SwiftData. The card is a model, and it is saved on the device."
+  },
+  {
+   "id": "query",
+   "start": 46.5,
+   "text": "The board is a query: a question that stays open. When the data changes, the screen follows."
+  },
+  {
+   "id": "migration",
+   "start": 54.0,
+   "text": "Want a new box on the card? Then the old cards must change too. That is a migration."
+  },
+  {
+   "id": "here",
+   "start": 61.0,
+   "text": "All waiters share our cabinet. SwiftData lives on this one phone. Syncing with iCloud is optional."
+  },
+  {
+   "id": "recap",
+   "start": 69.0,
+   "text": "SwiftData in one line: describe the card, and the phone keeps it and shows it."
+  }
+ ],
+ "ios/keychain": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "This small key opens our safe. Whoever has it can take everything."
+  },
+  {
+   "id": "drawer",
+   "start": 6.0,
+   "text": "We keep it in the counter drawer, next to the menus and the pens."
+  },
+  {
+   "id": "found",
+   "start": 12.0,
+   "text": "But a drawer has no lock. Whoever opens it sees the key at once."
+  },
+  {
+   "id": "locker",
+   "start": 18.0,
+   "text": "In the cellar, the caretaker of the building has a wall of small lockers. One is ours."
+  },
+  {
+   "id": "neighbor",
+   "start": 25.5,
+   "text": "It opens for our shop only. The baker from next door gets nothing."
+  },
+  {
+   "id": "face",
+   "start": 31.5,
+   "text": "For the most important things, the caretaker looks at your face first."
+  },
+  {
+   "id": "name",
+   "start": 37.5,
+   "text": "On the iPhone this is the Keychain. It keeps small secrets, like a password or a token."
+  },
+  {
+   "id": "locked",
+   "start": 45.0,
+   "text": "A token is a pass that keeps you logged in. The system encrypts it, so nobody else can read it."
+  },
+  {
+   "id": "defaults",
+   "start": 53.0,
+   "text": "The open drawer is called UserDefaults. It is fine for settings, but never for secrets."
+  },
+  {
+   "id": "faceid",
+   "start": 60.5,
+   "text": "Other companies’ apps cannot look inside. And you can ask for Face ID before it opens."
+  },
+  {
+   "id": "stays",
+   "start": 68.0,
+   "text": "If our shop moves out, we empty the locker. A Keychain item can stay after the app is deleted."
+  },
+  {
+   "id": "recap",
+   "start": 76.0,
+   "text": "Keychain in one line: small secrets go into the system’s locker, not into the drawer."
+  }
+ ],
+ "ios/background-tasks": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "It is evening and the shutter comes down. The cook still wants to do a lot."
+  },
+  {
+   "id": "off",
+   "start": 6.5,
+   "text": "But soon the caretaker of the building turns off our light. Everything stops where it is."
+  },
+  {
+   "id": "why",
+   "start": 14.0,
+   "text": "There is a good reason. The whole building runs on one battery."
+  },
+  {
+   "id": "finish",
+   "start": 19.5,
+   "text": "So the cook asks for a moment. Fine, says the caretaker: finish this pizza, then stop."
+  },
+  {
+   "id": "note",
+   "start": 27.0,
+   "text": "For tomorrow’s dough, the cook leaves a note: please wake me later."
+  },
+  {
+   "id": "night",
+   "start": 33.0,
+   "text": "At night the battery is charging. The caretaker picks this moment and turns our light on again."
+  },
+  {
+   "id": "name",
+   "start": 41.0,
+   "text": "An iPhone app that leaves the screen is soon suspended. It stays in memory, but it does nothing."
+  },
+  {
+   "id": "extra",
+   "start": 49.0,
+   "text": "It can ask for a little extra time to finish something short, like saving your work."
+  },
+  {
+   "id": "later",
+   "start": 56.0,
+   "text": "And it can ask for a background task, like fetching news. iOS decides when it runs."
+  },
+  {
+   "id": "maybe",
+   "start": 63.5,
+   "text": "Our caretaker comes every night. iOS promises nothing: an app you rarely open may wait very long."
+  },
+  {
+   "id": "recap",
+   "start": 71.5,
+   "text": "Background tasks in one line: finish quickly, ask for later, and let the system choose when."
+  }
+ ],
+ "ios/code-signing-testflight": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "A pizza arrives. Our name is on the box, but anybody can write a name on a box."
+  },
+  {
+   "id": "swap",
+   "start": 7.0,
+   "text": "On the way, somebody opened it and put in a different pizza."
+  },
+  {
+   "id": "same",
+   "start": 12.5,
+   "text": "From the outside, both boxes look the same. How can a guest know?"
+  },
+  {
+   "id": "seal",
+   "start": 18.5,
+   "text": "So we close every box with a seal. Only our shop has this stamp."
+  },
+  {
+   "id": "broken",
+   "start": 24.5,
+   "text": "If anyone opens the box, the seal breaks. The caretaker at the door does not let it in."
+  },
+  {
+   "id": "taste",
+   "start": 32.0,
+   "text": "And before we sell a new pizza to everyone, a few guests get to test it."
+  },
+  {
+   "id": "name",
+   "start": 38.5,
+   "text": "For apps, the seal is called code signing. The iPhone checks it before the app may run."
+  },
+  {
+   "id": "cert",
+   "start": 46.0,
+   "text": "A certificate says whose stamp it is. Developers get theirs from Apple."
+  },
+  {
+   "id": "testflight",
+   "start": 52.0,
+   "text": "With TestFlight, invited testers try the app first. Their reports help to fix it."
+  },
+  {
+   "id": "review",
+   "start": 59.0,
+   "text": "Then comes the review: Apple looks at the app before it goes into the App Store."
+  },
+  {
+   "id": "taste2",
+   "start": 66.0,
+   "text": "A seal does not say that the pizza is good. A signed app can still have mistakes."
+  },
+  {
+   "id": "recap",
+   "start": 73.0,
+   "text": "Code signing in one line: it shows who made the app, and that nobody changed it."
+  }
+ ],
  "android/activity": [
   {
    "id": "open",

@@ -1,0 +1,52 @@
+{
+  "question": "Wer kümmert sich um welchen Raum?",
+  "code": [
+    "Kerzen anzünden, Kerzen auspusten"
+  ],
+  "chapters": [
+    "Drei Räume, niemand zuständig",
+    "Ein Kellner für jeden Raum",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Unser Laden hat drei Räume. Für keinen davon ist jemand zuständig.",
+    "dark": "In den ersten Raum kommen Gäste, aber niemand zündet die Kerze für sie an.",
+    "waste": "Im dritten Raum sind die Gäste längst gegangen, und die Kerze brennt immer noch.",
+    "assign": "Also bekommt jeder Raum einen eigenen Kellner, der sich nur um diesen Raum kümmert.",
+    "come": "Dem Kellner wird gesagt: Gäste kommen. Die Kerze brennt, bevor sie am Tisch sind.",
+    "go": "Und ihm wird gesagt, wenn sie gegangen sind. Dann geht die Kerze aus.",
+    "name": "In UIKit heißt so ein Kellner View Controller. Meistens gibt es einen für jeden Bildschirm.",
+    "told": "iOS sagt ihm, wann sein Bildschirm erscheint und wann er verschwindet. So weiß er, wann er anfängt und aufhört.",
+    "both": "UIKit ist älter als SwiftUI. Viele Apps benutzen es noch, und beide können in derselben App arbeiten.",
+    "huge": "Ein Kellner mit zu vielen Aufgaben beschwert sich. Ein View Controller wächst einfach, bis ihn niemand mehr versteht.",
+    "recap": "View Controller in einem Satz: ein Zuständiger für einen Bildschirm und für sonst nichts."
+  },
+  "words": {
+    "room": "Raum {n}",
+    "screen": "Bildschirm {n}",
+    "guests": "Gäste",
+    "candle": "Kerze",
+    "waiter": "Kellner {n}",
+    "coming": "Sie kommen!",
+    "gone": "Sie sind weg!",
+    "appears": "erscheint",
+    "disappears": "verschwindet",
+    "start": "anfangen",
+    "stop": "aufhören",
+    "app": "Eine App",
+    "older": "älter",
+    "newer": "neuer",
+    "much": "Zu viel!",
+    "jobs": [
+      "Kerzen",
+      "Musik",
+      "Rechnungen",
+      "Bestellungen",
+      "Fotos",
+      "Telefon",
+      "Briefe",
+      "Putzen"
+    ]
+  }
+}

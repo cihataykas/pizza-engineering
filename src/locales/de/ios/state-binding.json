@@ -1,0 +1,39 @@
+{
+  "question": "Wem gehört die Zahl, und wer darf sie ändern?",
+  "code": [
+    "Ein Wert und eine Leitung zu ihm"
+  ],
+  "chapters": [
+    "Eine Kopie auf Papier",
+    "Eine Leitung durch die Wand",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Die Chefin entscheidet, wie viele Pizzen wir heute Abend backen. Die Zahl ist 4.",
+    "copy": "Der Koch nebenan bekommt die Zahl auf einem Stück Papier. Das ist eine Kopie.",
+    "apart": "Eine große Bestellung kommt. Der Koch schreibt 6, aber die Zahl der Chefin ist immer noch 4.",
+    "line": "Legen wir eine Leitung durch die Wand. Der Koch bekommt ein kleines Gerät, das keine eigene Zahl speichert.",
+    "press": "Der Koch drückt zweimal auf Plus. Die Zahl der Chefin wird 6, und beide sehen es.",
+    "read": "Der Kellner muss die Zahl nur kennen. Also bekommt er einen Bildschirm ohne Knöpfe.",
+    "state": "In SwiftUI heißt die Zahl der Chefin @State. Sie gehört zu einer View.",
+    "binding": "Die Leitung heißt @Binding. Darüber kann eine Kind-View den Wert lesen und ändern.",
+    "follow": "Ändert sich der Wert, aktualisiert SwiftUI jede View, die ihn zeigt. Du malst nichts von Hand neu.",
+    "who": "Unsere Chefin kann fragen, wer gedrückt hat. @State kann das nicht, also gib Bindings nur her, wo es nötig ist.",
+    "recap": "In einem Satz: @State bewahrt den Wert auf, und @Binding ist eine Leitung zu ihm."
+  },
+  "words": {
+    "tonight": "Heute Abend",
+    "copy": "Kopie",
+    "more": "Noch 2!",
+    "owner": "Chefin",
+    "cook": "Koch",
+    "waiter": "Kellner",
+    "view": "View",
+    "child": "Kind-View",
+    "reads": "liest nur",
+    "empty": "keine Zahl",
+    "who": "Wer\nwar das?",
+    "none": "Kein Binding"
+  }
+}

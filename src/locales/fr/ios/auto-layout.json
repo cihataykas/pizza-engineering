@@ -1,0 +1,49 @@
+{
+  "question": "Comment les tables tiennent-elles dans chaque salle ?",
+  "code": [
+    "Un pas depuis chaque mur"
+  ],
+  "chapters": [
+    "Mesuré à la règle",
+    "Des règles, pas des places",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Voici notre salle vue d’en haut. Chaque table a une place fixe, mesurée depuis le mur de gauche.",
+    "small": "On ouvre une deuxième pizzeria avec le même plan. La salle est plus petite, et une table est dans le mur.",
+    "wide": "La troisième salle est plus large. Tout rentre, mais un côté reste vide.",
+    "rules": "Alors écrivons des règles. Un pas depuis chaque mur, un pas entre les tables, et la même largeur pour les deux.",
+    "fit": "Maintenant, déplace le mur. Dans chaque salle, les tables trouvent leur place toutes seules.",
+    "fight": "Mais les règles ne doivent pas se contredire. « Un pas des deux murs » et « 2 pas de large » : ici, c’est impossible.",
+    "name": "Sur l’iPhone, ça s’appelle Auto Layout. Une règle s’appelle une constraint.",
+    "solve": "Avec les constraints, iOS calcule où va chaque chose, même quand tu tournes le téléphone.",
+    "few": "Trop peu de règles, et iOS doit deviner. Deux qui se contredisent, et il en ignore une et avertit le développeur.",
+    "stacks": "SwiftUI fait autrement, avec des stacks. Tu mets les choses en ligne, en colonne, ou l’une sur l’autre.",
+    "ugly": "Une serveuse voit quand une salle est bizarre. iOS suit juste les règles, alors teste petits et grands téléphones.",
+    "recap": "Auto Layout en une phrase : dis comment les choses sont liées, pas où elles sont."
+  },
+  "words": {
+    "shop": "Pizzeria {n}",
+    "steps": "{n} pas",
+    "walls": "Depuis les murs : 1 pas",
+    "gap": "Entre les deux : 1 pas",
+    "same": "Même largeur",
+    "both": "1 pas des deux murs",
+    "wide": "2 pas de large",
+    "rule": "Règle",
+    "places": "Chaque place et taille",
+    "few": "Trop peu",
+    "guess": "iOS devine",
+    "fight": "Deux en conflit",
+    "ignore": "une est ignorée",
+    "warn": "Attention !",
+    "row": "côte à côte",
+    "column": "l’un sous l’autre",
+    "top": "l’un sur l’autre",
+    "kept": "Règles suivies",
+    "nice": "C’est joli ?",
+    "where": "6 pas depuis la gauche",
+    "how": "1 pas après la voisine"
+  }
+}

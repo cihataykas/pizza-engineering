@@ -12,11 +12,11 @@
 
 </div>
 
-Software engineering, data and AI concepts, explained in a pizza shop. Pick a topic from Software Engineering, Frontend, React, Mobile, Swift, Android, Backend, Node.js, .NET, DevOps, Data Science & ML or AI Engineering, press play, and watch a short episode that a 12-year-old can follow.
+Software engineering, data and AI concepts, explained in a pizza shop. Pick a topic from Software Engineering, Frontend, React, Mobile, Swift, iOS, Android, Backend, Node.js, .NET, DevOps, Data Science & ML or AI Engineering, press play, and watch a short episode that a 12-year-old can follow.
 
 There are no videos here. Every drawing and every movement is code. Every episode can be watched in ten languages: English, Chinese, Hindi, Spanish, Arabic, French, Portuguese, German, Japanese and Turkish. The voice is English in all of them, and can be turned off.
 
-**Türkçe:** Yazılım mühendisliği, veri ve yapay zekâ kavramlarını bir pizzacı üzerinden anlatan kısa bölümler. Software Engineering, Frontend, React, Mobile, Swift, Android, Backend, Node.js, .NET, DevOps, Data Science & ML veya AI Engineering kategorisinden bir konu seç, oynat ve izle. Bütün çizimler ve animasyonlar koddur. Bölümler Türkçe ve İngilizce dahil on dilde izlenebilir. Seslendirme her dilde İngilizcedir ve kapatılabilir.
+**Türkçe:** Yazılım mühendisliği, veri ve yapay zekâ kavramlarını bir pizzacı üzerinden anlatan kısa bölümler. Software Engineering, Frontend, React, Mobile, Swift, iOS, Android, Backend, Node.js, .NET, DevOps, Data Science & ML veya AI Engineering kategorisinden bir konu seç, oynat ve izle. Bütün çizimler ve animasyonlar koddur. Bölümler Türkçe ve İngilizce dahil on dilde izlenebilir. Seslendirme her dilde İngilizcedir ve kapatılabilir.
 
 ## Episodes
 
@@ -53,18 +53,18 @@ There are no videos here. Every drawing and every movement is code. Every episod
 | Infinite loading |  |  |
 | Virtual scrolling |  |  |
 
-| Swift | Android |
-| --- | --- |
-| Optionals | Activity |
-| Struct vs class | Intent |
-| Enums & pattern matching | Jetpack Compose |
-| Protocols | Configuration change |
-| Generics | ViewModel |
-| Closures | Coroutines |
-| ARC | Flow |
-| Retain cycle | Room |
-| async/await & tasks | WorkManager |
-| Actors | Device fragmentation & App Bundle |
+| Swift | iOS | Android |
+| --- | --- | --- |
+| Optionals | SwiftUI | Activity |
+| Struct vs class | UIKit & view controller | Intent |
+| Enums & pattern matching | @State & @Binding | Jetpack Compose |
+| Protocols | Observable | Configuration change |
+| Generics | Auto Layout | ViewModel |
+| Closures | Main thread | Coroutines |
+| ARC | SwiftData | Flow |
+| Retain cycle | Keychain | Room |
+| async/await & tasks | Background tasks | WorkManager |
+| Actors | Code signing & TestFlight | Device fragmentation & App Bundle |
 
 | Backend | Node.js | .NET | DevOps |
 | --- | --- | --- | --- |

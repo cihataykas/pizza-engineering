@@ -1,0 +1,39 @@
+{
+  "question": "À qui est ce nombre, et qui peut le changer ?",
+  "code": [
+    "Une valeur, et un fil jusqu’à elle"
+  ],
+  "chapters": [
+    "Une copie sur papier",
+    "Un fil à travers le mur",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Le patron décide combien de pizzas on fait ce soir. Le nombre est 4.",
+    "copy": "Le chef d’à côté reçoit le nombre sur un bout de papier. C’est une copie.",
+    "apart": "Une grosse commande arrive. Le chef écrit 6, mais le nombre du patron est toujours 4.",
+    "line": "Tirons un fil à travers le mur. Le chef reçoit un petit boîtier qui ne garde aucun nombre à lui.",
+    "press": "Le chef appuie deux fois sur plus. Le nombre du patron devient 6, et les deux le voient.",
+    "read": "La serveuse doit juste connaître le nombre. Elle reçoit donc un écran sans boutons.",
+    "state": "Dans SwiftUI, le nombre du patron s’appelle @State. Il appartient à une seule view.",
+    "binding": "Le fil s’appelle @Binding. Grâce à lui, une view enfant peut lire la valeur et la changer.",
+    "follow": "Quand la valeur change, SwiftUI met à jour chaque view qui la montre. Tu ne redessines rien à la main.",
+    "who": "Notre patron peut demander qui a appuyé. @State, non : ne donne donc un binding que là où il le faut.",
+    "recap": "En une phrase : @State garde la valeur, et @Binding est un fil jusqu’à elle."
+  },
+  "words": {
+    "tonight": "Ce soir",
+    "copy": "Copie",
+    "more": "2 de plus !",
+    "owner": "Patron",
+    "cook": "Chef",
+    "waiter": "Serveuse",
+    "view": "View",
+    "child": "View enfant",
+    "reads": "lit seulement",
+    "empty": "aucun nombre",
+    "who": "C’était\nqui ?",
+    "none": "Pas de binding"
+  }
+}

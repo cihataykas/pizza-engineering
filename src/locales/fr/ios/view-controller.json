@@ -1,0 +1,52 @@
+{
+  "question": "Qui s’occupe de chaque salle ?",
+  "code": [
+    "Allume les bougies, souffle-les"
+  ],
+  "chapters": [
+    "Trois salles, aucun responsable",
+    "Une serveuse par salle",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Notre pizzeria a trois salles. Personne ne s’occupe d’aucune d’elles.",
+    "dark": "Des clients entrent dans la première salle, mais personne n’allume la bougie pour eux.",
+    "waste": "Dans la troisième, les clients sont partis depuis longtemps, et la bougie brûle toujours.",
+    "assign": "Alors chaque salle reçoit sa propre serveuse, qui s’occupe de cette salle et d’aucune autre.",
+    "come": "On prévient la serveuse : des clients arrivent. La bougie est allumée avant qu’ils soient à table.",
+    "go": "Et on la prévient quand ils sont partis. Alors la bougie s’éteint.",
+    "name": "Dans UIKit, une telle serveuse s’appelle un view controller. En général, il y en a un par écran.",
+    "told": "iOS lui dit quand son écran apparaît et quand il disparaît. Il sait donc quand commencer et quand arrêter.",
+    "both": "UIKit est plus vieux que SwiftUI. Beaucoup d’apps l’utilisent encore, et les deux marchent dans une même app.",
+    "huge": "Une serveuse avec trop de tâches se plaint. Un view controller grossit, jusqu’à ce que plus personne n’y comprenne rien.",
+    "recap": "View controller en une phrase : un responsable pour un écran, et pour rien d’autre."
+  },
+  "words": {
+    "room": "Salle {n}",
+    "screen": "Écran {n}",
+    "guests": "Clients",
+    "candle": "Bougie",
+    "waiter": "Serveuse {n}",
+    "coming": "Ils arrivent !",
+    "gone": "Ils sont partis !",
+    "appears": "apparaît",
+    "disappears": "disparaît",
+    "start": "commencer",
+    "stop": "arrêter",
+    "app": "Une seule app",
+    "older": "plus vieux",
+    "newer": "plus récent",
+    "much": "C’est trop !",
+    "jobs": [
+      "Bougies",
+      "Musique",
+      "Additions",
+      "Commandes",
+      "Photos",
+      "Téléphone",
+      "Lettres",
+      "Ménage"
+    ]
+  }
+}

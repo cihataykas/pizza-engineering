@@ -1,0 +1,65 @@
+{
+  "question": "¿Dónde vive la llave de la caja fuerte?",
+  "code": [
+    "Pon un token en el Keychain"
+  ],
+  "chapters": [
+    "La llave en el cajón",
+    "Casilleros en el sótano",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Esta llavecita abre nuestra caja fuerte. Quien la tenga puede llevárselo todo.",
+    "drawer": "La guardamos en el cajón del mostrador, junto a los menús y los lápices.",
+    "found": "Pero un cajón no tiene cerradura. Quien lo abre ve la llave enseguida.",
+    "locker": "En el sótano, el conserje del edificio tiene una pared de casilleros pequeños. Uno es nuestro.",
+    "neighbor": "Solo se abre para nuestro local. El panadero de al lado no recibe nada.",
+    "face": "Para las cosas más importantes, el conserje primero te mira la cara.",
+    "name": "En el iPhone esto es el Keychain. Guarda secretos pequeños, como una contraseña o un token.",
+    "locked": "Un token es un pase que mantiene tu sesión abierta. El sistema lo cifra, así que nadie más puede leerlo.",
+    "defaults": "El cajón abierto se llama UserDefaults. Está bien para los ajustes, pero nunca para secretos.",
+    "faceid": "Las apps de otras empresas no pueden mirar dentro. Y puedes pedir Face ID antes de abrirlo.",
+    "stays": "Si nuestro local se muda, vaciamos el casillero. Algo en el Keychain puede quedarse aunque borres la app.",
+    "recap": "Keychain en una frase: los secretos pequeños van al casillero del sistema, no al cajón."
+  },
+  "words": {
+    "opens": "abre",
+    "all": "todo",
+    "inside": "En el cajón",
+    "things": [
+      "Menús",
+      "Lápices",
+      "Llave"
+    ],
+    "who": "¿Quién puede abrir?",
+    "everyone": "Todos",
+    "found": "¡Uy, una llave!",
+    "ours": "Nuestro local",
+    "baker": "El panadero",
+    "nothing": "nada",
+    "no": "¡No es tuyo!",
+    "please": "¡Tu cara,\nporfa!",
+    "steps": [
+      "Nuestro local",
+      "La cara correcta",
+      "Abierto"
+    ],
+    "secrets": [
+      "Contraseña",
+      "Token"
+    ],
+    "pass": "Token",
+    "logged": "Sesión abierta",
+    "scrambled": "Cifrado",
+    "settings": "Ajustes",
+    "secret": "Secretos",
+    "other": "Otra app",
+    "app": "Nuestra app",
+    "bye": "¡Nos mudamos!",
+    "gone": "App borrada",
+    "left": "El dato sigue ahí",
+    "drawer": "Cajón",
+    "locker": "Casillero"
+  }
+}
