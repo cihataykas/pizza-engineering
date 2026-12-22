@@ -1,4 +1,5 @@
-import { clamp, during, ease, follow, mix, ramp, type Lang } from '../../../engine/timeline'
+import type { Lang } from '../../../engine/language'
+import { clamp, during, ease, follow, mix, ramp } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
 import { Flames, Smoke } from '../../../shop/Kitchen'
 import { Arrow, Bubble, Cut, Mark, Node, Plate } from '../../../shop/Labels'
@@ -9,12 +10,9 @@ import { Pizza } from '../../../shop/Pizza'
 import { PlainWall } from '../../../shop/Station'
 import type { SceneProps } from '../../types'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { cook: 'the cook', oven: 'the oven', gas: 'gas', air: 'air', flame: 'flame', watch: 'watch', wires: 'wires', coils: 'coils', fan: 'fan', forgot: 'Oh no,\nthe air!', easy: 'So easy!', same: 'Same knob!', wait: 'Still cold?', top: 'Only the top,\nplease!', save: 'Save', app: 'app', appDo: 'save this photo', system: 'system', systemDo: 'find a free place', disk: 'disk', diskDo: 'write it down', electric: 'electric', hotTop: 'top', hotBottom: 'bottom' },
-  tr: { cook: 'aşçı', oven: 'fırın', gas: 'gaz', air: 'hava', flame: 'ateş', watch: 'bekle', wires: 'kablo', coils: 'tel', fan: 'fan', forgot: 'Eyvah,\nhava!', easy: 'Çok kolay!', same: 'Düğme aynı!', wait: 'Hâlâ soğuk mu?', top: 'Yalnızca üstü\nlütfen!', save: 'Kaydet', app: 'uygulama', appDo: 'bu fotoğrafı kaydet', system: 'sistem', systemDo: 'boş bir yer bul', disk: 'disk', diskDo: 'oraya yaz', electric: 'elektrik', hotTop: 'üst', hotBottom: 'alt' },
-} satisfies Record<Lang, Record<string, string>>
 type Words = (typeof words)[Lang]
 
 const COOK = 190

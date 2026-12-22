@@ -1,4 +1,5 @@
-import { clamp, during, ease, follow, mix, ramp, type Lang } from '../../../engine/timeline'
+import { type Lang, percent } from '../../../engine/language'
+import { clamp, during, ease, follow, mix, ramp } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
 import { Arrow, Bubble, Cut, Mark, Node, Plate } from '../../../shop/Labels'
 import { color } from '../../../shop/palette'
@@ -9,13 +10,9 @@ import { Bench, PlainWall } from '../../../shop/Station'
 import { MainKitchen, Park, Truck } from '../../../shop/Truck'
 import type { SceneProps } from '../../types'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { menu: 'Menu', trucks: 'Trucks', kitchen: 'Kitchen', day: 'Day', on: 'on menu 2', inspector: 'Let me look…', yes: 'Approved', phones: 'Phones', never: 'never updated', fix: 'new fix' },
-  tr: { menu: 'Menü', trucks: 'Kamyon', kitchen: 'Mutfak', day: 'Gün', on: 'menü 2’de', inspector: 'Bir bakayım…', yes: 'Onaylandı', phones: 'Telefon', never: 'hiç güncellemedi', fix: 'yeni düzeltme' },
-} satisfies Record<Lang, Record<string, string>>
-
 const TRUCKS = 5
 const SIZE = 0.37
 const KITCHEN = 846
@@ -73,7 +70,7 @@ export function Scene({ time, lang }: SceneProps) {
         {checking ? <Hours time={time} /> :
           back ? <OneWay time={time} w={w} /> :
             time >= at('stay') && time < at('back') ? <Tail time={time} w={w} /> :
-              time >= at('first') ? <Rollout time={time} w={w} count={count} /> :
+              time >= at('first') ? <Rollout time={time} w={w} lang={lang} count={count} /> :
                 <Talk time={time} w={w} both={both} onlyNew={onlyNew} />}
       </Board>
       <Cut time={time} at={[at('review'), at('broken'), at('both'), at('first')]} />
@@ -206,7 +203,7 @@ function Talk({ time, w, both, onlyNew }: { time: number; w: (typeof words)[Lang
 }
 
 /** The share of trucks with the new menu, day by day. */
-function Rollout({ time, w, count }: { time: number; w: (typeof words)[Lang]; count: number }) {
+function Rollout({ time, w, lang, count }: { time: number; w: (typeof words)[Lang]; lang: Lang; count: number }) {
   const replay = time >= at('staged') && time < at('stay')
   const day = replay ? follow([[at('staged') + 0.6, 1], [at('staged') + 5.6, 7]], time) : dayAt(time)
   const shareOn = (d: number) => DAYS.filter((when) => when <= d).length / TRUCKS
@@ -226,12 +223,11 @@ function Rollout({ time, w, count }: { time: number; w: (typeof words)[Lang]; co
         )
       })}
       <RowLabel y={520}>{w.day}</RowLabel>
-      <text x={828} y={452} fontSize={52} fontWeight={750} textAnchor="middle" fill={NEW}>{lang(w) === 'tr' ? `%${share * 100}` : `${share * 100}%`}</text>
+      <text x={828} y={452} fontSize={52} fontWeight={750} textAnchor="middle" fill={NEW}>{percent(share * 100, lang)}</text>
       <text x={828} y={490} fontSize={25} fontWeight={650} textAnchor="middle" fill={color.ink}>{w.on}</text>
     </g>
   )
 }
-const lang = (w: (typeof words)[Lang]): Lang => (w === words.tr ? 'tr' : 'en')
 
 /** On real phones the old version never disappears. */
 function Tail({ time, w }: { time: number; w: (typeof words)[Lang] }) {
@@ -255,7 +251,7 @@ function Tail({ time, w }: { time: number; w: (typeof words)[Lang] }) {
       })}
       <g opacity={ramp(time, at('stay') + 3.2)}>
         <Node x={872} y={440} width={70} height={56} text={String(stay.length)} size={32} fill={OLD} ink="#fff" />
-        {w.never.split(' ').map((word, i) => <text key={word} x={872} y={492 + i * 25} fontSize={21} fontWeight={650} textAnchor="middle" fill={color.ink}>{word}</text>)}
+        {w.never.split('\n').map((word, i) => <text key={word} x={872} y={492 + i * 25} fontSize={21} fontWeight={650} textAnchor="middle" fill={color.ink}>{word}</text>)}
       </g>
     </g>
   )

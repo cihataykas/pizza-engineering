@@ -1,0 +1,37 @@
+{
+  "question": "Warum haben die Wagen verschiedene Speisekarten?",
+  "code": [
+    "Die Küche bedient alte und neue Apps"
+  ],
+  "chapters": [
+    "Eine neue Karte für jeden Wagen",
+    "Alt und neu zusammen",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Fünf Wagen sind unterwegs. Heute sollen sie eine neue Speisekarte bekommen: Karte 2.",
+    "review": "Zuerst muss ein Prüfer die Karte ansehen. Das kann Stunden dauern, manchmal Tage.",
+    "broken": "Die Küche wollte nicht warten und kennt nur noch Karte 2. Jetzt bekommen Wagen mit Karte 1 keine Antwort.",
+    "both": "Also lernt die Küche, mit beiden Karten zu arbeiten, mit der alten und der neuen.",
+    "first": "Der Prüfer sagt Ja. Ein Wagen bekommt die neue Karte zuerst, und wir beobachten ihn.",
+    "rest": "Alles läuft gut, also sind die anderen dran. Aber der letzte Wagen kommt erst eine Woche später.",
+    "name": "Das ist ein App Release. Der Prüfer ist die Store Review im App Store oder bei Google Play.",
+    "staged": "Mit wenigen Leuten anzufangen heißt Staged Rollout. Geht etwas kaputt, kannst du ihn anhalten.",
+    "stay": "Ein Wagen kommt irgendwann nach Hause. Manche Leute aktualisieren ihre App nie.",
+    "back": "Und du kannst eine Version nicht vom Handy zurückholen. Du kannst nur eine neuere schicken.",
+    "recap": "App Release in einem Satz: Bring sie Schritt für Schritt raus und lass die alte Version weiterlaufen."
+  },
+  "words": {
+    "menu": "Karte",
+    "trucks": "Wagen",
+    "kitchen": "Küche",
+    "day": "Tag",
+    "on": "mit Karte 2",
+    "inspector": "Mal sehen…",
+    "yes": "Genehmigt",
+    "phones": "Handys",
+    "never": "nie\naktualisiert",
+    "fix": "neue Korrektur"
+  }
+}

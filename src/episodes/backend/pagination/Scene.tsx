@@ -1,4 +1,5 @@
-import { clamp, during, ease, follow, mix, ramp, type Lang } from '../../../engine/timeline'
+import { fill, type Lang, percent } from '../../../engine/language'
+import { clamp, during, ease, follow, mix, ramp } from '../../../engine/timeline'
 import { Board } from '../../../shop/Board'
 import { Arrow, Bubble, Cut, Mark, Node, Plate } from '../../../shop/Labels'
 import { color, orderColor } from '../../../shop/palette'
@@ -8,13 +9,9 @@ import { PlainWall } from '../../../shop/Station'
 import type { SceneProps } from '../../types'
 import { cursorPage, offsetPage } from './pages'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { all: 'All orders,\nplease!', page: 'Page', next: 'Next\npage', again: '97 again?', skip: 'skip', take: 'take', orders: 'orders', offset: 'offset', cursor: 'cursor', million: '1,000,000', jump: 'Page 50?', count: 'counting…', heavy: 'Whoa…' },
-  tr: { all: 'Bütün siparişler\nlütfen!', page: 'Sayfa', next: 'Sonraki\nsayfa', again: 'Yine 97 mi?', skip: 'atla', take: 'al', orders: 'sipariş', offset: 'offset', cursor: 'cursor', million: '1.000.000', jump: '50. sayfa?', count: 'sayıyor…', heavy: 'Eyvah…' },
-} satisfies Record<Lang, Record<string, string>>
-
 const SIZE = 4
 const orders = Array.from({ length: 16 }, (_, i) => 100 - i)
 const names = ['Ada', 'Can', 'Efe', 'Ela', 'Mia', 'Leo', 'Ali']
@@ -70,7 +67,7 @@ export function Scene({ time, lang }: SceneProps) {
         opacity={show('name', 'offset') + show('offset', 'new') + show('cursor', 'deep') + show('recap')} />
 
       <Board>
-        {!paged ? <Loading time={time} w={w} />
+        {!paged ? <Loading time={time} w={w} lang={lang} />
           : time >= at('deep') && time < at('limits') ? <Deep time={time} w={w} />
           : time >= at('limits') && time < at('recap') ? <NoJump time={time} w={w} />
           : <Strip time={time} w={w} load={load} repeated={repeated} />}
@@ -139,18 +136,17 @@ function Tower({ x, time }: { x: number; time: number }) {
   )
 }
 
-function Loading({ time, w }: { time: number; w: (typeof words)[Lang] }) {
+function Loading({ time, w, lang }: { time: number; w: (typeof words)[Lang]; lang: Lang }) {
   const part = clamp((time - at('all')) / 7) * 0.06
   return (
     <g>
       <text x={40} y={424} fontSize={30} fontWeight={700} fill={color.ink}>{w.million} {w.orders}</text>
       <rect x={40} y={448} width={880} height={44} rx={8} fill={color.track} />
       <rect x={40} y={448} width={880 * part} height={44} rx={8} fill={color.sauce} />
-      <text x={920} y={424} fontSize={30} fontWeight={700} textAnchor="end" fill={color.sauce} opacity={ramp(time, at('all'))}>{lang(w, Math.round(part * 100))}</text>
+      <text x={920} y={424} fontSize={30} fontWeight={700} textAnchor="end" fill={color.sauce} opacity={ramp(time, at('all'))}>{percent(Math.round(part * 100), lang)}</text>
     </g>
   )
 }
-const lang = (w: (typeof words)[Lang], percent: number) => (w === words.tr ? `%${percent}` : `${percent}%`)
 
 const cardX = (place: number) => 58 + place * 65
 
@@ -190,7 +186,7 @@ function Strip({ time, w, load, repeated }: { time: number; w: (typeof words)[La
         <g opacity={ramp(time, at('cursor') + 2)}>
           <path d={`M${cardX(4.5) - 9} 392H${cardX(4.5) + 9}V432L${cardX(4.5)} 424L${cardX(4.5) - 9} 432Z`} fill={color.sauce} />
           <path d={`M${cardX(4.5)} 426V490`} stroke={color.sauce} strokeWidth={4} />
-          <text x={cardX(4.5)} y={518} fontSize={23} fontWeight={700} textAnchor="middle" fill={color.sauce}>{w === words.tr ? '97’den sonra' : 'after 97'}</text>
+          <text x={cardX(4.5)} y={518} fontSize={23} fontWeight={700} textAnchor="middle" fill={color.sauce}>{w.after}</text>
         </g>
       )}
     </g>
@@ -229,12 +225,12 @@ function NoJump({ time, w }: { time: number; w: (typeof words)[Lang] }) {
     <g>
       {pages.map((page, i) => (
         <g key={page}>
-          <Node x={96 + i * 170} y={440} width={110} height={60} size={27} text={`${w.page} ${page}`.replace(/^(\S+) (\d)$/, w === words.tr ? '$2. s.' : 'p. $2')} fill={color.counter} ink="#fff" opacity={ramp(time, at('limits') + 0.4 + i * 0.8)} />
+          <Node x={96 + i * 170} y={440} width={110} height={60} size={27} text={fill(w.short, { n: page })} fill={color.counter} ink="#fff" opacity={ramp(time, at('limits') + 0.4 + i * 0.8)} />
           <Arrow from={[158 + i * 170, 440]} to={[204 + i * 170, 440]} stroke={color.leaf} opacity={ramp(time, at('limits') + 0.9 + i * 0.8)} />
         </g>
       ))}
       <text x={600} y={450} fontSize={34} fontWeight={700} fill={color.muted}>…</text>
-      <Node x={806} y={440} width={150} height={60} size={27} text={w === words.tr ? '50. s.' : 'p. 50'} dashed stroke={color.muted} fill="#fff" />
+      <Node x={806} y={440} width={150} height={60} size={27} text={fill(w.short, { n: 50 })} dashed stroke={color.muted} fill="#fff" />
       <path d={`M96 474Q440 548 ${mix(96, 800, ramp(time, at('limits') + 3.2, 1))} 476`} stroke={color.sauce} strokeWidth={4} strokeDasharray="10 8" fill="none" opacity={ramp(time, at('limits') + 3.2)} />
       <Mark x={440} y={510} ok={false} r={19} opacity={ramp(time, at('limits') + 4.4)} />
     </g>

@@ -1,0 +1,40 @@
+{
+  "question": "Por que não entrar direto na cozinha?",
+  "code": [
+    "Pedindo uma pizza"
+  ],
+  "chapters": [
+    "Todo mundo na cozinha",
+    "Coloque um garçom no meio",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Os clientes estão com fome e querem pizza. Então entram direto na cozinha.",
+    "chaos": "Cada um pede do seu jeito e mexe em tudo. O chef não consegue trabalhar.",
+    "waiter": "Agora tem um garçom no meio do caminho, com um menu na mão.",
+    "ask": "O cliente escolhe alguma coisa do menu. O garçom leva o pedido para a cozinha.",
+    "answer": "Quando a pizza fica pronta, o garçom traz. O cliente nem vê a cozinha.",
+    "unknown": "Se você pede uma coisa que não está no menu, a resposta é clara: “não tem”.",
+    "name": "O garçom e o menu juntos são uma API: o jeito combinado para os programas conversarem.",
+    "messages": "O que você pede se chama request. O que volta para você se chama response.",
+    "inside": "A cozinha pode mudar inteirinha. Se o menu continua igual, o cliente nem percebe.",
+    "exact": "Um garçom entende “o de sempre, por favor”. Uma API precisa do formato exato que ela pediu.",
+    "recap": "API em uma frase: um menu claro do que você pode pedir a outro programa."
+  },
+  "words": {
+    "more": "Mais queijo!",
+    "hot": "Está muito quente?",
+    "mine": "Cadê a minha?",
+    "want": "Napoli,\nvaleu",
+    "sushi": "Sushi?",
+    "no": "Não está\nno menu",
+    "usual": "O de sempre?",
+    "menu": "Menu",
+    "orders": "O que tem no menu?",
+    "order": "Pedir uma pizza",
+    "check": "Já está pronta?",
+    "guest": "Cliente",
+    "kitchen": "Cozinha"
+  }
+}

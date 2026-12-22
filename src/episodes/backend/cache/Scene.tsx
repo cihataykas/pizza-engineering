@@ -1,4 +1,5 @@
-import { clamp, during, ease, mix, ramp, type Lang } from '../../../engine/timeline'
+import { fill, inLang, type Lang } from '../../../engine/language'
+import { clamp, during, ease, mix, ramp } from '../../../engine/timeline'
 import { Axis, Bar, Board, RowLabel, Track } from '../../../shop/Board'
 import { Clock, COUNTER_Y, CUSTOMER_X, SPOT } from '../../../shop/Kitchen'
 import { Arrow, Bubble, Cut, Mark, Node, Plate } from '../../../shop/Labels'
@@ -8,13 +9,9 @@ import { Pizza, Slice } from '../../../shop/Pizza'
 import { Room } from '../../../shop/Room'
 import type { SceneProps } from '../../types'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { slice: 'A slice,\nplease', now: 'right away', fresh: 'fresh', old: 'too old', kitchen: 'Kitchen', copy: 'Copy', price: 'Napoli', guest: 'Guest' },
-  tr: { slice: 'Bir dilim\nlütfen', now: 'hemen', fresh: 'taze', old: 'bayat', kitchen: 'Mutfak', copy: 'Kopya', price: 'Napoli', guest: 'Müşteri' },
-} satisfies Record<Lang, Record<string, string>>
-
 /** Minutes to make and bake one pizza. */
 const WAIT = 8
 const guests = [0, 1, 2] as const
@@ -25,7 +22,7 @@ export const servedAt = (cached: boolean, guest: number) =>
 
 export function Scene({ time, lang }: SceneProps) {
   const w = words[lang]
-  const unit = minutes[lang]
+  const unit = inLang(minutes, lang)
   const show = (from: string, to?: string) => during(script, time, from, to)
   const cached = time >= at('case')
 
@@ -81,11 +78,10 @@ export function Scene({ time, lang }: SceneProps) {
               const wait = cached ? (g === 0 ? WAIT : 0.6) : WAIT
               const begin = cached ? (g === 0 ? 0 : servedAt(true, g) - 0.6) : g * WAIT
               const done = minute >= begin + wait
-              const label = `${g + 1}. ${w.guest}`
               return (
                 <g key={g}>
                   <Track y={y} height={30} />
-                  <RowLabel y={y + 23}>{lang === 'en' ? `${w.guest} ${g + 1}` : label}</RowLabel>
+                  <RowLabel y={y + 23}>{fill(w.guest, { n: g + 1 })}</RowLabel>
                   <Bar from={0} to={wait} now={minute - begin} y={y} height={30} fill={wait > 1 ? '#d9930d' : color.leaf} label={`${WAIT} ${unit}`} />
                   {wait < 1 && <text x={204} y={y + 22} fontSize={22} fontWeight={650} fill={color.leaf} opacity={done ? 1 : 0}>{w.now}</text>}
                   {cached && (

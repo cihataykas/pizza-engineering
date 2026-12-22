@@ -1,0 +1,52 @@
+{
+  "question": "Posso entrar no quintal?",
+  "code": [
+    "Peça, e esteja pronto para um não"
+  ],
+  "chapters": [
+    "Direto para o quintal",
+    "Peça no portão",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "A pizza está pronta. O entregador quer levar até a mesa do quintal.",
+    "barge": "O entregador abre o portão e vai entrando. Quem mora na casa não gosta nada disso.",
+    "early": "Pedir todas as chaves logo no primeiro dia também não é bom. Quem diria sim?",
+    "ask": "Então o entregador espera no portão e explica: posso levar sua pizza até a mesa?",
+    "yes": "A resposta é sim, e o portão se abre. Só este portão, não a casa.",
+    "no": "Às vezes a resposta é não. Aí o entregador passa a pizza por cima da cerca.",
+    "name": "No celular, isso se chama permissions. Câmera, local e contatos têm cada um o seu portão.",
+    "system": "O app não consegue abrir o portão sozinho. O celular pergunta a você e lembra da resposta.",
+    "once": "Um vizinho talvez deixe você pedir de novo. O celular quase sempre para de perguntar depois de um não.",
+    "settings": "Depois disso, só a pessoa pode mudar, lá nos ajustes. Ela também pode voltar atrás num sim.",
+    "recap": "Permissions em uma frase: peça na hora certa, diga por quê e aceite um não."
+  },
+  "words": {
+    "garden": "Quintal",
+    "house": "Casa",
+    "garage": "Garagem",
+    "cellar": "Porão",
+    "keys": "Todas as chaves,\npor favor!",
+    "may": "Posso levar\naté a mesa?",
+    "yes": "Sim!",
+    "no": "Não precisa",
+    "angry": "Ei!",
+    "camera": "Câmera",
+    "place": "Local",
+    "people": "Contatos",
+    "app": "App",
+    "phone": "Celular",
+    "you": "Você",
+    "ask": "pede",
+    "allow": "Permitir",
+    "deny": "Não permitir",
+    "again": "Pedir de novo",
+    "settings": "Ajustes",
+    "silent": "nem pergunta",
+    "why": [
+      "Achar o truck",
+      "mais perto?"
+    ]
+  }
+}

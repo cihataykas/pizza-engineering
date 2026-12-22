@@ -1,0 +1,43 @@
+{
+  "question": "Was ist in der Kiste in der Kiste?",
+  "code": [
+    "Dateien zählen, Ordner für Ordner"
+  ],
+  "chapters": [
+    "Eine Kiste in der Kiste",
+    "Wissen, wann Schluss ist",
+    "Der richtige Name",
+    "Ohne Stopp",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Ein Geschenk für die Chefin! Wie viele Kisten stecken darin?",
+    "inside": "Sie macht es auf. Drin ist eine kleinere Kiste. Und darin noch eine.",
+    "same": "Die Aufgabe bleibt immer gleich. Nur die Kiste wird kleiner: aufmachen und hineinschauen.",
+    "stop": "In der letzten Kiste liegt eine Münze und keine Kiste mehr. Hier hören wir also auf.",
+    "back": "Jetzt wandert die Antwort zurück. Die letzte Kiste sagt eins. Jede größere zählt eins dazu. Vier!",
+    "name": "Das heißt Recursion: eine Aufgabe, die eine kleinere Kopie von sich selbst benutzt.",
+    "base": "Und die Regel, die „Hier ist Schluss“ sagt, heißt Base Case.",
+    "folders": "Computer machen das mit Ordnern. Willst du alle Dateien zählen, zähl jeden Ordner darin auf dieselbe Weise.",
+    "endless": "Ohne Stopp-Regel hört es nie auf. Der Computer muss sich jede offene Kiste merken.",
+    "overflow": "Bald ist der Speicher voll, und das Programm stürzt ab. Das ist ein Stack Overflow.",
+    "limits": "Echte Kisten werden immer kleiner, also ist irgendwann Schluss. Im Programm musst du den Stopp selbst schreiben.",
+    "recap": "Recursion in einem Satz: Mach dasselbe mit etwas Kleinerem und hör rechtzeitig auf."
+  },
+  "words": {
+    "many": "Wie viele?",
+    "another": "Noch eine!",
+    "four": "Vier Kisten!",
+    "box": "Kiste",
+    "memory": "Speicher",
+    "full": "voll!",
+    "real": "echte Kisten",
+    "program": "Programm",
+    "stop": "Stopp",
+    "shop": "Laden",
+    "photos": "Fotos",
+    "menus": "Karten",
+    "old": "Alt",
+    "help": "Zu viele!"
+  }
+}

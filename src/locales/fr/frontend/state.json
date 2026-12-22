@@ -1,0 +1,37 @@
+{
+  "question": "Comment le panneau sait-il qu’il n’y a plus d’olives ?",
+  "code": [
+    "Un seul nombre, plusieurs endroits"
+  ],
+  "chapters": [
+    "Trois panneaux, trois nombres",
+    "Garde un seul nombre",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Il reste 3 bocaux d’olives. Trois panneaux de la pizzeria le disent.",
+    "use-one": "On utilise un bocal. Le patron change le panneau de la vitrine et oublie les autres.",
+    "use-all": "Bientôt, il n’y a plus d’olives, mais deux panneaux disent encore 3.",
+    "sad-guest": "Un client croit le menu et commande des olives. Il n’y en a plus.",
+    "notebook": "Gardons le nombre à un seul endroit : dans un cahier.",
+    "follow": "Chaque panneau montre ce que dit le cahier. Change-le une fois, et tous les panneaux changent.",
+    "sold-out": "Arrivé à 0, tous les panneaux affichent « épuisé » ensemble.",
+    "name": "On appelle ça le state : ce que l’appli retient en ce moment, et qui peut changer.",
+    "rule": "La règle est simple. Ne repeins jamais un panneau à la main. Change le state, et l’écran suit.",
+    "derived": "« Épuisé » n’est pas un autre state. Tu peux le déduire du nombre.",
+    "forget": "Demain, le cahier sera encore là. Le state, lui, se perd quand la page se ferme, sauf si tu le sauvegardes.",
+    "recap": "State en une phrase : garde une seule vraie valeur, et laisse l’écran la suivre."
+  },
+  "words": {
+    "olives": "Olives",
+    "window": "Vitrine",
+    "menu": "Menu",
+    "till": "Caisse",
+    "gone": "Épuisé",
+    "order": "Olives,\nmerci !",
+    "none": "Désolé…",
+    "jars": "Bocaux",
+    "isZero": "olives = 0 ?"
+  }
+}

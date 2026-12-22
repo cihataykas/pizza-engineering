@@ -1,4 +1,5 @@
-import { clamp, during, ease, follow, mix, ramp, type Lang } from '../../../engine/timeline'
+import { inLang, type Lang } from '../../../engine/language'
+import { clamp, during, ease, follow, mix, ramp } from '../../../engine/timeline'
 import { Handset, Telephone } from '../../../shop/Backroom'
 import { Board, RowLabel } from '../../../shop/Board'
 import { COUNTER_Y, STAGE } from '../../../shop/Kitchen'
@@ -10,13 +11,9 @@ import { Paper } from '../../../shop/Props'
 import { Bench, OvenAt, PlainWall } from '../../../shop/Station'
 import type { SceneProps } from '../../types'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { ready: 'Is it\nready?', no: 'No.', yes: 'Ready!', call: 'Call me!', here: 'It is ready!', asks: 'Ada asks', calls: 'They call', real: 'Kitchen', fake: 'Stranger', stamp: 'signature', none: 'no signature', answer: 'answer', work: 'slow work', again: 'no answer', id: 'order 12', news: 'call', message: 'Order 12 is ready', shop: 'Pizza shop', refuse: 'No', done: 'handled', seen: 'seen before' },
-  tr: { ready: 'Hazır\nmı?', no: 'Hayır.', yes: 'Hazır!', call: 'Siz arayın!', here: 'Pizzan hazır!', asks: 'Ada arar', calls: 'Onlar arar', real: 'Mutfak', fake: 'Yabancı', stamp: 'imza', none: 'imza yok', answer: 'cevap', work: 'uzun iş', again: 'cevap yok', id: 'sipariş 12', news: 'arama', message: 'Sipariş 12 hazır', shop: 'Pizzacı', refuse: 'Hayır', done: 'işlendi', seen: 'zaten geldi' },
-} satisfies Record<Lang, Record<string, string>>
-
 const [HOME, ADA, HOME_PHONE, COOK, SHOP_PHONE] = [372, 226, 98, 560, 452] as const
 /** The pizza is done after nine minutes. */
 const READY = 9
@@ -71,7 +68,7 @@ export function Scene({ time, lang }: SceneProps) {
       <Plate x={520} y={44} size={34} text="Webhook" opacity={show('name', 'sign') + show('recap')} />
 
       <Board>
-        {time < at('name') || time >= at('recap') ? <Calls minute={minute} polling={polling} w={w} unit={minutes[lang]} rung={time > at('ring') + 0.4} left={ramp(time, at('leave') + 1.4)} />
+        {time < at('name') || time >= at('recap') ? <Calls minute={minute} polling={polling} w={w} unit={inLang(minutes, lang)} rung={time > at('ring') + 0.4} left={ramp(time, at('leave') + 1.4)} />
           : time < at('sign') ? <Request time={time} w={w} />
           : time < at('quick') ? <Signature time={time} w={w} />
           : time < at('twice') ? <Quick time={time} w={w} />

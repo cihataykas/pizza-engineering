@@ -1,0 +1,39 @@
+{
+  "question": "Wann machen wir noch eine Theke auf?",
+  "code": [
+    "Zwischen 1 und 5 Servern"
+  ],
+  "chapters": [
+    "Zu wenige oder zu viele",
+    "Schau, wie viele kommen",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Am Morgen kommen nur ein paar Gäste. Eine Theke reicht.",
+    "lunch": "Mittags sind 20 Gäste da, aber nur eine Theke. Die Schlange ist richtig lang.",
+    "all": "Wir könnten den ganzen Tag 5 Theken öffnen. Aber meistens wären sie leer und würden nur Geld kosten.",
+    "rule": "Besser ist eine Regel. Eine Theke schafft 5 Gäste. Für 20 Gäste brauchen wir also 4 Theken.",
+    "day": "Schau dir einen ganzen Tag an. Theken gehen auf, wenn Gäste kommen, und zu, wenn sie gehen.",
+    "name": "Das heißt Autoscaling: Die Zahl der Server richtet sich nach der Zahl der Besucher.",
+    "limits": "Du legst fest, wie viele es mindestens und höchstens sind. So wird die Rechnung nicht endlos hoch.",
+    "slow": "Ein neuer Server braucht Zeit zum Starten. Sind schon alle da, kommt er vielleicht zu spät.",
+    "oven": "Und mehr Theken helfen nicht, wenn alle auf denselben Ofen warten.",
+    "recap": "Autoscaling in einem Satz: mehr Server, wenn viel los ist, weniger, wenn es ruhig ist."
+  },
+  "words": {
+    "guests": "Gäste",
+    "counters": "Theken",
+    "closed": "zu",
+    "perCounter": "pro Theke",
+    "busy": "voll",
+    "empty": "leer",
+    "max": "max.",
+    "min": "min.",
+    "needed": "nötig",
+    "open": "offen",
+    "late": "spät",
+    "server": "Server",
+    "wait": "alle warten hier"
+  }
+}

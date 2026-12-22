@@ -1,0 +1,40 @@
+{
+  "question": "Wann holen wir die nächsten zehn Pizzen?",
+  "code": [
+    "Kurz vor dem Ende mehr laden"
+  ],
+  "chapters": [
+    "Eine sehr lange Speisekarte",
+    "Schau, wie weit der Gast ist",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Dieser Laden hat 60 Pizzen. Ein Gast will sie sich ansehen.",
+    "all": "Alle 60 Karten auf einmal holen? Der Gast wartet lange und liest dann nur 10.",
+    "pages": "Oder immer 10, mit einem Knopf: weiter, weiter, weiter. Das stört beim Lesen.",
+    "near": "Also beobachten wir den Gast. Ist er fast am Ende, holen wir die nächsten 10.",
+    "smooth": "Der Gast liest einfach weiter. Die neuen Karten kommen genau rechtzeitig.",
+    "name": "Das heißt Infinite Loading. Viele sagen auch Infinite Scroll.",
+    "once": "Frag nur einmal. Sind die nächsten 10 schon unterwegs, frag nicht noch mal danach.",
+    "late": "Und wenn sie länger brauchen, zeig, dass noch etwas kommt.",
+    "footer": "Eine Speisekarte aus Papier hat unten ein Ende. Hier läuft die Adresse vom Laden dem Gast immer davon.",
+    "end": "Also gib der Liste ein Ende und sag es klar: Das waren alle 60.",
+    "recap": "Infinite Loading in einem Satz: Hol mehr, kurz bevor es gebraucht wird."
+  },
+  "words": {
+    "long": "Was habt\nihr da?",
+    "wait": "Ich warte\nimmer noch…",
+    "next": "Weiter",
+    "cards": "Karten",
+    "read": "Gelesen",
+    "asked": "Gefragt",
+    "times": "×",
+    "coming": "unterwegs",
+    "quiet": "wartet",
+    "street": "Pizzastraße 5",
+    "all": "Das waren alle 60",
+    "end": "Das waren alle 60",
+    "window": "Fenster"
+  }
+}

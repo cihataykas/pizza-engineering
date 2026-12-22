@@ -1,0 +1,43 @@
+{
+  "question": "Wer sagt dir, dass die Pizza fertig ist?",
+  "code": [
+    "Gib deine Adresse, dann warte"
+  ],
+  "chapters": [
+    "Ist sie schon fertig?",
+    "Lass dir Bescheid sagen",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Die Pizza braucht noch eine Weile. Also wartet der Gast unter einem Baum.",
+    "ask": "Jede Minute läuft er zurück und fragt: Ist sie fertig? Noch nicht!",
+    "tired": "Viermal gelaufen, und nur das letzte Mal hat etwas gebracht. Das ist ganz schön viel Lauferei.",
+    "address": "Diesmal lässt der Gast eine Adresse da und bleibt unter dem Baum.",
+    "ring": "Ist die Pizza fertig, fährt ein Bote hin und klingelt. Eine Fahrt reicht.",
+    "name": "Das ist eine Push Notification. Der Server schickt die Nachricht, also muss die App nicht fragen.",
+    "service": "Der Bote ist ein Dienst von Apple oder Google. Er hält zu jedem Handy eine Leitung offen.",
+    "token": "Die Adresse heißt Token. Sie gehört zu einer App auf einem Handy, und sie kann sich ändern.",
+    "maybe": "Eine Klingel hörst du immer. Eine Notification kann spät kommen, ausgeschaltet sein oder verloren gehen.",
+    "truth": "Die Nachricht ist also nur ein Hinweis. Geht die App auf, fragt sie den Server, was wirklich stimmt.",
+    "recap": "Push Notification in einem Satz: Frag nicht dauernd, lass eine Adresse da und warte auf die Nachricht."
+  },
+  "words": {
+    "ready": "Fertig?",
+    "not": "Noch nicht!",
+    "yes": "Ja!",
+    "asks": "Gelaufen",
+    "truck": "Wagen",
+    "messenger": "Bote",
+    "guest": "Gast",
+    "message": "Pizza ist fertig",
+    "server": "Unser Server",
+    "service": "Apple / Google",
+    "phone": "Handy",
+    "late": "spät",
+    "off": "aus",
+    "lost": "weg",
+    "truth": "Stimmt das?",
+    "ok": "Ja, fertig"
+  }
+}

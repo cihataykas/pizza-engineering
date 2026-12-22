@@ -1,0 +1,52 @@
+{
+  "question": "Wie bestellst du, ohne die Speisekarte zu sehen?",
+  "code": [
+    "Nimm das richtige Element"
+  ],
+  "chapters": [
+    "Eine Speisekarte aus Bildern",
+    "Sag, was es ist",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Ela ist blind und liebt diesen Laden. Heute will Ela etwas Neues probieren.",
+    "pictures": "Elas Handy liest die Speisekarte vor. Aber da sind nur Bilder: Bild, Bild, Bild.",
+    "sign": "Und der Knopf zum Bestellen ist nur gemalt. Das Handy weiß nicht, dass man ihn drücken kann.",
+    "words": "Also schreiben wir Wörter hinter jedes Bild: Funghi, Pizza mit Pilzen, 85.",
+    "button": "Und wir nehmen einen echten Knopf. Er sagt, wie er heißt und dass man ihn drücken kann.",
+    "order": "Jetzt geht Ela die Speisekarte durch, hört jede Pizza und bestellt eine.",
+    "name": "Dinge so zu bauen, dass alle sie benutzen können, heißt Accessibility. Die App, die vorliest, ist ein Screen Reader.",
+    "many": "Das hilft vielen von uns: mit dem Arm im Gips, in der hellen Sonne oder in einem lauten Raum.",
+    "keyboard": "Probier es aus: Leg die Maus weg und drück nur Tab und Enter. Kannst du immer noch bestellen?",
+    "alone": "Im Laden kannst du immer den Kellner fragen. Eine Webseite hat keinen. Also bau die Hilfe gleich mit ein.",
+    "recap": "Accessibility in einem Satz: Bau es so, dass es für alle klappt."
+  },
+  "words": {
+    "image": "Bild",
+    "nothing": "…",
+    "order": "Bestellen",
+    "button": "Bestellen, Knopf",
+    "what": [
+      "Pizza mit Salami",
+      "Pizza mit Paprika",
+      "Pizza mit Pilzen"
+    ],
+    "ordered": "Funghi bestellt",
+    "see": "Auf dem Display",
+    "hear": "Was das Handy sagt",
+    "cast": "Arm im Gips",
+    "sun": "helle Sonne",
+    "noise": "lauter Raum",
+    "keyboard": "Tastatur",
+    "contrast": "starker Kontrast",
+    "captions": "Untertitel",
+    "waiter": "Frag den Kellner",
+    "page": "Webseite",
+    "built": "Hilfe ist eingebaut",
+    "photo": "Foto",
+    "told": "Foto + Text",
+    "box": "Kasten",
+    "real": "Knopf"
+  }
+}

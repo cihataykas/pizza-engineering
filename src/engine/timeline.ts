@@ -1,11 +1,12 @@
+import type { Text } from './language'
+
 /**
  * Everything on screen is a pure function of one number: the time in seconds.
  * No component keeps animation state, so any frame can be paused, rewound or
  * tested by asking for it.
  */
 
-export type Lang = 'en' | 'tr'
-export type Text = Record<Lang, string>
+export type { Lang, Text } from './language'
 
 export interface CueInput {
   id: string

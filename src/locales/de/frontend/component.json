@@ -1,0 +1,36 @@
+{
+  "question": "Warum zeichnen wir die Pizzakarte nur einmal?",
+  "code": [
+    "Eine Karte, zweimal benutzt"
+  ],
+  "chapters": [
+    "Karte für Karte",
+    "Mach eine Schablone",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Die Chefin bastelt Pizzakarten für das Schaufenster.",
+    "first": "Jede Karte braucht einen Rahmen, ein Bild, einen Namen und einen Preis.",
+    "rest": "Bei fünf Karten sind das 20 Dinge, die sie von Hand zeichnen muss.",
+    "round": "Jetzt will sie runde Preisschilder. Also muss sie jede Karte ändern.",
+    "missed": "Und eine vergisst man leicht. Schon passt im Fenster nicht mehr alles zusammen.",
+    "stencil": "Also macht die Chefin eine Schablone. Was sich ändert, lässt sie frei.",
+    "stamp": "Name und Preis eintragen, und die Karte ist fertig. Dann kommt die nächste.",
+    "change": "Sollen die Schilder rund werden? Ändere die Schablone einmal, und alle Karten machen mit.",
+    "name": "Im Frontend heißt diese Schablone Component. Du schreibst sie einmal und benutzt sie oft.",
+    "props": "Die Werte für die freien Stellen heißen Props.",
+    "nesting": "Eine Component kann andere enthalten: die Speisekarte viele Karten, jede Karte ein Preisschild.",
+    "alive": "Eine gedruckte Karte ändert sich nie. Eine Component lebt: Bekommt sie neue Props, ändert sie sich mit.",
+    "recap": "Component in einem Satz: einmal bauen, immer wieder benutzen."
+  },
+  "words": {
+    "hand": "Von Hand",
+    "fixes": "Änderungen",
+    "round": "Mach sie\nrund!",
+    "stencil": "Schablone",
+    "name": "Name",
+    "price": "Preis",
+    "props": "Props"
+  }
+}

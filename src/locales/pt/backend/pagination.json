@@ -1,0 +1,42 @@
+{
+  "question": "Como ler um caderno com um milhão de pedidos?",
+  "code": [
+    "Duas páginas com um cursor"
+  ],
+  "chapters": [
+    "Um milhão de pedidos",
+    "Página por página",
+    "Dois jeitos de virar a página",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "O dono da pizzaria quer ver os pedidos antigos. São um milhão.",
+    "all": "Trazer todos demora uma eternidade, e ninguém consegue ler essa montanha.",
+    "page": "Então a gente traz uma página: 4 pedidos. Peça de novo e vêm os próximos 4.",
+    "name": "Isso se chama pagination: uma lista comprida em partes pequenas.",
+    "offset": "O jeito simples é o offset: pule as primeiras 4 linhas e pegue as 4 seguintes.",
+    "new": "Mas aí chega um pedido novo no topo. Todas as linhas descem uma posição.",
+    "twice": "Agora a página dois começa com o número 97. Mas esse a gente já viu.",
+    "cursor": "Um cursor funciona como um marcador de livro: quero 4 pedidos depois do 97. Nada se repete.",
+    "deep": "Um livro você abre no meio. Para pular um milhão de linhas, o database passa por todas elas.",
+    "limits": "Mas o cursor não consegue pular para a página 50. Ele só sabe o que vem depois.",
+    "recap": "Pagination em uma frase: peça um pouco, depois peça mais."
+  },
+  "words": {
+    "all": "Todos os pedidos,\npor favor!",
+    "page": "Página",
+    "short": "pág. {n}",
+    "after": "depois do 97",
+    "next": "Próxima\npágina",
+    "again": "97 de novo?",
+    "skip": "pula",
+    "take": "pega",
+    "orders": "pedidos",
+    "offset": "offset",
+    "cursor": "cursor",
+    "million": "1.000.000",
+    "jump": "Página 50?",
+    "count": "contando…",
+    "heavy": "Nossa…"
+  }
+}

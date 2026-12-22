@@ -1,0 +1,41 @@
+{
+  "question": "Und wenn ein Gast hundert Pizzen bestellt?",
+  "code": [
+    "Schale auffüllen, dann einen Jeton nehmen"
+  ],
+  "chapters": [
+    "Ein lauter Gast",
+    "Eine Schale mit Jetons",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Ein Gast ruft immer neue Bestellungen. Zehn, fünfzig, hundert.",
+    "others": "Der Koch hört nur noch diesen Gast. Sonst kommt keiner dran.",
+    "bowl": "Also bekommt jeder Gast eine Schale mit 5 Jetons. Eine Bestellung kostet einen Jeton.",
+    "empty": "Fünf schnelle Bestellungen, und die Schale ist leer. Die sechste muss warten.",
+    "refill": "Alle 2 Sekunden fällt ein neuer Jeton hinein. Dann darfst du wieder bestellen.",
+    "fair": "Jetzt bekommen auch die anderen Gäste ihre Pizza.",
+    "name": "Das heißt Rate Limiting: Es gibt eine Grenze, wie oft du fragen darfst.",
+    "status": "Der Server antwortet 429: zu viele Requests. Er kann auch sagen, wann du wiederkommen sollst.",
+    "who": "Wir können unsere Gäste sehen. Ein Server sieht nur eine Adresse, und die teilen sich oft viele Leute.",
+    "many": "Und bei drei Servern müssen alle in dieselbe Schale schauen. Sonst werden aus 5 ganz schnell 15.",
+    "recap": "Rate Limiting in einem Satz: Keiner nimmt alles, also bekommt jeder etwas."
+  },
+  "words": {
+    "more": "Noch eine!\nNoch eine!",
+    "me": "Und ich?",
+    "wait": "Warte!",
+    "guest": "Gast {n}",
+    "orders": "Bestellt",
+    "tokens": "Übrig",
+    "sec": "s",
+    "people": "Eine Adresse",
+    "bowl": "1 Schale",
+    "own": "eigene Schalen",
+    "shared": "eine für alle",
+    "slow": "Zu viele Requests",
+    "one": "Noch eine Pizza",
+    "later": "Versuch es in 1 Sekunde noch mal"
+  }
+}

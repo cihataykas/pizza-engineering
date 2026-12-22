@@ -1,0 +1,53 @@
+{
+  "question": "¿Por qué se quemó la pizza?",
+  "code": [
+    "Deja que Git descarte la mitad de los sospechosos"
+  ],
+  "chapters": [
+    "¿Arreglarlo todo a la vez?",
+    "Haz de detective",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "¡La pizza se quemó otra vez! El chef quiere arreglarlo ya mismo.",
+    "all": "Otra harina, menos calor, una rejilla más alta, todo a la vez. Funciona, pero nadie sabe por qué.",
+    "repeat": "Así que déjalo como estaba. Primero, haz que vuelva a pasar: mismos pasos, misma pizza quemada.",
+    "clues": "Luego busca pistas. Entró bien y salió negra.",
+    "halve": "Tenemos 8 sospechosos. En el otro horno sale bien, así que solo quedan 4.",
+    "again": "El calor también está bien. Pero la alarma dice 5 minutos, ¡y mi reloj dice 9!",
+    "fix": "Cambia solo esa cosa y hornea otra vez la misma pizza. ¡Doradita!",
+    "name": "Un error en un programa es un bug. Encontrarlo y arreglarlo es debugging.",
+    "logs": "Los programas también dejan pistas. Un log es un diario de todo lo que hicieron.",
+    "thousand": "Y quitar la mitad es muy potente: 1.000 sospechosos solo necesitan 10 pruebas.",
+    "rare": "Este horno quema todas las pizzas. Algunos bugs solo salen de vez en cuando, y se esconden.",
+    "recap": "Debugging en una frase: repítelo, quita la mitad de los sospechosos y cambia una sola cosa."
+  },
+  "words": {
+    "flour": "Harina",
+    "dough": "Masa",
+    "sauce": "Salsa",
+    "cheese": "Queso",
+    "heat": "Calor",
+    "door": "Puerta",
+    "shelf": "Rejilla",
+    "timer": "Alarma",
+    "left": "Sospechosos",
+    "new": "nuevo",
+    "which": "¿Cuál de todos ayudó?",
+    "try": "Prueba",
+    "same": "mismos pasos, mismo final",
+    "in": "Entra",
+    "out": "Sale",
+    "watch": "Mi reloj",
+    "bug": "bug",
+    "bugIs": "un error",
+    "fix": "hallarlo, quitarlo",
+    "log1": "Pedido recibido",
+    "log2": "Precio hallado",
+    "log3": "Dirección vacía",
+    "checks": "pruebas",
+    "oven": "Este horno",
+    "rare": "Un bug raro"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "Por que deixar umas fatias prontas?",
+  "code": [
+    "Olhe primeiro no cache"
+  ],
+  "chapters": [
+    "Do zero, toda vez",
+    "Deixe algumas prontas",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Hoje todo mundo quer a mesma coisa: uma fatia de Napoli.",
+    "slow": "O chef faz uma pizza nova para cada cliente. E cada um espera 8 minutos.",
+    "case": "Mas uma pizza rende muitas fatias. Vamos deixar o resto quentinho no balcão.",
+    "miss": "No começo o balcão está vazio, então o primeiro cliente ainda espera 8 minutos.",
+    "hit": "Para os próximos, já tem fatia pronta. É pegar e ir embora.",
+    "name": "Isso se chama cache: uma cópia de algo que todo mundo pede, guardada bem perto.",
+    "words": "Se tem fatia pronta, é um cache hit. Se não tem, é um cache miss.",
+    "stale": "Mas fatia envelhece. Por isso cada cópia tem um prazo, e depois a gente faz outra.",
+    "copies": "A fatia acaba quando você come. Já uma única cópia no cache serve um milhão de pessoas.",
+    "hard": "O difícil é saber quando renovar. Se o preço muda, a cópia fica errada.",
+    "recap": "Cache em uma frase: faça a parte lenta uma vez e reaproveite por um tempo."
+  },
+  "words": {
+    "slice": "Uma fatia,\npor favor",
+    "now": "na hora",
+    "fresh": "fresca",
+    "old": "velha",
+    "kitchen": "Cozinha",
+    "copy": "Cópia",
+    "price": "Napoli",
+    "guest": "Cliente {n}"
+  }
+}

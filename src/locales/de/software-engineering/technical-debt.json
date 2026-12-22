@@ -1,0 +1,50 @@
+{
+  "question": "Kann der Abwasch bis morgen warten?",
+  "code": [
+    "Eine Abkürzung, die sagt, wann sie zurückgezahlt wird"
+  ],
+  "chapters": [
+    "Heute kein Abwasch",
+    "Der Stapel wächst",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Heute Abend ist der Laden voll. Lasst den Abwasch stehen, alle kochen mit!",
+    "win": "Es klappt! Wir schaffen 24 Bestellungen pro Stunde statt 20.",
+    "morning": "Am nächsten Morgen ist die Spüle voll. Vor jeder Bestellung müssen wir erst einen Teller spülen.",
+    "grow": "Zum Aufräumen ist keine Zeit, also lassen wir es wieder. Der Stapel wird höher.",
+    "slow": "Am Dienstag schaffen wir 15 Bestellungen pro Stunde. Am Donnerstag nur 10, mit denselben Köchen.",
+    "name": "In Software heißt das Technical Debt, technische Schulden: heute abkürzen, später dafür zahlen.",
+    "interest": "Für Schulden zahlt man Zinsen. Hier ist das die Zeit, die jede einzelne Bestellung länger dauert.",
+    "program": "In einem Programm ist das kopierter Code, ein fehlender Test oder eine schnelle Lösung, die geblieben ist.",
+    "fair": "Manchmal lohnt sich das. Ist der Laden voll, darf eine Spüle voll Abwasch ruhig mal stehen bleiben.",
+    "pay": "Aber plane den Tag, an dem du zurückzahlst. Spül ab, und alles geht wieder schnell.",
+    "hidden": "Schmutzige Teller sieht jeder. Schulden im Programm sind versteckt, also schreib sie auf.",
+    "recap": "Technical Debt in einem Satz: Eine Abkürzung ist okay, wenn du sie bald zurückzahlst."
+  },
+  "words": {
+    "days": "Montag,Dienstag,Mittwoch,Donnerstag",
+    "short": "Mo,Di,Mi,Do",
+    "rate": "pro Stunde",
+    "with": "Mit Abwasch",
+    "without": "Ohne Abwasch",
+    "clean": "Sauber",
+    "cook": "kochen",
+    "interest": "Zinsen",
+    "usual": "normal",
+    "tonight": "Heute",
+    "after": "Die Tage danach",
+    "copied": "Code kopiert",
+    "tests": "Kein Test",
+    "quick": "Schnell gelöst",
+    "orders": "mehr pro Stunde",
+    "sink": "eine Spüle voll",
+    "dishes": "Abwasch",
+    "speed": "Pro Stunde",
+    "list": "Zurückzahlen",
+    "one": "Preisliste",
+    "two": "Fehlende Tests",
+    "app": "pizza-app"
+  }
+}

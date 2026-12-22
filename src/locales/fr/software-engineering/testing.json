@@ -1,0 +1,49 @@
+{
+  "question": "Goûter la pâte, ou toute la pizza ?",
+  "code": [
+    "Un petit unit test"
+  ],
+  "chapters": [
+    "Une mauvaise bouchée",
+    "Goûte petit, puis grand",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Un client croque une bouchée et fait la grimace. Cette pizza a un problème.",
+    "which": "C’est la pâte, la sauce, le fromage ? Personne n’a rien goûté avant.",
+    "small": "Alors goûte chaque petite partie séparément. Ça prend quelques secondes. La sauce est acide !",
+    "swap": "Maintenant, on sait exactement quoi remplacer. Le reste peut rester.",
+    "pair": "De bonnes parties peuvent quand même rater ensemble. Cette sauce est délicieuse, mais elle détrempe la pâte.",
+    "whole": "À la fin, cuis une pizza entière et mange-la comme un client. C’est lent, mais c’est pour de vrai.",
+    "name": "C’est le testing. Les trois tailles s’appellent unit, integration et end-to-end.",
+    "many": "Fais beaucoup de petits tests : 12 prennent 2 minutes. Fais peu de grands : 1 seul en prend 15.",
+    "computer": "Sur un ordinateur, un test lance un morceau de l’appli et compare la réponse.",
+    "repeat": "Une pizza goûtée a disparu. Un ordinateur peut refaire le même test après chaque changement.",
+    "proof": "Et tout en vert, ce n’est pas une preuve. Personne n’a testé les noyaux d’olive, donc personne ne savait.",
+    "recap": "Testing en une phrase : vérifie souvent les petites parties, et parfois le tout."
+  },
+  "words": {
+    "yuck": "Beurk !",
+    "stone": "Aïe !\nUn noyau !",
+    "dough": "Pâte",
+    "sauce": "Sauce",
+    "cheese": "Fromage",
+    "together": "Ensemble",
+    "one": "1 morceau",
+    "two": "2 morceaux",
+    "all": "Pizza entière",
+    "min": "min",
+    "question": "Question",
+    "expected": "Attendu",
+    "got": "L’appli dit",
+    "price1": "Prix de 1 pizza ?",
+    "price2": "Prix de 2 pizzas ?",
+    "pizza": "Pizza",
+    "computer": "Ordinateur",
+    "eaten": "mangée",
+    "runs": "fois",
+    "stones": "Des noyaux ?",
+    "none": "aucun test"
+  }
+}

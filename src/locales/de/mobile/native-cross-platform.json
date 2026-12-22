@@ -1,0 +1,33 @@
+{
+  "question": "Ein Wagen für jede Straße?",
+  "code": [
+    "Eine Küche, zwei Sätze Reifen"
+  ],
+  "chapters": [
+    "Für jede Straße ein Wagen",
+    "Ein Wagen, zwei Sätze Reifen",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Wir wollen auf zwei Straßen Pizza verkaufen. Die eine heißt iOS, die andere Android.",
+    "roads": "Die eine Straße ist glatt. Die andere ist voller Steine.",
+    "two": "Also bauen wir für jede Straße einen Wagen. Sechs Aufgaben hier, sechs dort. Zusammen zwölf.",
+    "change": "Jetzt kommt eine neue Pizza dazu. Das müssen wir zweimal machen, in jedem Wagen einmal.",
+    "one": "Und wenn wir nur einen Wagen bauen und bloß die Reifen wechseln?",
+    "shared": "Fünf Aufgaben sind für alle gleich. Jede Straße bringt noch eine eigene mit. Das macht sieben statt zwölf.",
+    "name": "Für jedes Handy extra zu bauen heißt native. Eine App für alle zu bauen heißt cross-platform.",
+    "languages": "Native Apps benutzen die eigenen Werkzeuge vom Handy: Swift für iOS, Kotlin für Android.",
+    "more": "Reifen sind schnell gewechselt. Handys sind auch bei Knöpfen, Gesten und Erlaubnissen verschieden.",
+    "choose": "Keiner der Wege gewinnt immer. Was nur ein Handy kann, bau native. Was überall gleich ist, bau gemeinsam.",
+    "recap": "In einem Satz: Bau zweimal, dann passt es genau, oder bau einmal und pass den Rest an."
+  },
+  "words": {
+    "shared": "Für alle",
+    "buttons": "Knöpfe",
+    "gestures": "Zurück-Geste",
+    "asks": "Erlaubnisse",
+    "special": "Widgets, Uhr, AR",
+    "same": "Menü, Korb, Konto"
+  }
+}

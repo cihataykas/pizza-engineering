@@ -1,0 +1,40 @@
+{
+  "question": "Was sehen Gäste, während sie warten?",
+  "code": [
+    "Drei Fälle, drei Bildschirme"
+  ],
+  "chapters": [
+    "Ein leeres Fenster",
+    "Sag, was gerade los ist",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Ein Gast will die Speisekarte sehen. Die Liste ist noch in der Küche.",
+    "empty": "Sie zu holen dauert eine Weile. Und das Fenster bleibt so lange leer.",
+    "leaves": "Der Gast denkt, der Laden ist zu, und geht wieder.",
+    "loading": "Zeigen wir in der Zeit leere Karten. Jetzt weiß der Gast: Die Speisekarte kommt gleich.",
+    "ready": "Ist die Liste da, kommen die echten Karten an ihren Platz.",
+    "error": "Manchmal geht die Liste unterwegs verloren. Dann sagen wir das, und der Gast kann es noch mal versuchen.",
+    "name": "Daten, die erst später kommen, heißen Async Data. Die Seite läuft beim Warten weiter.",
+    "states": "So ein Bildschirm hat also mindestens drei Gesichter: lädt, fertig und Fehler.",
+    "order": "Im Internet können Antworten durcheinander ankommen. Manchmal kommt eine alte ganz zuletzt.",
+    "ignore": "Also prüf, zu welcher Frage eine Antwort gehört. Die alten kannst du weglassen.",
+    "recap": "Async Data in einem Satz: Zeig den Leuten immer, was gerade passiert."
+  },
+  "words": {
+    "ask": "Was habt\nihr da?",
+    "closed": "Schon zu?",
+    "window": "Fenster",
+    "nothing": "nichts",
+    "loading": "lädt",
+    "ready": "fertig",
+    "error": "Fehler",
+    "lost": "Speisekarte verloren",
+    "retry": "Noch einmal",
+    "road": "Unterwegs",
+    "q1": "Frage 1",
+    "q2": "Frage 2",
+    "late": "alte Antwort"
+  }
+}

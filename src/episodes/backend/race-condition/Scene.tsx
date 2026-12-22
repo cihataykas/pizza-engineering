@@ -1,7 +1,9 @@
-import { during, ease, mix, ramp, type Lang } from '../../../engine/timeline'
+import type { Lang } from '../../../engine/language'
+import { during, ease, mix, ramp } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
 import { COUNTER_Y } from '../../../shop/Kitchen'
 import { Bubble, Cut, Mark, Node, Plate } from '../../../shop/Labels'
+import { fitSize } from '../../../shop/measure'
 import { color, orderColor } from '../../../shop/palette'
 import { Cook, Person } from '../../../shop/People'
 import { Pizza } from '../../../shop/Pizza'
@@ -9,13 +11,9 @@ import { Mozzarella } from '../../../shop/Props'
 import { Room } from '../../../shop/Room'
 import type { SceneProps } from '../../types'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { cook: 'Cook', see: 'sees', take: 'takes', yes: 'Yes!', none: 'None left', had: 'In stock', promised: 'Promised', wait: 'waits', gap: 'the gap' },
-  tr: { cook: 'Aşçı', see: 'görüyor:', take: 'alıyor', yes: 'Var!', none: 'Kalmadı', had: 'Eldeki', promised: 'Söz', wait: 'bekliyor', gap: 'boşluk' },
-} satisfies Record<Lang, Record<string, string>>
-
 const COOKS = [376, 592] as const
 const MIDDLE = 484
 
@@ -147,7 +145,7 @@ function Steps({ time, w, locked }: { time: number; w: (typeof words)[Lang]; loc
       })}
       {[{ name: w.had, value: 1 }, { name: w.promised, value: promised }].map((row, i) => (
         <g key={row.name} fill={promised > 1 && i === 1 ? color.sauce : color.ink}>
-          <text x={746} y={428 + i * 68} fontSize={24} fontWeight={650}>{row.name}</text>
+          <text x={746} y={428 + i * 68} fontSize={fitSize(row.name, 24, 100)} fontWeight={650}>{row.name}</text>
           <text x={880} y={433 + i * 68} fontSize={40} fontWeight={750} textAnchor="middle">{row.value}</text>
         </g>
       ))}

@@ -1,0 +1,39 @@
+{
+  "question": "Wer bekommt das neue Rezept zuerst?",
+  "code": [
+    "Neue Version, Schritt für Schritt"
+  ],
+  "chapters": [
+    "Alle auf einmal",
+    "Erst ein Tisch",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Der Koch hat eine neue Soße. Heute Abend bekommen sie alle 10 Tische.",
+    "salty": "Sie ist viel zu salzig. Jetzt sind 10 Tische genervt.",
+    "one": "Noch mal von vorn. Diesmal probiert nur 1 Tisch die neue Soße.",
+    "watch": "Die anderen 9 behalten die alte. Und den ersten Tisch beobachten wir ganz genau.",
+    "back": "Zu salzig! Wir holen die alte Soße zurück. Nur 1 Tisch war genervt.",
+    "grow": "Wir nehmen weniger Salz und versuchen es wieder: erst 1 Tisch, dann 5, dann alle 10.",
+    "name": "Etwas erst mit wenigen Leuten zu testen heißt Canary Release. Zurückzugehen heißt Rollback.",
+    "bird": "Canary heißt Kanarienvogel. Bergleute nahmen ihn mit, denn er merkte schlechte Luft zuerst.",
+    "measure": "Ein Gast schmeckt Salz sofort. Software kann ganz leise kaputtgehen. Darum musst du die Fehler zählen.",
+    "data": "Alter Code ist in einer Minute zurück. Geänderte Daten vielleicht nicht. Plane das also zuerst.",
+    "recap": "In einem Satz: Probier es mit wenigen, schau genau hin, und geh zurück, wenn es sein muss."
+  },
+  "words": {
+    "old": "alt",
+    "fresh": "neu",
+    "salty": "Zu salzig!",
+    "good": "Lecker!",
+    "sauce": "Neue Soße",
+    "sad": "Genervt",
+    "errors": "Fehler",
+    "code": "Code",
+    "data": "Daten",
+    "oldV": "alte Version",
+    "newV": "neue Version",
+    "watch": "beobachten"
+  }
+}

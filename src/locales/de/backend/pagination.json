@@ -1,0 +1,42 @@
+{
+  "question": "Wie liest man ein Buch mit einer Million Bestellungen?",
+  "code": [
+    "Zwei Seiten mit einem Cursor"
+  ],
+  "chapters": [
+    "Eine Million Bestellungen",
+    "Seite für Seite",
+    "Zwei Arten zu blättern",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Die Chefin will sich alte Bestellungen ansehen. Es gibt eine Million davon.",
+    "all": "Alle zu holen dauert ewig. Und so einen Berg kann niemand lesen.",
+    "page": "Also holen wir nur eine Seite: 4 Bestellungen. Frag noch mal, und du bekommst die nächsten 4.",
+    "name": "Das heißt Pagination: eine lange Liste in kleinen Teilen.",
+    "offset": "Der einfache Weg ist ein Offset: Überspring die ersten 4 Zeilen, dann nimm 4.",
+    "new": "Aber dann kommt oben eine neue Bestellung dazu. Alle Zeilen rutschen eins nach unten.",
+    "twice": "Jetzt beginnt Seite zwei mit Nummer 97. Die hatten wir doch schon!",
+    "cursor": "Ein Cursor ist wie ein Lesezeichen: Gib mir 4 Bestellungen nach Nummer 97. Nichts kommt doppelt.",
+    "deep": "Ein Buch schlägst du einfach in der Mitte auf. Eine Datenbank liest erst an einer Million Zeilen vorbei.",
+    "limits": "Aber ein Cursor kann nicht auf Seite 50 springen. Er weiß nur, was als Nächstes kommt.",
+    "recap": "Pagination in einem Satz: Frag nach ein bisschen, dann frag nach mehr."
+  },
+  "words": {
+    "all": "Alle Bestellungen,\nbitte!",
+    "page": "Seite",
+    "short": "S. {n}",
+    "after": "nach 97",
+    "next": "Nächste\nSeite",
+    "again": "Wieder 97?",
+    "skip": "ohne",
+    "take": "nimm",
+    "orders": "Zeilen",
+    "offset": "Offset",
+    "cursor": "Cursor",
+    "million": "1.000.000",
+    "jump": "Seite 50?",
+    "count": "zählt…",
+    "heavy": "Uff…"
+  }
+}

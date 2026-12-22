@@ -1,0 +1,36 @@
+{
+  "question": "Und wenn der Funk ausfällt?",
+  "code": [
+    "Erst hier speichern, später senden"
+  ],
+  "chapters": [
+    "Kein Funk",
+    "Erst hier aufschreiben",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Der Wagen schickt jede Bestellung per Funk an die Hauptküche.",
+    "cut": "Dann fällt im Sturm der Funk aus. Der Koch wartet, und der Gast wartet auch.",
+    "leaves": "Kein Funk, keine Bestellung. Der hungrige Gast geht weg.",
+    "book": "Legen wir ein Buch in den Wagen. Jede Bestellung kommt zuerst in dieses Buch.",
+    "work": "Der Funk ist immer noch weg, aber der Wagen macht weiter. Drei Bestellungen warten im Buch.",
+    "sync": "Ist der Funk wieder da, schickt das Buch sie los, eine nach der anderen.",
+    "name": "Das heißt Offline First. Die App arbeitet mit ihrer eigenen Kopie, auch ohne Internet.",
+    "word": "Die Änderungen später zu schicken heißt Sync. Der Bildschirm muss nie darauf warten.",
+    "conflict": "Mit einem Buch ist es leicht. Aber zwei Wagen können offline dieselbe Bestellung ändern.",
+    "rule": "Dann brauchst du eine Regel. Zum Beispiel gewinnt die neueste Änderung, oder ein Mensch entscheidet.",
+    "recap": "Offline First in einem Satz: Schreib es hier auf und schick es los, sobald es geht."
+  },
+  "words": {
+    "book": "Buch im Wagen",
+    "kitchen": "Hauptküche",
+    "wait": "wartet",
+    "sent": "raus",
+    "truck": "Wagen",
+    "large": "groß",
+    "small": "klein",
+    "wins": "gewinnt",
+    "noBook": "kein Buch"
+  }
+}

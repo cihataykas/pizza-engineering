@@ -1,4 +1,5 @@
-import { clamp, during, mix, ramp, type Lang } from '../../../engine/timeline'
+import type { Lang } from '../../../engine/language'
+import { clamp, during, mix, ramp } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
 import { Arrow, Bubble, Mark, Node, Plate } from '../../../shop/Labels'
 import { color } from '../../../shop/palette'
@@ -9,13 +10,9 @@ import { Bench, PlainWall } from '../../../shop/Station'
 import { Safe } from '../../../shop/Street'
 import type { SceneProps } from '../../types'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { sauce: 'Sauce', tomato: 'tomato', basil: 'basil', secret: 'secret', honey: 'honey', pepper: 'pepper', safe: 'in the safe', wall: 'Wall', photo: 'Photo', vault: 'Safe', click: 'Click!', next: 'I need the secret.', history: 'History', now: 'Now', browser: 'browser', server: 'server', everyone: 'everyone can look', code: 'Code', store: 'Secret store', useless: 'useless now' },
-  tr: { sauce: 'Sos', tomato: 'domates', basil: 'fesleğen', secret: 'gizli', honey: 'bal', pepper: 'biber', safe: 'kasada', wall: 'Duvar', photo: 'Fotoğraf', vault: 'Kasa', click: 'Klik!', next: 'Sır bana lazım.', history: 'Geçmiş', now: 'Şimdi', browser: 'tarayıcı', server: 'sunucu', everyone: 'herkes bakabilir', code: 'Kod', store: 'Secret kasası', useless: 'artık işe yaramaz' },
-} satisfies Record<Lang, Record<string, string>>
-
 export function Scene({ time, lang }: SceneProps) {
   const w = words[lang]
   const show = (from: string, to?: string) => during(script, time, from, to)
@@ -49,10 +46,11 @@ export function Scene({ time, lang }: SceneProps) {
           <text x={24} y={84}>• {w.tomato}</text>
           <text x={24} y={120}>• {w.basil}</text>
           <text x={24} y={164}>
-            • {w.secret}: <tspan fontWeight={750} fill={moved ? color.leaf : color.sauce}>{moved ? w.safe : w.honey}</tspan>
+            • {w.secret}: <tspan style={{ textDecoration: !moved && crossed > 0 ? 'line-through' : 'none', textDecorationThickness: 6 * crossed }}>
+              <tspan fontWeight={750} fill={moved ? color.leaf : color.sauce}>{moved ? w.safe : w.honey}</tspan>
+            </tspan>
           </text>
         </g>
-        {!moved && crossed > 0 && <path d={`M${lang === 'en' ? 128 : 106} 156h${(lang === 'en' ? 72 : 42) * crossed}`} stroke={color.ink} strokeWidth={6} strokeLinecap="round" />}
       </Paper>
       {guest > 0 && (
         <g opacity={Math.min(1, guest * 3)}>

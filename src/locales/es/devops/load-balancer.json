@@ -1,0 +1,33 @@
+{
+  "question": "¿A qué mostrador tienes que ir?",
+  "code": [
+    "Tres servidores, una sola puerta"
+  ],
+  "chapters": [
+    "Una fila larguísima",
+    "Alguien en la puerta",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "La pizzería ya tiene tres mostradores. Pero todos van al primero.",
+    "line": "Un chef no da abasto, y otros dos no tienen nada que hacer.",
+    "host": "Así que ponemos una recepcionista, que manda a cada cliente al siguiente mostrador, por turnos.",
+    "spread": "Uno, dos, tres, y otra vez el uno. Ya no hay filas largas.",
+    "broken": "¡Ay, se estropea el mostrador 2! La recepcionista lo nota y se lo salta.",
+    "back": "Cuando lo arreglan, vuelve a recibir clientes. Nadie tuvo que irse.",
+    "name": "La recepcionista es un load balancer. Reparte los requests entre varios servers, o servidores.",
+    "health": "Todo el tiempo le pregunta a cada servidor: “¿Estás bien?” Eso es un health check.",
+    "memory": "Si tu pedido solo está en el mostrador 1, el 3 no sabe nada. Los servidores deben compartir notas.",
+    "single": "¿Y si la recepcionista se enferma? Los sitios grandes tienen otra de reserva.",
+    "recap": "Load balancer en una frase: reparte el trabajo y salta lo que está roto."
+  },
+  "words": {
+    "counter": "Mostrador",
+    "guests": "Clientes",
+    "ok": "¿Estás bien?",
+    "yes": "¡Sí!",
+    "where": "¿Tu pedido?\nNo lo tengo.",
+    "spare": "reserva"
+  }
+}

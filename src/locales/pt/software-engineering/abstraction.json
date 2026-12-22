@@ -1,0 +1,51 @@
+{
+  "question": "Você precisa saber como o forno funciona?",
+  "code": [
+    "Um botão, dois tipos de forno"
+  ],
+  "chapters": [
+    "Válvulas demais",
+    "Um botão só",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Para esquentar o forno, o chef abre o gás, deixa o ar entrar, acende a chama e fica vigiando.",
+    "hard": "Se esquecer um passo, a pizza queima. E é o mesmo trabalho toda santa vez.",
+    "knob": "Então a gente esconde tudo atrás de um painel. Do lado de fora, só tem um botão.",
+    "turn": "Agora o chef só diz 250 graus. Como esquentar é problema do forno.",
+    "swap": "Um dia a gente troca o gás por eletricidade. Por dentro, é tudo novo. O botão continua igual.",
+    "name": "Isso se chama abstraction: mostre o que faz, esconda como faz.",
+    "save": "Seu celular também faz isso. Você aperta Salvar e nem pensa em como um disco funciona.",
+    "layers": "Um forno tem um painel. Um computador tem muitas camadas, e cada uma esconde a de baixo.",
+    "leak": "Às vezes o que está dentro escapa. O forno elétrico esquenta devagar, e o chef ainda tem que esperar.",
+    "much": "E um botão pode esconder demais. Agora ninguém consegue esquentar só a parte de cima da pizza.",
+    "recap": "Abstraction em uma frase: fácil por fora, difícil por dentro."
+  },
+  "words": {
+    "cook": "o chef",
+    "oven": "o forno",
+    "gas": "gás",
+    "air": "ar",
+    "flame": "chama",
+    "watch": "vigiar",
+    "wires": "fios",
+    "coils": "espiral",
+    "fan": "vento",
+    "forgot": "Ih,\no ar!",
+    "easy": "Que fácil!",
+    "same": "Mesmo botão!",
+    "wait": "Ainda está frio?",
+    "top": "Só em cima,\npor favor!",
+    "save": "Salvar",
+    "app": "app",
+    "appDo": "salve esta foto",
+    "system": "sistema",
+    "systemDo": "ache um lugar livre",
+    "disk": "disco",
+    "diskDo": "grave aí",
+    "electric": "elétrico",
+    "hotTop": "cima",
+    "hotBottom": "baixo"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "question": "¿Y si dos chefs cambian la misma receta?",
+  "code": [
+    "Un branch, un commit y un merge en Git"
+  ],
+  "chapters": [
+    "Una ficha, dos chefs",
+    "Trabaja con copias",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Mia y Leo mejoran la misma receta. Cada uno escribe una ficha nueva.",
+    "lost": "Mia cuelga la suya en la pared. Leo pone la suya encima. El cambio de Mia se pierde.",
+    "copy": "Regla nueva: la ficha principal no se toca. Cada chef trabaja en su propia copia.",
+    "save": "Después de cada buen paso la guardan, con una nota corta sobre lo que cambió.",
+    "join": "Luego se unen las copias, línea por línea. Ahora están los dos cambios.",
+    "clash": "¿Y si los dos cambiaron la misma línea? Entonces tiene que elegir una persona.",
+    "name": "Esta idea se llama version control. Su herramienta más famosa es Git.",
+    "words": "Una copia es un branch, un paso guardado es un commit, unir es un merge. Un choque es un conflict.",
+    "history": "Ningún commit se tira. Si la receta de hoy es mala, vuelve a la de ayer.",
+    "files": "Git cuida una carpeta entera, y cada computadora guarda el historial completo.",
+    "taste": "Pero compara líneas, no sabores. Dos buenos cambios pueden quedar mal juntos.",
+    "recap": "Version control en una frase: trabaja con copias, guarda cada paso y luego únelas."
+  },
+  "words": {
+    "salt": "Sal",
+    "basil": "Albahaca",
+    "cheese": "Queso",
+    "main": "Principal",
+    "wall": "En la pared",
+    "lost": "¡perdido!",
+    "choose": "elige una persona",
+    "salty": "¡Muy salada!",
+    "mon": "Lun",
+    "tue": "Mar",
+    "yesterday": "Ayer",
+    "today": "Hoy",
+    "joined": "Unidas",
+    "taste": "Sabor",
+    "server": "Servidor",
+    "folder": "pizza-app"
+  }
+}

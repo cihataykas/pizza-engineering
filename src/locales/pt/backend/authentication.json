@@ -1,0 +1,45 @@
+{
+  "question": "Quem pode abrir o cofre?",
+  "code": [
+    "Quem é, e será que pode fazer isso?"
+  ],
+  "chapters": [
+    "Uma porta aberta",
+    "Duas perguntas",
+    "Os nomes de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Qualquer um pode entrar nesta cozinha. Até um estranho.",
+    "recipe": "O estranho abre o cofre e lê a receita do nosso molho secreto.",
+    "badge": "Então a gente põe um segurança na porta. Sem crachá, ninguém entra.",
+    "enter": "O garçom tem crachá. O segurança confere e abre a porta.",
+    "safe": "Mas o garçom não pode abrir o cofre. Só o chef tem permissão para isso.",
+    "who": "Quem é você? Conferir isso se chama authentication.",
+    "may": "O que você pode fazer? Conferir isso se chama authorization.",
+    "codes": "Se você não passa na primeira pergunta, recebe um 401. Se não passa na segunda, um 403.",
+    "token": "O segurança lembra do seu rosto. O servidor não lembra, então cada request leva um token.",
+    "hide": "Esconder um botão é como esconder o cofre atrás de um quadro. A fechadura ainda tem que conferir.",
+    "recap": "Em uma frase: primeiro pergunte quem é, depois pergunte o que pode fazer."
+  },
+  "words": {
+    "ask": "Crachá?",
+    "none": "Hã…",
+    "again": "Mostra o\ncrachá de novo",
+    "stranger": "Estranho",
+    "waiter": "Garçom",
+    "chef": "Chef",
+    "kitchen": "Cozinha",
+    "recipe": "Receita",
+    "who": "Quem é você?",
+    "may": "Você pode?",
+    "answer": "Resposta",
+    "r0": "Estranho: entrar",
+    "r1": "Garçom: abrir cofre",
+    "r2": "Chef: abrir cofre",
+    "request": "Request",
+    "hidden": "botão escondido",
+    "still": "servidor checa",
+    "secret": "Molho\nsecreto"
+  }
+}

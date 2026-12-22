@@ -1,4 +1,5 @@
-import { clamp, during, ease, mix, ramp, type Lang } from '../../../engine/timeline'
+import type { Lang } from '../../../engine/language'
+import { clamp, during, ease, mix, ramp } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
 import { COUNTER_Y, SPOT } from '../../../shop/Kitchen'
 import { Arrow, Bubble, Cut, Plate } from '../../../shop/Labels'
@@ -7,13 +8,9 @@ import { Cook, Person } from '../../../shop/People'
 import { Room } from '../../../shop/Room'
 import type { SceneProps } from '../../types'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { id: 'no', guest: 'guest', pizza: 'pizza', paid: 'paid', yes: 'yes', no: 'no', ada: 'What did\nAda order?', answer: 'Verdura!', index: 'index', rows: 'Rows read', memory: 'In mind' },
-  tr: { id: 'no', guest: 'müşteri', pizza: 'pizza', paid: 'ödendi', yes: 'evet', no: 'hayır', ada: 'Ada ne\nistemişti?', answer: 'Verdura!', index: 'index', rows: 'Okunan satır', memory: 'Akılda' },
-} satisfies Record<Lang, Record<string, string>>
-
 const rows = [
   { id: 1, guest: 'Can', pizza: 'Napoli', paid: true },
   { id: 2, guest: 'Mert', pizza: 'Funghi', paid: false },
@@ -175,7 +172,7 @@ function Table({ time, w }: { time: number; w: (typeof words)[Lang] }) {
               </g>
             )
           })}
-          <Plate x={452} y={396} size={22} text="+1" fill={color.leaf} opacity={ramp(time, at('cost') + 1.6) * during(script, time, 'cost', 'recap')} />
+          <Plate x={514} y={396} size={22} text="+1" fill={color.leaf} opacity={ramp(time, at('cost') + 1.6) * during(script, time, 'cost', 'recap')} />
           <Plate x={868} y={396} size={22} text="+1" fill={color.leaf} opacity={ramp(time, at('cost') + 2.6) * during(script, time, 'cost', 'recap')} />
           <Arrow from={[642, 426]} to={[500, 486]} grow={jump} stroke={color.sauce} />
         </g>

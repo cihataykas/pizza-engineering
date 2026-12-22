@@ -1,0 +1,42 @@
+{
+  "question": "Comment lire un cahier d’un million de commandes ?",
+  "code": [
+    "Deux pages avec un cursor"
+  ],
+  "chapters": [
+    "Un million de commandes",
+    "Page par page",
+    "Deux façons de tourner la page",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Le patron veut regarder les anciennes commandes. Il y en a un million.",
+    "all": "Les apporter toutes prend une éternité, et personne ne peut lire une pile pareille.",
+    "page": "Alors on apporte une page : 4 commandes. Redemande, et tu reçois les 4 suivantes.",
+    "name": "C’est la pagination : une longue liste en petits morceaux.",
+    "offset": "La façon simple, c’est l’offset : saute les 4 premières lignes, puis prends-en 4.",
+    "new": "Mais voilà qu’une nouvelle commande arrive en haut. Toutes les lignes descendent d’un cran.",
+    "twice": "Maintenant, la page deux commence par le numéro 97. Mais celui-là, on l’a déjà vu.",
+    "cursor": "Un cursor marche comme un marque-page : donne-moi 4 commandes après le numéro 97. Rien ne se répète.",
+    "deep": "Un livre s’ouvre au milieu. Mais pour sauter un million de lignes, une database doit toutes les lire.",
+    "limits": "Et un cursor ne peut pas sauter à la page 50. Il ne connaît que la suite.",
+    "recap": "Pagination en une phrase : demandes-en un peu, puis encore un peu."
+  },
+  "words": {
+    "all": "Toutes,\ns’il te plaît !",
+    "page": "Page",
+    "short": "p. {n}",
+    "after": "après le 97",
+    "next": "Page\nsuivante",
+    "again": "Encore 97 ?",
+    "skip": "saute",
+    "take": "prends",
+    "orders": "commandes",
+    "offset": "offset",
+    "cursor": "cursor",
+    "million": "1 000 000",
+    "jump": "Page 50 ?",
+    "count": "je compte…",
+    "heavy": "Ouh là…"
+  }
+}

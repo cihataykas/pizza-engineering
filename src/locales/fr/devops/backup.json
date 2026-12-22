@@ -1,0 +1,38 @@
+{
+  "question": "Et si le cahier de commandes brûle ?",
+  "code": [
+    "Chaque nuit à 3 heures"
+  ],
+  "chapters": [
+    "Un seul cahier",
+    "Une copie loin d’ici",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Toutes les commandes sont dans un seul cahier, posé juste à côté du four.",
+    "fire": "Une étincelle, et le cahier disparaît. Toutes les commandes aussi.",
+    "copy": "On commence un nouveau cahier, et cette fois, on le copie chaque nuit.",
+    "away": "La copie ne doit pas rester à côté du cahier. Elle part dans une maison, dans une autre rue.",
+    "again": "Et un jour, ça recommence. Le cahier brûle.",
+    "restore": "Cette fois, on rapporte la copie. Il ne manque que les commandes depuis la nuit dernière.",
+    "name": "La copie s’appelle un backup. La rapporter, ça s’appelle un restore.",
+    "ask": "Pose deux questions : combien peut-on perdre, et en combien de temps faut-il revenir ?",
+    "mirror": "Un deuxième cahier qui copie chaque geste n’est pas un backup. Arrache une page, et elle manque dans les deux.",
+    "test": "Et une copie que personne n’a jamais ouverte est peut-être vide. Alors entraîne-toi au restore.",
+    "recap": "Backup en une phrase : une copie loin d’ici, que tu sais rapporter."
+  },
+  "words": {
+    "book": "Cahier",
+    "copy": "Copie",
+    "other": "Autre rue",
+    "lost": "Combien peut-on perdre ?",
+    "back": "En combien de temps revenir ?",
+    "live": "Copie directe",
+    "backup": "Backup",
+    "orders": "commandes",
+    "day": "1 jour",
+    "hour": "1 heure",
+    "empty": "vide !"
+  }
+}

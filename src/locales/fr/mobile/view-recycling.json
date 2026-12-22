@@ -1,0 +1,31 @@
+{
+  "question": "Six plateaux peuvent-ils montrer mille pizzas ?",
+  "code": [
+    "Une liste qui réutilise ses plateaux"
+  ],
+  "chapters": [
+    "Mille plateaux",
+    "Réutilise les mêmes plateaux",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Le camion veut montrer mille pizzas, l’une après l’autre.",
+    "plates": "Un plateau par pizza ? Mille plateaux ne rentreront jamais ici.",
+    "waste": "Et regarde : on ne voit que quatre plateaux à la fois.",
+    "six": "Alors on n’en prend que six. Quatre à montrer, et deux en réserve.",
+    "loop": "Quand le plateau A sort par le haut, il revient par le bas avec une nouvelle pizza.",
+    "many": "Le client fait défiler, encore et encore. Les pizzas changent, mais ce sont toujours les six mêmes plateaux.",
+    "name": "C’est le view recycling. Une view est un morceau de l’écran, comme notre plateau.",
+    "why": "Créer une nouvelle view est lent. Changer le texte et la photo dessus est rapide.",
+    "dirty": "Un vrai plateau, tu le laves. Une view recyclée garde son ancien état tant que tu ne le changes pas.",
+    "reset": "Alors remets toujours tout à jour. Sinon, la pizza 7 peut montrer le cœur de la pizza 1.",
+    "recap": "View recycling en une phrase : quelques plateaux suffisent pour un menu très long."
+  },
+  "words": {
+    "plates": "Plateaux",
+    "seen": "Visibles",
+    "make": "View neuve",
+    "change": "Autre texte"
+  }
+}

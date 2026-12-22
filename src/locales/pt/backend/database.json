@@ -1,0 +1,39 @@
+{
+  "question": "Onde a gente guarda todos os pedidos?",
+  "code": [
+    "Procurando um pedido"
+  ],
+  "chapters": [
+    "Tudo numa cabeça só",
+    "Anote tudo",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "O chef guarda todos os pedidos de cabeça: quem quer o quê.",
+    "leave": "No fim do dia, o chef vai para casa. E os pedidos vão junto.",
+    "blank": "O próximo chef não sabe de nada. Estava tudo numa cabeça só.",
+    "book": "Então a gente anota os pedidos num caderno. Cada linha é um pedido.",
+    "columns": "Cada coluna guarda um tipo de informação: número, cliente, pizza, pago.",
+    "ask": "Agora qualquer um pode perguntar: o que a Ada pediu? A resposta está na terceira linha.",
+    "name": "Isso se chama database. Os pedidos moram numa table, a tabela, com linhas e colunas.",
+    "scan": "Com um milhão de linhas, ler uma por uma demora demais.",
+    "index": "Um index é como o índice no fim de um livro. Ele leva você direto para a linha certa.",
+    "many": "Num caderno de papel, só uma pessoa escreve por vez. Um database atende milhares ao mesmo tempo.",
+    "cost": "O index também tem seu preço. Cada pedido novo precisa entrar nele também.",
+    "recap": "Database em uma frase: guarde tudo organizado para achar depois."
+  },
+  "words": {
+    "id": "nº",
+    "guest": "cliente",
+    "pizza": "pizza",
+    "paid": "pago",
+    "yes": "sim",
+    "no": "não",
+    "ada": "O que a Ada\npediu?",
+    "answer": "Verdura!",
+    "index": "index",
+    "rows": "Linhas lidas",
+    "memory": "De cabeça"
+  }
+}

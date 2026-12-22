@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react'
 import { clamp } from '../engine/timeline'
 import { STAGE } from './Kitchen'
+import { textUnits } from './measure'
 import { color, orderColor } from './palette'
 
 /** The panel under the shop. It shows the same story the way a computer sees it. */
@@ -68,7 +69,7 @@ export function Bar({ from, to, now, y, height, order = 0, fill, label, hollow =
   if (end <= from) return null
   const width = Math.max(0, (end - from) * BOARD.minute - 2)
   const x = minuteX(from) + 1
-  const fits = label !== undefined && width > label.length * 11 + 8
+  const fits = label !== undefined && width > textUnits(label) * 21 + 8
   return (
     <g>
       <rect

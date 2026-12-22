@@ -1,0 +1,37 @@
+{
+  "question": "¿Cómo sabe el letrero que no quedan olivas?",
+  "code": [
+    "Un número, muchos lugares"
+  ],
+  "chapters": [
+    "Tres letreros, tres números",
+    "Guarda un solo número",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Quedan 3 frascos de olivas. Tres letreros de la pizzería lo dicen.",
+    "use-one": "Se gasta un frasco. El dueño cambia el letrero de la ventana y olvida los demás.",
+    "use-all": "Pronto no quedan olivas, pero dos letreros siguen diciendo 3.",
+    "sad-guest": "Un cliente se fía del menú y pide olivas. Y no hay.",
+    "notebook": "Guardemos el número en un solo lugar: un cuaderno.",
+    "follow": "Cada letrero muestra lo que dice el cuaderno. Lo cambias una vez, y cambian todos.",
+    "sold-out": "Cuando llega a 0, todos los letreros dicen “agotadas” a la vez.",
+    "name": "Esto se llama state: lo que la app recuerda ahora mismo y puede cambiar.",
+    "rule": "La regla es simple: nunca pintes un letrero a mano. Cambia el state, y la pantalla lo sigue.",
+    "derived": "“Agotadas” no es otro state. Lo puedes deducir del número.",
+    "forget": "Un cuaderno sigue ahí mañana. El state se pierde al cerrar la página, si no lo guardas.",
+    "recap": "State en una frase: guarda un solo valor verdadero, y que la pantalla lo siga."
+  },
+  "words": {
+    "olives": "Olivas",
+    "window": "Ventana",
+    "menu": "Menú",
+    "till": "Caja",
+    "gone": "Agotadas",
+    "order": "¡Olivas,\nporfa!",
+    "none": "Perdón…",
+    "jars": "Frascos",
+    "isZero": "¿olivas = 0?"
+  }
+}

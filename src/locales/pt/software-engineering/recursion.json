@@ -1,0 +1,43 @@
+{
+  "question": "O que tem dentro da caixa dentro da caixa?",
+  "code": [
+    "Conte os arquivos, pasta por pasta"
+  ],
+  "chapters": [
+    "Uma caixa dentro da outra",
+    "Saber quando parar",
+    "O nome de verdade",
+    "Sem hora de parar",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Um presente para o dono da pizzaria! Quantas caixas tem aí?",
+    "inside": "Ele abre. Dentro tem uma caixa menor. E dentro dela, mais uma.",
+    "same": "A tarefa nunca muda. Só a caixa vai ficando menor: abra e olhe dentro.",
+    "stop": "A última caixa tem uma moeda e nenhuma outra caixa. Então é aqui que a gente para.",
+    "back": "Agora a resposta faz o caminho de volta. A última caixa diz um. Cada caixa maior soma mais um. Quatro!",
+    "name": "Isso se chama recursion: uma tarefa que usa uma cópia menor de si mesma.",
+    "base": "E a regra que diz “pare aqui” se chama base case.",
+    "folders": "O computador faz isso com pastas. Para contar os arquivos, ele conta cada pasta de dentro do mesmo jeito.",
+    "endless": "Sem uma regra de parada, nunca acaba. O computador tem que lembrar de cada caixa aberta.",
+    "overflow": "Logo essa memória fica cheia e o programa trava. Isso é um stack overflow.",
+    "limits": "Caixas reais têm que ir diminuindo, então sempre acabam. Num programa, é você que escreve a parada.",
+    "recap": "Recursion em uma frase: faça o mesmo com algo menor e saiba quando parar."
+  },
+  "words": {
+    "many": "Quantas?",
+    "another": "Mais uma!",
+    "four": "São quatro!",
+    "box": "caixa",
+    "memory": "memória",
+    "full": "cheia!",
+    "real": "caixas reais",
+    "program": "programa",
+    "stop": "pare",
+    "shop": "Pizzaria",
+    "photos": "Fotos",
+    "menus": "Menus",
+    "old": "Antigo",
+    "help": "São demais!"
+  }
+}

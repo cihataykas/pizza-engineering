@@ -1,0 +1,54 @@
+{
+  "question": "Prateleira numerada ou corrente de caixas?",
+  "code": [
+    "O mesmo pote, de dois jeitos"
+  ],
+  "chapters": [
+    "Seis potes",
+    "Uma corrente de caixas",
+    "Os nomes de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Temos seis potes de ingredientes. Como guardar para achar rápido?",
+    "shelf": "Jeito um: uma prateleira com números, começando do 0. Pote número 4? A gente vai direto nele.",
+    "push": "Mas um pote novo precisa ficar no lugar 2. Agora quatro potes têm que chegar para o lado.",
+    "chain": "Jeito dois: caixas em qualquer canto da sala. Um bilhete em cada caixa diz onde está a próxima.",
+    "insert": "Pôr mais uma caixa é fácil. A gente escreve dois bilhetes, e nenhuma outra caixa sai do lugar.",
+    "walk": "Mas cadê a número 4? A gente começa na 0 e segue os bilhetes. São cinco caixas abertas.",
+    "name": "A prateleira com números é um array. As caixas com bilhetes são uma linked list.",
+    "memory": "No computador, um array fica lado a lado na memória. Então qualquer número está a um pulo só.",
+    "pointer": "Uma linked list fica espalhada. Cada item guarda o endereço do próximo: um pointer.",
+    "limits": "O computador lê os vizinhos juntos, de uma vez. Então, na vida real, o array muitas vezes é mais rápido mesmo assim.",
+    "recap": "Em uma frase: o array acha pelo número na hora, a linked list põe mais um sem mexer no resto."
+  },
+  "words": {
+    "j0": "Azeitona",
+    "j1": "Milho",
+    "j2": "Rúcula",
+    "j3": "Cebola",
+    "j4": "Atum",
+    "j5": "Sal",
+    "fresh": "Pimenta",
+    "where": "O número 4,\npor favor!",
+    "how": "Onde eu\nponho?",
+    "got": "Achei!",
+    "move": "Chega pra lá!",
+    "easy": "Pronto!",
+    "open": "abertas",
+    "steps": "1 passo",
+    "moved": "mudaram",
+    "find": "Achar por número",
+    "add": "Pôr no meio",
+    "end": "fim",
+    "memory": "Memória",
+    "reads": "acessos",
+    "read": "acessos",
+    "place": "Lugar",
+    "fast": "na hora",
+    "slow": "passo a passo",
+    "push": "empurra o resto",
+    "notes": "2 bilhetes",
+    "none": "0 mudaram"
+  }
+}

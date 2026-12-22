@@ -1,18 +1,17 @@
-import { clamp, during, ease, mix, ramp, type Lang } from '../../../engine/timeline'
+import type { Lang } from '../../../engine/language'
+import { clamp, during, ease, mix, ramp } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
 import { Drawer, DrawerThing, type Thing } from '../../../shop/Drawers'
 import { Arrow, Bubble, Cut, Mark, Node, Plate } from '../../../shop/Labels'
+import { fitSize } from '../../../shop/measure'
 import { color } from '../../../shop/palette'
 import { OWNER, Person } from '../../../shop/People'
 import { PlainWall } from '../../../shop/Station'
 import type { SceneProps } from '../../types'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { spoon: 'One spoon…', whoa: 'Not all\nof them!', where: 'Where is\nit?', neat: 'Found it!', which: 'Which one?', low: 'low', high: 'high', ties: 'tied', tidy: 'tidy', spoons: 'spoons', spices: 'spices', receipts: 'receipts', towels: 'towels', menu: 'menu', orders: 'orders', delivery: 'delivery', payments: 'payments', price: 'price?' },
-  tr: { spoon: 'Bir kaşık…', whoa: 'Hepsi\ndeğil!', where: 'Kaşık\nnerede?', neat: 'Buldum!', which: 'Hangisi?', low: 'düşük', high: 'yüksek', ties: 'bağlı', tidy: 'düzenli', spoons: 'kaşık', spices: 'baharat', receipts: 'fiş', towels: 'bez', menu: 'menü', orders: 'sipariş', delivery: 'teslimat', payments: 'ödeme', price: 'fiyat?' },
-} satisfies Record<Lang, Record<string, string>>
 type Words = (typeof words)[Lang]
 
 const SIZE = { width: 238, height: 124 }
@@ -127,7 +126,7 @@ function Cabinet({ time, w, modules }: { time: number; w: Words; modules: boolea
         return (
           <g key={label} transform={`translate(${spots[i]!.x + SIZE.width / 2 + shaking(i)} ${y})`} opacity={modules ? 1 : ramp(time, at('sort') + 4.4)}>
             <rect x={-66} y={-15} width={132} height={31} rx={4} fill="#fffdf6" stroke="#5e3817" strokeOpacity={0.4} strokeWidth={2} />
-            <text y={8} fontSize={24} fontWeight={700} textAnchor="middle" fill={color.ink}>{label}</text>
+            <text y={8} fontSize={fitSize(label, 24, 108)} fontWeight={700} textAnchor="middle" fill={color.ink}>{label}</text>
           </g>
         )
       })}

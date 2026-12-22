@@ -1,0 +1,37 @@
+{
+  "question": "¿Podemos meter la cocina en una caja?",
+  "code": [
+    "Qué va en la caja"
+  ],
+  "chapters": [
+    "Aquí sí funciona",
+    "Empaca la cocina entera",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "En nuestra cocina, esta receta siempre sale perfecta.",
+    "send": "Mandamos la receta a nuestro segundo local. La siguen al pie de la letra.",
+    "burnt": "¡Y se quema! Su horno calienta más y su harina es distinta.",
+    "excuse": "Nuestro chef dice: “¡Pero en mi cocina sí funciona!”",
+    "box": "Así que empacamos más que la receta. También van la harina, el molde y el horno.",
+    "ship": "La caja viaja al otro local y allí se abre. ¡Sale la misma pizza!",
+    "many": "¿Necesitamos diez locales? Pues mandamos diez copias de la caja.",
+    "name": "Esta caja se llama container: una app empacada con todo lo que necesita.",
+    "image": "La copia guardada en el estante es una image. Cuando la abres y funciona, es un container.",
+    "shared": "Dentro no hay un horno de verdad. Los containers comparten el kernel de su computadora.",
+    "light": "Por eso son pequeños y arrancan en segundos.",
+    "recap": "Container en una frase: empácalo una vez y funcionará igual en cualquier sitio."
+  },
+  "words": {
+    "ours": "Nuestro local",
+    "theirs": "Segundo local",
+    "excuse": "¡Pero en mi cocina\nsí funciona!",
+    "recipe": "receta",
+    "flour": "harina",
+    "oven": "horno",
+    "pan": "molde",
+    "kernel": "kernel de la computadora",
+    "app": "app"
+  }
+}

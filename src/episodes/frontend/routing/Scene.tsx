@@ -1,4 +1,5 @@
-import { during, ease, ramp, type Lang } from '../../../engine/timeline'
+import type { Lang } from '../../../engine/language'
+import { during, ease, ramp } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
 import { Arrow, Bubble, Cut, Mark, Node, Plate } from '../../../shop/Labels'
 import { color } from '../../../shop/palette'
@@ -8,13 +9,9 @@ import { GLASS, menu, MenuCard, PAVEMENT, Storefront } from '../../../shop/Store
 import { BehindGlass } from '../../../shop/Window'
 import type { SceneProps } from '../../types'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { look: 'Look at\nthis one!', where: 'Where\nis it?', found: 'There\nit is!', welcome: 'Welcome!', home: 'first page', menu: 'menu', pizza: 'one pizza', none: 'no such page', missing: 'This page does not exist', seen: 'Visited', browser: 'Browser', server: 'Server', price: 'mushrooms and cheese' },
-  tr: { look: 'Buna\nbak!', where: 'Hani,\nnerede?', found: 'İşte\nburada!', welcome: 'Hoş geldin!', home: 'ilk sayfa', menu: 'menü', pizza: 'tek pizza', none: 'öyle sayfa yok', missing: 'Böyle bir sayfa yok', seen: 'Gezilen', browser: 'Tarayıcı', server: 'Server', price: 'mantarlı ve peynirli' },
-} satisfies Record<Lang, Record<string, string>>
-
 /** Every address the window shows, in order. */
 const visits: [number, string][] = [
   [0, '/'], [at('open') + 2, '/menu'], [at('tell') + 0.6, '/pizza/funghi'], [at('lost') + 1.4, '/'],

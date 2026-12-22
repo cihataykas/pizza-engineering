@@ -7,8 +7,9 @@
 import '@fontsource-variable/atkinson-hyperlegible-mono'
 import '@fontsource-variable/atkinson-hyperlegible-next'
 import { createRoot } from 'react-dom/client'
-import type { Lang } from './engine/timeline'
+import { inLang, isLang } from './engine/language'
 import type { Episode } from './episodes/types'
+import { loadLanguage } from './locales/load'
 import { Defs } from './shop/Defs'
 import './styles.css'
 
@@ -16,9 +17,12 @@ const query = new URLSearchParams(location.search)
 const folders = import.meta.glob<Record<string, Episode>>('./episodes/*/*/index.ts')
 const folder = folders[`./episodes/${query.get('ep') ?? 'frontend/component'}/index.ts`]
 if (!folder) throw new Error(`There is no episode called "${query.get('ep')}"`)
-const lang = (query.get('lang') ?? 'en') as Lang
+const asked = query.get('lang')
+const lang = isLang(asked) ? asked : 'en'
 const at = Number(query.get('at') ?? 0.75)
 const { script, Scene } = Object.values(await folder())[0]!
+await loadLanguage(lang)
+document.documentElement.lang = lang
 
 createRoot(document.getElementById('root')!).render(
   <div style={{ display: 'grid', gridTemplateColumns: `repeat(${query.get('cols') ?? 3}, 1fr)`, gap: 6, padding: 6 }}>
@@ -28,7 +32,7 @@ createRoot(document.getElementById('root')!).render(
           <Defs />
           <Scene time={cue.start + (cue.end - cue.start) * at} lang={lang} />
         </svg>
-        <b>{cue.id}</b> {cue.text[lang]}
+        <b>{cue.id}</b> <bdi>{inLang(cue.text, lang)}</bdi>
       </figure>
     ))}
   </div>,

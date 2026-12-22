@@ -1,0 +1,35 @@
+{
+  "question": "Qui goûte la nouvelle recette en premier ?",
+  "code": [
+    "Le tapis, étape par étape"
+  ],
+  "chapters": [
+    "Directement chez les clients",
+    "Construis un tapis roulant",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Le chef a une nouvelle recette et la sert à tout le monde d’un coup.",
+    "salty": "Personne ne l’a goûtée avant. Elle est beaucoup trop salée, et tout le monde l’a dans son assiette.",
+    "belt": "Alors on construit un tapis roulant. Chaque recette passe par les mêmes étapes.",
+    "steps": "Vérifier, goûter, emballer, servir. Toujours dans cet ordre.",
+    "fail": "Trop salé ! Le tapis s’arrête ici. Les clients continuent de manger la bonne pizza d’hier.",
+    "pass": "Le chef met moins de sel et réessaie. Cette fois, la pizza va jusqu’au bout.",
+    "name": "Ce tapis roulant s’appelle la CI/CD. Elle a deux moitiés.",
+    "ci": "La CI vérifie chaque changement toute seule, dès que tu l’écris.",
+    "cd": "La CD prend les changements qui ont réussi et les livre aux gens.",
+    "blind": "Quelqu’un qui goûte remarque tout ce qui cloche. Un test ne vérifie que ce que tu lui as demandé.",
+    "recap": "CI/CD en une phrase : vérifie chaque changement, puis livre-le toujours pareil."
+  },
+  "words": {
+    "salty": "Trop salé !",
+    "good": "Miam !",
+    "check": "Vérifier",
+    "taste": "Goûter",
+    "box": "Emballer",
+    "serve": "Servir",
+    "guests": "À table",
+    "odd": "Quelqu’un a testé\nla croûte ?"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "question": "Qu’y a-t-il dans la boîte dans la boîte ?",
+  "code": [
+    "Compter les fichiers, dossier par dossier"
+  ],
+  "chapters": [
+    "Une boîte dans une boîte",
+    "Savoir quand s’arrêter",
+    "Son vrai nom",
+    "Sans arrêt",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Un cadeau pour le patron ! Combien de boîtes contient-il ?",
+    "inside": "Le patron l’ouvre. Dedans, une boîte plus petite. Et encore une autre dans celle-là.",
+    "same": "La tâche ne change jamais. Seule la boîte rétrécit : ouvre-la et regarde dedans.",
+    "stop": "Dans la dernière, il y a une pièce et plus aucune boîte. Alors on s’arrête là.",
+    "back": "Maintenant, la réponse remonte. La dernière boîte dit un. Chaque boîte plus grande ajoute un. Quatre !",
+    "name": "C’est la recursion : une tâche qui utilise une copie plus petite d’elle-même.",
+    "base": "Et la règle qui dit « arrête-toi là » s’appelle le base case.",
+    "folders": "Les ordinateurs font ça avec les dossiers. Pour compter les fichiers, compte de la même façon dans chaque sous-dossier.",
+    "endless": "Sans règle d’arrêt, ça ne finit jamais. L’ordinateur doit se souvenir de chaque boîte ouverte.",
+    "overflow": "Bientôt, cette mémoire est pleine et le programme plante. C’est un stack overflow.",
+    "limits": "De vraies boîtes rétrécissent, donc ça finit toujours. Dans un programme, c’est à toi d’écrire l’arrêt.",
+    "recap": "Recursion en une phrase : fais pareil avec plus petit, et sache quand t’arrêter."
+  },
+  "words": {
+    "many": "Combien ?",
+    "another": "Encore une !",
+    "four": "4 boîtes !",
+    "box": "boîte",
+    "memory": "mémoire",
+    "full": "pleine !",
+    "real": "vraies boîtes",
+    "program": "programme",
+    "stop": "stop",
+    "shop": "Pizzeria",
+    "photos": "Photos",
+    "menus": "Menus",
+    "old": "Vieux",
+    "help": "C’est trop !"
+  }
+}

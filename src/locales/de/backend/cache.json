@@ -1,0 +1,35 @@
+{
+  "question": "Warum liegen ein paar Stücke schon bereit?",
+  "code": [
+    "Zuerst im Cache nachsehen"
+  ],
+  "chapters": [
+    "Jedes Mal ganz von vorn",
+    "Ein paar auf Vorrat",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Heute wollen alle dasselbe: ein Stück Napoli.",
+    "slow": "Der Koch macht für jeden Gast eine neue Pizza. Jeder Gast wartet 8 Minuten.",
+    "case": "Dabei hat eine Pizza viele Stücke. Halten wir den Rest auf der Theke warm!",
+    "miss": "Am Anfang ist die Theke leer. Der erste Gast wartet also trotzdem 8 Minuten.",
+    "hit": "Für die nächsten Gäste liegt schon ein Stück bereit. Sie nehmen es und gehen.",
+    "name": "Das heißt Cache: eine Kopie von etwas Beliebtem, ganz in der Nähe.",
+    "words": "Liegt ein Stück bereit, ist das ein Cache Hit. Wenn nicht, ist es ein Cache Miss.",
+    "stale": "Aber Stücke werden alt. Darum hat jede Kopie ein Zeitlimit. Danach machen wir eine neue.",
+    "copies": "Ein gegessenes Stück ist weg. Eine Kopie im Cache reicht für eine Million Leute.",
+    "hard": "Schwer ist nur die Frage: Wann brauchen wir eine neue? Ändert sich der Preis, ist die Kopie falsch.",
+    "recap": "Cache in einem Satz: Mach die langsame Arbeit einmal und nutz das Ergebnis eine Weile."
+  },
+  "words": {
+    "slice": "Ein Stück,\nbitte",
+    "now": "sofort",
+    "fresh": "frisch",
+    "old": "zu alt",
+    "kitchen": "Küche",
+    "copy": "Kopie",
+    "price": "Napoli",
+    "guest": "Gast {n}"
+  }
+}

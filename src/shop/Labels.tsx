@@ -1,8 +1,8 @@
 import { STAGE } from './Kitchen'
+import { fitSize, textWidth } from './measure'
 import { color } from './palette'
 
-/** Rough width of a line of text, good enough to size boxes. */
-export const textWidth = (text: string, size: number) => text.length * size * 0.53
+export { textWidth } from './measure'
 
 interface PlateProps {
   x: number
@@ -122,11 +122,13 @@ export function Node({
   dashed = false, opacity = 1, mono = false,
 }: NodeProps) {
   if (opacity <= 0) return null
-  const w = width ?? textWidth(text, size) * (mono ? 1.15 : 1) + size * 1.2
+  const wide = mono ? 1.15 : 1
+  const w = width ?? textWidth(text, size) * wide + size * 1.2
+  const fitted = width === undefined ? size : fitSize(text, size, (width - 8) / wide)
   return (
     <g transform={`translate(${x} ${y})`} opacity={opacity}>
       <rect x={-w / 2} y={-height / 2} width={w} height={height} rx={7} fill={fill} stroke={stroke} strokeWidth={3} strokeDasharray={dashed ? '6 5' : undefined} />
-      <text className={mono ? 'code' : undefined} y={size * 0.35} fontSize={size} fontWeight={650} textAnchor="middle" fill={ink}>
+      <text className={mono ? 'code' : undefined} y={fitted * 0.35} fontSize={fitted} fontWeight={650} textAnchor="middle" fill={ink}>
         {text}
       </text>
     </g>

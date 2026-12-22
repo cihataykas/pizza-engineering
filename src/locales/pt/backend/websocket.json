@@ -1,0 +1,43 @@
+{
+  "question": "E se a gente nunca desligar o telefone?",
+  "code": [
+    "Abra uma linha e deixe aberta"
+  ],
+  "chapters": [
+    "Ligar, perguntar, desligar",
+    "Fique na linha",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "O garçom fala com a cozinha por telefone. Cada pergunta precisa de uma nova ligação.",
+    "dial": "Liga, pergunta, escuta, desliga. E depois tudo de novo.",
+    "late": "E a cozinha só pode responder. Esta pizza está pronta, mas ninguém telefona.",
+    "stay": "Então o garçom liga uma vez e não desliga mais. A linha fica aberta.",
+    "both": "Agora os dois lados podem falar a qualquer hora. Ninguém precisa esperar uma pergunta.",
+    "name": "Isso se chama WebSocket: uma conexão que fica aberta e funciona nos dois sentidos.",
+    "upgrade": "Começa como um request HTTP normal. Aí os dois lados combinam de manter a linha aberta.",
+    "where": "Os apps de mensagem fazem isso. A mensagem do amigo aparece sem você atualizar a tela.",
+    "drop": "No telefone, você ouve quando a linha cai. Um programa precisa mandar um ping para descobrir.",
+    "cost": "Cada linha aberta também gasta memória no servidor. Uma página que quase não muda não precisa disso.",
+    "recap": "WebSocket em uma frase: ligue uma vez, e os dois lados podem falar."
+  },
+  "words": {
+    "q": "E a sopa?",
+    "a": "Ainda não",
+    "tell": "Já está\npronta…",
+    "olives": "Mesa 4: sem\nazeitona!",
+    "napoli": "Napoli\npronta!",
+    "table": "Mais uma pra\nmesa 2!",
+    "oven": "Forno\nlivre!",
+    "waiter": "Garçom",
+    "kitchen": "Cozinha",
+    "off": "Alô?",
+    "page": "Quem somos",
+    "once": "um request só",
+    "keep": "Podemos deixar a linha aberta?",
+    "sure": "Sim, fica aberta",
+    "hungry": "Pizza hoje?",
+    "yes": "Bora!"
+  }
+}

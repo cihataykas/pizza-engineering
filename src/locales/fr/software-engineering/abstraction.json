@@ -1,0 +1,51 @@
+{
+  "question": "Dois-tu savoir comment marche le four ?",
+  "code": [
+    "Un bouton, deux sortes de four"
+  ],
+  "chapters": [
+    "Trop de robinets",
+    "Un seul bouton",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Pour chauffer le four, le chef ouvre le gaz, fait entrer l’air, allume la flamme et la surveille.",
+    "hard": "Une étape oubliée, et la pizza brûle. Et c’est le même travail à chaque fois.",
+    "knob": "Alors on cache tout ça derrière un panneau. Dehors, il n’y a qu’un bouton.",
+    "turn": "Maintenant, le chef dit juste 250 degrés. Comment ça chauffe, c’est l’affaire du four.",
+    "swap": "Un jour, on remplace le gaz par l’électricité. Dedans, tout est nouveau. Le bouton reste le même.",
+    "name": "C’est l’abstraction : montrer ce que ça fait, cacher comment ça marche.",
+    "save": "Ton téléphone fait ça aussi. Tu appuies sur « Sauver ». Tu ne penses jamais au travail du disque.",
+    "layers": "Un four a un seul panneau. Un ordinateur a plein de couches, et chacune cache celle du dessous.",
+    "leak": "Parfois, l’intérieur se fait remarquer. Le four électrique chauffe lentement, alors le chef doit attendre.",
+    "much": "Et un seul bouton peut trop en cacher. Plus personne ne peut chauffer juste le dessus de la pizza.",
+    "recap": "Abstraction en une phrase : un extérieur facile pour un intérieur compliqué."
+  },
+  "words": {
+    "cook": "le chef",
+    "oven": "le four",
+    "gas": "gaz",
+    "air": "air",
+    "flame": "flamme",
+    "watch": "guetter",
+    "wires": "câbles",
+    "coils": "bobines",
+    "fan": "vent",
+    "forgot": "Mince,\nl’air !",
+    "easy": "Si facile !",
+    "same": "Même bouton !",
+    "wait": "Encore froid ?",
+    "top": "Que le dessus,\nmerci !",
+    "save": "Sauver",
+    "app": "appli",
+    "appDo": "garde cette photo",
+    "system": "système",
+    "systemDo": "trouve de la place",
+    "disk": "disque",
+    "diskDo": "écris-la ici",
+    "electric": "électrique",
+    "hotTop": "haut",
+    "hotBottom": "bas"
+  }
+}

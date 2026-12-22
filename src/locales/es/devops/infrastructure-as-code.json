@@ -1,0 +1,34 @@
+{
+  "question": "¿Podemos construir otra vez el mismo local?",
+  "code": [
+    "Terraform: di lo que quieres"
+  ],
+  "chapters": [
+    "Construido de memoria",
+    "Escribe el plan",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Nuestro primer local lo hicimos a mano, pieza por pieza.",
+    "second": "El segundo lo hacemos de memoria. Faltan una mesa y una luz.",
+    "which": "¿Qué local está bien? Nadie lo sabe, porque nadie lo escribió.",
+    "plan": "Así que escribimos un plan: 1 horno, 3 mesas y 2 luces.",
+    "build": "Construimos siguiendo el plan, y los dos locales quedan iguales.",
+    "change": "Ahora queremos una cuarta mesa. Cambiamos el plan, y cada local recibe la suya.",
+    "name": "Esto es infrastructure as code: servidores, redes y databases, escritos en un archivo.",
+    "drift": "Si alguien quita una mesa a mano, el plan y el local ya no coinciden. Eso se llama drift.",
+    "care": "Un albañil pregunta antes de tirar una pared. Una herramienta la tira y ya: lee antes su lista.",
+    "recap": "En una frase: escribe tu local en un archivo y constrúyelo a partir de él."
+  },
+  "words": {
+    "oven": "Horno",
+    "tables": "Mesas",
+    "lamps": "Luces",
+    "plan": "Plan",
+    "shop": "Local",
+    "hm": "Mmm…",
+    "list": "¿Qué va a cambiar?",
+    "sure": "¿seguro?"
+  }
+}

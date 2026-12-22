@@ -1,0 +1,39 @@
+{
+  "question": "Woher wissen wir, dass der Ofen zu heiß ist?",
+  "code": [
+    "Wann die Glocke läuten soll"
+  ],
+  "chapters": [
+    "Keiner schaut hin",
+    "Nachmessen",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Der Ofen läuft den ganzen Tag. Keiner schaut nach, wie heiß er ist.",
+    "hotter": "Langsam wird er heißer und heißer. Von außen sieht alles gut aus.",
+    "burnt": "Rauch! Wir merken es erst, wenn die Pizza schon verbrannt ist.",
+    "gauge": "Also hängen wir ein Thermometer auf und schreiben jede Minute die Zahl auf.",
+    "graph": "Aus den Zahlen wird eine Linie. Jetzt siehst du den Ärger schon kommen.",
+    "alarm": "Wir zeichnen auch eine Grenze ein. Steigt die Linie darüber, läutet eine Glocke, bevor etwas verbrennt.",
+    "name": "Das heißt Monitoring: Du behältst dein System im Auge, während es läuft.",
+    "words": "Jede Zahl, die du beobachtest, ist eine Metric. Die Glocke ist ein Alert.",
+    "why": "Die Glocke sagt, dass etwas nicht stimmt, aber nicht warum. Dafür liest du die Logs.",
+    "noise": "Und läutet die Glocke den ganzen Tag ohne Grund, hört bald keiner mehr hin.",
+    "recap": "Monitoring in einem Satz: Merk es, bevor deine Gäste es merken."
+  },
+  "words": {
+    "unknown": "Wie heiß? Keiner weiß es.",
+    "limit": "Grenze",
+    "oven": "Ofen",
+    "fix": "Ich kümmere mich!",
+    "again": "Wieder?",
+    "lines": [
+      "18:02  Klappe offen",
+      "18:04  Holz dazu",
+      "18:05  Holz dazu",
+      "18:06  Holz dazu"
+    ],
+    "wood": "zu viel Holz"
+  }
+}

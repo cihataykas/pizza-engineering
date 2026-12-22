@@ -1,0 +1,52 @@
+{
+  "question": "¿Puedo entrar en el jardín?",
+  "code": [
+    "Pregunta, y prepárate para un no"
+  ],
+  "chapters": [
+    "Directo al jardín",
+    "Pregunta en la puerta",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "La pizza está lista. La repartidora quiere llevarla a la mesa del jardín.",
+    "barge": "La repartidora abre la puerta y entra como si nada. La dueña de la casa se molesta.",
+    "early": "Pedir todas las llaves el primer día tampoco ayuda. ¿Quién diría que sí?",
+    "ask": "Así que la repartidora espera en la puerta y explica por qué: ¿puedo llevar la pizza a la mesa?",
+    "yes": "La dueña dice que sí, y se abre la puerta. Solo esta, no la de la casa.",
+    "no": "A veces la respuesta es no. Entonces la repartidora pasa la pizza por encima de la valla.",
+    "name": "En un teléfono, esto se llama permissions. Cámara, ubicación y contactos tienen cada uno su puerta.",
+    "system": "La app no puede abrir la puerta sola. El teléfono te pregunta y recuerda tu respuesta.",
+    "once": "Un vecino quizá te deje insistir. Un teléfono suele dejar de preguntar tras un no claro.",
+    "settings": "Después, solo la persona puede cambiarlo en los ajustes. También puede retirar un sí.",
+    "recap": "Permissions en una frase: pide en el momento justo, di por qué y acepta un no."
+  },
+  "words": {
+    "garden": "Jardín",
+    "house": "Casa",
+    "garage": "Garaje",
+    "cellar": "Sótano",
+    "keys": "¡Todas las llaves,\npor favor!",
+    "may": "¿Puedo llevarla\na la mesa?",
+    "yes": "¡Sí!",
+    "no": "No, gracias",
+    "angry": "¡Oye!",
+    "camera": "Cámara",
+    "place": "Ubicación",
+    "people": "Contactos",
+    "app": "App",
+    "phone": "Teléfono",
+    "you": "Tú",
+    "ask": "pide",
+    "allow": "Permitir",
+    "deny": "No permitir",
+    "again": "Pide otra vez",
+    "settings": "Ajustes",
+    "silent": "sin pregunta",
+    "why": [
+      "¿Buscar el camión",
+      "más cercano?"
+    ]
+  }
+}

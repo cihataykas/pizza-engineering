@@ -1,0 +1,35 @@
+{
+  "question": "Pourquoi garder quelques parts d’avance ?",
+  "code": [
+    "Regarder d’abord dans le cache"
+  ],
+  "chapters": [
+    "Tout refaire à chaque fois",
+    "En garder quelques-unes",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Aujourd’hui, tout le monde veut la même chose : une part de Napoli.",
+    "slow": "Le chef refait une pizza pour chaque client. Et chaque client attend 8 minutes.",
+    "case": "Mais une pizza, c’est plusieurs parts. Gardons le reste au chaud sur le comptoir.",
+    "miss": "Au début, le comptoir est vide. Le premier client attend donc encore 8 minutes.",
+    "hit": "Pour les clients suivants, une part est déjà prête. Ils la prennent et s’en vont.",
+    "name": "On appelle ça un cache : une copie de ce qui est très demandé, gardée tout près.",
+    "words": "Si une part est prête, c’est un cache hit. Sinon, c’est un cache miss.",
+    "stale": "Mais les parts vieillissent. Chaque copie a donc une durée limite. Après, on en refait une.",
+    "copies": "Une part mangée a disparu. Une copie dans le cache peut servir un million de personnes.",
+    "hard": "Le plus dur, c’est de savoir quand la refaire. Si le prix change, la copie est fausse.",
+    "recap": "Cache en une phrase : fais le travail long une fois, puis réutilise le résultat."
+  },
+  "words": {
+    "slice": "Une part,\nmerci !",
+    "now": "sans attente",
+    "fresh": "fraîche",
+    "old": "périmée",
+    "kitchen": "Cuisine",
+    "copy": "Copie",
+    "price": "Napoli",
+    "guest": "Client {n}"
+  }
+}

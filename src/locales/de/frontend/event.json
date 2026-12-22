@@ -1,0 +1,45 @@
+{
+  "question": "Woher weiß der Kellner, dass jemand an der Tür ist?",
+  "code": [
+    "Gib dem Knopf eine Funktion"
+  ],
+  "chapters": [
+    "Immer wieder nachsehen",
+    "Häng eine Glocke auf",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Der Kellner möchte jeden Gast an der Tür begrüßen.",
+    "check": "Also macht er die Tür auf und schaut. Niemand. Wieder niemand. Und die Tische bleiben leer.",
+    "miss": "Und wenn dann ein Gast kommt, hat sich der Kellner gerade umgedreht.",
+    "bell": "Also hängen wir eine Glocke an die Tür. Jetzt kann der Kellner die Tische decken.",
+    "ring": "Ein Gast zieht an der Schnur. Der Kellner hört die Glocke und macht die Tür auf.",
+    "name": "Im Frontend heißt so ein Läuten Event: ein Klick, ein Tastendruck, ein Scrollen.",
+    "listener": "Wer darauf wartet, ist ein Event Listener. Er läuft nur, wenn das Event passiert.",
+    "info": "Ein Event weiß auch Genaueres: was passiert ist, an welchem Knopf und wo die Maus war.",
+    "bubble": "Eine Türglocke hört nur einer. Ein Klick steigt auf: Erst hört ihn der Knopf, dann die Karte, dann die Seite.",
+    "stop": "Soll die Karte ihn nicht auch hören? Dann kannst du das Event auf dem Weg nach oben stoppen.",
+    "recap": "Event in einem Satz: Schau nicht dauernd nach, warte auf die Glocke."
+  },
+  "words": {
+    "hello": "Hallo?",
+    "welcome": "Willkommen!",
+    "looks": "Blicke",
+    "tables": "Tische",
+    "event": "Event",
+    "nobody": "niemand",
+    "opens": "macht Tür auf",
+    "waits": "wartet",
+    "works": "läuft",
+    "what": "was",
+    "which": "welcher",
+    "where": "wo",
+    "button": "Knopf",
+    "card": "Karte",
+    "page": "Seite",
+    "click": "Klick",
+    "key": "Taste",
+    "scroll": "Scrollen"
+  }
+}

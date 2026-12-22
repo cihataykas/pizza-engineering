@@ -1,0 +1,36 @@
+{
+  "question": "¿Y si se corta la radio?",
+  "code": [
+    "Guarda aquí primero, manda después"
+  ],
+  "chapters": [
+    "Sin radio",
+    "Anótalo aquí primero",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "El camión manda cada pedido a la cocina central por radio.",
+    "cut": "Entonces una tormenta corta la radio. El chef espera, y el cliente también.",
+    "leaves": "Sin radio no hay pedido. El cliente se va con hambre.",
+    "book": "Tengamos un libro en el camión. Cada pedido se anota primero en el libro.",
+    "work": "La radio sigue cortada, pero el camión no para. Hay tres pedidos esperando en el libro.",
+    "sync": "Cuando vuelve la radio, el libro los manda uno por uno.",
+    "name": "Esto se llama offline first. La app trabaja con su propia copia, incluso sin internet.",
+    "word": "Mandar los cambios más tarde se llama sync. La pantalla nunca tiene que esperarlo.",
+    "conflict": "Con un libro es fácil. Pero dos camiones offline pueden cambiar el mismo pedido.",
+    "rule": "Entonces hace falta una regla. Por ejemplo: gana el último cambio, o decide una persona.",
+    "recap": "Offline first en una frase: anótalo aquí y mándalo cuando puedas."
+  },
+  "words": {
+    "book": "Libro del camión",
+    "kitchen": "Cocina central",
+    "wait": "espera",
+    "sent": "enviado",
+    "truck": "Camión",
+    "large": "grande",
+    "small": "pequeña",
+    "wins": "gana",
+    "noBook": "sin libro"
+  }
+}

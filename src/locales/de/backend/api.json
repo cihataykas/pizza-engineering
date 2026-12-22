@@ -1,0 +1,40 @@
+{
+  "question": "Warum gehst du nicht einfach selbst in die Küche?",
+  "code": [
+    "Eine Pizza bestellen"
+  ],
+  "chapters": [
+    "Alle in der Küche",
+    "Ein Kellner kommt dazwischen",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Hungrige Gäste wollen Pizza. Also laufen sie einfach in die Küche.",
+    "chaos": "Jeder bestellt anders und fasst alles an. So kann der Koch nicht arbeiten.",
+    "waiter": "Jetzt steht ein Kellner dazwischen. Er hat eine Speisekarte in der Hand.",
+    "ask": "Der Gast sucht sich etwas von der Karte aus. Der Kellner bringt die Bestellung in die Küche.",
+    "answer": "Ist die Pizza fertig, bringt sie der Kellner. Die Küche bekommt der Gast nie zu sehen.",
+    "unknown": "Willst du etwas, das nicht auf der Karte steht, hörst du ein klares „Nein“.",
+    "name": "Kellner und Karte sind zusammen eine API: So ist abgemacht, wie Programme miteinander reden.",
+    "messages": "Was du haben willst, heißt Request. Was zurückkommt, heißt Response.",
+    "inside": "In der Küche darf sich alles ändern. Bleibt die Karte gleich, merken die Gäste nichts davon.",
+    "exact": "Ein Kellner versteht „Wie immer, bitte“. Eine API braucht alles genau in ihrem Format.",
+    "recap": "API in einem Satz: eine klare Karte mit allem, worum du ein anderes Programm bitten kannst."
+  },
+  "words": {
+    "more": "Mehr Käse!",
+    "hot": "Wie heiß ist das?",
+    "mine": "Wo ist meine?",
+    "want": "Napoli,\nbitte",
+    "sushi": "Sushi?",
+    "no": "Nicht auf\nder Karte",
+    "usual": "Wie immer?",
+    "menu": "Karte",
+    "orders": "Was steht auf der Karte?",
+    "order": "Pizza bestellen",
+    "check": "Ist die Pizza fertig?",
+    "guest": "Gast",
+    "kitchen": "Küche"
+  }
+}

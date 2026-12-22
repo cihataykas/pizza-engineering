@@ -1,0 +1,37 @@
+{
+  "question": "Woher weiß das Schild, dass die Oliven alle sind?",
+  "code": [
+    "Eine Zahl, viele Orte"
+  ],
+  "chapters": [
+    "Drei Schilder, drei Zahlen",
+    "Nur noch eine Zahl",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Es sind noch 3 Gläser Oliven da. Das steht im Laden auf drei Schildern.",
+    "use-one": "Ein Glas wird verbraucht. Die Chefin ändert das Schild im Fenster und vergisst die anderen.",
+    "use-all": "Bald sind die Oliven alle. Aber auf zwei Schildern steht immer noch 3.",
+    "sad-guest": "Ein Gast glaubt der Speisekarte und bestellt Oliven. Es gibt aber keine mehr.",
+    "notebook": "Schreiben wir die Zahl nur noch an einen Ort: in ein Notizbuch.",
+    "follow": "Jedes Schild zeigt, was im Notizbuch steht. Ändere es einmal, und alle ändern sich mit.",
+    "sold-out": "Steht dort 0, zeigen alle Schilder gleichzeitig „Leer“.",
+    "name": "Das heißt State: was die App sich gerade merkt und was sich ändern kann.",
+    "rule": "Die Regel ist einfach: Male nie ein Schild von Hand um. Ändere den State, und der Bildschirm macht mit.",
+    "derived": "„Leer“ ist kein eigener State. Das kannst du dir aus der Zahl ausrechnen.",
+    "forget": "Ein Notizbuch ist morgen noch da. State ist weg, wenn die Seite zugeht, außer du speicherst ihn.",
+    "recap": "State in einem Satz: Merk dir einen richtigen Wert, und der Bildschirm richtet sich danach."
+  },
+  "words": {
+    "olives": "Oliven",
+    "window": "Fenster",
+    "menu": "Karte",
+    "till": "Kasse",
+    "gone": "Leer",
+    "order": "Oliven,\nbitte!",
+    "none": "Leider…",
+    "jars": "Gläser",
+    "isZero": "olives = 0?"
+  }
+}

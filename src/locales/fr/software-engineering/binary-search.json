@@ -1,0 +1,45 @@
+{
+  "question": "Comment trouver un nom en dix essais ?",
+  "code": [
+    "Regarder au milieu, éliminer une moitié"
+  ],
+  "chapters": [
+    "Mille noms",
+    "Ouvre au milieu",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "C’est la fête ! Le cahier des invités contient 1 000 noms, de A à Z. Mia B. y est-elle ?",
+    "slow": "En lisant depuis le premier nom, il faudrait peut-être mille essais.",
+    "middle": "Alors on ouvre le cahier au milieu. On lit Leo. Mia vient après Leo.",
+    "half": "Mia ne peut donc pas être dans la première moitié. Un essai, et 500 noms de moins.",
+    "again": "On ouvre au milieu de ce qui reste. Et encore. Chaque essai élimine la moitié.",
+    "found": "Dix essais au maximum, et il ne reste qu’un nom. La voilà : Mia B.",
+    "name": "C’est le binary search : regarde au milieu, élimine une moitié, répète.",
+    "million": "Les longues listes ne posent pas de problème. Pour un million de noms, 20 essais suffisent.",
+    "index": "Une database fait un peu pareil. Elle garde un index trié, et peut ainsi presque tout sauter.",
+    "sorted": "Ça ne marche que si les noms sont triés. Dans un cahier mélangé, le milieu ne t’apprend rien.",
+    "guess": "Toi, tu ouvrirais tout de suite vers la lettre M. L’ordinateur ne devine pas : il prend le milieu exact.",
+    "recap": "Binary search en une phrase : demande au milieu, jette la moitié."
+  },
+  "words": {
+    "ask": "Je suis Mia B.\nJ’y suis ?",
+    "look": "Essai",
+    "left": "noms restent",
+    "one": "nom reste",
+    "after": "Après Leo !",
+    "yes": "Bienvenue,\nMia !",
+    "wow": "Que 20 ?",
+    "names": "noms",
+    "looks": "essais",
+    "sorted": "trié",
+    "mixed": "mélangé",
+    "name": "nom",
+    "index": "index trié",
+    "row": "fiche client",
+    "you": "toi",
+    "computer": "ordinateur",
+    "of": "sur"
+  }
+}

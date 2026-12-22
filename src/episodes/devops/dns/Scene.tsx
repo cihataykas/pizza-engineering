@@ -1,19 +1,17 @@
-import { clamp, during, ease, mix, ramp, type Lang } from '../../../engine/timeline'
+import type { Lang } from '../../../engine/language'
+import { clamp, during, ease, mix, ramp } from '../../../engine/timeline'
 import { Board } from '../../../shop/Board'
 import { Arrow, Bubble, Cut, Mark, Node, Plate } from '../../../shop/Labels'
+import { fitSize } from '../../../shop/measure'
 import { color } from '../../../shop/palette'
 import { Person, WAITER } from '../../../shop/People'
 import { Pizza } from '../../../shop/Pizza'
 import { SmallShop, Street, Stripes, Taxi } from '../../../shop/Street'
 import type { SceneProps } from '../../types'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { where: 'Pizza Napoli?', to: 'What address?', answer: '12 Oven Street', note: '12 Oven St.', gone: 'Nobody here!', name: 'Name', book: 'Book', address: 'Address', noteTitle: 'Note', street: '12 Oven Street', old: 'old note', fresh: 'new address', left: 'seconds left' },
-  tr: { where: 'Pizza Napoli?', to: 'Adres nedir?', answer: 'Fırın Sokak 12', note: 'Fırın Sk. 12', gone: 'Burası boş!', name: 'Ad', book: 'Defter', address: 'Adres', noteTitle: 'Kâğıt', street: 'Fırın Sokak 12', old: 'eski kâğıt', fresh: 'yeni adres', left: 'saniye kaldı' },
-} satisfies Record<Lang, Record<string, string>>
-
 const DESK = 112
 const GUEST = 262
 const STOP = 420
@@ -51,7 +49,7 @@ export function Scene({ time, lang }: SceneProps) {
       {!riding && noted && !(arrived && !moved) && (
         <g transform={`translate(${guestX} 296)`}>
           <rect x={-66} y={-18} width={132} height={36} rx={4} fill="#fffdf6" stroke={color.muted} strokeWidth={2} />
-          <text y={7} fontSize={20} fontWeight={650} textAnchor="middle" fill={color.ink}>{time > at('ttl') + 5 ? w.fresh : w.note}</text>
+          <text y={7} fontSize={fitSize(time > at('ttl') + 5 ? w.fresh : w.note, 20, 110)} fontWeight={650} textAnchor="middle" fill={color.ink}>{time > at('ttl') + 5 ? w.fresh : w.note}</text>
         </g>
       )}
       {arrived && !moved && <Pizza x={guestX} y={298} size={28} order={0} baked={0.9} />}

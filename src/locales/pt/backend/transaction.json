@@ -1,0 +1,37 @@
+{
+  "question": "E se o forno quebrar depois que você pagou?",
+  "code": [
+    "Três passos que valem como um só"
+  ],
+  "chapters": [
+    "Metade da compra",
+    "Tudo ou nada",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Ada paga 90 por uma pizza. O dinheiro vai para o caixa.",
+    "fail": "Aí o forno quebra. O dinheiro já foi, e pizza que é bom, nada.",
+    "half": "Só metade da compra aconteceu. Ninguém quer isso.",
+    "tray": "Regra nova: o dinheiro espera numa bandeja até a pizza ficar pronta.",
+    "undo": "Se o forno quebrar agora, Ada pega o dinheiro de volta. É como se nada tivesse acontecido.",
+    "done": "Se tudo der certo, o dinheiro e a pizza trocam de mãos no mesmo instante.",
+    "name": "Isso se chama transaction: alguns passos que valem como um só.",
+    "words": "Commit quer dizer: fica tudo valendo. Rollback quer dizer: desfaz tudo.",
+    "others": "A nossa bandeja, todo mundo vê. Num database, os outros não veem o que está pela metade.",
+    "outside": "E o rollback só funciona dentro do database. Um e-mail que já foi enviado não volta.",
+    "recap": "Transaction em uma frase: ou acontecem todos os passos, ou nenhum."
+  },
+  "words": {
+    "angry": "Cadê minha\npizza?",
+    "fine": "Sem pizza,\ntudo bem",
+    "guest": "Ada",
+    "till": "Caixa",
+    "orders": "Pedidos",
+    "others": "O que os outros veem",
+    "inside": "O que a gente faz",
+    "draft": "provisório",
+    "mail": "E-mail enviado",
+    "undo": "desfazer"
+  }
+}

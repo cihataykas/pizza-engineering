@@ -1,0 +1,49 @@
+{
+  "question": "Den Teig probieren oder die ganze Pizza?",
+  "code": [
+    "Ein kleiner Unit Test"
+  ],
+  "chapters": [
+    "Ein schlechter Bissen",
+    "Erst klein probieren, dann groß",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Ein Gast beißt ab und verzieht das Gesicht. Mit dieser Pizza stimmt etwas nicht.",
+    "which": "Ist es der Teig, die Soße, der Käse? Vorher hat keiner etwas probiert.",
+    "small": "Also probier jedes kleine Teil einzeln. Das dauert nur Sekunden. Die Soße ist sauer!",
+    "swap": "Jetzt wissen wir genau, was wir austauschen müssen. Der Rest kann bleiben.",
+    "pair": "Auch gute Teile können zusammen schiefgehen. Diese Soße ist lecker, aber sie weicht den Teig auf.",
+    "whole": "Zum Schluss back eine ganze Pizza und iss sie wie ein Gast. Langsam, aber echt.",
+    "name": "Das ist Testing. Die drei Größen heißen Unit, Integration und End-to-End.",
+    "many": "Mach viele kleine: 12 dauern 2 Minuten. Und mach wenige große: 1 dauert 15.",
+    "computer": "Im Computer lässt ein Test ein Stück der App laufen und vergleicht die Antwort.",
+    "repeat": "Eine probierte Pizza ist weg. Ein Computer kann denselben Test nach jeder Änderung wiederholen.",
+    "proof": "Und alles grün ist noch kein Beweis. Keiner hat nach Olivenkernen gesucht, also wusste es keiner.",
+    "recap": "Testing in einem Satz: Prüf kleine Teile oft und das Ganze ab und zu."
+  },
+  "words": {
+    "yuck": "Igitt!",
+    "stone": "Aua!\nEin Kern!",
+    "dough": "Teig",
+    "sauce": "Soße",
+    "cheese": "Käse",
+    "together": "Zusammen",
+    "one": "Ein Teil",
+    "two": "Zwei Teile",
+    "all": "Ganze Pizza",
+    "min": "min",
+    "question": "Frage",
+    "expected": "Soll sein",
+    "got": "Die App sagt",
+    "price1": "Preis für 1 Pizza?",
+    "price2": "Preis für 2 Pizzen?",
+    "pizza": "Pizza",
+    "computer": "Computer",
+    "eaten": "weg",
+    "runs": "Tests",
+    "stones": "Olivenkerne?",
+    "none": "kein Test"
+  }
+}

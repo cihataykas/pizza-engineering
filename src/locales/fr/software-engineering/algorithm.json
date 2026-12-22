@@ -1,0 +1,58 @@
+{
+  "question": "Comment deux chefs font-ils la même pizza ?",
+  "code": [
+    "Trouver le plus grand nombre"
+  ],
+  "chapters": [
+    "Même commande, deux pizzas",
+    "Écris les étapes",
+    "Son vrai nom",
+    "Dans un ordinateur",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Deux clients commandent la même pizza. Deux chefs commencent en même temps.",
+    "differ": "Mais chaque chef travaille de mémoire. Une pizza est toute pâle. L’autre est brûlée.",
+    "recipe": "Alors on écrit une recette : de petites étapes, l’une après l’autre.",
+    "same": "Maintenant, les deux chefs suivent les cinq mêmes étapes. Et les deux pizzas sont pareilles.",
+    "name": "Une recette comme ça s’appelle un algorithm : des étapes claires vers un résultat.",
+    "exact": "Chaque étape doit être précise. « Cuis-la un peu », c’est vague. « Cuis-la 8 minutes », c’est une étape.",
+    "order": "L’ordre compte aussi. Si tu cuis d’abord et ajoutes le fromage après, il ne fond jamais.",
+    "biggest": "Un ordinateur travaille comme ça aussi. Lequel de ces nombres est le plus grand ?",
+    "compare": "Il prend le premier, puis regarde le suivant. Il garde le plus grand des deux, et continue jusqu’à la fin.",
+    "guess": "S’il manque une étape, un chef peut deviner. Un ordinateur, non. Il fait seulement ce que disent les étapes.",
+    "choice": "Et pour une même tâche, il existe plusieurs algorithms. Même résultat, mais certains ont moins d’étapes.",
+    "recap": "Algorithm en une phrase : des étapes claires, dans l’ordre, qui mènent à un résultat."
+  },
+  "words": {
+    "cook": "Chef",
+    "dough": "Pâte",
+    "sauce": "Sauce",
+    "cheese": "Fromage",
+    "bake": "Cuire",
+    "slice": "Couper",
+    "recipe": "RECETTE",
+    "min": "min",
+    "little": "Cuire un peu",
+    "exact": "Cuire 8 min",
+    "howLong": "Un peu,\nc’est combien ?",
+    "clear": "8 minutes.\nCompris !",
+    "cold": "Le fromage est\nencore froid !",
+    "right": "Bon ordre",
+    "wrong": "Mauvais ordre",
+    "best": "Record actuel",
+    "numbers": "Nombres",
+    "which": "Quel est le\nplus grand ?",
+    "found": "Trouvé !",
+    "salt": "Ajouter du sel",
+    "pinch": "Une pincée,\nje dirais.",
+    "howMuch": "Du sel…\ncombien ?",
+    "stop": "ARRÊT",
+    "trips": "allers au frigo",
+    "trip": "aller au frigo",
+    "one": "Un par un",
+    "all": "Tout d’un coup",
+    "person": "Un chef devine",
+    "computer": "Un ordi s’arrête"
+  }
+}

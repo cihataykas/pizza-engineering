@@ -1,0 +1,37 @@
+{
+  "question": "Como a placa sabe que a azeitona acabou?",
+  "code": [
+    "Um número, muitos lugares"
+  ],
+  "chapters": [
+    "Três placas, três números",
+    "Guarde um número só",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Sobraram 3 potes de azeitona. Três placas na pizzaria dizem isso.",
+    "use-one": "Um pote acaba. O dono muda a placa da vitrine e esquece as outras.",
+    "use-all": "Logo a azeitona acaba, mas duas placas ainda dizem 3.",
+    "sad-guest": "Um cliente acredita no menu e pede azeitona. Não tem mais.",
+    "notebook": "Vamos guardar o número num lugar só: um caderno.",
+    "follow": "Todas as placas mostram o que está no caderno. Mude uma vez, e todas mudam.",
+    "sold-out": "Quando chega a 0, todas as placas dizem “acabou” juntas.",
+    "name": "Isso se chama state: aquilo que o app lembra agora e que pode mudar.",
+    "rule": "A regra é simples. Nunca pinte uma placa à mão. Mude o state, e a tela acompanha.",
+    "derived": "“Acabou” não é outro state. Dá para descobrir olhando o número.",
+    "forget": "O caderno ainda está lá amanhã. O state some quando a página fecha, a não ser que você salve.",
+    "recap": "State em uma frase: guarde a verdade num lugar só e deixe a tela seguir."
+  },
+  "words": {
+    "olives": "Azeitona",
+    "window": "Vitrine",
+    "menu": "Menu",
+    "till": "Caixa",
+    "gone": "Acabou",
+    "order": "Azeitona,\npor favor!",
+    "none": "Desculpa…",
+    "jars": "Potes",
+    "isZero": "potes = 0?"
+  }
+}

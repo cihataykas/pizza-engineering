@@ -1,4 +1,5 @@
-import { clamp, during, ease, mix, ramp, type Lang } from '../../../engine/timeline'
+import type { Lang } from '../../../engine/language'
+import { clamp, during, ease, mix, ramp } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
 import { STAGE } from '../../../shop/Kitchen'
 import { Arrow, Cut, Node, Plate, Tally } from '../../../shop/Labels'
@@ -8,13 +9,9 @@ import { Pizza } from '../../../shop/Pizza'
 import { Park, ROAD, Truck, Wheel } from '../../../shop/Truck'
 import type { SceneProps } from '../../types'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { shared: 'Shared', buttons: 'Buttons', gestures: 'Back gesture', asks: 'Permissions', special: 'Widgets, watch, AR', same: 'Menu, cart, account' },
-  tr: { shared: 'Ortak', buttons: 'Düğmeler', gestures: 'Geri hareketi', asks: 'İzinler', special: 'Widget, saat, AR', same: 'Menü, sepet, hesap' },
-} satisfies Record<Lang, Record<string, string>>
-
 const LEFT = 236
 const RIGHT = 724
 const SIZE = 0.8

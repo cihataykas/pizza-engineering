@@ -1,0 +1,34 @@
+{
+  "question": "Como um molde só faz todos os cartões?",
+  "code": [
+    "Os valores vêm de fora"
+  ],
+  "chapters": [
+    "Sempre o mesmo cartão",
+    "Deixe em branco",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "O dono tem um molde para os cartões do menu. Aperta, e sai um cartão.",
+    "same": "Mas Napoli e 90 estão gravados nele. Então todos os cartões dizem a mesma coisa.",
+    "guest": "Um cliente quer uma Funghi, mas a vitrine só conhece uma pizza.",
+    "blank": "Então o dono recorta dois espaços vazios: um para o nome, outro para o preço.",
+    "slips": "Agora um papelzinho entra junto com cada cartão. O molde é o mesmo, mas o cartão é sempre outro.",
+    "name": "No frontend, os valores que você entrega a um component se chamam props.",
+    "oneway": "As props andam num sentido só: do component de cima, o pai, para o cartão.",
+    "readonly": "O cartão não pode mudar as props. Este aqui inventou o próprio preço, e agora está errado.",
+    "ask": "Para mudar um preço, mude na lista do dono. Aí o cartão é desenhado de novo.",
+    "more": "Num papelzinho só cabem palavras. As props também levam uma lista, ou até uma função.",
+    "recap": "Props em uma frase: o mesmo component, com valores diferentes vindos de fora."
+  },
+  "words": {
+    "want": "Quero\nFunghi!",
+    "stencil": "Molde",
+    "list": "Lista do dono",
+    "card": "Cartão",
+    "text": "texto",
+    "items": "lista",
+    "fn": "função"
+  }
+}

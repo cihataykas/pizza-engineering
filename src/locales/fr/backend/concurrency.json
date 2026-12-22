@@ -1,0 +1,49 @@
+{
+  "question": "Comment un seul chef peut-il gérer trois commandes ?",
+  "code": [
+    "Une à la fois",
+    "Concurrent"
+  ],
+  "chapters": [
+    "Une à la fois",
+    "Profiter de l’attente",
+    "Son vrai nom",
+    "Dans un ordinateur",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "C’est l’heure du dîner. Il y a trois commandes et un seul chef.",
+    "first-prep": "Préparer une pizza prend 2 minutes. La cuire en prend 6.",
+    "first-bake": "La première pizza va au four. Le chef reste planté là et attend.",
+    "the-rest": "Pour la deuxième pizza, c’est pareil. Et pour la troisième aussi.",
+    "slow-total": "Trois pizzas ont pris 24 minutes. Pendant 18 minutes, le chef n’a fait qu’attendre.",
+    "again": "On recommence, avec le même chef et le même four.",
+    "overlap": "Pendant que la première pizza cuit, le chef prépare la deuxième.",
+    "overlap-more": "Pendant que ces deux-là cuisent, le chef prépare la troisième.",
+    "come-out": "Puis les pizzas sortent du four, l’une après l’autre.",
+    "fast-total": "Cette fois, ça a pris 12 minutes. Deux fois moins, et sans chef en plus.",
+    "name": "C’est la concurrency : faire avancer plusieurs tâches en passant de l’une à l’autre.",
+    "one-pair-of-hands": "Le chef ne prépare toujours qu’une pizza à la fois. Les autres sont au four.",
+    "parallel": "Deux chefs qui font deux pizzas au même moment, c’est autre chose : le parallelism.",
+    "mapping": "Dans un backend, la commande est une requête, le chef est un thread, et le four est la database.",
+    "no-idle": "Pendant que la database prépare une réponse, le thread peut commencer une autre requête.",
+    "speed": "Un chef doit marcher pour changer de tâche. Un ordinateur en change des milliers de fois par seconde.",
+    "limit": "Et un four, ça se remplit. Trop de requêtes à la fois, et la database ralentit pour tout le monde.",
+    "recap": "Concurrency en une phrase : pendant qu’une tâche attend, fais-en avancer une autre."
+  },
+  "words": {
+    "cook": "Chef",
+    "oven": "Four",
+    "cook1": "Chef 1",
+    "cook2": "Chef 2",
+    "wait": "attend",
+    "saved": "12 min gagnées",
+    "request": "requête",
+    "thread": "thread",
+    "database": "database",
+    "databaseRow": "Database",
+    "oneByOne": "Un par un",
+    "usual": "normal",
+    "switches": "Passages"
+  }
+}

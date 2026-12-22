@@ -1,0 +1,45 @@
+{
+  "question": "¿Por qué un cajón los abre todos?",
+  "code": [
+    "Cada archivo sabe una sola cosa"
+  ],
+  "chapters": [
+    "Cajones atados",
+    "Primero corta, luego ordena",
+    "Dos verdaderos nombres",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "El chef necesita una cuchara. Tira de un cajón, y se abren los cuatro de golpe.",
+    "strings": "Los cajones están atados con cuerdas. Tocas uno y sacudes los demás.",
+    "mixed": "Y en cada uno hay un poco de todo: cucharas, especias, recibos, trapos.",
+    "cut": "Primero cortamos las cuerdas. Ahora cada cajón se abre solo.",
+    "sort": "Luego ordenamos. Cucharas con cucharas, especias con especias, papeles con papeles.",
+    "coupling": "Lo atadas que están las partes entre sí se llama coupling. Que haya poco.",
+    "cohesion": "Lo bien que combinan las cosas dentro de una parte se llama cohesion. Que haya mucha.",
+    "code": "El código también tiene cajones. Si todo está atado, un pequeño cambio en los pagos puede romper el menú.",
+    "few": "Pero el código necesita algunas cuerdas. Pagos debe pedirle el precio a pedidos. Que sean pocas y se vean.",
+    "tiny": "Y no hagas un cajón para cada cuchara. Con demasiadas partes también te pierdes.",
+    "recap": "En una frase: junta lo que cambia junto y deja aparte todo lo demás."
+  },
+  "words": {
+    "spoon": "Una cuchara…",
+    "whoa": "¡No, todos\nno!",
+    "where": "¿Dónde\nestá?",
+    "neat": "¡Aquí está!",
+    "which": "¿En cuál?",
+    "low": "poco",
+    "high": "mucho",
+    "ties": "atados",
+    "tidy": "ordenados",
+    "spoons": "cucharas",
+    "spices": "especias",
+    "receipts": "recibos",
+    "towels": "trapos",
+    "menu": "menú",
+    "orders": "pedidos",
+    "delivery": "reparto",
+    "payments": "pagos",
+    "price": "¿precio?"
+  }
+}

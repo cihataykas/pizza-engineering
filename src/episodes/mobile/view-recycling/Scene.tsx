@@ -1,4 +1,5 @@
-import { clamp, during, ease, follow, mix, ramp, type Lang } from '../../../engine/timeline'
+import type { Lang } from '../../../engine/language'
+import { clamp, during, ease, follow, mix, ramp } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
 import { Cut, Mark, Node, Plate } from '../../../shop/Labels'
 import { color } from '../../../shop/palette'
@@ -7,13 +8,9 @@ import { Pizza } from '../../../shop/Pizza'
 import { Park, Truck } from '../../../shop/Truck'
 import type { SceneProps } from '../../types'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { plates: 'Plates', seen: 'Seen', make: 'New view', change: 'New text' },
-  tr: { plates: 'Tabak', seen: 'Görünen', make: 'Yeni view', change: 'Yeni yazı' },
-} satisfies Record<Lang, Record<string, string>>
-
 const PIZZAS = 1000
 const ROWS = 4
 /** Four that can be seen and two spare ones. */

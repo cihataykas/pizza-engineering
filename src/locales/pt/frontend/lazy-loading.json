@@ -1,0 +1,41 @@
+{
+  "question": "Precisa trazer todos os menus antes de abrir?",
+  "code": [
+    "Carregue quando aparecer pela primeira vez"
+  ],
+  "chapters": [
+    "Tudo de uma vez",
+    "Traga quando precisar",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "É de manhã, e o primeiro cliente está esperando. A vitrine ainda está fechada.",
+    "heavy": "O dono carrega 6 caixas antes de abrir: menu, sobremesas, bebidas e mais. Isso leva 6 segundos.",
+    "waste": "Mas o cliente só quer ver o menu. Cinco caixas nem são abertas.",
+    "first": "Então traga só o menu primeiro. Agora a vitrine abre depois de 1 segundo.",
+    "ask": "Quando um cliente pede sobremesa, o dono traz aquela caixa. Leva mais 1 segundo.",
+    "again": "O próximo cliente não espera. As sobremesas já estão aqui.",
+    "name": "Isso se chama lazy loading: carregar uma parte só quando alguém precisa dela.",
+    "split": "Para isso, o app é cortado em arquivos menores. Isso se chama code splitting.",
+    "early": "Mas não exagere na preguiça. O que todo mundo vê primeiro deve vir logo.",
+    "near": "O dono não lê pensamentos. Mas a página pode começar a carregar quando o mouse chega perto do botão.",
+    "recap": "Lazy loading em uma frase: não carregue o que ninguém pediu."
+  },
+  "words": {
+    "closed": "Fechada",
+    "wait": "Quando\nabre?",
+    "want": "Sobremesa,\npor favor!",
+    "carries": "Carrega",
+    "open": "Vitrine",
+    "isOpen": "aberta",
+    "sec": "s",
+    "desserts": "Sobremesas",
+    "menu": "menu",
+    "now": "na hora",
+    "later": "depois",
+    "click": "clique",
+    "loading": "carregando",
+    "ready": "pronto"
+  }
+}

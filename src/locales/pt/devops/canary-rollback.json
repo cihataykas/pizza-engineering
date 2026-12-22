@@ -1,0 +1,39 @@
+{
+  "question": "Quem recebe a receita nova primeiro?",
+  "code": [
+    "Versão nova, passo a passo"
+  ],
+  "chapters": [
+    "Todo mundo de uma vez",
+    "Primeiro, uma mesa",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "O chef tem um molho novo. Hoje à noite ele vai para as 10 mesas.",
+    "salty": "Está salgado demais. Agora são 10 mesas tristes.",
+    "one": "Vamos começar de novo. Desta vez, só 1 mesa prova o molho novo.",
+    "watch": "As outras 9 ficam com o antigo, e a gente fica de olho na primeira mesa.",
+    "back": "Muito sal! A gente traz o molho antigo de volta. Só 1 mesa ficou triste.",
+    "grow": "Acertamos o sal e tentamos de novo: primeiro 1 mesa, depois 5, depois todas as 10.",
+    "name": "Testar primeiro com pouca gente é um canary release. Voltar atrás é um rollback.",
+    "bird": "Antigamente, os mineiros levavam um canário para a mina. Ele sentia o ar ruim primeiro.",
+    "measure": "O cliente sente o sal na hora. Já o software pode falhar em silêncio, então conte os erros.",
+    "data": "O código antigo volta em um minuto. Dados mudados talvez não, então planeje essa parte antes.",
+    "recap": "Em uma frase: teste com poucos, observe e esteja pronto para voltar."
+  },
+  "words": {
+    "old": "antigo",
+    "fresh": "novo",
+    "salty": "Muito sal!",
+    "good": "Delícia!",
+    "sauce": "Molho novo",
+    "sad": "Tristes",
+    "errors": "Erros",
+    "code": "Código",
+    "data": "Dados",
+    "oldV": "versão antiga",
+    "newV": "versão nova",
+    "watch": "de olho"
+  }
+}

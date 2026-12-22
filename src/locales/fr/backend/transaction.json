@@ -1,0 +1,37 @@
+{
+  "question": "Et si le four tombe en panne après le paiement ?",
+  "code": [
+    "Trois étapes qui comptent pour une"
+  ],
+  "chapters": [
+    "Une moitié d’échange",
+    "Tout ou rien",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Ada paie 90 pour une pizza. L’argent va dans la caisse.",
+    "fail": "Puis le four tombe en panne. L’argent est parti, et il n’y a pas de pizza.",
+    "half": "Seule la moitié de l’échange a eu lieu. Personne ne veut ça.",
+    "tray": "Nouvelle règle : l’argent attend sur un plateau jusqu’à ce que la pizza soit prête.",
+    "undo": "Si le four tombe en panne maintenant, Ada reprend son argent. Rien n’a changé.",
+    "done": "Si tout va bien, l’argent et la pizza changent de mains au même moment.",
+    "name": "On appelle ça une transaction : plusieurs étapes qui comptent pour une seule.",
+    "words": "Commit veut dire : on garde tout. Rollback veut dire : on annule tout.",
+    "others": "Notre plateau, tout le monde le voit. Dans une database, les autres ne voient pas le travail à moitié fait.",
+    "outside": "Et un rollback ne marche que dans la database. Il ne peut pas rattraper un e-mail déjà envoyé.",
+    "recap": "Transaction en une phrase : toutes les étapes, ou aucune."
+  },
+  "words": {
+    "angry": "Où est\nma pizza ?",
+    "fine": "Ouf, j’ai\nmon argent",
+    "guest": "Ada",
+    "till": "Caisse",
+    "orders": "Commandes",
+    "others": "Ce que voient les autres",
+    "inside": "Ce que nous faisons",
+    "draft": "pas définitif",
+    "mail": "E-mail envoyé",
+    "undo": "annuler"
+  }
+}

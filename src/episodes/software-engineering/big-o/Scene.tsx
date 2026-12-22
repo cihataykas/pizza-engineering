@@ -1,4 +1,5 @@
-import { clamp, during, ease, follow, mix, ramp, type Lang } from '../../../engine/timeline'
+import { formatNumber, type Lang } from '../../../engine/language'
+import { clamp, during, ease, follow, mix, ramp } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
 import { STAGE } from '../../../shop/Kitchen'
 import { Bubble, Cut, Node, Plate } from '../../../shop/Labels'
@@ -10,25 +11,14 @@ import { PlainWall } from '../../../shop/Station'
 import type { SceneProps } from '../../types'
 import { curves, halves, handshakes, looks, rings, slices } from './growth'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: {
-    guests: 'guests', easy: 'Easy!', what: 'What if\n1,000 come?', bell: 'Ring the bell', book: 'Find a name', slice: 'Give out slices', shake: 'Shake hands', look: 'Look', left: 'names left',
-    ring: 'ring', rings: 'rings', looks: 'looks', slices: 'slices', shakes: 'handshakes', work: 'Work', same: 'stays the same', hardly: 'hardly grows', along: 'grows along', explodes: 'explodes', more: '100 times the guests',
-    m0: 'the same work', m1: 'only 6 more looks', m2: '100 times the work', m3: '11,100 times the work', faster: '10 times faster', pairs: 'comparisons', names: 'names', list: 'NAMES', few: 'All four are small',
-  },
-  tr: {
-    guests: 'müşteri', easy: 'Kolay!', what: 'Ya 1.000\nkişi gelirse?', bell: 'Zili çal', book: 'İsim bul', slice: 'Dilim dağıt', shake: 'Tokalaş', look: 'Bakış', left: 'isim kaldı',
-    ring: 'zil', rings: 'zil', looks: 'bakış', slices: 'dilim', shakes: 'tokalaşma', work: 'İş', same: 'hep aynı', hardly: 'çok az artar', along: 'birlikte artar', explodes: 'patlar', more: '100 kat müşteri',
-    m0: 'aynı iş', m1: 'yalnızca 6 bakış fazla', m2: '100 kat iş', m3: '11.100 kat iş', faster: '10 kat hızlı', pairs: 'karşılaştırma', names: 'isim', list: 'İSİMLER', few: 'Dördü de küçük',
-  },
-} satisfies Record<Lang, Record<string, string>>
 type Words = (typeof words)[Lang]
 interface Part { time: number; w: Words; lang: Lang }
 
 const [FEW, MANY] = [10, 1000]
-const say = (value: number, lang: Lang) => Math.round(value).toLocaleString(lang === 'tr' ? 'tr-TR' : 'en-US')
+const say = (value: number, lang: Lang) => formatNumber(Math.round(value), lang)
 
 /** The four jobs, from the smallest growth to the biggest. */
 const JOBS = [
@@ -182,7 +172,7 @@ function BookJob({ time, w, lang }: Part) {
         <path d="M0-34Q-34-48-70-38V10Q-34 0 0 14Q34 0 70 10V-38Q34-48 0-34Z" fill="#fffdf6" stroke={color.woodDark} strokeWidth={4} />
         <path d="M0-34V14M-58-24Q-34-30-12-22M-58-10Q-34-16-12-8M12-22Q34-30 58-24M12-8Q34-16 58-10" stroke={color.muted} strokeWidth={3} fill="none" />
       </g>
-      <Bubble x={480} y={176} size={24} text={`${w.look} ${Math.max(1, k)}\n${say(HALVES[Math.max(0, k - 1)]!, lang)} ${w.left}`.replace(lang === 'en' ? /\n1 names/ : /^$/, '\n1 name')} opacity={k ? 1 : 0} />
+      <Bubble x={480} y={176} size={24} text={`${w.look} ${Math.max(1, k)}\n${k === HALVES.length ? w.one : `${say(HALVES[Math.max(0, k - 1)]!, lang)} ${w.left}`}`} opacity={k ? 1 : 0} />
     </g>
   )
 }
@@ -305,7 +295,7 @@ function Chart({ time, w, lang }: Part) {
           </g>
         )
       })}
-      <text x={PLOT.left} y={500} fontSize={28} fontWeight={700} fill={color.ink}>{w.guests[0]!.toUpperCase() + w.guests.slice(1)}</text>
+      <text x={PLOT.left} y={500} fontSize={28} fontWeight={700} fill={color.ink}>{w.axis}</text>
       <text x={PLOT.right} y={504} fontSize={42} fontWeight={750} textAnchor="end" fill={color.ink}>{say(n, lang)}</text>
       {near && <Plate x={300} y={190} size={28} text={w.few} fill={color.leaf} opacity={ramp(time, at('few') + 3.2)} />}
     </g>

@@ -1,0 +1,35 @@
+{
+  "question": "Wer probiert ein neues Rezept zuerst?",
+  "code": [
+    "Das Band, Schritt für Schritt"
+  ],
+  "chapters": [
+    "Direkt zu den Gästen",
+    "Bau ein Band",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Der Koch hat ein neues Rezept. Er serviert es gleich allen auf einmal.",
+    "salty": "Niemand hat vorher probiert. Es ist viel zu salzig, und alle haben es auf dem Teller.",
+    "belt": "Also bauen wir ein Band. Jedes neue Rezept geht durch dieselben Schritte.",
+    "steps": "Prüfen, kosten, packen, bringen. Immer in dieser Reihenfolge.",
+    "fail": "Zu salzig! Das Band bleibt stehen. Die Gäste essen weiter die gute Pizza von gestern.",
+    "pass": "Der Koch nimmt weniger Salz und versucht es noch einmal. Diesmal läuft es bis zum Ende durch.",
+    "name": "Dieses Band heißt CI/CD. Es hat zwei Hälften.",
+    "ci": "CI prüft jede Änderung automatisch, sobald du sie geschrieben hast.",
+    "cd": "CD nimmt die Änderungen, die bestanden haben, und bringt sie zu den Leuten.",
+    "blind": "Wer kostet, merkt alles, was komisch schmeckt. Ein Test prüft nur, was du ihm gesagt hast.",
+    "recap": "CI/CD in einem Satz: Prüf jede Änderung und liefere sie dann immer gleich aus."
+  },
+  "words": {
+    "salty": "Zu salzig!",
+    "good": "Lecker!",
+    "check": "Prüfen",
+    "taste": "Kosten",
+    "box": "Packen",
+    "serve": "Bringen",
+    "guests": "Gäste haben",
+    "odd": "Hat jemand den\nRand getestet?"
+  }
+}

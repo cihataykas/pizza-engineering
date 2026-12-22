@@ -1,0 +1,35 @@
+{
+  "question": "Warum auf ein Stück von weit weg warten?",
+  "code": [
+    "Wie lange darf eine Kopie bleiben?"
+  ],
+  "chapters": [
+    "Eine Küche, weit weg",
+    "Ein Schrank in jeder Stadt",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Unsere einzige Küche ist in Neapel. Aber Gäste bestellen aus der ganzen Welt.",
+    "far": "Ein Stück für Tokio hat einen sehr weiten Weg. Der Gast wartet und wartet.",
+    "case": "Also stellen wir in jede große Stadt einen kleinen Schrank mit Pizzastücken.",
+    "first": "Der erste Gast wartet noch. Das Stück kommt aus Neapel, und eine Kopie bleibt gleich hier.",
+    "next": "Alle danach bekommen ihr Stück direkt um die Ecke.",
+    "name": "Das ist ein CDN, ein Content Delivery Network: Kopien deiner Dateien, ganz nah bei den Leuten.",
+    "what": "Das passt am besten für alles, was für jeden gleich ist, zum Beispiel Bilder und Videos.",
+    "own": "Aber meine Bestellung ist nicht deine Bestellung. Die muss immer noch aus der Küche kommen.",
+    "purge": "Und ein falsches Bild ist in jeder Stadt falsch. Dann musst du die Kopien überall löschen.",
+    "recap": "CDN in einem Satz: Halte Kopien dort bereit, wo die Leute sie haben wollen."
+  },
+  "words": {
+    "naples": "Neapel",
+    "wait": "unterwegs",
+    "copy": "Kopie",
+    "photo": "Pizzabild",
+    "mine": "Bestellung",
+    "same": "für alle gleich",
+    "own": "nur für dich",
+    "stale": "falsch",
+    "clear": "gelöscht"
+  }
+}

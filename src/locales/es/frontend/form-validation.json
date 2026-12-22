@@ -1,0 +1,41 @@
+{
+  "question": "¿Quién ve el error en la hoja de pedido?",
+  "code": [
+    "Reglas que el navegador puede revisar"
+  ],
+  "chapters": [
+    "Ida y vuelta",
+    "Revísalo aquí",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Un cliente llena una hoja de pedido, pero olvida poner cuántas quiere.",
+    "trip": "La hoja va a la cocina. El chef la lee y la manda de vuelta. Se fueron dos minutos.",
+    "again": "Ahora el cliente escribe 0. La hoja se va otra vez, y otra vez vuelve.",
+    "check": "Así que revisamos la hoja aquí mismo, antes de mandarla. Lo que está bien lleva su marca.",
+    "note": "Lo que está mal lleva una nota al lado. La nota dice cómo arreglarlo: de 1 a 10.",
+    "fixed": "El cliente escribe 2. Ahora la hoja viaja una sola vez.",
+    "name": "Revisar lo que escribe la gente antes de usarlo se llama form validation.",
+    "kind": "Hazlo con amabilidad. Revisa una línea cuando el cliente la termina, no en la primera letra.",
+    "server": "En internet, cualquiera puede mandar una hoja sin pasar por la ventana. Por eso la cocina revisa también.",
+    "both": "La ventana revisa para ayudar. La cocina revisa para proteger.",
+    "recap": "Form validation en una frase: encuentra pronto los errores y di cómo arreglarlos."
+  },
+  "words": {
+    "name": "Nombre",
+    "pizza": "Pizza",
+    "count": "Cuántas",
+    "hint": "Pon de 1 a 10",
+    "many": "¿Cuántas?",
+    "window": "Ventana",
+    "kitchen": "Cocina",
+    "lost": "Perdido",
+    "order": "Pedido",
+    "someone": "Otra persona",
+    "early": "escribe",
+    "late": "terminó",
+    "helpful": "ayuda",
+    "safe": "protege"
+  }
+}

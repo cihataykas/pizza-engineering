@@ -1,4 +1,5 @@
-import { clamp, during, ramp, type Lang } from '../../../engine/timeline'
+import type { Lang } from '../../../engine/language'
+import { clamp, during, ramp } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
 import { Bubble, Cut, Plate, Tally } from '../../../shop/Labels'
 import { color } from '../../../shop/palette'
@@ -7,13 +8,9 @@ import { Pizza } from '../../../shop/Pizza'
 import { PAVEMENT, Storefront } from '../../../shop/Storefront'
 import type { SceneProps } from '../../types'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { painted: 'Painted', old: 'Old sketch', next: 'New sketch', bubble: 'This one\nis 100 now' },
-  tr: { painted: 'Boyanan', old: 'Eski taslak', next: 'Yeni taslak', bubble: 'Bu artık\n100 oldu' },
-} satisfies Record<Lang, Record<string, string>>
-
 const prices = [90, 80, 85, 95, 75, 80, 70, 90, 85, 95, 80, 75]
 const CHANGED = 7
 const NEW_PRICE = 100

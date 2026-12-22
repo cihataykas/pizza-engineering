@@ -1,4 +1,5 @@
-import { clamp, during, ease, follow, mix, ramp, type Lang } from '../../../engine/timeline'
+import type { Lang } from '../../../engine/language'
+import { clamp, during, ease, follow, mix, ramp } from '../../../engine/timeline'
 import { Board } from '../../../shop/Board'
 import { COUNTER_Y, SPOT } from '../../../shop/Kitchen'
 import { Arrow, Bubble, Cut, Mark, Plate } from '../../../shop/Labels'
@@ -10,13 +11,9 @@ import { Room } from '../../../shop/Room'
 import { SteelOven } from '../../../shop/Station'
 import type { SceneProps } from '../../types'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { more: 'More cheese!', hot: 'How hot is this?', mine: 'Where is mine?', want: 'Napoli,\nplease', sushi: 'Sushi?', no: 'Not on\nthe menu', usual: 'The usual?', menu: 'Menu', orders: 'What is on the menu?', order: 'Order a pizza', check: 'Is my pizza ready?', guest: 'Guest', kitchen: 'Kitchen' },
-  tr: { more: 'Bol peynir!', hot: 'Bu kaç derece?', mine: 'Benimki nerede?', want: 'Napoli\nlütfen', sushi: 'Suşi?', no: 'Menüde\nyok', usual: 'Her zamanki?', menu: 'Menü', orders: 'Menüde neler var?', order: 'Pizza sipariş et', check: 'Pizzam hazır mı?', guest: 'Müşteri', kitchen: 'Mutfak' },
-} satisfies Record<Lang, Record<string, string>>
-
 export function Scene({ time, lang }: SceneProps) {
   const w = words[lang]
   const show = (from: string, to?: string) => during(script, time, from, to)

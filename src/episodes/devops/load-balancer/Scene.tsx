@@ -1,4 +1,5 @@
-import { clamp, during, ease, mix, ramp, type Lang } from '../../../engine/timeline'
+import type { Lang } from '../../../engine/language'
+import { clamp, during, ease, mix, ramp } from '../../../engine/timeline'
 import { Board } from '../../../shop/Board'
 import { Smoke } from '../../../shop/Kitchen'
 import { Arrow, Bubble, Cut, Mark, Node, Plate } from '../../../shop/Labels'
@@ -9,13 +10,9 @@ import { Booth, PlainWall } from '../../../shop/Station'
 import type { SceneProps } from '../../types'
 import { COUNTERS, route } from './routing'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { counter: 'Counter', guests: 'Guests', ok: 'Are you okay?', yes: 'Yes!', where: 'Your order?\nI don’t know it.', spare: 'spare' },
-  tr: { counter: 'Kasa', guests: 'Müşteri', ok: 'İyi misin?', yes: 'İyiyim!', where: 'Siparişin mi?\nBende yok.', spare: 'yedek' },
-} satisfies Record<Lang, Record<string, string>>
-
 const BOOTHS = [456, 654, 852] as const
 const HOST = 214
 const START = at('host') + 1.6

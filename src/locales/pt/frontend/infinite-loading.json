@@ -1,0 +1,40 @@
+{
+  "question": "Quando trazer as próximas dez pizzas?",
+  "code": [
+    "Carregue mais perto do fim"
+  ],
+  "chapters": [
+    "Um menu bem comprido",
+    "Veja até onde o cliente chegou",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Esta pizzaria tem 60 pizzas. Um cliente quer dar uma olhada nelas.",
+    "all": "Trazer os 60 cartões de uma vez? O cliente espera muito e lê só 10.",
+    "pages": "Ou 10 por vez, com um botão: próximas, próximas, próximas. Isso atrapalha a leitura.",
+    "near": "Então vamos observar o cliente. Quando ele chega perto do fim, a gente traz os próximos 10.",
+    "smooth": "O cliente continua lendo. Os cartões novos chegam bem na hora.",
+    "name": "Isso se chama infinite loading. Muita gente também diz infinite scroll.",
+    "once": "Peça uma vez só. Enquanto os próximos 10 estão a caminho, não peça de novo.",
+    "late": "E se eles demorarem, mostre que tem coisa chegando.",
+    "footer": "Um menu de papel tem fim. Aqui, o endereço da pizzaria, lá embaixo, vive fugindo do cliente.",
+    "end": "Então dê um fim para a lista e diga com clareza: acabou, eram 60.",
+    "recap": "Infinite loading em uma frase: traga mais, logo antes de precisar."
+  },
+  "words": {
+    "long": "O que\ntem?",
+    "wait": "Ainda\nesperando…",
+    "next": "Próximas",
+    "cards": "Cartões",
+    "read": "Lidos",
+    "asked": "Pediu",
+    "times": "×",
+    "coming": "a caminho",
+    "quiet": "esperando",
+    "street": "Rua da Pizza, 5",
+    "all": "Acabou! Eram 60",
+    "end": "Acabou! Eram 60",
+    "window": "vitrine"
+  }
+}

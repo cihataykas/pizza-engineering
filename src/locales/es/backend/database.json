@@ -1,0 +1,39 @@
+{
+  "question": "¿Dónde guardamos todos los pedidos?",
+  "code": [
+    "Preguntar por un pedido"
+  ],
+  "chapters": [
+    "Todo en una cabeza",
+    "Escríbelo",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "El chef guarda todos los pedidos en la mente: quién quiere qué.",
+    "leave": "Al final del día, el chef se va a casa. Y los pedidos se van también.",
+    "blank": "El siguiente chef no sabe nada. Todo estaba en una sola cabeza.",
+    "book": "Entonces anotamos los pedidos en un libro. Cada fila es un pedido.",
+    "columns": "Cada columna guarda un tipo de dato: número, cliente, pizza, pagado.",
+    "ask": "Ahora cualquiera puede preguntar: ¿qué pidió Ada? La respuesta está en la tercera fila.",
+    "name": "Esto se llama database. Los pedidos viven en una tabla, con filas y columnas.",
+    "scan": "Si hay un millón de filas, leerlas una por una tarda muchísimo.",
+    "index": "Un index es como el índice al final de un libro. Te lleva directo a la fila.",
+    "many": "En un libro de papel solo escribe una persona a la vez. Una database atiende a miles.",
+    "cost": "Un index tampoco es gratis. Cada pedido nuevo tiene que actualizarlo también.",
+    "recap": "Database en una frase: guarda los datos en orden para encontrarlos después."
+  },
+  "words": {
+    "id": "nº",
+    "guest": "cliente",
+    "pizza": "pizza",
+    "paid": "pagado",
+    "yes": "sí",
+    "no": "no",
+    "ada": "¿Qué pidió\nAda?",
+    "answer": "¡Verdura!",
+    "index": "index",
+    "rows": "Filas leídas",
+    "memory": "En mente"
+  }
+}

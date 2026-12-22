@@ -1,0 +1,58 @@
+{
+  "question": "¿Cómo hacen dos chefs la misma pizza?",
+  "code": [
+    "Encuentra el número mayor"
+  ],
+  "chapters": [
+    "Un mismo pedido, dos pizzas",
+    "Escribe los pasos",
+    "Su verdadero nombre",
+    "Dentro de una computadora",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Dos clientes piden la misma pizza. Dos chefs empiezan al mismo tiempo.",
+    "differ": "Pero cada chef la hace de memoria. Una pizza sale pálida. La otra, quemada.",
+    "recipe": "Así que escribimos una receta: pasos pequeños, uno detrás de otro.",
+    "same": "Ahora los dos chefs siguen los mismos cinco pasos. Y las dos pizzas salen iguales.",
+    "name": "Una receta así se llama algorithm: pasos claros que llevan a un resultado.",
+    "exact": "Cada paso debe ser exacto. “Hornea un poco” es adivinar. “Hornea 8 minutos” es un paso.",
+    "order": "El orden también importa. Si horneas primero y pones el queso después, nunca se derrite.",
+    "biggest": "Una computadora también trabaja así. ¿Cuál de estos números es el mayor?",
+    "compare": "Toma el primero y luego mira el siguiente. Se queda con el mayor y sigue así hasta el final.",
+    "guess": "Un chef puede adivinar un paso que falta. Una computadora no. Solo hace lo que dicen los pasos.",
+    "choice": "Y para un trabajo puede haber muchos algorithms. El resultado es igual, pero algunos usan menos pasos.",
+    "recap": "Algorithm en una frase: pasos claros, en orden, que acaban en un resultado."
+  },
+  "words": {
+    "cook": "Chef",
+    "dough": "Masa",
+    "sauce": "Salsa",
+    "cheese": "Queso",
+    "bake": "Hornear",
+    "slice": "Cortar",
+    "recipe": "RECETA",
+    "min": "min",
+    "little": "Hornea un poco",
+    "exact": "Hornea 8 min",
+    "howLong": "¿Cuánto es\nun poco?",
+    "clear": "8 minutos.\n¡Entendido!",
+    "cold": "¡El queso\nsigue frío!",
+    "right": "Buen orden",
+    "wrong": "Mal orden",
+    "best": "El mayor hasta ahora",
+    "numbers": "Números",
+    "which": "¿Cuál es\nel mayor?",
+    "found": "¡Es este!",
+    "salt": "Pon algo de sal",
+    "pinch": "Una pizca,\nsupongo.",
+    "howMuch": "¿Cuánto es\n“algo”?",
+    "stop": "ALTO",
+    "trips": "viajes al refrigerador",
+    "trip": "viaje al refrigerador",
+    "one": "Uno por uno",
+    "all": "Todo junto",
+    "person": "Un chef adivina",
+    "computer": "La computadora no"
+  }
+}

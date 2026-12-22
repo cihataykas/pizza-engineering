@@ -1,0 +1,41 @@
+{
+  "question": "Wer findet den Fehler auf dem Bestellzettel?",
+  "code": [
+    "Regeln, die der Browser prüfen kann"
+  ],
+  "chapters": [
+    "Hin und wieder zurück",
+    "Prüf es gleich hier",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Ein Gast füllt einen Bestellzettel aus. Er schreibt aber nicht, wie viele Pizzen er will.",
+    "trip": "Der Zettel geht in die Küche. Der Koch liest ihn und schickt ihn zurück. Zwei Minuten sind weg.",
+    "again": "Jetzt schreibt der Gast 0. Der Zettel geht wieder hin und kommt wieder zurück.",
+    "check": "Also prüfen wir den Zettel gleich hier, bevor er losgeht. Richtige Zeilen bekommen ein Häkchen.",
+    "note": "Neben einer falschen Zeile steht ein Hinweis. Er sagt, wie es richtig geht: 1 bis 10.",
+    "fixed": "Der Gast schreibt 2. Jetzt geht der Zettel nur einmal los.",
+    "name": "Du prüfst, was Leute eintippen, bevor du es benutzt. Das heißt Form Validation.",
+    "kind": "Sei nett dabei. Prüf eine Zeile erst, wenn der Gast damit fertig ist, nicht beim ersten Buchstaben.",
+    "server": "Im Internet kann jeder einen Zettel schicken, ohne ans Fenster zu kommen. Darum prüft die Küche auch.",
+    "both": "Das Fenster prüft, um zu helfen. Die Küche prüft, um sich zu schützen.",
+    "recap": "Form Validation in einem Satz: Finde Fehler früh und sag, wie es richtig geht."
+  },
+  "words": {
+    "name": "Name",
+    "pizza": "Pizza",
+    "count": "Wie viele",
+    "hint": "Schreib 1 bis 10",
+    "many": "Wie viele?",
+    "window": "Fenster",
+    "kitchen": "Küche",
+    "lost": "Weg",
+    "order": "Bestellen",
+    "someone": "Jemand anders",
+    "early": "tippt",
+    "late": "fertig",
+    "helpful": "hilft",
+    "safe": "schützt"
+  }
+}

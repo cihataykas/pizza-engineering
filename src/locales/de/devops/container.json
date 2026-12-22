@@ -1,0 +1,37 @@
+{
+  "question": "Passt unsere Küche in eine Kiste?",
+  "code": [
+    "Was in die Kiste kommt"
+  ],
+  "chapters": [
+    "Bei uns klappt es",
+    "Pack die ganze Küche ein",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "In unserer Küche gelingt dieses Rezept immer.",
+    "send": "Wir schicken das Rezept an unseren zweiten Laden. Dort halten sich alle genau daran.",
+    "burnt": "Die Pizza verbrennt! Der Ofen dort ist heißer, und das Mehl ist anders.",
+    "excuse": "Unser Koch sagt: „Aber in meiner Küche klappt es!“",
+    "box": "Also packen wir mehr ein als nur das Rezept. Mehl, Blech und Ofen kommen auch mit.",
+    "ship": "Die Kiste fährt zum anderen Laden und wird dort aufgemacht. Genau die gleiche Pizza!",
+    "many": "Brauchen wir zehn Läden? Dann verschicken wir zehn Kopien der Kiste.",
+    "name": "Diese Kiste heißt Container: eine App, verpackt mit allem, was sie braucht.",
+    "image": "Die gepackte Kopie im Regal ist ein Image. Machst du sie auf und startest sie, ist sie ein Container.",
+    "shared": "Ein echter Ofen ist nicht drin. Container teilen sich den Kernel des Computers, auf dem sie laufen.",
+    "light": "Darum sind sie klein und starten in Sekunden.",
+    "recap": "Container in einem Satz: einmal einpacken, überall gleich laufen lassen."
+  },
+  "words": {
+    "ours": "Unser Laden",
+    "theirs": "Zweiter Laden",
+    "excuse": "Aber in meiner\nKüche klappt es!",
+    "recipe": "Rezept",
+    "flour": "Mehl",
+    "oven": "Ofen",
+    "pan": "Blech",
+    "kernel": "der Kernel des Computers",
+    "app": "App"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "question": "Und wenn das Bestellbuch verbrennt?",
+  "code": [
+    "Jede Nacht um 3"
+  ],
+  "chapters": [
+    "Ein einziges Buch",
+    "Eine Kopie weit weg",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Alle Bestellungen stehen in einem Buch. Und das Buch liegt neben dem Ofen.",
+    "fire": "Ein Funke, und das Buch ist weg. Und mit ihm alle Bestellungen.",
+    "copy": "Wir fangen ein neues Buch an. Und diesmal machen wir jede Nacht eine Kopie.",
+    "away": "Die Kopie darf nicht neben dem Buch liegen. Sie kommt in ein Haus in einer anderen Straße.",
+    "again": "Und eines Tages passiert es wieder. Das Buch verbrennt.",
+    "restore": "Diesmal holen wir die Kopie zurück. Es fehlen nur die Bestellungen seit letzter Nacht.",
+    "name": "Die Kopie heißt Backup. Sie zurückzuholen heißt Restore.",
+    "ask": "Frag dich zwei Dinge: Wie viel dürfen wir verlieren? Und wie schnell müssen wir zurück sein?",
+    "mirror": "Ein zweites Buch, das alles sofort mitschreibt, ist kein Backup. Reißt du eine Seite heraus, fehlt sie in beiden.",
+    "test": "Und eine Kopie, die nie jemand geöffnet hat, ist vielleicht leer. Also übe den Restore.",
+    "recap": "Backup in einem Satz: eine Kopie weit weg, die du auch zurückholen kannst."
+  },
+  "words": {
+    "book": "Buch",
+    "copy": "Kopie",
+    "other": "Andere Straße",
+    "lost": "Wie viel dürfen wir verlieren?",
+    "back": "Wie schnell sind wir zurück?",
+    "live": "Live-Kopie",
+    "backup": "Backup",
+    "orders": "Zettel",
+    "day": "1 Tag",
+    "hour": "1 Stunde",
+    "empty": "leer!"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "Dá para construir a mesma pizzaria de novo?",
+  "code": [
+    "Terraform: diga o que você quer"
+  ],
+  "chapters": [
+    "Construída de memória",
+    "Desenhe a planta",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "A gente montou a primeira pizzaria à mão, peça por peça.",
+    "second": "A segunda, a gente monta de memória. Ficaram faltando uma mesa e uma luz.",
+    "which": "Qual pizzaria está certa? Ninguém sabe, porque ninguém anotou.",
+    "plan": "Então a gente faz uma planta: 1 forno, 3 mesas e 2 luzes.",
+    "build": "A gente constrói seguindo a planta, e as duas pizzarias saem iguais.",
+    "change": "Agora queremos uma quarta mesa. A gente muda a planta, e cada pizzaria ganha a sua.",
+    "name": "Isso é infrastructure as code: servidores, redes e databases escritos num arquivo.",
+    "drift": "Se alguém tira uma mesa por conta própria, a planta e a pizzaria não batem mais. Isso se chama drift.",
+    "care": "Um pedreiro pergunta antes de quebrar uma parede. A ferramenta quebra e pronto. Leia a lista dela antes.",
+    "recap": "Em uma frase: descreva sua pizzaria num arquivo e construa a partir dele."
+  },
+  "words": {
+    "oven": "Forno",
+    "tables": "Mesas",
+    "lamps": "Luzes",
+    "plan": "Planta",
+    "shop": "Pizzaria",
+    "hm": "Hmm…",
+    "list": "O que vai mudar?",
+    "sure": "tem certeza?"
+  }
+}

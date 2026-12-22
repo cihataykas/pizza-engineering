@@ -1,0 +1,31 @@
+{
+  "question": "Reichen sechs Teller für tausend Pizzen?",
+  "code": [
+    "Eine Liste, die ihre Teller wiederverwendet"
+  ],
+  "chapters": [
+    "Tausend Teller",
+    "Nimm dieselben Teller noch mal",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Der Wagen will tausend Pizzen zeigen, eine nach der anderen.",
+    "plates": "Ein Teller für jede Pizza? Tausend Teller passen hier nie hinein.",
+    "waste": "Und schau: Man sieht immer nur vier Teller auf einmal.",
+    "six": "Also nehmen wir nur sechs Teller. Vier zum Zeigen und zwei als Ersatz.",
+    "loop": "Verschwindet Teller A oben, kommt er unten mit einer neuen Pizza zurück.",
+    "many": "Der Gast scrollt und scrollt. Die Pizzen wechseln, aber es sind immer dieselben sechs Teller.",
+    "name": "Das heißt View Recycling. Eine View ist ein Stück vom Bildschirm, so wie unser Teller.",
+    "why": "Eine neue View zu bauen ist langsam. Den Text und das Foto darauf auszutauschen geht schnell.",
+    "dirty": "Einen echten Teller spülst du. Eine benutzte View behält ihren alten State, bis du ihn änderst.",
+    "reset": "Also setz immer alles neu. Sonst zeigt Pizza 7 vielleicht noch das Herz von Pizza 1.",
+    "recap": "View Recycling in einem Satz: Ein paar Teller reichen für eine sehr lange Speisekarte."
+  },
+  "words": {
+    "plates": "Teller",
+    "seen": "Sichtbar",
+    "make": "Neue View",
+    "change": "Neuer Text"
+  }
+}

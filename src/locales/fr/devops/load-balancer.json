@@ -1,0 +1,33 @@
+{
+  "question": "À quel comptoir aller ?",
+  "code": [
+    "Trois serveurs, une seule porte"
+  ],
+  "chapters": [
+    "Une longue file",
+    "Quelqu’un à la porte",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "La pizzeria a maintenant trois comptoirs. Mais tout le monde va au premier.",
+    "line": "Un chef est débordé, pendant que deux autres n’ont rien à faire.",
+    "host": "Alors on met quelqu’un à l’accueil, qui envoie chaque client au comptoir suivant, à tour de rôle.",
+    "spread": "Un, deux, trois, et on repart à un. Plus aucune file n’est longue.",
+    "broken": "Oh non, le comptoir 2 tombe en panne ! L’accueil le remarque et le saute.",
+    "back": "Une fois réparé, il reçoit de nouveau des clients. Personne n’a eu à partir.",
+    "name": "L’accueil, c’est un load balancer. Il répartit les requêtes entre plusieurs serveurs.",
+    "health": "Il demande sans cesse à chaque serveur : « Ça va ? » C’est un health check.",
+    "memory": "Si ta commande n’est qu’au comptoir 1, le comptoir 3 n’en sait rien. Les serveurs doivent partager leurs notes.",
+    "single": "Et si l’accueil tombe malade ? Les grands sites en ont un deuxième, prêt à prendre le relais.",
+    "recap": "Load balancer en une phrase : partage le travail, et évite ce qui est en panne."
+  },
+  "words": {
+    "counter": "Comptoir",
+    "guests": "Clients",
+    "ok": "Ça va ?",
+    "yes": "Oui !",
+    "where": "Ta commande ?\nJe ne l’ai pas.",
+    "spare": "secours"
+  }
+}

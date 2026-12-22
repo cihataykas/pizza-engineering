@@ -1,0 +1,37 @@
+{
+  "question": "Wer bekommt den letzten Mozzarella?",
+  "code": [
+    "Erst zwei Schritte, dann einer"
+  ],
+  "chapters": [
+    "Der letzte Mozzarella",
+    "Ein Schlüssel",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Zwei Köche, zwei Bestellungen, aber nur noch ein Mozzarella.",
+    "look": "Beide Köche sehen im selben Moment nach. Beide sehen einen Mozzarella.",
+    "promise": "Also sagen beide zu ihrem Gast: „Ja, haben wir!“",
+    "clash": "Dann greifen beide zu. Nur einer bekommt ihn, und ein Gast ist enttäuscht.",
+    "key": "Also gibt es eine Regel: Nur wer den Schlüssel hat, darf nachsehen und zugreifen.",
+    "first": "Der erste Koch nimmt den Schlüssel, sieht nach, nimmt den Mozzarella und gibt den Schlüssel zurück.",
+    "second": "Jetzt sieht der zweite Koch, was stimmt: Es ist keiner mehr da. Er verspricht nichts Falsches.",
+    "name": "Dieses Durcheinander heißt Race Condition: Das Ergebnis hängt davon ab, wer zuerst kommt.",
+    "gap": "Das Problem steckt in der Lücke zwischen Nachsehen und Nehmen. Schließ die Lücke!",
+    "blind": "Köche können sich sehen und miteinander reden. Programme nicht, außer du bringst es ihnen bei.",
+    "rare": "Es kann tausendmal gut gehen und dann einmal schief. Darum ist der Fehler so schwer zu finden.",
+    "recap": "Race Condition in einem Satz: Nachsehen und Nehmen müssen ein einziger Schritt sein."
+  },
+  "words": {
+    "cook": "Koch",
+    "see": "sieht",
+    "take": "nimmt",
+    "yes": "Ja!",
+    "none": "Keiner da",
+    "had": "Vorrat",
+    "promised": "Zusagen",
+    "wait": "wartet",
+    "gap": "Lücke"
+  }
+}

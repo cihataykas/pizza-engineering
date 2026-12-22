@@ -1,0 +1,39 @@
+{
+  "question": "Quand ouvrir un autre comptoir ?",
+  "code": [
+    "Entre 1 et 5 serveurs"
+  ],
+  "chapters": [
+    "Trop ou pas assez",
+    "Suis la foule",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Le matin, il y a peu de clients. Un comptoir suffit.",
+    "lunch": "À midi, il y a 20 clients, un seul comptoir et une file interminable.",
+    "all": "On pourrait ouvrir 5 comptoirs toute la journée. Mais ils seraient souvent vides, et ça coûte cher.",
+    "rule": "Mieux vaut une règle. Un comptoir sert 5 clients, donc pour 20 clients, il faut 4 comptoirs.",
+    "day": "Regarde une journée entière. Les comptoirs ouvrent quand les clients arrivent, et ferment quand ils partent.",
+    "name": "C’est l’autoscaling : le nombre de serveurs suit le nombre de visiteurs.",
+    "limits": "Tu fixes un minimum et un maximum, pour que la facture ne grimpe pas sans fin.",
+    "slow": "Un nouveau serveur met du temps à démarrer. Si la foule est déjà là, il peut arriver en retard.",
+    "oven": "Et plus de comptoirs n’aident pas si tous attendent le même four.",
+    "recap": "Autoscaling en une phrase : plus de serveurs quand il y a foule, moins quand c’est calme."
+  },
+  "words": {
+    "guests": "Clients",
+    "counters": "Comptoirs",
+    "closed": "fermé",
+    "perCounter": "par comptoir",
+    "busy": "occupé",
+    "empty": "vide",
+    "max": "max",
+    "min": "min",
+    "needed": "à ouvrir",
+    "open": "ouvert",
+    "late": "retard",
+    "server": "serveur",
+    "wait": "tous attendent ici"
+  }
+}

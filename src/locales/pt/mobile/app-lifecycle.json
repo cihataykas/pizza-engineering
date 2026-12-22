@@ -1,0 +1,34 @@
+{
+  "question": "O que acontece quando a janela fecha?",
+  "code": [
+    "O que fazer quando o app sai da tela"
+  ],
+  "chapters": [
+    "A janela fecha",
+    "Faça duas coisas antes de fechar",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "O food truck está aberto. O chef guarda três pedidos de cabeça.",
+    "drain": "A janela fecha, mas o forno continua ligado. A bateria vai acabando.",
+    "lost": "Aí o truck para de vez. Os três pedidos somem, porque ninguém anotou.",
+    "save": "Vamos tentar de novo. Quando a janela desce, o chef primeiro anota os pedidos num caderno.",
+    "rest": "Depois ele desliga o forno. A bateria continua cheia.",
+    "return": "Mesmo depois de parar de vez, o truck abre de novo. Os três pedidos estão no caderno.",
+    "name": "Isso é o app lifecycle: as fases da vida de um app enquanto você usa o celular.",
+    "states": "Na tela, ele está active. Atrás de outro app, está em background. Depois disso, pode ser parado.",
+    "sudden": "Uma janela fechando faz barulho. O celular pode parar um app em background sem avisar.",
+    "early": "Então nunca espere o último momento. Salve quando o app sair da tela.",
+    "recap": "App lifecycle em uma frase: esteja pronto para parar e pronto para voltar."
+  },
+  "words": {
+    "open": "aberto",
+    "down": "janela fechada",
+    "off": "parado",
+    "mind": "De cabeça",
+    "book": "No caderno",
+    "memory": "Memória",
+    "disk": "Armazenamento"
+  }
+}

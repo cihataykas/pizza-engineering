@@ -1,0 +1,32 @@
+{
+  "question": "Faut-il repeindre toute la vitrine ?",
+  "code": [
+    "Une liste avec des étiquettes de nom"
+  ],
+  "chapters": [
+    "Tout repeindre",
+    "Un croquis d’abord",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Douze prix sont peints sur la vitrine de la pizzeria.",
+    "change": "Aujourd’hui, un seul change : 90 devient 100.",
+    "wipe": "Le patron efface toute la vitrine et recommence à zéro.",
+    "repaint": "Il repeint les douze prix. Pourtant, onze d’entre eux n’avaient pas changé.",
+    "sketch": "Il y a plus malin. D’abord, dessine la nouvelle vitrine sur papier.",
+    "compare": "Ensuite, compare avec l’ancien croquis et cherche la différence.",
+    "patch": "Un seul prix est différent, donc on ne repeint qu’un seul prix.",
+    "name": "Transformer tes données en ce que les gens voient à l’écran, ça s’appelle le rendering.",
+    "react": "React fait comme notre patron. Il dessine un croquis, compare, et change seulement ce qui diffère.",
+    "keys": "Chaque pizza a sa propre key. Même si l’ordre change, React sait encore la retrouver.",
+    "cost": "Un croquis, c’est rapide, mais pas gratuit. Avec des milliers d’éléments, même comparer prend du temps.",
+    "recap": "Un bon rendering en une phrase : change seulement ce qui est différent."
+  },
+  "words": {
+    "painted": "Peints",
+    "old": "Croquis avant",
+    "next": "Croquis après",
+    "bubble": "Lui, il\npasse à 100"
+  }
+}

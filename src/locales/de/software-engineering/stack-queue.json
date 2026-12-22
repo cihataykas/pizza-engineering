@@ -1,0 +1,47 @@
+{
+  "question": "Wer kommt zuerst dran, der Erste oder der Letzte?",
+  "code": [
+    "Eine Liste, zwei Ausgänge"
+  ],
+  "chapters": [
+    "Ein Stapel und eine Schlange",
+    "Die richtigen Namen",
+    "Im Computer",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Saubere Teller kommen auf einen Stapel. Jeder neue Teller kommt obendrauf.",
+    "pile": "Der Koch nimmt den obersten Teller. Der letzte, der reinkommt, geht also als erster raus.",
+    "line": "Bei Gästen ist das anders. Sie stehen in einer Schlange. Wer zuerst kommt, ist auch zuerst dran.",
+    "unfair": "Und wenn wir Gäste wie Teller bedienen? Dann wartet der erste Gast die ganze Nacht.",
+    "name": "Der Stapel heißt Stack. Die Schlange heißt Queue.",
+    "ends": "Beide machen zwei Dinge: Eins kommt rein, eins geht raus. Die Frage ist nur, an welchem Ende.",
+    "undo": "Rückgängig ist ein Stack. Jede Änderung kommt obendrauf, und die letzte geht zuerst zurück. Der Zurück-Knopf macht es genauso.",
+    "print": "Ein Drucker hat eine Queue. Die Seite, die du zuerst schickst, wird zuerst gedruckt.",
+    "leave": "Ein Gast kann müde werden und die Schlange verlassen. In einer einfachen Queue geht keiner aus der Mitte weg.",
+    "full": "Und wenn mehr reinkommt als rausgeht, wachsen beide, bis der Speicher voll ist.",
+    "recap": "In einem Satz: Ein Stack gibt dir das Neueste zuerst, eine Queue gibt dir das Älteste zuerst."
+  },
+  "words": {
+    "in": "Rein",
+    "out": "Raus",
+    "first": "Ich war\nzuerst!",
+    "tired": "Ich gehe\njetzt!",
+    "undo": "Zurück",
+    "base": "Soße drauf",
+    "cheese": "Käse drauf",
+    "pine": "Ananas drauf",
+    "oops": "Ups!",
+    "back": "Zurück-Knopf",
+    "same": "funktioniert genauso",
+    "page": "Seite",
+    "top": "oben",
+    "newest": "Neueste zuerst",
+    "oldest": "Älteste zuerst",
+    "memory": "Speicher",
+    "full": "VOLL",
+    "printer": "Drucker",
+    "changes": "Änderungen",
+    "middle": "nicht aus der Mitte"
+  }
+}

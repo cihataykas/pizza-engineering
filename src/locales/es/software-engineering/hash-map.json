@@ -1,0 +1,51 @@
+{
+  "question": "¿Cómo encuentras un abrigo entre 500?",
+  "code": [
+    "De un nombre a un gancho"
+  ],
+  "chapters": [
+    "500 abrigos",
+    "Suma las letras",
+    "Dos abrigos, un gancho",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Hay 500 abrigos junto a la puerta. Ada quiere el suyo, así que los miramos uno por uno.",
+    "idea": "¿Y si el propio nombre nos dijera cuál es el gancho?",
+    "sum": "Dale un número a cada letra y súmalos. Ada es 1, 4 y 1. En total, 6: gancho 6.",
+    "digit": "Leo suma 32. Solo tenemos diez ganchos, así que usamos la última cifra: gancho 2.",
+    "find": "Vuelve Ada. Hacemos la misma suma, sale 6 otra vez, y vamos directo a su abrigo.",
+    "crash": "Ahora llega Efe. 5, 6 y 5 son 16. Es el gancho 6 otra vez, ¡y está ocupado!",
+    "share": "No pasa nada: cuelgan los dos ahí, con su nombre. Miramos dos abrigos, no 500.",
+    "name": "Esto es un hash map. El nombre es la key, el abrigo es el value y nuestra regla es la hash function.",
+    "computer": "Las computadoras lo usan todo el día. Entra un nombre de usuario y sale su perfil, sin buscar.",
+    "grow": "Cuando muchos comparten gancho, se vuelve lento. Entonces el hash map añade ganchos y les da un lugar nuevo a todos.",
+    "sorted": "Y los ganchos no van en orden alfabético. Para eso necesitas una lista ordenada.",
+    "recap": "Hash map en una frase: el nombre te dice dónde mirar, así que nunca buscas."
+  },
+  "words": {
+    "mine": "¡Mi abrigo,\npor favor!",
+    "checked": "Abrigos vistos",
+    "which": "¿Qué\ngancho?",
+    "hook": "gancho",
+    "last": "última cifra",
+    "back": "¡Ya volví!",
+    "taken": "¡Está\nocupado!",
+    "thanks": "¡Gracias!",
+    "key": "key",
+    "value": "value",
+    "rule": "hash function",
+    "coat": "abrigo",
+    "profile": "perfil",
+    "user": "Usuario",
+    "most": "Máximo en un gancho",
+    "hooks": "ganchos",
+    "order": "Por ganchos",
+    "abc": "De la A a Z",
+    "look": "Mira 2 abrigos",
+    "name": "nombre",
+    "never": "sin buscar",
+    "found": "Está aquí"
+  }
+}

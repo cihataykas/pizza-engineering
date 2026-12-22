@@ -1,0 +1,38 @@
+{
+  "question": "¿Y si se quema el libro de pedidos?",
+  "code": [
+    "Cada noche a las 3"
+  ],
+  "chapters": [
+    "Un solo libro",
+    "Una copia lejos de aquí",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Todos los pedidos están en un libro, y el libro está al lado del horno.",
+    "fire": "Salta una chispa, y adiós libro. Y adiós a todos los pedidos.",
+    "copy": "Empezamos un libro nuevo, y esta vez lo copiamos cada noche.",
+    "away": "La copia no debe estar al lado del libro. Va a una casa en otra calle.",
+    "again": "Y un día vuelve a pasar. El libro se quema.",
+    "restore": "Esta vez traemos la copia. Solo faltan los pedidos que llegaron desde anoche.",
+    "name": "La copia se llama backup. Traerla de vuelta se llama restore.",
+    "ask": "Pregúntate dos cosas: ¿cuánto podemos perder? ¿Y en cuánto tiempo hay que volver?",
+    "mirror": "Un segundo libro que copia cada movimiento no es un backup. Arranca una hoja, y los dos la pierden.",
+    "test": "Y si nadie ha abierto la copia, quizá esté vacía. Así que practica el restore.",
+    "recap": "Backup en una frase: una copia lejos de aquí que sabes traer de vuelta."
+  },
+  "words": {
+    "book": "Libro",
+    "copy": "Copia",
+    "other": "Otra calle",
+    "lost": "¿Cuánto podemos perder?",
+    "back": "¿En cuánto hay que volver?",
+    "live": "Copia en vivo",
+    "backup": "Backup",
+    "orders": "pedidos",
+    "day": "1 día",
+    "hour": "1 hora",
+    "empty": "¡vacía!"
+  }
+}

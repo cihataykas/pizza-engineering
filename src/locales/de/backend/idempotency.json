@@ -1,0 +1,43 @@
+{
+  "question": "Und wenn du aus Versehen zweimal bestellst?",
+  "code": [
+    "Habe ich diesen Key schon gesehen?"
+  ],
+  "chapters": [
+    "Keine Antwort",
+    "Eine Nummer auf dem Zettel",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Ada schickt eine Bestellung am Seil in die Küche. Der Koch macht eine Pizza.",
+    "lost": "Aber die Antwort fällt unterwegs herunter. Ada hört nichts.",
+    "again": "Also schickt Ada dieselbe Bestellung noch einmal. Der Koch macht eine zweite Pizza.",
+    "two": "Ada wollte eine Pizza. Jetzt sind es zwei, und zwei Rechnungen dazu.",
+    "number": "Schreiben wir eine Nummer auf den Zettel. Dieselbe Bestellung behält dieselbe Nummer.",
+    "same": "Nummer 7 kommt ein zweites Mal. Der Koch schaut ins Buch: schon erledigt.",
+    "reply": "Also schickt er einfach dieselbe Antwort noch einmal. Eine Pizza, eine Rechnung.",
+    "name": "Das heißt Idempotency: Machst du es zweimal, kommt dasselbe heraus wie bei einem Mal.",
+    "natural": "Manche Requests sind auch ohne Nummer sicher. Setz den Preis zweimal auf 90, und er bleibt bei 90.",
+    "hard": "Und zwei Kopien können im selben Moment ankommen. Die Datenbank darf nur eine annehmen.",
+    "recap": "Idempotency in einem Satz: Kommt keine Antwort, frag ruhig noch einmal."
+  },
+  "words": {
+    "hello": "Hallo…?",
+    "one": "Ich wollte\nnur eine!",
+    "yay": "Eine Pizza!",
+    "order": "Zettel",
+    "pizzas": "Pizzen",
+    "bill": "Kosten",
+    "book": "Buch",
+    "number": "Nummer",
+    "answer": "Antwort",
+    "ready": "Pizza ist fertig",
+    "set": "Preis: 90",
+    "add": "Preis: +10",
+    "first": "1. Mal",
+    "second": "2. Mal",
+    "copy": "Kopie",
+    "seen": "bekannt"
+  }
+}

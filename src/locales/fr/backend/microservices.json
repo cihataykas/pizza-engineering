@@ -1,0 +1,35 @@
+{
+  "question": "Une grande cuisine ou plusieurs petites ?",
+  "code": [
+    "Un appel avec une limite de temps"
+  ],
+  "chapters": [
+    "Une grande cuisine",
+    "Trois petites cuisines",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Une grande cuisine fait tout. Elle prépare la pâte, cuit les pizzas et les livre.",
+    "stuck": "Puis la machine à pâte tombe en panne et les plombs sautent. Tout s’arrête.",
+    "grow": "Et si seul le four est trop lent, il faut quand même construire toute une deuxième cuisine.",
+    "split": "Alors on fait trois petites cuisines. Chacune a un seul métier.",
+    "alone": "Le four est trop lent ? On en ajoute un, et on ne touche à rien d’autre.",
+    "broken": "Maintenant, la livraison n’a plus de courant. Mais la pâte et le four continuent.",
+    "name": "Ce sont des microservices : de petits programmes séparés qui se parlent.",
+    "chain": "Passer la pâte à un copain, c’est rapide. Entre serveurs, chaque appel prend du temps et peut se perdre.",
+    "limit": "Alors n’attends jamais sans fin. Après 2 secondes, laisse tomber et réessaie plus tard.",
+    "mono": "Un seul gros programme s’appelle un monolith. Ce n’est pas un gros mot.",
+    "start": "Commence par une bonne cuisine. Coupe-la quand une partie a vraiment besoin de grandir seule.",
+    "recap": "Microservices en une phrase : petits et séparés, mais ils doivent se parler."
+  },
+  "words": {
+    "dough": "Pâte",
+    "oven": "Four",
+    "bike": "Livraison",
+    "inside": "Même programme",
+    "between": "Entre serveurs",
+    "sec": "s",
+    "again": "On réessaie"
+  }
+}

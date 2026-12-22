@@ -1,0 +1,41 @@
+{
+  "question": "Welche Adresse öffnet welche Seite?",
+  "code": [
+    "Welche Adresse was zeigt"
+  ],
+  "chapters": [
+    "Eine Adresse für alles",
+    "Jede Seite bekommt eine Adresse",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Das Schaufenster kann viele Seiten zeigen: die Speisekarte und eine Seite für jede Pizza.",
+    "tell": "Ein Gast findet die Seite mit der Funghi und sagt einem Freund: Schau mal, die hier!",
+    "lost": "Aber es gibt nur eine Adresse, pizza.shop. Der Freund landet auf der ersten Seite.",
+    "signs": "Also bekommt jede Seite ihre eigene Adresse. Eine Liste sagt, welche Adresse was zeigt.",
+    "go": "Der Gast wählt die Speisekarte, dann Funghi. Die Adresse ändert sich, und nur das Fenster ändert sich mit.",
+    "back": "Auch der Zurück-Knopf klappt: Ein Schritt zurück, und die Speisekarte ist wieder da.",
+    "share": "Und der Freund kann dieselbe Adresse öffnen und sieht sofort die Funghi.",
+    "name": "Die Adresse entscheidet, was gezeigt wird. Das heißt Routing. Jede Zeile ist eine Route.",
+    "param": "Eine Route kann für viele Seiten gelten. Der letzte Teil kann funghi, napoli oder orto sein.",
+    "missing": "Und wenn keine Route passt, sag es klar: 404, diese Seite gibt es nicht.",
+    "server": "Ein Laden ist immer da. Eine Webseite nicht: Öffnest du die Adresse direkt, muss auch der Server sie kennen.",
+    "recap": "Routing in einem Satz: Die Adresse entscheidet, was du siehst."
+  },
+  "words": {
+    "look": "Schau mal,\ndie hier!",
+    "where": "Wo ist\nsie denn?",
+    "found": "Da ist\nsie ja!",
+    "welcome": "Willkommen!",
+    "home": "erste Seite",
+    "menu": "Karte",
+    "pizza": "eine Pizza",
+    "none": "keine Seite",
+    "missing": "Diese Seite gibt es nicht",
+    "seen": "Besucht",
+    "browser": "Browser",
+    "server": "Server",
+    "price": "mit Pilzen und Käse"
+  }
+}

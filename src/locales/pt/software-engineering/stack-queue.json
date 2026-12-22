@@ -1,0 +1,47 @@
+{
+  "question": "Quem vai antes, o primeiro ou o último?",
+  "code": [
+    "Uma lista, duas saídas"
+  ],
+  "chapters": [
+    "Uma pilha e uma fila",
+    "Os nomes de verdade",
+    "Dentro do computador",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Os pratos limpos vão para uma pilha. Cada prato novo fica em cima.",
+    "pile": "O chef pega o prato de cima. Então o último que entra é o primeiro que sai.",
+    "line": "Com os clientes é diferente. Eles fazem fila. O primeiro que entra é o primeiro que sai.",
+    "unfair": "E se a gente atendesse os clientes como pratos? O primeiro ia esperar a noite inteira.",
+    "name": "A pilha se chama stack. A fila se chama queue.",
+    "ends": "As duas fazem duas coisas: um entra, um sai. A única dúvida é por qual ponta.",
+    "undo": "O desfazer é uma stack. Cada mudança vai em cima, e ele tira a última. O botão de voltar também funciona assim.",
+    "print": "Uma impressora tem uma queue. A página que você manda primeiro é impressa primeiro.",
+    "leave": "Um cliente pode cansar e sair da fila. Numa queue simples, ninguém sai do meio.",
+    "full": "E se entra mais do que sai, as duas vão crescendo até a memória ficar cheia.",
+    "recap": "Em uma frase: a stack devolve primeiro o mais novo, a queue devolve primeiro o mais velho."
+  },
+  "words": {
+    "in": "Entra",
+    "out": "Sai",
+    "first": "Cheguei\nantes!",
+    "tired": "Vou\nembora!",
+    "undo": "Desfazer",
+    "base": "Pôr molho",
+    "cheese": "Pôr queijo",
+    "pine": "Pôr abacaxi",
+    "oops": "Opa!",
+    "back": "Botão voltar",
+    "same": "funciona igual",
+    "page": "Página",
+    "top": "topo",
+    "newest": "novo primeiro",
+    "oldest": "velho primeiro",
+    "memory": "Memória",
+    "full": "CHEIA",
+    "printer": "Impressão",
+    "changes": "Mudanças",
+    "middle": "ninguém sai do meio"
+  }
+}

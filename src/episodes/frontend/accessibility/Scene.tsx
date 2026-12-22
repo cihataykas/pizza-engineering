@@ -1,25 +1,17 @@
-import { clamp, during, ramp, type Lang } from '../../../engine/timeline'
+import type { Lang } from '../../../engine/language'
+import { clamp, during, ramp } from '../../../engine/timeline'
 import { Board } from '../../../shop/Board'
-import { Arrow, Cut, Mark, Node, Plate, textWidth } from '../../../shop/Labels'
+import { Arrow, Cut, Mark, Node, Plate } from '../../../shop/Labels'
+import { fitSize, textWidth } from '../../../shop/measure'
 import { color } from '../../../shop/palette'
 import { Person } from '../../../shop/People'
 import { Pizza } from '../../../shop/Pizza'
 import { menu, PAVEMENT, Storefront } from '../../../shop/Storefront'
 import type { SceneProps } from '../../types'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: {
-    image: 'image', nothing: '…', order: 'Order', button: 'Order, button', what: ['Pizza with salami', 'Pizza with peppers', 'Pizza with mushrooms'], ordered: 'Funghi ordered', see: 'On the screen', hear: 'What the phone says',
-    cast: 'arm in a cast', sun: 'bright sun', noise: 'noisy room', keyboard: 'keyboard', contrast: 'strong contrast', captions: 'captions', waiter: 'Ask the waiter', page: 'Web page', built: 'help built in', photo: 'photo', told: 'photo + text', box: 'box', real: 'button',
-  },
-  tr: {
-    image: 'resim', nothing: '…', order: 'Sipariş', button: 'Sipariş, düğme', what: ['Salamlı pizza', 'Biberli pizza', 'Mantarlı pizza'], ordered: 'Funghi sipariş edildi', see: 'Ekranda', hear: 'Telefonun söylediği',
-    cast: 'alçıdaki kol', sun: 'parlak güneş', noise: 'gürültülü yer', keyboard: 'klavye', contrast: 'güçlü kontrast', captions: 'altyazı', waiter: 'Garsona sor', page: 'Web sayfası', built: 'yardım içinde hazır', photo: 'foto', told: 'foto + yazı', box: 'kutu', real: 'düğme',
-  },
-} satisfies Record<Lang, Record<string, string | string[]>>
-
 const SHOWN = 3
 const cardX = (i: number) => 356 + i * 136
 const BUTTON = SHOWN
@@ -114,7 +106,7 @@ function OrderButton({ text, real, down }: { text: string; real: boolean; down: 
     <g transform={`translate(839 ${180 + (down ? 4 : 0)})`}>
       {real && !down && <rect x={-60} y={-22} width={120} height={56} rx={9} fill={color.counterDark} />}
       <rect x={-60} y={-27} width={120} height={54} rx={9} fill={real ? color.counter : '#fffdf6'} stroke={real ? 'none' : color.muted} strokeWidth={3} strokeDasharray="7 6" />
-      <text y={9} fontSize={25} fontWeight={700} textAnchor="middle" fill={real ? '#fff' : color.ink}>{text}</text>
+      <text y={9} fontSize={fitSize(text, 25, 98)} fontWeight={700} textAnchor="middle" fill={real ? '#fff' : color.ink}>{text}</text>
     </g>
   )
 }

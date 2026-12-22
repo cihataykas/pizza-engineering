@@ -1,0 +1,37 @@
+{
+  "question": "Peut-on mettre la cuisine dans une boîte ?",
+  "code": [
+    "Ce qu’on met dans la boîte"
+  ],
+  "chapters": [
+    "Ici, ça marche",
+    "Emballe toute la cuisine",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Dans notre cuisine, cette recette est toujours parfaite.",
+    "send": "On l’envoie à notre deuxième pizzeria. Là-bas, ils suivent chaque ligne.",
+    "burnt": "C’est brûlé ! Leur four est plus chaud, et leur farine est différente.",
+    "excuse": "Notre chef dit : « Mais ça marche dans ma cuisine ! »",
+    "box": "Alors on n’emballe pas que la recette. La farine, le moule et le four vont aussi dans la boîte.",
+    "ship": "La boîte voyage jusqu’à l’autre pizzeria et s’ouvre là-bas. La même pizza !",
+    "many": "Il nous faut dix pizzerias ? On envoie dix copies de la boîte.",
+    "name": "Cette boîte s’appelle un container : une appli emballée avec tout ce qu’il lui faut.",
+    "image": "La copie emballée, sur l’étagère, est une image. Quand on l’ouvre et qu’elle tourne, c’est un container.",
+    "shared": "Il n’y a pas de vrai four dedans. Les containers partagent le kernel, le cœur de l’ordinateur où ils tournent.",
+    "light": "C’est pour ça qu’ils sont petits et démarrent en quelques secondes.",
+    "recap": "Container en une phrase : emballe une fois, et ça tourne pareil partout."
+  },
+  "words": {
+    "ours": "Notre pizzeria",
+    "theirs": "2e pizzeria",
+    "excuse": "Mais ça marche\ndans ma cuisine !",
+    "recipe": "recette",
+    "flour": "farine",
+    "oven": "four",
+    "pan": "moule",
+    "kernel": "le kernel de l’ordinateur",
+    "app": "appli"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "Können wir denselben Laden noch mal bauen?",
+  "code": [
+    "Terraform: Sag, was du haben willst"
+  ],
+  "chapters": [
+    "Aus dem Kopf gebaut",
+    "Schreib den Plan auf",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Unseren ersten Laden haben wir von Hand gebaut, Stück für Stück.",
+    "second": "Den zweiten bauen wir aus dem Kopf nach. Ein Tisch und eine Lampe fehlen.",
+    "which": "Welcher Laden ist richtig? Keiner weiß es, denn keiner hat es aufgeschrieben.",
+    "plan": "Also schreiben wir einen Plan: 1 Ofen, 3 Tische und 2 Lampen.",
+    "build": "Wir bauen nach dem Plan, und beide Läden werden gleich.",
+    "change": "Jetzt wollen wir einen vierten Tisch. Wir ändern den Plan, und jeder Laden bekommt einen.",
+    "name": "Das heißt Infrastructure as Code: Server, Netzwerke und Datenbanken stehen in einer Datei.",
+    "drift": "Nimmt jemand von Hand einen Tisch weg, passen Plan und Laden nicht mehr zusammen. Das heißt Drift.",
+    "care": "Ein Handwerker fragt, bevor er eine Wand einreißt. Ein Werkzeug macht es einfach. Lies also zuerst seine Liste.",
+    "recap": "In einem Satz: Schreib deinen Laden in eine Datei und bau ihn aus dieser Datei."
+  },
+  "words": {
+    "oven": "Ofen",
+    "tables": "Tische",
+    "lamps": "Lampen",
+    "plan": "Plan",
+    "shop": "Laden",
+    "hm": "Hmm…",
+    "list": "Was ändert sich?",
+    "sure": "wirklich?"
+  }
+}

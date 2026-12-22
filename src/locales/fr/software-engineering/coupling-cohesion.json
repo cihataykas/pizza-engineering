@@ -1,0 +1,45 @@
+{
+  "question": "Pourquoi un tiroir les ouvre-t-il tous ?",
+  "code": [
+    "Chaque fichier connaît une seule chose"
+  ],
+  "chapters": [
+    "Des tiroirs attachés",
+    "Coupe, puis trie",
+    "Deux vrais noms",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Le chef a besoin d’une cuillère. Il tire un tiroir, et les quatre s’ouvrent d’un coup.",
+    "strings": "Les tiroirs sont attachés ensemble. Touches-en un, et tu secoues les autres.",
+    "mixed": "Et chacun contient un peu de tout : couverts, épices, reçus, torchons.",
+    "cut": "D’abord, on coupe les ficelles. Maintenant, chaque tiroir s’ouvre sans les autres.",
+    "sort": "Ensuite, on trie. Les couverts ensemble, les épices ensemble, les papiers ensemble.",
+    "coupling": "À quel point les parties sont attachées entre elles, c’est le coupling. Garde-le faible.",
+    "cohesion": "À quel point les choses d’une même partie vont bien ensemble, c’est la cohesion. Garde-la forte.",
+    "code": "Le code aussi a des tiroirs. Si tout est attaché, un petit changement dans les paiements peut casser le menu.",
+    "few": "Mais le code a besoin de quelques ficelles : le paiement demande le prix à la commande. Peu, et bien visibles.",
+    "tiny": "Et ne fabrique pas un tiroir par cuillère. Trop de petites parties, on s’y perd aussi.",
+    "recap": "En une phrase : garde ensemble ce qui change ensemble, et sépare le reste."
+  },
+  "words": {
+    "spoon": "Cuillère ?",
+    "whoa": "Pas\ntous !",
+    "where": "Elle\nest où ?",
+    "neat": "Trouvée !",
+    "which": "Lequel ?",
+    "low": "faible",
+    "high": "forte",
+    "ties": "liés",
+    "tidy": "rangés",
+    "spoons": "couverts",
+    "spices": "épices",
+    "receipts": "reçus",
+    "towels": "torchons",
+    "menu": "menu",
+    "orders": "commandes",
+    "delivery": "livraison",
+    "payments": "paiements",
+    "price": "prix ?"
+  }
+}

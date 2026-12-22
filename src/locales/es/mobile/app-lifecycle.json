@@ -1,0 +1,34 @@
+{
+  "question": "¿Qué pasa cuando baja la persiana?",
+  "code": [
+    "Reacciona cuando la app se va"
+  ],
+  "chapters": [
+    "Baja la persiana",
+    "Dos cosas antes de cerrar",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "El camión está abierto. El chef tiene tres pedidos en mente.",
+    "drain": "Baja la persiana, pero el horno sigue encendido. La batería se va gastando.",
+    "lost": "Luego se apaga el camión. Los tres pedidos se pierden, porque nadie los anotó.",
+    "save": "Probemos otra vez. Cuando baja la persiana, el chef primero anota los pedidos en un libro.",
+    "rest": "Después apaga el horno. La batería sigue llena.",
+    "return": "Tras apagarse del todo, el camión vuelve a abrir. Los tres pedidos siguen en el libro.",
+    "name": "Esto es el app lifecycle: los estados por los que pasa una app mientras usas el teléfono.",
+    "states": "En la pantalla está active. Detrás de otra app está en background. Y luego puede acabar stopped.",
+    "sudden": "Una persiana hace ruido. Un teléfono puede cerrar una app en background sin avisarle.",
+    "early": "Así que no esperes al último momento. Guarda cuando la app sale de la pantalla.",
+    "recap": "App lifecycle en una frase: ten todo listo para parar y para volver."
+  },
+  "words": {
+    "open": "arriba",
+    "down": "persiana abajo",
+    "off": "apagado",
+    "mind": "En mente",
+    "book": "En el libro",
+    "memory": "Memoria",
+    "disk": "Guardado"
+  }
+}

@@ -1,4 +1,5 @@
-import { during, ease, follow, ramp, type Keyframe, type Lang } from '../../../engine/timeline'
+import { formatNumber, type Lang } from '../../../engine/language'
+import { during, ease, follow, ramp, type Keyframe } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
 import { Arrow, Bubble, Cut, Mark, Node, Plate } from '../../../shop/Labels'
 import { color } from '../../../shop/palette'
@@ -8,13 +9,9 @@ import { GLASS, PAVEMENT, Storefront } from '../../../shop/Storefront'
 import { BehindGlass, pizzaAt } from '../../../shop/Window'
 import type { SceneProps } from '../../types'
 import { ROW_HEIGHT, script, TOTAL, visibleRows } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { heavy: 'So heavy!', hung: 'Drawn', seen: 'Seen', all: 'All cards', above: 'cards above', fetch: 'fetch', draw: 'draw', kitchen: 'Kitchen', list: 'List', screen: 'Screen', search: 'Search', none: 'not found', exists: 'in the list', drawn: 'on the page' },
-  tr: { heavy: 'Çok ağır!', hung: 'Çizilen', seen: 'Görünen', all: 'Bütün kartlar', above: 'kart yukarıda kaldı', fetch: 'getir', draw: 'çiz', kitchen: 'Mutfak', list: 'Liste', screen: 'Ekran', search: 'Ara', none: 'bulunamadı', exists: 'listede', drawn: 'sayfada' },
-} satisfies Record<Lang, Record<string, string>>
-
 /** Drawn height of one row. Four of them fill the window. */
 const ROW = GLASS.height / 4
 
@@ -30,7 +27,6 @@ function positionAt(time: number) {
   return Math.max(0, Math.min(3, slow * 0.7))
 }
 
-const numberText = (value: number, lang: Lang) => value.toLocaleString(lang === 'tr' ? 'tr-TR' : 'en-US')
 
 export function Scene({ time, lang }: SceneProps) {
   const w = words[lang]
@@ -88,7 +84,7 @@ function Row({ y, index, lang }: { y: number; index: number; lang: Lang }) {
   return (
     <g transform={`translate(350 ${y + 3})`}>
       <rect width={538} height={ROW - 6} rx={6} fill="#fffdf6" stroke="#e6d9bb" strokeWidth={2} />
-      <text x={16} y={31} fontSize={23} fontWeight={650} fill={color.inkSoft}>{numberText(index + 1, lang)}</text>
+      <text x={16} y={31} fontSize={23} fontWeight={650} fill={color.inkSoft}>{formatNumber(index + 1, lang)}</text>
       <Pizza x={148} y={21} size={30} order={item.order} baked={0.8} />
       <text x={200} y={32} fontSize={25} fontWeight={700} fill={color.ink}>{item.name}</text>
       <rect x={452} y={7} width={72} height={32} rx={5} fill={color.counter} />
@@ -108,10 +104,10 @@ function Drawn({ time, w, lang, virtual, everywhere, position }: {
     <g>
       {showList ? (
         <g>
-          <RowLabel y={402}>{w.all}: {numberText(TOTAL, lang)}</RowLabel>
+          <RowLabel y={402}>{w.all}: {formatNumber(TOTAL, lang)}</RowLabel>
           <rect x={190} y={416} width={720} height={38} rx={6} fill="#fff" stroke={color.muted} strokeWidth={3} strokeDasharray="8 6" />
           <rect x={x - 7} y={410} width={14} height={50} rx={4} fill={color.counter} />
-          <text x={x} y={400} fontSize={24} fontWeight={700} textAnchor="middle" fill={color.ink}>{numberText(Math.floor(position) + 1, lang)}</text>
+          <text x={x} y={400} fontSize={24} fontWeight={700} textAnchor="middle" fill={color.ink}>{formatNumber(Math.floor(position) + 1, lang)}</text>
           <RowLabel y={510}>{w.hung}</RowLabel>
           {Array.from({ length: 6 }, (_, i) => <rect key={i} x={190 + i * 40} y={486} width={32} height={32} rx={5} fill={color.counter} />)}
           <text x={446} y={512} fontSize={30} fontWeight={750} fill={color.ink}>6</text>
@@ -124,7 +120,7 @@ function Drawn({ time, w, lang, virtual, everywhere, position }: {
             <rect key={i} x={174 + i * 44} y={404} width={36} height={36} rx={5} fill={i === 0 || i === 5 ? '#fff' : color.counter} stroke={color.counter} strokeWidth={3} strokeDasharray={i === 0 || i === 5 ? '6 5' : undefined}
               opacity={ramp(time, i === 0 || i === 5 ? at('only') + 3 : at('only') + 0.8)} />
           )) : <rect x={170} y={400} width={24 + everywhere * 576} height={44} rx={7} fill={everywhere > 0.1 ? color.sauce : color.counter} />}
-          <text x={796} y={432} fontSize={32} fontWeight={750} fill={color.ink}>{numberText(drawn, lang)}</text>
+          <text x={796} y={432} fontSize={32} fontWeight={750} fill={color.ink}>{formatNumber(drawn, lang)}</text>
           <RowLabel y={502}>{w.seen}</RowLabel>
           <rect x={170} y={472} width={600} height={44} rx={7} fill={color.track} />
           {Array.from({ length: 4 }, (_, i) => <rect key={i} x={174 + (i + (virtual ? 1 : 0)) * 44} y={476} width={36} height={36} rx={5} fill={color.leaf} />)}
@@ -141,14 +137,14 @@ function Sum({ position, hung, w, lang }: { position: number; hung: number[]; w:
   return (
     <g>
       <text className="code" x={28} y={416} fontSize={25} fontWeight={650} fill={color.ink}>
-        {numberText(Math.round(position * ROW_HEIGHT), lang)} ÷ {ROW_HEIGHT} →
+        {formatNumber(Math.round(position * ROW_HEIGHT), lang)} ÷ {ROW_HEIGHT} →
       </text>
-      <Node x={400} y={408} width={128} height={44} text={numberText(first, lang)} size={26} fill={color.cheese} />
+      <Node x={400} y={408} width={128} height={44} text={formatNumber(first, lang)} size={26} fill={color.cheese} />
       <text x={482} y={416} fontSize={24} fontWeight={650} fill={color.inkSoft}>{w.above}</text>
       {hung.map((index, i) => {
         const spare = index < first || index > first + 3
         return (
-          <Node key={index} x={98 + i * 153} y={484} width={138} height={52} text={numberText(index + 1, lang)} size={26}
+          <Node key={index} x={98 + i * 153} y={484} width={138} height={52} text={formatNumber(index + 1, lang)} size={26}
             fill={spare ? '#fff' : color.counter} ink={spare ? color.ink : '#fff'} stroke={spare ? color.counter : 'none'} dashed={spare} />
         )
       })}
@@ -185,7 +181,7 @@ function Versus({ time, w }: { time: number; w: (typeof words)[Lang] }) {
 
 /** The card is in the list, but the page search only looks at what is drawn. */
 function Find({ time, w, lang }: { time: number; w: (typeof words)[Lang]; lang: Lang }) {
-  const word = numberText(127, lang)
+  const word = formatNumber(127, lang)
   const typed = ramp(time, at('find') + 2, 0.3)
   const result = ramp(time, at('find') + 3.4)
   return (

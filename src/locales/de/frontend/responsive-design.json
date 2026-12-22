@@ -1,0 +1,38 @@
+{
+  "question": "Passt eine Speisekarte auf jeden Tisch?",
+  "code": [
+    "Mehr Spalten, wenn Platz ist"
+  ],
+  "chapters": [
+    "Eine Größe für alle",
+    "Verteil die Karten neu",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Die Chefin druckt eine große Speisekarte. An der Wand sieht sie toll aus.",
+    "hangs": "Aber auf den Tischen hängt sie auf beiden Seiten über. Der kleine Tisch verschwindet ganz.",
+    "shrink": "Sollen wir sie kleiner machen, bis sie passt? Dann kann sie keiner mehr lesen.",
+    "cut": "Also zerschneiden wir die Speisekarte in Karten. Die füllen den Platz, der gerade da ist.",
+    "columns": "Eine Spalte auf dem kleinen Tisch, zwei auf dem großen Tisch und vier an der Wand.",
+    "same": "Es ist immer noch eine Speisekarte: dieselben Karten, dieselbe Reihenfolge. Nur verteilt sind sie anders.",
+    "name": "Im Web heißt das Responsive Design: eine Seite für jeden Bildschirm.",
+    "breakpoint": "Die Breite, bei der neu verteilt wird, heißt Breakpoint. Hier sind es 600 und 900.",
+    "turn": "Ein Tisch bleibt immer gleich groß. Ein Bildschirm nicht: Leute drehen das Handy oder ziehen das Fenster größer.",
+    "finger": "Und Größe ist nicht alles. Ein Finger braucht einen größeren Knopf als eine Maus.",
+    "recap": "Responsive Design in einem Satz: Die Seite passt sich dem Bildschirm an."
+  },
+  "words": {
+    "width": "Breite",
+    "columns": "Spalten",
+    "wall": "Wand",
+    "big": "Großer Tisch",
+    "small": "Kleiner Tisch",
+    "column": "Spalten",
+    "mouse": "Maus",
+    "finger": "Finger",
+    "order": "Bestellen",
+    "fits": "passt",
+    "readable": "lesbar"
+  }
+}

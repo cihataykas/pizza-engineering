@@ -1,0 +1,40 @@
+{
+  "question": "Müssen wir alle 10.000 Karten aufhängen?",
+  "code": [
+    "Male nur, was man sieht"
+  ],
+  "chapters": [
+    "Zehntausend Karten",
+    "Häng nur auf, was man sieht",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Auf dieser Speisekarte stehen 10.000 Pizzen. Und alle Karten sind schon im Laden.",
+    "all": "Die Chefin hängt jede Karte auf. Jetzt ist jede kleine Bewegung langsam und schwer.",
+    "see": "Aber schau ins Fenster: Da sieht man nur 4 Karten. Die anderen hängen, wo keiner hinschaut.",
+    "only": "Also häng nur die 4 Karten ins Fenster, dazu eine darüber und eine darunter. Das sind 6.",
+    "move": "Scrollt der Gast, verschwindet oben eine Karte, und unten kommt eine neue dazu.",
+    "height": "Der leere Platz bleibt so hoch wie die ganze Liste. So sagt der Scrollbalken weiter die Wahrheit.",
+    "name": "Das heißt Virtual Scrolling: eine lange Liste, aber nur ein kleiner Teil wird gemalt.",
+    "versus": "Das ist nicht Infinite Loading. Dort geht es darum, Karten zu holen. Hier geht es darum, sie zu malen.",
+    "find": "Im Laden kannst du in der Schublade nachsehen. Die Suche im Browser findet keine Karte, die nicht gemalt ist.",
+    "recap": "Virtual Scrolling in einem Satz: Male nur, was die Leute sehen können."
+  },
+  "words": {
+    "heavy": "So schwer!",
+    "hung": "Gemalt",
+    "seen": "Sichtbar",
+    "all": "Alle Karten",
+    "above": "Karten darüber",
+    "fetch": "holen",
+    "draw": "malen",
+    "kitchen": "Küche",
+    "list": "Liste",
+    "screen": "Display",
+    "search": "Suche",
+    "none": "nicht da",
+    "exists": "in der Liste",
+    "drawn": "auf der Seite"
+  }
+}

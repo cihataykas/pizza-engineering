@@ -15,13 +15,29 @@ New episodes, better explanations, translations and drawings are all welcome. Fo
 
 1. Copy an episode with a similar story, such as `src/episodes/backend/cache`, to a new folder for your concept.
 2. Write `script.ts` first. Each line has an id, a length in seconds, and text in English and Turkish.
-3. Draw `Scene.tsx`. It receives `time` and must not keep any state of its own. Use `script.at('cue-id')` instead of typing seconds, so the timing still works when the script changes.
-4. Reuse the parts in `src/shop`. If you need a new prop, add it there so that others can use it too.
-5. Add your episode to its concept in `src/episodes/catalog.ts`. A new concept also needs an icon in `src/nav/icons.tsx`.
-6. Look at every line at once on the contact sheet. Run `npm run dev` and open `/sheet.html?ep=backend/cache&lang=en`. Add `&at=0.3` to see an earlier moment of each line.
-7. Run `npm run voice` to make the English voice. Do this again whenever you change an English line. If the model says a word wrong, add it to `SAY` in `tools/voice/generate.py`. If you cannot run it, say so in your pull request.
+3. Put every word that is drawn in the picture in `words.ts`, also in English and Turkish.
+4. Draw `Scene.tsx`. It receives `time` and must not keep any state of its own. Use `script.at('cue-id')` instead of typing seconds, so the timing still works when the script changes.
+5. Reuse the parts in `src/shop`. If you need a new prop, add it there so that others can use it too.
+6. Add your episode to its concept in `src/episodes/catalog.ts`. A new concept also needs an icon in `src/nav/icons.tsx`.
+7. Look at every line at once on the contact sheet. Run `npm run dev` and open `/sheet.html?ep=backend/cache&lang=en`. Add `&at=0.3` to see an earlier moment of each line.
+8. Run `npm run voice` to make the English voice. Do this again whenever you change an English line. If the model says a word wrong, add it to `SAY` in `tools/voice/generate.py`. If you cannot run it, say so in your pull request.
 
 The tests in `catalog.test.tsx` pick up your episode automatically. They check that every line stays on screen long enough to read, that every half second can be drawn, and that the voice matches the script.
+
+## Translate
+
+The episodes are in ten languages. English and Turkish are in the episode folders. Every other language has one file per episode, such as `src/locales/es/backend/cache.json`, and its texts for the page are in `src/i18n.ts`. A text without a translation is shown in English.
+
+The translations were made by AI and have not been read by native speakers yet, so corrections are very welcome. You only need to change the text in one file.
+
+- Write for a 12-year-old. Say what the line means, not every word of it.
+- Keep the name of the concept in English, as in the picture. Explain it in your language.
+- Keep the numbers, and keep `{n}`: a number goes there.
+- Words in the picture are in small boxes, so keep them short. Look at them with `/sheet.html?ep=backend/cache&lang=es`.
+
+`npx vitest run src/locales` checks that nothing is missing and that there is time to read every line. For a new language, add it to `src/engine/language.ts` and copy the folder of another language.
+
+A new episode does not have to come with eight translations. Say in your pull request which languages are missing.
 
 ## Details that matter
 

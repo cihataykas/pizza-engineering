@@ -1,4 +1,5 @@
-import { clamp, during, follow, mix, ramp, type Lang } from '../../../engine/timeline'
+import type { Lang } from '../../../engine/language'
+import { clamp, during, follow, mix, ramp } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
 import { COUNTER_Y, SPOT } from '../../../shop/Kitchen'
 import { Bubble, Cut, Mark, Plate } from '../../../shop/Labels'
@@ -8,13 +9,9 @@ import { Pizza } from '../../../shop/Pizza'
 import { Room } from '../../../shop/Room'
 import type { SceneProps } from '../../types'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { unknown: 'How hot? Nobody knows.', limit: 'limit', oven: 'Oven', fix: 'I’m on it!', again: 'Again?', lines: ['18:02  door opened', '18:04  wood added', '18:05  wood added', '18:06  wood added'], wood: 'too much wood' },
-  tr: { unknown: 'Kaç derece? Bilen yok.', limit: 'sınır', oven: 'Fırın', fix: 'Hemen bakıyorum!', again: 'Yine mi?', lines: ['18:02  kapak açıldı', '18:04  odun atıldı', '18:05  odun atıldı', '18:06  odun atıldı'], wood: 'fazla odun' },
-} satisfies Record<Lang, Record<string, string | string[]>>
-
 const LIMIT = 450
 const drawFrom = at('graph') + 0.6
 const drawTo = at('name') - 0.4

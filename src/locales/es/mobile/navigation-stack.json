@@ -1,0 +1,43 @@
+{
+  "question": "¿Cómo volvemos al menú?",
+  "code": [
+    "Pon una hoja encima y vuelve a quitarla"
+  ],
+  "chapters": [
+    "Un mostrador diminuto",
+    "Ponla encima",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "El camión tiene un mostrador diminuto. Solo cabe una hoja a la vez.",
+    "swap": "El cliente quiere ver la Napoli, así que el chef quita el menú y pone otra hoja.",
+    "stuck": "Ahora el cliente quiere volver. Pero ¿dónde está el menú? El chef tiene que buscarlo.",
+    "push": "Pongamos la hoja nueva encima del menú. El menú se queda justo debajo.",
+    "push-more": "¿Queso extra? Otra hoja encima. Ahora hay tres.",
+    "pop": "Para volver, quita la hoja de arriba. La de abajo está tal como la dejaste.",
+    "name": "Esto es un navigation stack. Cada pantalla nueva va encima de la anterior.",
+    "words": "Añadir una pantalla se llama push. Volver atrás se llama pop.",
+    "memory": "El papel no cuesta nada, pero cada pantalla de abajo gasta memoria. Un stack muy alto frena la app.",
+    "reset": "Después de pagar, vacía el stack. Nadie debería volver atrás y pagar dos veces.",
+    "recap": "Navigation stack en una frase: lo nuevo va encima, y volver quita lo de arriba."
+  },
+  "words": {
+    "cards": [
+      "Menú",
+      "Napoli",
+      "Queso",
+      "Carrito",
+      "Pagar",
+      "Listo"
+    ],
+    "see": "¿Napoli?",
+    "back": "Atrás,\nporfa",
+    "where": "Mmm…",
+    "stack": "Stack",
+    "card": "Hoja",
+    "lost": "Menú = ?",
+    "top": "cima",
+    "twice": "¿pagar doble?"
+  }
+}

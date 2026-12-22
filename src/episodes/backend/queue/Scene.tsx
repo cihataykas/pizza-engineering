@@ -1,4 +1,5 @@
-import { clamp, during, ease, mix, ramp, type Lang } from '../../../engine/timeline'
+import type { Lang } from '../../../engine/language'
+import { clamp, during, ease, mix, ramp } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
 import { COUNTER_Y, Tickets } from '../../../shop/Kitchen'
 import { Arrow, Bubble, Cut, Mark, Node, Plate } from '../../../shop/Labels'
@@ -9,13 +10,9 @@ import { Room } from '../../../shop/Room'
 import type { SceneProps } from '../../types'
 import { finished, ORDERS, REMEMBERED, waiting } from './orders'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { orders: 'Orders', done: 'Baked', left: 'Waiting', lost: 'Lost', twice: 'Ticket 7, twice', arriving: '3 arrive', baking: '2 baked', minute: 'every minute' },
-  tr: { orders: 'Sipariş', done: 'Pişen', left: 'Bekleyen', lost: 'Kayıp', twice: '7. fiş, iki kez', arriving: '3 geliyor', baking: '2 pişiyor', minute: 'her dakika' },
-} satisfies Record<Lang, Record<string, string>>
-
 const shouts = ['Napoli!', 'Funghi!', 'Verdura!', 'Orto!', 'Diavola!', 'Napoli!'] as const
 const crowd = [
   { x: 36, y: 340, look: 4 }, { x: 108, y: 338, look: 5 }, { x: 180, y: 340, look: 6 },

@@ -1,0 +1,35 @@
+{
+  "question": "Uma cozinha grande ou várias pequenas?",
+  "code": [
+    "Uma chamada com limite de tempo"
+  ],
+  "chapters": [
+    "Uma cozinha grande",
+    "Três cozinhas pequenas",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Uma cozinha grande faz tudo. Prepara a massa, assa e entrega.",
+    "stuck": "Aí a máquina de massa quebra e acaba a luz. Fica tudo parado.",
+    "grow": "E se só o forno é lento, você ainda precisa construir outra cozinha inteira.",
+    "split": "Então a gente faz três cozinhas pequenas. Cada uma tem uma tarefa só.",
+    "alone": "O forno está lento? É só pôr mais um forno e não mexer em mais nada.",
+    "broken": "Agora falta luz na entrega. Mas a massa e o forno continuam funcionando.",
+    "name": "Isso são microservices: programas pequenos que rodam separados e conversam entre si.",
+    "chain": "Passar a massa para um colega é rápido. Entre servidores, cada chamada demora e pode se perder.",
+    "limit": "Então nunca espere para sempre. Depois de 2 segundos, desista e tente de novo mais tarde.",
+    "mono": "Um programa grande e único se chama monolith. E isso não é xingamento.",
+    "start": "Comece com uma boa cozinha. Divida quando uma parte precisar mesmo crescer sozinha.",
+    "recap": "Microservices em uma frase: pequenos e separados, mas precisam conversar."
+  },
+  "words": {
+    "dough": "Massa",
+    "oven": "Forno",
+    "bike": "Entrega",
+    "inside": "Num programa só",
+    "between": "Entre servidores",
+    "sec": "s",
+    "again": "Tenta de novo"
+  }
+}

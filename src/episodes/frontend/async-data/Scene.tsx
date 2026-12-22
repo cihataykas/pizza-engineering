@@ -1,4 +1,5 @@
-import { clamp, during, mix, ramp, type Lang } from '../../../engine/timeline'
+import type { Lang } from '../../../engine/language'
+import { clamp, during, mix, ramp } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
 import { Bubble, Cut, Mark, Node, Plate } from '../../../shop/Labels'
 import { color, orderColor } from '../../../shop/palette'
@@ -6,19 +7,9 @@ import { Person } from '../../../shop/People'
 import { menu, MenuCard, PAVEMENT, Storefront } from '../../../shop/Storefront'
 import type { SceneProps } from '../../types'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: {
-    ask: 'What do\nyou have?', closed: 'Closed?', window: 'Window', nothing: 'nothing', loading: 'loading', ready: 'ready', error: 'error',
-    lost: 'The menu got lost', retry: 'Try again', road: 'On its way', q1: 'Question 1', q2: 'Question 2', late: 'old answer',
-  },
-  tr: {
-    ask: 'Neler\nvar?', closed: 'Kapalı mı?', window: 'Vitrin', nothing: 'boş', loading: 'bekleme', ready: 'hazır', error: 'hata',
-    lost: 'Menü yolda kayboldu', retry: 'Yeniden dene', road: 'Yolda', q1: '1. soru', q2: '2. soru', late: 'eski cevap',
-  },
-} satisfies Record<Lang, Record<string, string>>
-
 type Phase = 'nothing' | 'loading' | 'ready' | 'error'
 
 function phaseAt(time: number): Phase {

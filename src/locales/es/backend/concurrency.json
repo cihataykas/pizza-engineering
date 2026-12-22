@@ -1,0 +1,49 @@
+{
+  "question": "¿Cómo puede un chef con tres pedidos?",
+  "code": [
+    "Uno por uno",
+    "Concurrent"
+  ],
+  "chapters": [
+    "Uno por uno",
+    "Aprovecha la espera",
+    "Su verdadero nombre",
+    "Dentro de una computadora",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Es la hora de la cena. Hay tres pedidos y un solo chef.",
+    "first-prep": "Preparar una pizza lleva 2 minutos. Hornearla, 6.",
+    "first-bake": "La primera pizza entra en el horno. El chef se queda ahí parado, esperando.",
+    "the-rest": "Con la segunda pizza pasa lo mismo. Y con la tercera también.",
+    "slow-total": "Tres pizzas tardaron 24 minutos. Durante 18, el chef solo esperó.",
+    "again": "Probemos otra vez, con el mismo chef y el mismo horno.",
+    "overlap": "Mientras la primera pizza se hornea, el chef prepara la segunda.",
+    "overlap-more": "Mientras se hornean esas dos, el chef prepara la tercera.",
+    "come-out": "Y las pizzas van saliendo, una detrás de otra.",
+    "fast-total": "Esta vez tardaron 12 minutos. La mitad de tiempo, y sin otro chef.",
+    "name": "Esto se llama concurrency: avanzar con varios trabajos pasando de uno a otro.",
+    "one-pair-of-hands": "El chef sigue preparando una sola pizza a la vez. Las otras están en el horno.",
+    "parallel": "Dos chefs que hacen dos pizzas en el mismo instante son otra cosa: parallelism.",
+    "mapping": "En un backend, los pedidos son requests, el chef es un thread y el horno es la database.",
+    "no-idle": "Mientras la database prepara una respuesta, el thread puede empezar otro request.",
+    "speed": "Un chef tiene que caminar para cambiar de tarea. Una computadora cambia miles de veces por segundo.",
+    "limit": "Y los hornos se llenan. Demasiados requests a la vez frenan la database para todos.",
+    "recap": "Concurrency en una frase: mientras un trabajo espera, avanza con otro."
+  },
+  "words": {
+    "cook": "Chef",
+    "oven": "Horno",
+    "cook1": "Chef 1",
+    "cook2": "Chef 2",
+    "wait": "espera",
+    "saved": "12 min menos",
+    "request": "request",
+    "thread": "thread",
+    "database": "database",
+    "databaseRow": "Database",
+    "oneByOne": "Uno por uno",
+    "usual": "normal",
+    "switches": "Cambios"
+  }
+}

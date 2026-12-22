@@ -1,0 +1,45 @@
+{
+  "question": "¿Cómo sabe la camarera que hay alguien?",
+  "code": [
+    "Dale una función al botón"
+  ],
+  "chapters": [
+    "Mirar una y otra vez",
+    "Cuelga una campana",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "La camarera quiere recibir a cada cliente en la puerta.",
+    "check": "Así que abre la puerta para mirar. Nadie. Otra vez, nadie. Y las mesas siguen sin poner.",
+    "miss": "Y cuando por fin llega un cliente, la camarera acaba de darse la vuelta.",
+    "bell": "Así que colgamos una campana en la puerta. Ahora la camarera puede poner las mesas.",
+    "ring": "Un cliente tira del cordón. La camarera oye la campana y abre la puerta.",
+    "name": "En frontend, ese toque se llama event: un clic, una tecla, un scroll.",
+    "listener": "Quien lo espera es un event listener. Solo se ejecuta cuando ocurre el event.",
+    "info": "Un event también trae detalles: qué pasó, en qué botón y dónde estaba el mouse.",
+    "bubble": "Una campana la oye uno solo. Un clic va subiendo: lo oye el botón, luego la ficha y luego la página.",
+    "stop": "Si la ficha no debe oírlo, puedes parar el event mientras sube.",
+    "recap": "Event en una frase: no mires a cada rato, espera la campana."
+  },
+  "words": {
+    "hello": "¿Hola?",
+    "welcome": "¡Hola, pasa!",
+    "looks": "Miradas",
+    "tables": "Mesas",
+    "event": "Event",
+    "nobody": "nadie",
+    "opens": "abre la puerta",
+    "waits": "espera",
+    "works": "se ejecuta",
+    "what": "qué",
+    "which": "cuál",
+    "where": "dónde",
+    "button": "botón",
+    "card": "ficha",
+    "page": "página",
+    "click": "clic",
+    "key": "tecla",
+    "scroll": "scroll"
+  }
+}

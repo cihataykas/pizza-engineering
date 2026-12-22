@@ -1,0 +1,45 @@
+{
+  "question": "Comment la serveuse sait-elle que quelqu’un est à la porte ?",
+  "code": [
+    "Donner une fonction au bouton"
+  ],
+  "chapters": [
+    "Regarder encore et encore",
+    "Accroche une cloche",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "La serveuse veut accueillir chaque client à la porte.",
+    "check": "Alors elle ouvre la porte pour voir. Personne. Encore personne. Et les tables ne sont pas prêtes.",
+    "miss": "Et quand un client arrive enfin, elle vient juste de tourner le dos.",
+    "bell": "On accroche donc une cloche à la porte. Maintenant, la serveuse peut préparer les tables.",
+    "ring": "Un client tire la corde. La serveuse entend la cloche et ouvre la porte.",
+    "name": "En frontend, ce coup de cloche s’appelle un event : un clic, une touche, un scroll.",
+    "listener": "Celui qui l’attend est un event listener. Il se met au travail seulement quand l’event arrive.",
+    "info": "Un event apporte aussi des détails : ce qui s’est passé, sur quel bouton, et où était la souris.",
+    "bubble": "Une sonnette n’a qu’un listener. Un clic remonte : le bouton l’entend d’abord, puis la carte, puis la page.",
+    "stop": "Si la carte ne doit pas l’entendre aussi, tu peux arrêter l’event en chemin.",
+    "recap": "Event en une phrase : ne vérifie pas sans arrêt, attends la cloche."
+  },
+  "words": {
+    "hello": "Ohé ?",
+    "welcome": "Bienvenue !",
+    "looks": "Regards",
+    "tables": "Tables",
+    "event": "Event",
+    "nobody": "personne",
+    "opens": "ouvre la porte",
+    "waits": "attend",
+    "works": "au travail",
+    "what": "quoi",
+    "which": "lequel",
+    "where": "où",
+    "button": "bouton",
+    "card": "carte",
+    "page": "page",
+    "click": "clic",
+    "key": "touche",
+    "scroll": "scroll"
+  }
+}

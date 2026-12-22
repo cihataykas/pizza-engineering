@@ -1,0 +1,38 @@
+{
+  "question": "E se o caderno de pedidos pegar fogo?",
+  "code": [
+    "Toda noite, às 3"
+  ],
+  "chapters": [
+    "Um caderno só",
+    "Uma cópia bem longe",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Todos os pedidos estão num caderno só, e ele fica do lado do forno.",
+    "fire": "Uma faísca, e adeus, caderno. Todos os pedidos foram junto.",
+    "copy": "A gente começa um caderno novo, e desta vez faz uma cópia toda noite.",
+    "away": "A cópia não pode ficar do lado do caderno. Ela vai para uma casa em outra rua.",
+    "again": "E um dia acontece de novo. O caderno pega fogo.",
+    "restore": "Desta vez a gente traz a cópia de volta. Só faltam os pedidos desde ontem à noite.",
+    "name": "A cópia se chama backup. Trazer a cópia de volta se chama restore.",
+    "ask": "Pergunte duas coisas: quanto a gente pode perder, e em quanto tempo precisa voltar?",
+    "mirror": "Um segundo caderno que copia tudo na hora não é backup. Se você rasga uma página, ela some dos dois.",
+    "test": "E uma cópia que ninguém nunca abriu pode estar vazia. Então treine o restore.",
+    "recap": "Backup em uma frase: uma cópia bem longe, que você sabe trazer de volta."
+  },
+  "words": {
+    "book": "Caderno",
+    "copy": "Cópia",
+    "other": "Outra rua",
+    "lost": "Quanto a gente pode perder?",
+    "back": "Em quanto tempo voltamos?",
+    "live": "Cópia ao vivo",
+    "backup": "Backup",
+    "orders": "pedidos",
+    "day": "1 dia",
+    "hour": "1 hora",
+    "empty": "vazia!"
+  }
+}

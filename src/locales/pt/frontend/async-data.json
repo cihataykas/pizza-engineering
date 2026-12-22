@@ -1,0 +1,40 @@
+{
+  "question": "O que o cliente vê enquanto espera?",
+  "code": [
+    "Três casos, três telas"
+  ],
+  "chapters": [
+    "Uma vitrine vazia",
+    "Conte o que está acontecendo",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Um cliente quer ver o menu. A lista ainda está na cozinha.",
+    "empty": "Trazer a lista demora um pouco, e a vitrine fica vazia.",
+    "leaves": "O cliente acha que a pizzaria está fechada e vai embora.",
+    "loading": "Vamos mostrar cartões vazios durante a espera. Aí o cliente sabe que o menu está vindo.",
+    "ready": "Quando a lista chega, os cartões de verdade tomam o lugar deles.",
+    "error": "Às vezes a lista se perde no caminho. Aí a gente avisa e oferece tentar de novo.",
+    "name": "Dados que chegam depois se chamam async data. A página continua funcionando enquanto espera.",
+    "states": "Então toda tela assim tem pelo menos três caras: espera, pronto e erro.",
+    "order": "Na internet, as respostas podem chegar fora de ordem. Uma antiga pode chegar por último.",
+    "ignore": "Então confira de qual pergunta é cada resposta e ignore as antigas.",
+    "recap": "Async data em uma frase: sempre mostre o que está acontecendo."
+  },
+  "words": {
+    "ask": "O que\ntem?",
+    "closed": "Fechada?",
+    "window": "Vitrine",
+    "nothing": "nada",
+    "loading": "espera",
+    "ready": "pronto",
+    "error": "erro",
+    "lost": "O menu se perdeu",
+    "retry": "Tentar de novo",
+    "road": "A caminho",
+    "q1": "Pergunta 1",
+    "q2": "Pergunta 2",
+    "late": "antiga"
+  }
+}

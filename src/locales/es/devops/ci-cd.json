@@ -1,0 +1,35 @@
+{
+  "question": "¿Quién prueba primero una receta nueva?",
+  "code": [
+    "La cinta, paso a paso"
+  ],
+  "chapters": [
+    "Directo a los clientes",
+    "Construye una cinta",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "El chef tiene una receta nueva y se la sirve a todos de golpe.",
+    "salty": "Nadie la probó antes. Está saladísima, y ya la tiene todo el mundo.",
+    "belt": "Así que construimos una cinta. Cada receta nueva pasa por los mismos pasos.",
+    "steps": "Revisar, probar, empacar, servir. Siempre en este orden.",
+    "fail": "¡Muy salada! La cinta se para aquí. Los clientes siguen comiendo la pizza buena de ayer.",
+    "pass": "El chef pone menos sal y prueba otra vez. Ahora sí llega hasta el final.",
+    "name": "Esta cinta se llama CI/CD. Tiene dos mitades.",
+    "ci": "CI revisa cada cambio automáticamente, apenas lo escribes.",
+    "cd": "CD toma los cambios que pasaron y se los entrega a la gente.",
+    "blind": "Quien prueba la pizza nota cualquier cosa rara. Un test solo revisa lo que tú le pediste.",
+    "recap": "CI/CD en una frase: revisa cada cambio y entrégalo siempre igual."
+  },
+  "words": {
+    "salty": "¡Muy salada!",
+    "good": "¡Mmm!",
+    "check": "Revisar",
+    "taste": "Probar",
+    "box": "Empacar",
+    "serve": "Servir",
+    "guests": "En las mesas",
+    "odd": "¿Alguien probó\nel borde?"
+  }
+}

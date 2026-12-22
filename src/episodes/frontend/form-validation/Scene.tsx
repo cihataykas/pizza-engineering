@@ -1,4 +1,5 @@
-import { clamp, during, ease, follow, mix, ramp, type Keyframe, type Lang } from '../../../engine/timeline'
+import { inLang, type Lang } from '../../../engine/language'
+import { clamp, during, ease, follow, mix, ramp, type Keyframe } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
 import { Arrow, Bubble, Cut, Mark, Node, Plate } from '../../../shop/Labels'
 import { color, minutes } from '../../../shop/palette'
@@ -8,13 +9,9 @@ import { PAVEMENT, Storefront } from '../../../shop/Storefront'
 import { BehindGlass } from '../../../shop/Window'
 import type { SceneProps } from '../../types'
 import { isCount, script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { name: 'Name', pizza: 'Pizza', count: 'How many', hint: 'Write 1 to 10', many: 'How many?', window: 'Window', kitchen: 'Kitchen', lost: 'Lost', order: 'Order', someone: 'Someone else', early: 'typing', late: 'finished', helpful: 'helpful', safe: 'safe' },
-  tr: { name: 'İsim', pizza: 'Pizza', count: 'Kaç tane', hint: '1 ile 10 arası', many: 'Kaç tane?', window: 'Vitrin', kitchen: 'Mutfak', lost: 'Kayıp', order: 'Sipariş ver', someone: 'Başka biri', early: 'yazıyor', late: 'bitirdi', helpful: 'yardım', safe: 'güvenlik' },
-} satisfies Record<Lang, Record<string, string>>
-
 /** The slip on its way: 0 is the window, 1 is the kitchen. */
 const trips: Keyframe[] = [
   [at('trip') + 0.4, 0], [at('trip') + 2.8, 1], [at('trip') + 4.2, 1], [at('trip') + 6.6, 0],
@@ -64,7 +61,7 @@ export function Scene({ time, lang }: SceneProps) {
       <Plate x={630} y={56} size={34} text="Form validation" opacity={show('name', 'kind') + show('recap')} />
 
       <Board>
-        {time >= at('server') ? <TwoGates time={time} w={w} /> : polite ? <Polite time={time} w={w} /> : <Road time={time} w={w} unit={minutes[lang]} way={way} checks={checks} />}
+        {time >= at('server') ? <TwoGates time={time} w={w} /> : polite ? <Polite time={time} w={w} /> : <Road time={time} w={w} unit={inLang(minutes, lang)} way={way} checks={checks} />}
       </Board>
       <Cut time={time} at={[at('check')]} />
     </>

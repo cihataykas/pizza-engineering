@@ -1,4 +1,5 @@
-import { clamp, during, ease, follow, mix, ramp, type Lang } from '../../../engine/timeline'
+import type { Lang } from '../../../engine/language'
+import { clamp, during, ease, follow, mix, ramp } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
 import { COUNTER_Y, STAGE } from '../../../shop/Kitchen'
 import { Arrow, Bubble, Cut, Mark, Node, Plate } from '../../../shop/Labels'
@@ -8,13 +9,9 @@ import { Pizza } from '../../../shop/Pizza'
 import { Bench, PlainWall } from '../../../shop/Station'
 import type { SceneProps } from '../../types'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { salty: 'Too salty!', good: 'Yum!', check: 'Check', taste: 'Taste', box: 'Box', serve: 'Serve', guests: 'Guests have', odd: 'Did anyone test\nthe crust?' },
-  tr: { salty: 'Çok tuzlu!', good: 'Nefis!', check: 'Kontrol', taste: 'Tat', box: 'Kutula', serve: 'Servis', guests: 'Müşteride', odd: 'Hamura bakan\noldu mu?' },
-} satisfies Record<Lang, Record<string, string>>
-
 const STOPS = [212, 352, 492, 632] as const
 const START = 76
 const GUESTS = [752, 832, 912] as const

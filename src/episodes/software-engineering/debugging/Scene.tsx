@@ -1,4 +1,5 @@
-import { clamp, during, ease, mix, ramp, type Lang } from '../../../engine/timeline'
+import { inLang, type Lang } from '../../../engine/language'
+import { clamp, during, ease, mix, ramp } from '../../../engine/timeline'
 import { Board } from '../../../shop/Board'
 import { COUNTER_Y, Smoke } from '../../../shop/Kitchen'
 import { Arrow, Cut, Mark, Node, Plate } from '../../../shop/Labels'
@@ -9,12 +10,9 @@ import { Bench, OvenAt, PlainWall, SteelOven } from '../../../shop/Station'
 import type { SceneProps } from '../../types'
 import { checksFor, halve, MANY, minutes, suspects } from './halving'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { flour: 'Flour', dough: 'Dough', sauce: 'Sauce', cheese: 'Cheese', heat: 'Heat', door: 'Door', shelf: 'Shelf', timer: 'Timer', left: 'Suspects left', new: 'new', which: 'Which one helped?', try: 'Try', same: 'same steps, same result', in: 'In', out: 'Out', watch: 'My watch', bug: 'bug', bugIs: 'a mistake', fix: 'find it, fix it', log1: 'Order received', log2: 'Price found', log3: 'Address is empty', checks: 'checks', oven: 'This oven', rare: 'A rare bug' },
-  tr: { flour: 'Un', dough: 'Hamur', sauce: 'Sos', cheese: 'Peynir', heat: 'Isı', door: 'Kapak', shelf: 'Raf', timer: 'Sayaç', left: 'Kalan şüpheli', new: 'yeni', which: 'Hangisi işe yaradı?', try: 'Deneme', same: 'aynı adımlar, aynı sonuç', in: 'Girdi', out: 'Çıktı', watch: 'Saatim', bug: 'bug', bugIs: 'bir hata', fix: 'bul ve düzelt', log1: 'Sipariş geldi', log2: 'Fiyat bulundu', log3: 'Adres boş', checks: 'kontrol', oven: 'Bu fırın', rare: 'Nadir bir bug' },
-} satisfies Record<Lang, Record<string, string>>
 type Words = (typeof words)[Lang]
 
 const TOP = COUNTER_Y - 7
@@ -94,9 +92,9 @@ export function Scene({ time, lang }: SceneProps) {
         <g opacity={measuring}>
           <Plate x={850} y={62} size={26} text="300°" opacity={ramp(time, at('again') + 0.5)} />
           <Mark x={908} y={62} ok r={18} opacity={ramp(time, at('again') + 1.2)} />
-          <Dial x={470} y={146} text={w.timer} value={minutes.timer} unit={minuteUnit[lang]} tone={color.sauce} opacity={ramp(time, at('again') + 2.4)} />
+          <Dial x={470} y={146} text={w.timer} value={minutes.timer} unit={inLang(minuteUnit, lang)} tone={color.sauce} opacity={ramp(time, at('again') + 2.4)} />
           <text x={544} y={156} fontSize={42} fontWeight={800} textAnchor="middle" fill={color.sauce} opacity={ramp(time, at('again') + 4.8)}>≠</text>
-          <Dial x={618} y={146} text={w.watch} value={minutes.watch} unit={minuteUnit[lang]} tone="#2f6f94" opacity={ramp(time, at('again') + 4.2)} />
+          <Dial x={618} y={146} text={w.watch} value={minutes.watch} unit={inLang(minuteUnit, lang)} tone="#2f6f94" opacity={ramp(time, at('again') + 4.2)} />
         </g>
       )}
       <Mark x={REST.x} y={REST.y - 66} ok r={22} opacity={ramp(time, outAt('fix') + 0.1, 0.3) * show('fix', 'name')} />

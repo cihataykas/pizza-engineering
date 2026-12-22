@@ -2,9 +2,9 @@
 
 Software engineering concepts, explained in a pizza shop. Pick a topic from Software Engineering, Frontend, Mobile, Backend or DevOps, press play, and watch a short episode that a 12-year-old can follow.
 
-There are no videos or image files here. Every drawing and every movement is code. The English episodes also have a voice.
+There are no videos or image files here. Every drawing and every movement is code. Every episode can be watched in ten languages: English, Chinese, Hindi, Spanish, Arabic, French, Portuguese, German, Japanese and Turkish. The English ones also have a voice.
 
-**Türkçe:** Yazılım mühendisliği kavramlarını bir pizzacı üzerinden anlatan kısa bölümler. Software Engineering, Frontend, Mobile, Backend veya DevOps'tan bir konu seç, oynat ve izle. Bütün çizimler ve animasyonlar koddur. Bölümler Türkçe ve İngilizce izlenebilir. Seslendirme şimdilik yalnızca İngilizcede var.
+**Türkçe:** Yazılım mühendisliği kavramlarını bir pizzacı üzerinden anlatan kısa bölümler. Software Engineering, Frontend, Mobile, Backend veya DevOps'tan bir konu seç, oynat ve izle. Bütün çizimler ve animasyonlar koddur. Bölümler Türkçe ve İngilizce dahil on dilde izlenebilir. Seslendirme yalnızca İngilizcede var.
 
 ## Episodes
 
@@ -25,7 +25,9 @@ There are no videos or image files here. Every drawing and every movement is cod
 | Debugging | Virtual scrolling |  | WebSocket |  |
 | Technical debt |  |  | Microservices |  |
 
-Each one takes about a minute and a quarter, and can be watched in English or Turkish.
+Each one takes about a minute and a quarter.
+
+The episodes are written in English and Turkish. The other eight languages are AI translations that still need a native reader. If something sounds wrong, [please fix it](CONTRIBUTING.md#translate).
 
 ## Run it
 
@@ -48,6 +50,7 @@ While the voice plays, the sound file keeps the time, so the picture and the wor
 src/engine/     the timeline: cues, chapters, easing
 src/shop/       the pizza shop: people, kitchen, storefront, pizza, charts
 src/episodes/   one folder per concept, plus the catalog
+src/locales/    the other eight languages, one file per episode
 src/nav/        the topic list and its icons
 src/player/     play, pause, seek, captions, voice
 public/voice/   one English sound file per episode

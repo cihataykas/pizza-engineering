@@ -1,0 +1,48 @@
+{
+  "question": "Por que ficar perguntando se está pronta?",
+  "code": [
+    "O endereço que recebe a ligação"
+  ],
+  "chapters": [
+    "Já está pronta?",
+    "Melhor você me ligar",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Ada está em casa e pediu uma pizza grande. Quando será que fica pronta?",
+    "ask": "Ada liga a cada minuto. Está pronta? Não. Está pronta? Ainda não.",
+    "waste": "Nove ligações, e só a última serviu para alguma coisa. O chef já cansou.",
+    "leave": "Então Ada deixa o número do telefone: me liga quando estiver pronta.",
+    "wait": "Agora Ada pode ler um livro, e o chef trabalha em paz.",
+    "ring": "A pizza fica pronta e o telefone toca. Uma ligação só, na hora certa.",
+    "name": "Isso se chama webhook. Você dá seu endereço a um programa, e ele chama você.",
+    "sign": "Você conhece a voz do chef. O servidor precisa conferir uma assinatura, senão qualquer um pode mentir.",
+    "quick": "Responda rápido e deixe a parte lenta para depois. Se você não responde, eles ligam de novo.",
+    "twice": "Então a mesma ligação pode vir duas vezes. Olhe o número dela e resolva uma vez só.",
+    "recap": "Webhook em uma frase: não fique perguntando, deixe que avisem você."
+  },
+  "words": {
+    "ready": "Está\npronta?",
+    "no": "Não.",
+    "yes": "Pronta!",
+    "call": "Me liga!",
+    "here": "Está pronta!",
+    "asks": "Ada liga",
+    "calls": "Eles ligam",
+    "real": "Cozinha",
+    "fake": "Estranho",
+    "stamp": "assinatura",
+    "none": "sem assinatura",
+    "answer": "recebi",
+    "work": "parte lenta",
+    "again": "sem retorno",
+    "id": "pedido 12",
+    "news": "ligação",
+    "message": "Pedido 12 pronto",
+    "shop": "Pizzaria",
+    "refuse": "Não",
+    "done": "feito",
+    "seen": "repetido"
+  }
+}

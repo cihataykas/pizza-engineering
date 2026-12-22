@@ -1,0 +1,34 @@
+{
+  "question": "¿Cómo hace una plantilla todas las fichas?",
+  "code": [
+    "Los valores entran desde fuera"
+  ],
+  "chapters": [
+    "Siempre la misma ficha",
+    "Déjalo en blanco",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "El dueño tiene una plantilla para las fichas. La aprieta, y sale una ficha.",
+    "same": "Pero lleva grabados Napoli y 90. Por eso todas las fichas dicen lo mismo.",
+    "guest": "Un cliente quiere una Funghi, pero la ventana solo conoce una pizza.",
+    "blank": "Así que el dueño recorta dos huecos: uno para el nombre y otro para el precio.",
+    "slips": "Ahora entra un papelito con cada ficha. La misma plantilla, pero cada vez una ficha nueva.",
+    "name": "En frontend, los valores que le das a un component se llaman props.",
+    "oneway": "Las props van en una sola dirección: bajan del parent, el de arriba, a la ficha.",
+    "readonly": "La ficha no debe cambiarlas. Aquí se escribió su propio precio, y ahora está mal.",
+    "ask": "Para cambiar un precio, cámbialo en la lista del dueño. La ficha se dibuja otra vez.",
+    "more": "En un papelito solo caben palabras. Las props también pueden llevar una lista o hasta una función.",
+    "recap": "Props en una frase: el mismo component, con otros valores desde fuera."
+  },
+  "words": {
+    "want": "¡Funghi,\nporfa!",
+    "stencil": "Plantilla",
+    "list": "Lista del dueño",
+    "card": "Ficha",
+    "text": "texto",
+    "items": "lista",
+    "fn": "función"
+  }
+}

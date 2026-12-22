@@ -1,0 +1,40 @@
+{
+  "question": "Pourquoi ne pas entrer soi-même dans la cuisine ?",
+  "code": [
+    "Commander une pizza"
+  ],
+  "chapters": [
+    "Tout le monde en cuisine",
+    "Une serveuse entre les deux",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Des clients affamés veulent une pizza. Ils foncent tout droit dans la cuisine.",
+    "chaos": "Chacun demande à sa façon et touche à tout. Le chef ne peut plus travailler.",
+    "waiter": "Maintenant, une serveuse se place entre les deux, un menu à la main.",
+    "ask": "Le client choisit dans le menu. La serveuse apporte la commande en cuisine.",
+    "answer": "Quand la pizza est prête, la serveuse l’apporte. Le client ne voit jamais la cuisine.",
+    "unknown": "Si tu demandes quelque chose qui n’est pas au menu, la réponse est claire : « non ».",
+    "name": "La serveuse et le menu ensemble, c’est une API : une façon convenue de se parler, entre programmes.",
+    "messages": "Ce que tu demandes, c’est une request. Ce qui revient, c’est une response.",
+    "inside": "La cuisine peut changer du tout au tout. Si le menu reste le même, le client ne remarque rien.",
+    "exact": "Une serveuse comprend « comme d’hab ». Une API veut exactement le format qu’elle a demandé.",
+    "recap": "API en une phrase : le menu de tout ce que tu peux demander à un autre programme."
+  },
+  "words": {
+    "more": "Du fromage !",
+    "hot": "C’est très chaud ?",
+    "mine": "Et la mienne ?",
+    "want": "Une\nNapoli !",
+    "sushi": "Sushis ?",
+    "no": "Pas au\nmenu",
+    "usual": "Comme d’hab ?",
+    "menu": "Menu",
+    "orders": "Qu’y a-t-il au menu ?",
+    "order": "Commander une pizza",
+    "check": "Ma pizza est prête ?",
+    "guest": "Client",
+    "kitchen": "Cuisine"
+  }
+}

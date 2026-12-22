@@ -1,0 +1,34 @@
+{
+  "question": "Que se passe-t-il quand le rideau se ferme ?",
+  "code": [
+    "Réagir quand l’appli s’en va"
+  ],
+  "chapters": [
+    "Le rideau descend",
+    "Deux choses à faire avant la fermeture",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Le camion est ouvert. Le chef garde trois commandes en tête.",
+    "drain": "Le rideau descend, mais le four reste allumé. La batterie se vide.",
+    "lost": "Puis on éteint le camion. Les trois commandes ont disparu, car personne ne les a notées.",
+    "save": "On recommence. Quand le rideau descend, le chef note d’abord les commandes dans un cahier.",
+    "rest": "Ensuite, il éteint le four. La batterie reste pleine.",
+    "return": "Après un arrêt complet, le camion rouvre. Les trois commandes sont toujours dans le cahier.",
+    "name": "C’est l’app lifecycle : les états d’une appli pendant que tu utilises ton téléphone.",
+    "states": "À l’écran, elle est active. Derrière une autre appli, elle est en background, en arrière-plan. Puis elle peut être arrêtée.",
+    "sudden": "Un rideau, ça fait du bruit. Un téléphone peut arrêter une appli en background sans la prévenir.",
+    "early": "Alors n’attends jamais le dernier moment. Sauvegarde dès que l’appli quitte l’écran.",
+    "recap": "App lifecycle en une phrase : sois prêt à t’arrêter, et prêt à revenir."
+  },
+  "words": {
+    "open": "ouvert",
+    "down": "rideau baissé",
+    "off": "éteint",
+    "mind": "En tête",
+    "book": "Sur papier",
+    "memory": "Mémoire",
+    "disk": "Stockage"
+  }
+}

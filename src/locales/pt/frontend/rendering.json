@@ -1,0 +1,32 @@
+{
+  "question": "Precisa pintar a vitrine inteira de novo?",
+  "code": [
+    "Uma lista com etiquetas de nome"
+  ],
+  "chapters": [
+    "Pintar tudo de novo",
+    "Primeiro, um esboço",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Doze preços estão pintados na vitrine da pizzaria.",
+    "change": "Hoje só um deles muda: 90 vira 100.",
+    "wipe": "O dono apaga a vitrine inteira e começa tudo de novo.",
+    "repaint": "Doze preços são pintados outra vez. Onze deles não tinham mudado nada.",
+    "sketch": "Tem um jeito mais esperto. Primeiro, faça um esboço da vitrine nova no papel.",
+    "compare": "Depois compare com o esboço antigo e procure a diferença.",
+    "patch": "Só um preço é diferente, então só um preço é pintado.",
+    "name": "Transformar seus dados no que as pessoas veem na tela se chama rendering.",
+    "react": "O React trabalha como o nosso dono. Faz um esboço novo, compara e muda só o que é diferente.",
+    "keys": "Cada pizza tem sua própria key, uma chave. Assim o React acha a pizza mesmo se a ordem mudar.",
+    "cost": "Fazer esboço é rápido, mas não é de graça. Com milhares de itens, até comparar demora.",
+    "recap": "Um bom rendering em uma frase: mude só o que está diferente."
+  },
+  "words": {
+    "painted": "Pintados",
+    "old": "Esboço antigo",
+    "next": "Esboço novo",
+    "bubble": "Este agora\né 100"
+  }
+}

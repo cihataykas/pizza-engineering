@@ -1,0 +1,34 @@
+{
+  "question": "Comment un seul pochoir fait-il toutes les cartes ?",
+  "code": [
+    "Les valeurs arrivent de l’extérieur"
+  ],
+  "chapters": [
+    "Toujours la même carte",
+    "Laisse un blanc",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Le patron a un pochoir pour les cartes du menu. Un coup de pochoir, et une carte est prête.",
+    "same": "Mais Napoli et 90 sont découpés dedans. Alors toutes les cartes disent la même chose.",
+    "guest": "Un client veut une Funghi, mais la vitrine ne connaît qu’une pizza.",
+    "blank": "Alors le patron découpe deux blancs : un pour le nom, un pour le prix.",
+    "slips": "Maintenant, on glisse un petit papier pour chaque carte. Même pochoir, mais une nouvelle carte à chaque fois.",
+    "name": "En frontend, les valeurs que tu donnes à un component s’appellent des props.",
+    "oneway": "Les props voyagent dans un seul sens : du parent vers la carte, en dessous.",
+    "readonly": "La carte ne doit pas les changer. Ici, elle a écrit son propre prix, et maintenant il est faux.",
+    "ask": "Pour changer un prix, change-le dans la liste du patron. Ensuite, la carte est redessinée.",
+    "more": "Un bout de papier ne porte que des mots. Les props peuvent aussi porter une liste, ou même une fonction.",
+    "recap": "Props en une phrase : le même component, avec des valeurs venues de l’extérieur."
+  },
+  "words": {
+    "want": "Une\nFunghi !",
+    "stencil": "Pochoir",
+    "list": "Liste du patron",
+    "card": "Carte",
+    "text": "texte",
+    "items": "liste",
+    "fn": "fonction"
+  }
+}

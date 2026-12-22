@@ -1,0 +1,45 @@
+{
+  "question": "Wer darf den Tresor öffnen?",
+  "code": [
+    "Wer bist du, und darfst du das?"
+  ],
+  "chapters": [
+    "Eine offene Tür",
+    "Zwei Fragen",
+    "Die richtigen Namen",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "In diese Küche kann jeder einfach hineinlaufen. Sogar ein Fremder.",
+    "recipe": "Der Fremde öffnet den Tresor und liest unser geheimes Soßenrezept.",
+    "badge": "Also stellen wir einen Türsteher hin. Ohne Ausweis kommt keiner mehr rein.",
+    "enter": "Der Kellner hat einen Ausweis. Der Türsteher prüft ihn und macht die Tür auf.",
+    "safe": "Aber den Tresor darf der Kellner nicht öffnen. Das darf nur die Chefin.",
+    "who": "Wer bist du? Das zu prüfen heißt Authentication.",
+    "may": "Was darfst du? Das zu prüfen heißt Authorization.",
+    "codes": "Klappt die erste Prüfung nicht, kommt 401. Klappt die zweite nicht, kommt 403.",
+    "token": "Ein Türsteher merkt sich dein Gesicht. Ein Server nicht. Darum hat jeder Request ein Token dabei.",
+    "hide": "Einen Knopf zu verstecken ist wie ein Bild vor dem Tresor. Das Schloss muss trotzdem prüfen.",
+    "recap": "In einem Satz: Frag erst, wer da ist, und dann, was er darf."
+  },
+  "words": {
+    "ask": "Ausweis?",
+    "none": "Ähm…",
+    "again": "Noch mal den\nAusweis, bitte",
+    "stranger": "Fremder",
+    "waiter": "Kellner",
+    "chef": "Chefin",
+    "kitchen": "Küche",
+    "recipe": "Rezept",
+    "who": "Wer bist du?",
+    "may": "Darfst du das?",
+    "answer": "Antwort",
+    "r0": "Fremder: Tür",
+    "r1": "Kellner: Tresor",
+    "r2": "Chefin: Tresor",
+    "request": "Request",
+    "hidden": "Knopf versteckt",
+    "still": "Server prüft",
+    "secret": "Geheime\nSoße"
+  }
+}

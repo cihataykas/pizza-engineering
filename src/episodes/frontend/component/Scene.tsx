@@ -1,4 +1,5 @@
-import { clamp, during, ramp, type Lang } from '../../../engine/timeline'
+import type { Lang } from '../../../engine/language'
+import { clamp, during, ramp } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
 import { Arrow, Bubble, Cut, Mark, Node, Plate, Tally } from '../../../shop/Labels'
 import { color, orderColor } from '../../../shop/palette'
@@ -6,13 +7,9 @@ import { OWNER, Person } from '../../../shop/People'
 import { menu, MenuCard, PAVEMENT, Storefront } from '../../../shop/Storefront'
 import type { SceneProps } from '../../types'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { hand: 'By hand', fixes: 'Fixes', round: 'Make them\nround!', stencil: 'Stencil', name: 'name', price: 'price', props: 'props' },
-  tr: { hand: 'Elle', fixes: 'Düzeltme', round: 'Yuvarlak\nolsun!', stencil: 'Kalıp', name: 'isim', price: 'fiyat', props: 'props' },
-} satisfies Record<Lang, Record<string, string>>
-
 const PARTS = 4
 /** The card that gets forgotten. */
 const MISSED = 3

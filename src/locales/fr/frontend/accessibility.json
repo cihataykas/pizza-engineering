@@ -1,0 +1,52 @@
+{
+  "question": "Comment commander sans voir le menu ?",
+  "code": [
+    "Utiliser le bon élément"
+  ],
+  "chapters": [
+    "Un menu en images",
+    "Dis ce que c’est",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Ela est aveugle et adore cette pizzeria. Aujourd’hui, Ela veut goûter une nouveauté.",
+    "pictures": "Son téléphone lit le menu à voix haute. Mais le menu n’a que des images : image, image, image.",
+    "sign": "Et le bouton pour commander n’est qu’un dessin. Le téléphone ne sait pas qu’on peut appuyer dessus.",
+    "words": "Alors on écrit des mots derrière chaque image : Funghi, pizza aux champignons, 85.",
+    "button": "Et on met un vrai bouton. Il dit son nom, et qu’on peut appuyer dessus.",
+    "order": "Maintenant, Ela parcourt le menu, entend chaque pizza et en commande une.",
+    "name": "Construire des choses que tout le monde peut utiliser, c’est l’accessibility. L’appli qui lit est un screen reader.",
+    "many": "Ça aide plein de gens : avec un bras dans le plâtre, en plein soleil ou dans un lieu bruyant.",
+    "keyboard": "Essaie : laisse la souris de côté, et n’utilise que Tab et Entrée. Tu peux encore commander ?",
+    "alone": "À la pizzeria, tu peux toujours demander à la serveuse. Une page web n’en a pas, alors prévois l’aide dedans.",
+    "recap": "Accessibility en une phrase : fais en sorte que ça marche pour tout le monde."
+  },
+  "words": {
+    "image": "image",
+    "nothing": "…",
+    "order": "Commande",
+    "button": "Commande, bouton",
+    "what": [
+      "Pizza au salami",
+      "Pizza aux poivrons",
+      "Pizza aux champignons"
+    ],
+    "ordered": "Funghi commandée",
+    "see": "À l’écran",
+    "hear": "Le téléphone dit",
+    "cast": "bras plâtré",
+    "sun": "plein soleil",
+    "noise": "lieu bruyant",
+    "keyboard": "clavier",
+    "contrast": "contraste fort",
+    "captions": "sous-titré",
+    "waiter": "Aide sur place",
+    "page": "Page web",
+    "built": "aide déjà intégrée",
+    "photo": "photo",
+    "told": "photo + texte",
+    "box": "dessin",
+    "real": "bouton"
+  }
+}

@@ -1,4 +1,5 @@
-import { during, ramp, type Lang } from '../../../engine/timeline'
+import { type Lang, percent } from '../../../engine/language'
+import { during, ramp } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
 import { Arrow, Bubble, Cut, Mark, Node, Plate } from '../../../shop/Labels'
 import { color } from '../../../shop/palette'
@@ -7,13 +8,9 @@ import { Pizza } from '../../../shop/Pizza'
 import { Bench, PlainWall } from '../../../shop/Station'
 import type { SceneProps } from '../../types'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { old: 'old', fresh: 'new', salty: 'Too salty!', good: 'Yummy!', sauce: 'New sauce', sad: 'Unhappy', errors: 'Errors', code: 'Code', data: 'Data', oldV: 'old version', newV: 'new version', watch: 'watching' },
-  tr: { old: 'eski', fresh: 'yeni', salty: 'Çok tuzlu!', good: 'Nefis!', sauce: 'Yeni sos', sad: 'Mutsuz', errors: 'Hata', code: 'Kod', data: 'Veri', oldV: 'eski sürüm', newV: 'yeni sürüm', watch: 'izliyoruz' },
-} satisfies Record<Lang, Record<string, string>>
-
 const TABLES = Array.from({ length: 10 }, (_, i) => ({ x: 412 + (i % 5) * 116, y: i < 5 ? 208 : 354 }))
 
 /** How many tables eat the new sauce, in table order. */
@@ -133,7 +130,6 @@ function Canary({ time, opacity }: { time: number; opacity: number }) {
   )
 }
 
-const percent = (value: number, lang: Lang) => (lang === 'tr' ? `%${value}` : `${value}%`)
 
 function Errors({ y, label, errors, ok, w, lang }: { y: number; label: string; errors: number; ok: boolean; w: (typeof words)[Lang]; lang: Lang }) {
   return (

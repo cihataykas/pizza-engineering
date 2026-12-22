@@ -1,0 +1,36 @@
+{
+  "question": "¿Por qué dibujar la ficha una sola vez?",
+  "code": [
+    "Una ficha, usada dos veces"
+  ],
+  "chapters": [
+    "Ficha por ficha",
+    "Haz una plantilla",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "El dueño hace fichas de pizzas para la ventana de la pizzería.",
+    "first": "Cada ficha necesita un marco, un dibujo, un nombre y un precio.",
+    "rest": "Con cinco fichas, son 20 cosas que dibujar a mano.",
+    "round": "Ahora el dueño quiere etiquetas de precio redondas. Hay que arreglar todas las fichas.",
+    "missed": "Es fácil olvidarse de una, y entonces la ventana queda rara.",
+    "stencil": "Así que el dueño hace una plantilla y deja en blanco lo que cambia.",
+    "stamp": "Escribes un nombre y un precio, y la ficha está lista. Y luego, la siguiente.",
+    "change": "¿Etiquetas redondas? Cambias la plantilla una vez, y cambian todas las fichas.",
+    "name": "En frontend, esta plantilla se llama component. Lo escribes una vez y lo usas muchas.",
+    "props": "Los valores que llenan los espacios en blanco se llaman props.",
+    "nesting": "Un component puede tener otros dentro: el menú tiene fichas, y la ficha, una etiqueta.",
+    "alive": "Una ficha impresa no cambia nunca. Un component está vivo: cambia cuando cambian sus props.",
+    "recap": "Component en una frase: haz una pieza una vez y úsala muchas."
+  },
+  "words": {
+    "hand": "A mano",
+    "fixes": "Arreglos",
+    "round": "¡Que sean\nredondas!",
+    "stencil": "Plantilla",
+    "name": "nombre",
+    "price": "precio",
+    "props": "props"
+  }
+}

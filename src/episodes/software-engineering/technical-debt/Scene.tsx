@@ -1,4 +1,5 @@
-import { clamp, during, ease, follow, mix, ramp, type Lang } from '../../../engine/timeline'
+import { inLang, type Lang } from '../../../engine/language'
+import { clamp, during, ease, follow, mix, ramp } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
 import { CleanPlate, DirtyPile, Sink } from '../../../shop/Dishes'
 import { COUNTER_Y } from '../../../shop/Kitchen'
@@ -10,12 +11,9 @@ import { Bench, PlainWall } from '../../../shop/Station'
 import type { SceneProps } from '../../types'
 import { COOKING, extraMinutes, ordersPerHour, pileAfter, RUSH } from './pile'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { days: 'Monday,Tuesday,Wednesday,Thursday', short: 'Mon,Tue,Wed,Thu', rate: 'orders / hour', with: 'We wash up', without: 'We skip it', clean: 'Clean', cook: 'cooking', interest: 'interest', usual: 'usual', tonight: 'Tonight', after: 'The days after', copied: 'Copied code', tests: 'No tests', quick: 'Quick fix', orders: 'orders an hour', sink: 'one sink of dishes', dishes: 'Dishes', speed: 'Orders / hour', list: 'To pay back', one: 'Menu price', two: 'Missing tests', app: 'pizza-app' },
-  tr: { days: 'Pazartesi,Salı,Çarşamba,Perşembe', short: 'Pzt,Sal,Çar,Per', rate: 'sipariş / saat', with: 'Yıkarsak', without: 'Ertelersek', clean: 'Temiz', cook: 'pişirme', interest: 'faiz', usual: 'normal', tonight: 'Bu akşam', after: 'Sonraki günler', copied: 'Kopya kod', tests: 'Test yok', quick: 'Geçici çözüm', orders: 'sipariş, her saat', sink: 'bir lavabo bulaşık', dishes: 'Bulaşık', speed: 'Sipariş / saat', list: 'Ödenecekler', one: 'Menü fiyatı', two: 'Eksik testler', app: 'pizza-app' },
-} satisfies Record<Lang, Record<string, string>>
 type Words = (typeof words)[Lang]
 
 const TOP = COUNTER_Y - 7
@@ -101,10 +99,10 @@ export function Scene({ time, lang }: SceneProps) {
 
       <Board>
         {time < at('morning') ? <Tonight time={time} w={w} />
-          : time < at('slow') ? <Minutes time={time} w={w} unit={minutes[lang]} />
+          : time < at('slow') ? <Minutes time={time} w={w} unit={inLang(minutes, lang)} />
           : time < at('name') ? <Days time={time} w={w} />
           : time < at('interest') || time >= at('recap') ? <Deal time={time} w={w} />
-          : time < at('program') ? <Minutes time={time} w={w} unit={minutes[lang]} named />
+          : time < at('program') ? <Minutes time={time} w={w} unit={inLang(minutes, lang)} named />
           : time < at('fair') ? <InProgram time={time} w={w} />
           : time < at('pay') ? <Fair time={time} w={w} />
           : time < at('hidden') ? <Meters pile={pile} rate={rate} w={w} />

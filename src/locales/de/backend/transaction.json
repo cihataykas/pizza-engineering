@@ -1,0 +1,37 @@
+{
+  "question": "Und wenn der Ofen kaputtgeht, nachdem du bezahlt hast?",
+  "code": [
+    "Drei Schritte, die als einer zählen"
+  ],
+  "chapters": [
+    "Ein halbes Geschäft",
+    "Alles oder nichts",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Ada zahlt 90 für eine Pizza. Das Geld kommt in die Kasse.",
+    "fail": "Dann geht der Ofen kaputt. Das Geld ist weg, und eine Pizza gibt es nicht.",
+    "half": "Nur die Hälfte hat geklappt. Das will niemand.",
+    "tray": "Neue Regel: Das Geld wartet auf einem Tablett, bis die Pizza fertig ist.",
+    "undo": "Geht der Ofen jetzt kaputt, bekommt Ada ihr Geld zurück. Alles ist wieder wie vorher.",
+    "done": "Geht alles gut, werden Geld und Pizza im selben Moment getauscht.",
+    "name": "Das heißt Transaction: ein paar Schritte, die zusammen als einer zählen.",
+    "words": "Commit heißt: Alles gilt. Rollback heißt: Alles zurück.",
+    "others": "Unser Tablett kann jeder sehen. In einer Datenbank sehen die anderen nichts, was erst halb fertig ist.",
+    "outside": "Und ein Rollback wirkt nur in der Datenbank. Eine verschickte E-Mail holt er nicht zurück.",
+    "recap": "Transaction in einem Satz: alle Schritte oder gar keiner."
+  },
+  "words": {
+    "angry": "Wo bleibt\ndie Pizza?",
+    "fine": "Keine Pizza,\nkein Problem",
+    "guest": "Ada",
+    "till": "Kasse",
+    "orders": "Bestellt",
+    "others": "Was andere sehen",
+    "inside": "Was wir tun",
+    "draft": "noch offen",
+    "mail": "Mail verschickt",
+    "undo": "zurück"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "question": "Comment trouver un manteau parmi 500 ?",
+  "code": [
+    "D’un nom à une patère"
+  ],
+  "chapters": [
+    "500 manteaux",
+    "Additionne les lettres",
+    "Deux manteaux, une patère",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "500 manteaux pendent à l’entrée. Ada veut le sien, alors on les regarde un par un.",
+    "idea": "Et si le nom lui-même nous disait sur quelle patère chercher ?",
+    "sum": "Donne un nombre à chaque lettre et additionne. Ada, c’est 1, 4 et 1. Ça fait 6 : patère 6.",
+    "digit": "Leo donne 32. On n’a que dix patères, alors on garde le dernier chiffre : patère 2.",
+    "find": "Ada revient. On refait le même calcul, on retrouve 6, et on va droit à son manteau.",
+    "crash": "Voilà Efe. 5, 6 et 5 font 16. C’est encore la patère 6, et elle est prise !",
+    "share": "Pas de souci : les deux y pendent, avec leur nom. On regarde deux manteaux, pas 500.",
+    "name": "C’est une hash map. Le nom est la key, le manteau est la value, et notre règle est la hash function.",
+    "computer": "Les ordinateurs s’en servent sans arrêt. Un pseudo entre, le bon profil sort, sans aucune recherche.",
+    "grow": "Si trop de manteaux partagent une patère, ça ralentit. Alors la hash map ajoute des patères et replace tout le monde.",
+    "sorted": "Et les patères ne sont pas dans l’ordre alphabétique. Pour ça, il faut une liste triée.",
+    "recap": "Hash map en une phrase : le nom te dit où regarder, donc tu ne cherches jamais."
+  },
+  "words": {
+    "mine": "Mon manteau,\nmerci !",
+    "checked": "Manteaux vus",
+    "which": "C’est\noù ?",
+    "hook": "patère",
+    "last": "le dernier",
+    "back": "Me revoilà !",
+    "taken": "C’est\npris !",
+    "thanks": "Merci !",
+    "key": "key",
+    "value": "value",
+    "rule": "hash function",
+    "coat": "manteau",
+    "profile": "profil",
+    "user": "Pseudo",
+    "most": "Max sur une patère",
+    "hooks": "patères",
+    "order": "Par patère",
+    "abc": "De A à Z",
+    "look": "2 manteaux à voir",
+    "name": "nom",
+    "never": "direct !",
+    "found": "Trouvé"
+  }
+}

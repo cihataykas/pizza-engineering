@@ -1,0 +1,49 @@
+{
+  "question": "Qui apporte un four au chef ?",
+  "code": [
+    "Donner un four au chef"
+  ],
+  "chapters": [
+    "Le four encastré",
+    "Apporte-le de l’extérieur",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Ce chef construit d’abord un four en briques, dans le comptoir. Toujours le même.",
+    "stuck": "Puis on achète un four électrique. Mais pour s’en servir, il faut casser tout le comptoir.",
+    "hand": "Alors on fait l’inverse. Le chef dit juste : il me faut un four. Quelqu’un en apporte un.",
+    "swap": "En briques aujourd’hui, électrique demain. Le chef travaille exactement pareil.",
+    "toy": "Et pour s’entraîner, on apporte un four jouet. Il est sans danger et prêt tout de suite.",
+    "name": "C’est la dependency injection. Le four est la dependency. Le donner au chef, c’est l’injection.",
+    "test": "Les développeurs adorent ça pour les tests. On met une fausse banque, et aucun vrai argent ne bouge.",
+    "who": "À la pizzeria, des gens portent le four. Dans un programme, un seul endroit, au départ, distribue toutes les pièces.",
+    "shape": "Chaque pièce doit s’adapter : la même porte, le même bouton. Dans le code, cette forme est une interface.",
+    "real": "Et un four jouet ne prouve pas tout. Cuis une vraie pizza avant d’ouvrir.",
+    "recap": "Dependency injection en une phrase : ne construis pas ce qu’il te faut, demande qu’on te le donne."
+  },
+  "words": {
+    "built": "Je l’ai fait\nmoi-même !",
+    "stuck": "Il est collé\nà moi !",
+    "need": "Il me faut\nun four.",
+    "ding": "Ding !\nPrêt !",
+    "raw": "Encore\ncru…",
+    "yum": "Ça, c’est\nune pizza !",
+    "cook": "chef",
+    "brick": "four briques",
+    "electric": "four électrique",
+    "toy": "four jouet",
+    "fire": "feu de camp",
+    "any": "un four ?",
+    "pay": "paiements",
+    "bank": "vraie banque",
+    "fake": "fausse banque",
+    "start": "départ",
+    "oven": "four",
+    "bankShort": "banque",
+    "mail": "e-mail",
+    "news": "infos",
+    "practice": "rapide et sûr",
+    "truth": "le vrai goût"
+  }
+}

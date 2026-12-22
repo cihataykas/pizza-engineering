@@ -1,0 +1,40 @@
+{
+  "question": "Como achar a pizzaria só pelo nome?",
+  "code": [
+    "O registro por trás do nome"
+  ],
+  "chapters": [
+    "Nome não é endereço",
+    "Pergunte no balcão de informações",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Você quer comer na Pizza Napoli. Só que você só sabe o nome.",
+    "need": "Um táxi não consegue ir até um nome. Ele precisa de um endereço.",
+    "ask": "Então você pergunta no balcão de informações. Está na agenda deles: Rua do Forno, 12.",
+    "go": "Você anota num papel, e o táxi leva você até lá.",
+    "again": "Da próxima vez, você nem precisa perguntar. É só olhar o papel.",
+    "name": "Na internet, esse balcão se chama DNS. Ele transforma um nome em um endereço IP.",
+    "chain": "Um balcão não sabe todos os nomes. Ele pergunta a outros, passo a passo, até alguém saber.",
+    "move": "Quando a pizzaria se muda, quem tem um papel velho ainda vai parar na rua antiga.",
+    "ttl": "Por isso o papel tem prazo de validade, chamado TTL. Deixe o prazo curto antes de se mudar.",
+    "many": "Uma pizzaria tem um endereço só. Na internet, um nome pode apontar para muitos servidores.",
+    "recap": "DNS em uma frase: a agenda de endereços da internet."
+  },
+  "words": {
+    "where": "Pizza Napoli?",
+    "to": "Qual endereço?",
+    "answer": "Rua do Forno, 12",
+    "note": "R. do Forno 12",
+    "gone": "Ué, cadê?",
+    "name": "Nome",
+    "book": "Agenda",
+    "address": "Endereço",
+    "noteTitle": "Papel",
+    "street": "Rua do Forno, 12",
+    "old": "papel velho",
+    "fresh": "novo endereço",
+    "left": "s restantes"
+  }
+}

@@ -1,4 +1,5 @@
-import { clamp, during, ease, mix, ramp, type Lang } from '../../../engine/timeline'
+import type { Lang } from '../../../engine/language'
+import { clamp, during, ease, mix, ramp } from '../../../engine/timeline'
 import { Board } from '../../../shop/Board'
 import { Arrow, Cut, Mark, Node, Plate } from '../../../shop/Labels'
 import { color, orderColor } from '../../../shop/palette'
@@ -7,13 +8,9 @@ import { Pizza } from '../../../shop/Pizza'
 import { MainKitchen, OrderBook, Park, Truck } from '../../../shop/Truck'
 import type { SceneProps } from '../../types'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { book: 'Truck’s book', kitchen: 'Main kitchen', wait: 'waiting', sent: 'sent', truck: 'Truck', large: 'large', small: 'small', wins: 'wins', noBook: 'no book' },
-  tr: { book: 'Kamyonun defteri', kitchen: 'Ana mutfak', wait: 'bekliyor', sent: 'gitti', truck: 'Kamyon', large: 'büyük', small: 'küçük', wins: 'kazandı', noBook: 'defter yok' },
-} satisfies Record<Lang, Record<string, string>>
-
 const [TRUCK, KITCHEN] = [214, 838]
 const MAST = [78, 96] as const
 const ROOF = [774, 130] as const

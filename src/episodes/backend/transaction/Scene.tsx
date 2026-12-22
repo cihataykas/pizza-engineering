@@ -1,4 +1,5 @@
-import { clamp, during, ease, mix, ramp, type Lang } from '../../../engine/timeline'
+import type { Lang } from '../../../engine/language'
+import { clamp, during, ease, mix, ramp } from '../../../engine/timeline'
 import { Coin, Till } from '../../../shop/Backroom'
 import { Board } from '../../../shop/Board'
 import { COUNTER_Y } from '../../../shop/Kitchen'
@@ -9,13 +10,9 @@ import { Pizza } from '../../../shop/Pizza'
 import { Room } from '../../../shop/Room'
 import type { SceneProps } from '../../types'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { angry: 'Where is\nmy pizza?', fine: 'No pizza,\nno problem', guest: 'Ada', till: 'Till', orders: 'Orders', others: 'What others see', inside: 'What we are doing', draft: 'not final', mail: 'Email sent', undo: 'undo' },
-  tr: { angry: 'Pizzam\nnerede?', fine: 'Param\nbende', guest: 'Ada', till: 'Kasa', orders: 'Sipariş', others: 'Başkaları bunu görür', inside: 'Bizim yaptığımız', draft: 'kesin değil', mail: 'E-posta gitti', undo: 'geri al' },
-} satisfies Record<Lang, Record<string, string>>
-
 const [ADA, TILL, TRAY, COOK] = [156, 398, 500, 600] as const
 const PRICE = 90
 const MONEY = { guest: 200, till: 500 }

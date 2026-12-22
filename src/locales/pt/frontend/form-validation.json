@@ -1,0 +1,41 @@
+{
+  "question": "Quem percebe o erro na comanda?",
+  "code": [
+    "Regras que o navegador confere"
+  ],
+  "chapters": [
+    "Vai e volta, vai e volta",
+    "Confira aqui mesmo",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Um cliente preenche a comanda, mas esquece de dizer quantas pizzas quer.",
+    "trip": "A comanda vai para a cozinha. O chef lê e manda de volta. Lá se foram dois minutos.",
+    "again": "Agora o cliente escreve 0. A comanda vai de novo e volta de novo.",
+    "check": "Então a gente confere a comanda aqui mesmo, antes de sair. Linha certa ganha um visto.",
+    "note": "Linha errada ganha um recado do lado. Ele diz como consertar: de 1 a 10.",
+    "fixed": "O cliente escreve 2. Agora a comanda vai uma vez só.",
+    "name": "Conferir o que as pessoas digitam antes de usar se chama form validation.",
+    "kind": "Faça isso com gentileza. Confira a linha quando o cliente terminar, não na primeira letra.",
+    "server": "Na internet, qualquer um pode mandar uma comanda sem passar pela vitrine. Então a cozinha também confere.",
+    "both": "A vitrine confere para ajudar. A cozinha confere para proteger.",
+    "recap": "Form validation em uma frase: pegue o erro cedo e diga como consertar."
+  },
+  "words": {
+    "name": "Nome",
+    "pizza": "Pizza",
+    "count": "Quantas",
+    "hint": "De 1 a 10",
+    "many": "Quantas?",
+    "window": "Vitrine",
+    "kitchen": "Cozinha",
+    "lost": "Perdido",
+    "order": "Pedir",
+    "someone": "Outra pessoa",
+    "early": "digitando",
+    "late": "terminou",
+    "helpful": "ajudar",
+    "safe": "proteger"
+  }
+}

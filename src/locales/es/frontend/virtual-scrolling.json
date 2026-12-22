@@ -1,0 +1,40 @@
+{
+  "question": "¿Hay que colgar las 10.000 fichas?",
+  "code": [
+    "Dibuja solo lo que se ve"
+  ],
+  "chapters": [
+    "Diez mil fichas",
+    "Cuelga solo lo que se ve",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Este menú tiene 10.000 pizzas, y todas las fichas ya están en la pizzería.",
+    "all": "El dueño cuelga todas las fichas. Ahora moverlas un poquito es lento y pesado.",
+    "see": "Pero mira la ventana: solo se ven 4 fichas. Las demás cuelgan donde nadie mira.",
+    "only": "Así que cuelga solo las 4 de la ventana, más una arriba y otra abajo. Son 6.",
+    "move": "Cuando el cliente baja por la lista, una ficha se va por arriba y otra nueva llega por abajo.",
+    "height": "El espacio vacío sigue tan alto como la lista entera. Así la barra de scroll no miente.",
+    "name": "Esto se llama virtual scrolling: una lista larga, pero solo se dibuja un trocito.",
+    "versus": "No es infinite loading. Aquel trata de traer las fichas. Este, de dibujarlas.",
+    "find": "En la pizzería puedes mirar en el cajón. El buscador del navegador no encuentra una ficha sin dibujar.",
+    "recap": "Virtual scrolling en una frase: dibuja solo lo que la gente puede ver."
+  },
+  "words": {
+    "heavy": "¡Qué peso!",
+    "hung": "Dibujadas",
+    "seen": "Se ven",
+    "all": "Fichas en total",
+    "above": "fichas más arriba",
+    "fetch": "traer",
+    "draw": "dibuja",
+    "kitchen": "Cocina",
+    "list": "Lista",
+    "screen": "Pantalla",
+    "search": "Buscar",
+    "none": "no aparece",
+    "exists": "en la lista",
+    "drawn": "en la página"
+  }
+}
