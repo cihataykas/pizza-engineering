@@ -1,0 +1,44 @@
+{
+  "question": "¿Por qué hacerlo otra vez si nada cambió?",
+  "code": [
+    "Otra vez, solo si cambian las props"
+  ],
+  "chapters": [
+    "Hacerlo todo otra vez",
+    "Primero pregunta",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "El dueño cambia una sola cosa: la sopa del día.",
+    "redo": "Entonces la cocina lo hace todo otra vez: la sopa, la ensalada y la salsa.",
+    "waste": "Pero la ensalada y la salsa quedaron igual que antes. Ese trabajo no sirvió de nada.",
+    "ask": "Hagamos primero una pregunta: ¿los ingredientes son los mismos que la última vez?",
+    "keep": "¿Son los mismos? Entonces servimos el plato que ya está listo.",
+    "make": "¿No son los mismos? Solo entonces lo hacemos otra vez.",
+    "name": "Guardar un resultado para volver a usarlo se llama memoization.",
+    "memo": "Con memo, React se salta un component si sus props son las mismas que antes.",
+    "twins": "Cuidado. Dos listas de compras con las mismas palabras siguen siendo dos listas. React ve una nueva.",
+    "cost": "Guardar y comparar también tienen un precio. Si la tarea es pequeña, hazla otra vez y ya.",
+    "compiler": "Hoy, una herramienta llamada React Compiler puede añadir esto por ti.",
+    "recap": "Memoization en una frase: si nada cambió, usa lo que ya está listo."
+  },
+  "words": {
+    "soup": "Sopa",
+    "salad": "Ensalada",
+    "sauce": "Salsa",
+    "tomato": "Tomate",
+    "lentil": "Lenteja",
+    "today": "Hoy:",
+    "same": "¿Igual?",
+    "work": "Hechos",
+    "ready": "Listo",
+    "again": "Hazlo",
+    "list": [
+      "Leche",
+      "Huevos"
+    ],
+    "tiny": "Pequeña",
+    "big": "Grande"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "question": "Warum zeichnen wir erst auf Papier, bevor wir das Fenster anfassen?",
+  "code": [
+    "Gleicher Platz, anderes Ding"
+  ],
+  "chapters": [
+    "Echte Dinge sind schwer",
+    "Von oben vergleichen",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "In unserem Fenster stehen echte Dinge: ein Schild und ein Regal mit drei Pizzen.",
+    "heavy": "Echte Dinge zu tragen ist langsam und anstrengend. Auf Papier zeichnen geht schnell.",
+    "copy": "Darum hat die Chefin eine Kopie auf Papier. Sie zeigt, was da ist und was worin steckt.",
+    "second": "Etwas soll sich ändern. Die Chefin zeichnet eine zweite Kopie und vergleicht beide von oben nach unten.",
+    "same-kind": "Da war ein Schild, und da ist immer noch ein Schild. Also bleibt es, nur der Text ändert sich.",
+    "other-kind": "Da war ein Regal, aber jetzt ist da ein Tisch. Also kommt das Regal weg, mit allem, was darauf steht.",
+    "name": "Die Kopie auf Papier heißt Virtual DOM. Die echte Seite im Browser ist das DOM.",
+    "compare": "Die alte Kopie mit der neuen zu vergleichen heißt Reconciliation.",
+    "forget": "Was wegkommt, vergisst auch alles. Wird ein Textfeld ersetzt, ist der getippte Text verloren.",
+    "cost": "Das Virtual DOM kann nicht zaubern. Auch Zeichnen und Vergleichen brauchen Zeit.",
+    "recap": "Das Virtual DOM in einem Satz: auf Papier vergleichen, dann nur anfassen, was anders ist."
+  },
+  "words": {
+    "before": "Offen",
+    "now": "Party!",
+    "window": "Fenster",
+    "sign": "Schild",
+    "shelf": "Regal",
+    "table": "Tisch",
+    "real": "Tragen",
+    "paper": "Zeichnen",
+    "old": "Vorher",
+    "next": "Nachher",
+    "stays": "bleibt",
+    "goes": "weg",
+    "draw": "Zeichnen",
+    "compare": "Vergleichen",
+    "change": "Ändern",
+    "typed": "Hallo A",
+    "heavy": "Schwer!"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "question": "Comment un petit papier devient-il une vraie pizza ?",
+  "code": [
+    "Un ticket pour une table"
+  ],
+  "chapters": [
+    "Le papier, ça ne se mange pas",
+    "Des tickets dans un ticket",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Un client commande une pizza. La serveuse ne la fait pas cuire. Elle écrit un ticket.",
+    "slip": "Le ticket dit ce qu’on veut : une pizza avec de la sauce, du fromage et des olives.",
+    "bake": "Un ticket, ça ne se mange pas. La cuisine le lit et prépare la vraie pizza.",
+    "nest": "Un ticket peut en contenir d’autres. Celui-ci est pour toute une table : deux pizzas et une boisson.",
+    "blank": "Il peut aussi avoir une case vide. Le nom du client s’écrit au dernier moment.",
+    "name": "Dans React, ce ticket s’appelle JSX. Il décrit ce qu’on doit voir à l’écran.",
+    "looks": "Il ressemble au HTML, la langue des pages web. Mais il s’écrit à l’intérieur du JavaScript.",
+    "translate": "Un navigateur ne sait pas lire le JSX. Alors un outil le traduit avant la mise en ligne de la page.",
+    "what": "Toi, tu dis seulement ce que tu veux voir. React trouve comment l’afficher.",
+    "fresh": "La serveuse écrit un ticket par commande. React, lui, en reçoit un nouveau à chaque changement.",
+    "recap": "JSX en une phrase : une note qui dit à quoi l’écran doit ressembler."
+  },
+  "words": {
+    "order": "Une pizza,\nmerci !",
+    "slip": "Ticket",
+    "kitchen": "Cuisine",
+    "real": "Vraie pizza",
+    "parts": [
+      "Sauce",
+      "Fromage",
+      "Olives"
+    ],
+    "table": "Table",
+    "drink": "Boisson",
+    "guest": "Client",
+    "tool": "Traducteur",
+    "browser": "Navigateur",
+    "what": "Quoi ?",
+    "how": "Comment ?",
+    "you": "Toi",
+    "anew": "Nouveau"
+  }
+}

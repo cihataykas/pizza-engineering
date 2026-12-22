@@ -1,0 +1,40 @@
+{
+  "question": "¿De quién es la nota cuando la fila se mueve?",
+  "code": [
+    "Una key que es del cliente"
+  ],
+  "chapters": [
+    "Por su lugar",
+    "Por su nombre",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Tres clientes esperan en fila. Encima de cada uno cuelga una nota con lo que quiere.",
+    "place": "Reconocemos las notas por su lugar: primera, segunda, tercera.",
+    "jump": "Llega un cliente nuevo y se pone al frente. Ahora todos están un lugar más atrás.",
+    "wrong": "Pero las notas no se movieron. Ahora todas cuelgan sobre el cliente equivocado.",
+    "tag": "Empecemos de nuevo. Cada cliente lleva una etiqueta con su nombre, y su nota lleva el mismo.",
+    "again": "El cliente nuevo se pone otra vez al frente. Ahora cada nota sigue a su cliente.",
+    "name": "En una lista de React, esta etiqueta se llama key. Le dice a React cuál es cuál.",
+    "index": "Si usas como key el lugar en la fila, vuelve el mismo error de antes.",
+    "random": "Una key al azar cada vez también es mala. React cree que todos son nuevos y empieza de cero.",
+    "good": "Una buena key es de la cosa misma y nunca cambia, como un número de pedido.",
+    "scope": "Dos personas pueden llamarse igual. Dos keys de una misma lista, nunca.",
+    "recap": "Keys en una frase: reconoce las cosas por quiénes son, no por dónde están."
+  },
+  "words": {
+    "wishes": [
+      "Sin olivas",
+      "Más queso",
+      "Caliente"
+    ],
+    "small": "Pequeña",
+    "place": "Lugar",
+    "note": "Nota",
+    "wrong": "¡Esa no\nes mía!",
+    "name": "Nombre",
+    "list": "Lista",
+    "number": "Pedido"
+  }
+}

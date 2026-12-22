@@ -1,0 +1,38 @@
+{
+  "question": "Wie kommt eine Nachricht zum Koch, ohne durch alle Hände zu gehen?",
+  "code": [
+    "Einmal sagen, überall darunter lesen"
+  ],
+  "chapters": [
+    "Von Hand zu Hand",
+    "Sag es einmal",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Die Chefin hat eine Nachricht: Heute Abend zünden wir Kerzen an. Nur der Koch ganz hinten braucht sie.",
+    "pass": "Der Zettel geht von Hand zu Hand. Drei Leute tragen ihn, aber keiner von ihnen braucht ihn.",
+    "more": "Morgen gibt es noch mehr Zettel. Bald haben in der Mitte alle die Hände voll.",
+    "speaker": "Nehmen wir einen Funkkanal. Die Chefin sagt es einmal, und der Koch hat einen Knopf im Ohr.",
+    "free": "Die Leute in der Mitte tragen jetzt nichts mehr. Sie machen einfach ihre eigene Arbeit.",
+    "change": "Der Plan ändert sich? Alle, die zuhören, wissen es sofort.",
+    "drilling": "Props durch Components zu reichen, die sie gar nicht brauchen, heißt Prop Drilling.",
+    "name": "Der Funkkanal heißt Context. Jede Component darunter kann zuhören.",
+    "good": "Er ist gut für Dinge, die viele brauchen: die Sprache, die Farben, wer angemeldet ist.",
+    "cost": "Ändert sich der Wert, gibt es für alle Zuhörer einen neuen Render. Bei ein, zwei Schritten sind einfache Props klarer.",
+    "recap": "Context in einem Satz: oben einmal sagen, darunter überall hören."
+  },
+  "words": {
+    "candles": "Kerzen!",
+    "lamps": "Lampen!",
+    "owner": "Chefin",
+    "cook": "Koch",
+    "what": "Nicht für mich",
+    "channel": "Kanal",
+    "good": [
+      "Sprache",
+      "Farben",
+      "Wer da ist"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "question": "¿Quién prende la radio y quién la apaga?",
+  "code": [
+    "Prende al abrir, apaga al cerrar"
+  ],
+  "chapters": [
+    "Una radio de más",
+    "Al abrir y al cerrar",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Al chef le gusta trabajar con música, y escribe en la receta: prende una radio.",
+    "more": "Pero la receta se repite con cada pizza. Así que cada pizza prende una radio más.",
+    "loud": "Tres pizzas, tres radios. Ahora nadie puede oír a los clientes.",
+    "once": "Saquémoslo de la receta. Prende una sola radio, después de abrir el local.",
+    "close": "Y anota también cómo recoger: cuando el local cierra, apaga la radio.",
+    "station": "¿Los clientes quieren otra emisora? Primero apaga la vieja y luego prende la nueva.",
+    "name": "En React esto se llama useEffect. Es para cosas fuera de React, como un temporizador o un chat.",
+    "list": "Le das una lista de lo que necesita vigilar. Si nada de la lista cambió, no se ejecuta otra vez.",
+    "cleanup": "Apagar la radio se llama cleanup. Si lo olvidas, las conexiones viejas siguen abiertas.",
+    "without": "Muchas cosas no lo necesitan. Para sumar una cuenta, súmala durante el render y listo.",
+    "recap": "useEffect en una frase: empieza algo fuera, y recoge cuando termines."
+  },
+  "words": {
+    "radio": "Radio",
+    "shop": "Local",
+    "open": "Abierto",
+    "closed": "Cerrado",
+    "hello": "¡¿Hola?!",
+    "on": "prende",
+    "off": "apaga",
+    "list": "Lista",
+    "same": "igual",
+    "skip": "se salta",
+    "changed": "cambió",
+    "again": "otra vez",
+    "forgot": "se olvidó",
+    "bill": "Cuenta"
+  }
+}

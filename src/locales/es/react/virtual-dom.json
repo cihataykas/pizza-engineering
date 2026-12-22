@@ -1,0 +1,44 @@
+{
+  "question": "¿Por qué dibujar en papel antes de tocar la ventana?",
+  "code": [
+    "El mismo lugar, otro tipo de cosa"
+  ],
+  "chapters": [
+    "Las cosas reales pesan",
+    "Compara desde arriba",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "En nuestra ventana hay cosas reales: un letrero y un estante con tres pizzas.",
+    "heavy": "Mover cosas reales es lento y cansado. Dibujar en papel es rápido.",
+    "copy": "Por eso el dueño tiene una copia en papel. Muestra qué hay, y qué está dentro de qué.",
+    "second": "Algo tiene que cambiar. El dueño dibuja otra copia y compara las dos desde arriba.",
+    "same-kind": "Había un letrero, y sigue habiendo un letrero. Así que se queda, y solo cambia su texto.",
+    "other-kind": "Había un estante, pero ahora hay una mesa. Así que el estante se va, con todo lo que tiene.",
+    "name": "La copia en papel se llama virtual DOM. La página real en el navegador es el DOM.",
+    "compare": "Comparar la copia vieja con la nueva se llama reconciliation.",
+    "forget": "Lo que se va también olvida. Si se cambia un cuadro de texto por otro, se pierde lo que escribiste.",
+    "cost": "El virtual DOM no es magia. Dibujar y comparar también llevan tiempo.",
+    "recap": "El virtual DOM en una frase: compara en papel y toca solo lo que es distinto."
+  },
+  "words": {
+    "before": "Abierto",
+    "now": "¡Fiesta!",
+    "window": "Ventana",
+    "sign": "Letrero",
+    "shelf": "Estante",
+    "table": "Mesa",
+    "real": "Mover",
+    "paper": "Dibujar",
+    "old": "Antes",
+    "next": "Después",
+    "stays": "queda",
+    "goes": "se va",
+    "draw": "Dibuja",
+    "compare": "Compara",
+    "change": "Cambia",
+    "typed": "Hola A",
+    "heavy": "¡Pesa!"
+  }
+}

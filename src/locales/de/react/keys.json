@@ -1,0 +1,40 @@
+{
+  "question": "Wem gehört der Zettel, wenn die Schlange weiterrückt?",
+  "code": [
+    "Ein Key, der zum Gast gehört"
+  ],
+  "chapters": [
+    "Am Platz erkannt",
+    "Am Namen erkannt",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Drei Gäste stehen in der Schlange. Über jedem hängt ein Zettel mit seinem Wunsch.",
+    "place": "Wir erkennen die Zettel an ihrem Platz: erster, zweiter, dritter.",
+    "jump": "Ganz vorn kommt ein neuer Gast dazu. Jetzt stehen alle einen Platz weiter hinten.",
+    "wrong": "Aber die Zettel sind nicht mitgegangen. Jetzt hängen alle über dem falschen Gast.",
+    "tag": "Noch mal von vorn. Jeder Gast bekommt ein Namensschild, und derselbe Name kommt auf seinen Zettel.",
+    "again": "Wieder stellt sich der neue Gast nach vorn. Diesmal folgt jeder Zettel seinem Gast.",
+    "name": "In einer Liste in React heißt dieses Namensschild Key. Daran erkennt React, was was ist.",
+    "index": "Nimmst du den Platz in der Schlange als Key, ist der alte Fehler wieder da.",
+    "random": "Jedes Mal ein neuer, zufälliger Key ist auch schlecht. React hält alle für neu und fängt von vorn an.",
+    "good": "Ein guter Key gehört zur Sache selbst und ändert sich nie, so wie eine Bestellnummer.",
+    "scope": "Zwei Leute können gleich heißen. Aber in einer Liste dürfen zwei Keys nie gleich sein.",
+    "recap": "Keys in einem Satz: Erkenne Dinge daran, was sie sind, nicht daran, wo sie stehen."
+  },
+  "words": {
+    "wishes": [
+      "Ohne Oliven",
+      "Mehr Käse",
+      "Sehr heiß"
+    ],
+    "small": "Eine kleine",
+    "place": "Platz",
+    "note": "Zettel",
+    "wrong": "Das ist nicht\nmeiner!",
+    "name": "Name",
+    "list": "Liste",
+    "number": "Nummer"
+  }
+}

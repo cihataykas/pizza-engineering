@@ -1,0 +1,36 @@
+{
+  "question": "Por que planejar antes de mexer na vitrine?",
+  "code": [
+    "Duas mudanças, um render só"
+  ],
+  "chapters": [
+    "Três idas até a vitrine",
+    "Primeiro planeje, depois mude",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Tem três cartões do menu na vitrine.",
+    "notes": "Três recados chegam juntos: uma pizza nova, um preço novo, um nome novo.",
+    "messy": "O dono corre até a vitrine três vezes. No meio disso, os clientes veem tudo pela metade.",
+    "plan": "Agora o dono lê os três recados primeiro e desenha um plano só, lá atrás.",
+    "hidden": "Ninguém lá fora vê o plano. Se estiver errado, é só jogar no lixo.",
+    "once": "Depois ele vai uma vez só até a vitrine, e tudo muda no mesmo instante.",
+    "render": "Fazer o plano se chama render. O React pergunta aos seus components o que deve aparecer na tela.",
+    "commit": "Levar o plano até a vitrine se chama commit. Só agora a página muda.",
+    "batch": "Três recados dividiram um plano só. Isso se chama batching e poupa muito trabalho.",
+    "same": "Nem todo plano vai parar na vitrine. Se nada está diferente, o React não mexe na página.",
+    "fast": "Nosso dono faz isso algumas vezes por dia. O React consegue fazer muitas vezes num segundo.",
+    "recap": "Render e commit em uma frase: planeje lá atrás e depois mude tudo de uma vez."
+  },
+  "words": {
+    "trips": "Idas",
+    "notes": "Recados",
+    "plan": "Plano",
+    "window": "Vitrine",
+    "odd": "Essa é\na Napoli?",
+    "same": "Nada novo",
+    "stay": "Não vai",
+    "second": "1 segundo"
+  }
+}

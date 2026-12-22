@@ -1,0 +1,41 @@
+{
+  "question": "On cuisine en cuisine ou à table ?",
+  "code": [
+    "Préparé en cuisine, avec une partie vivante"
+  ],
+  "chapters": [
+    "Cuisiner à table",
+    "Cuisiner en cuisine",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Dans cette pizzeria, chaque client fait la pizza à sa propre table.",
+    "carry": "Alors on y apporte tout : la farine, le four, le gros livre de recettes.",
+    "wait": "Le client attend, attend, et la petite table est déjà pleine.",
+    "kitchen": "Cuisinons plutôt en cuisine, et n’apportons que la pizza terminée.",
+    "near": "En plus, la cuisine est juste à côté de la réserve. Aller chercher le fromage prend un instant.",
+    "table": "Mais certaines choses doivent se passer à table, comme faire sonner la clochette.",
+    "server": "Les parties préparées seulement en cuisine s’appellent des Server Components. Leur code reste sur le serveur.",
+    "client": "Les parties qui te répondent sont des Client Components : un clic, un champ de texte, un compteur.",
+    "mix": "Une page peut mélanger les deux : terminée là où tu lis, vivante là où tu touches.",
+    "names": "Les noms peuvent te tromper. Un Client Component est souvent dessiné une fois sur le serveur aussi, pour que tu le voies plus tôt.",
+    "recap": "Server Components en une phrase : cuisine en cuisine, envoie seulement ce qui est prêt."
+  },
+  "words": {
+    "flour": "Farine",
+    "oven": "Four",
+    "book": "Recettes",
+    "sent": "Envoyé",
+    "wait": "J’attends…",
+    "kitchen": "Cuisine",
+    "table": "Table",
+    "server": "Serveur",
+    "browser": "Navigateur",
+    "store": "Réserve",
+    "read": "À lire",
+    "touch": "À toucher",
+    "first": "Première image",
+    "live": "Puis ça réagit"
+  }
+}

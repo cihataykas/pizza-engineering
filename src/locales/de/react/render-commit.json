@@ -1,0 +1,36 @@
+{
+  "question": "Warum erst planen und dann das Fenster ändern?",
+  "code": [
+    "Zwei Änderungen, ein Render"
+  ],
+  "chapters": [
+    "Dreimal zum Fenster",
+    "Erst planen, dann ändern",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Im Schaufenster hängen drei Pizzakarten.",
+    "notes": "Drei Zettel kommen gleichzeitig: eine neue Pizza, ein neuer Preis, ein neuer Name.",
+    "messy": "Die Chefin rennt dreimal zum Fenster. Dazwischen sehen die Gäste ein halb fertiges Fenster.",
+    "plan": "Jetzt liest die Chefin zuerst alle drei Zettel und zeichnet hinten im Laden einen einzigen Plan.",
+    "hidden": "Draußen sieht niemand den Plan. Ist er falsch, kommt er einfach in den Müll.",
+    "once": "Dann geht sie nur einmal zum Fenster, und alles ändert sich im selben Moment.",
+    "render": "Den Plan zu machen heißt Render. React fragt deine Components, was auf dem Bildschirm sein soll.",
+    "commit": "Den Plan zum Fenster zu bringen heißt Commit. Erst jetzt ändert sich die Seite.",
+    "batch": "Drei Zettel haben sich einen Plan geteilt. Das heißt Batching und spart viel Arbeit.",
+    "same": "Nicht jeder Plan führt zum Fenster. Ist nichts anders, lässt React die Seite in Ruhe.",
+    "fast": "Unsere Chefin macht das ein paarmal am Tag. React schafft es viele Male in einer Sekunde.",
+    "recap": "Render und Commit in einem Satz: hinten planen, dann alles auf einmal ändern."
+  },
+  "words": {
+    "trips": "Wege",
+    "notes": "Zettel",
+    "plan": "Plan",
+    "window": "Fenster",
+    "odd": "Ist das\neine Napoli?",
+    "same": "Nichts Neues",
+    "stay": "Kein Weg",
+    "second": "1 Sekunde"
+  }
+}

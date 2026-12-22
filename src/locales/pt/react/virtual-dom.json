@@ -1,0 +1,44 @@
+{
+  "question": "Por que desenhar no papel antes de mexer na vitrine?",
+  "code": [
+    "O mesmo lugar, outro tipo de coisa"
+  ],
+  "chapters": [
+    "Coisas de verdade pesam",
+    "Compare de cima para baixo",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Na nossa vitrine tem coisas de verdade: uma placa e uma estante com três pizzas.",
+    "heavy": "Mudar coisas de verdade de lugar é lento e cansativo. Desenhar no papel é rápido.",
+    "copy": "Então o dono guarda uma cópia no papel. Ela mostra o que tem ali e o que está dentro do quê.",
+    "second": "Alguma coisa vai mudar. O dono desenha outra cópia e compara as duas, começando de cima.",
+    "same-kind": "Tinha uma placa, e ainda tem uma placa. Então ela fica, e só o texto muda.",
+    "other-kind": "Tinha uma estante, mas agora tem uma mesa. Então a estante sai, com tudo o que está nela.",
+    "name": "A cópia no papel se chama virtual DOM. A página de verdade, no navegador, é o DOM.",
+    "compare": "Comparar a cópia antiga com a nova se chama reconciliation.",
+    "forget": "O que sai também esquece. Se uma caixa de texto é trocada por outra, o que você digitou se perde.",
+    "cost": "O virtual DOM não é mágica. Desenhar e comparar também levam tempo.",
+    "recap": "Virtual DOM em uma frase: compare no papel e depois mexa só no que está diferente."
+  },
+  "words": {
+    "before": "Aberto",
+    "now": "Festa!",
+    "window": "Vitrine",
+    "sign": "Placa",
+    "shelf": "Estante",
+    "table": "Mesa",
+    "real": "Mover",
+    "paper": "Desenhar",
+    "old": "Antes",
+    "next": "Depois",
+    "stays": "fica",
+    "goes": "sai",
+    "draw": "Desenhe",
+    "compare": "Compare",
+    "change": "Mude",
+    "typed": "Olá A",
+    "heavy": "Pesado!"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "question": "Warum noch mal machen, wenn sich nichts geändert hat?",
+  "code": [
+    "Nur neu, wenn sich die Props ändern"
+  ],
+  "chapters": [
+    "Alles noch mal machen",
+    "Erst fragen",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Die Chefin ändert nur eine Sache: die Suppe des Tages.",
+    "redo": "Da macht die Küche alles noch mal: die Suppe, den Salat und die Soße.",
+    "waste": "Aber Salat und Soße sind genau wie vorher geworden. Die Arbeit war umsonst.",
+    "ask": "Stellen wir zuerst eine Frage: Sind die Zutaten dieselben wie beim letzten Mal?",
+    "keep": "Dieselben? Dann servieren wir die Schüssel, die schon fertig ist.",
+    "make": "Nicht dieselben? Nur dann machen wir es neu.",
+    "name": "Ein Ergebnis aufzuheben und wieder zu benutzen heißt Memoization.",
+    "memo": "Mit memo überspringt React eine Component, deren Props gleich geblieben sind.",
+    "twins": "Pass auf: Zwei Einkaufslisten mit denselben Wörtern sind trotzdem zwei Listen. Für React ist es eine neue.",
+    "cost": "Auch Aufheben und Vergleichen kosten etwas. Eine kleine Aufgabe machst du einfach noch mal.",
+    "compiler": "Heute kann ein Werkzeug namens React Compiler das für dich einbauen.",
+    "recap": "Memoization in einem Satz: Nichts hat sich geändert, also nimm, was fertig ist."
+  },
+  "words": {
+    "soup": "Suppe",
+    "salad": "Salat",
+    "sauce": "Soße",
+    "tomato": "Tomate",
+    "lentil": "Linsen",
+    "today": "Heute:",
+    "same": "Gleich?",
+    "work": "Gemacht",
+    "ready": "Fertig",
+    "again": "Machen",
+    "list": [
+      "Milch",
+      "Eier"
+    ],
+    "tiny": "Kleiner Job",
+    "big": "Großer Job"
+  }
+}

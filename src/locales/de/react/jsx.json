@@ -1,0 +1,45 @@
+{
+  "question": "Wie wird aus einem Zettel eine echte Pizza?",
+  "code": [
+    "Ein Zettel für einen Tisch"
+  ],
+  "chapters": [
+    "Papier kann man nicht essen",
+    "Zettel im Zettel",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Ein Gast bestellt eine Pizza. Der Kellner backt sie nicht. Er schreibt einen Zettel.",
+    "slip": "Auf dem Zettel steht, was wir wollen: eine Pizza mit Soße, Käse und Oliven.",
+    "bake": "Den Zettel kann man nicht essen. Die Küche liest ihn und macht die echte Pizza.",
+    "nest": "In einem Zettel können andere Zettel stecken. Dieser ist für einen ganzen Tisch: zwei Pizzen und ein Getränk.",
+    "blank": "Er kann auch eine leere Stelle haben. Der Name des Gastes kommt erst ganz zum Schluss hinein.",
+    "name": "In React heißt dieser Zettel JSX. Er beschreibt, was auf dem Bildschirm zu sehen sein soll.",
+    "looks": "JSX sieht aus wie HTML, die Sprache der Webseiten. Aber man schreibt es mitten ins JavaScript.",
+    "translate": "Ein Browser kann JSX nicht lesen. Darum übersetzt es ein Werkzeug, bevor die Seite online geht.",
+    "what": "Du sagst nur, was du sehen willst. React findet heraus, wie es dorthin kommt.",
+    "fresh": "Ein Kellner schreibt einen Zettel pro Bestellung. React bekommt bei jeder Änderung einen neuen.",
+    "recap": "JSX in einem Satz: ein Zettel, auf dem steht, wie der Bildschirm aussehen soll."
+  },
+  "words": {
+    "order": "Eine Pizza,\nbitte!",
+    "slip": "Zettel",
+    "kitchen": "Küche",
+    "real": "Echte Pizza",
+    "parts": [
+      "Soße",
+      "Käse",
+      "Oliven"
+    ],
+    "table": "Tisch",
+    "drink": "Getränk",
+    "guest": "Gast",
+    "tool": "Übersetzer",
+    "browser": "Browser",
+    "what": "Was?",
+    "how": "Wie?",
+    "you": "Du",
+    "anew": "Neu"
+  }
+}

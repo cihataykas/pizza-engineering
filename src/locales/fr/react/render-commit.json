@@ -1,0 +1,36 @@
+{
+  "question": "Pourquoi faire un plan avant de changer la vitrine ?",
+  "code": [
+    "Deux changements, un seul render"
+  ],
+  "chapters": [
+    "Trois trajets jusqu’à la vitrine",
+    "D’abord le plan, ensuite le changement",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Trois cartes de menu sont accrochées dans la vitrine.",
+    "notes": "Trois notes arrivent en même temps : une nouvelle pizza, un nouveau prix, un nouveau nom.",
+    "messy": "Le patron court trois fois à la vitrine. Entre-temps, les clients voient une vitrine à moitié finie.",
+    "plan": "Maintenant, le patron lit d’abord les trois notes et dessine un seul plan, à l’arrière.",
+    "hidden": "Dehors, personne ne voit le plan. S’il est raté, il peut finir à la poubelle.",
+    "once": "Ensuite, un seul trajet jusqu’à la vitrine, et tout change au même moment.",
+    "render": "Faire le plan, ça s’appelle le render. React demande à tes components ce qu’il doit y avoir à l’écran.",
+    "commit": "Porter le plan à la vitrine, ça s’appelle le commit. La page ne change qu’à ce moment-là.",
+    "batch": "Trois notes ont partagé un seul plan. Ça s’appelle le batching, et ça évite beaucoup de travail.",
+    "same": "Un plan ne mène pas toujours à un trajet. Si rien n’est différent, React ne touche pas à la page.",
+    "fast": "Notre patron fait ça quelques fois par jour. React peut le faire plein de fois en une seconde.",
+    "recap": "Render et commit en une phrase : fais le plan à l’arrière, puis change tout d’un coup."
+  },
+  "words": {
+    "trips": "Trajets",
+    "notes": "Notes",
+    "plan": "Plan",
+    "window": "Vitrine",
+    "odd": "C’est une\nNapoli, ça ?",
+    "same": "Rien de neuf",
+    "stay": "On reste",
+    "second": "1 seconde"
+  }
+}

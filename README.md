@@ -12,30 +12,30 @@
 
 </div>
 
-Software engineering, data and AI concepts, explained in a pizza shop. Pick a topic from Software Engineering, Frontend, Mobile, Backend, DevOps, Data Science & ML or AI Engineering, press play, and watch a short episode that a 12-year-old can follow.
+Software engineering, data and AI concepts, explained in a pizza shop. Pick a topic from Software Engineering, Frontend, React, Mobile, Backend, DevOps, Data Science & ML or AI Engineering, press play, and watch a short episode that a 12-year-old can follow.
 
 There are no videos here. Every drawing and every movement is code. Every episode can be watched in ten languages: English, Chinese, Hindi, Spanish, Arabic, French, Portuguese, German, Japanese and Turkish. The voice is English in all of them, and can be turned off.
 
-**Türkçe:** Yazılım mühendisliği, veri ve yapay zekâ kavramlarını bir pizzacı üzerinden anlatan kısa bölümler. Software Engineering, Frontend, Mobile, Backend, DevOps, Data Science & ML veya AI Engineering kategorisinden bir konu seç, oynat ve izle. Bütün çizimler ve animasyonlar koddur. Bölümler Türkçe ve İngilizce dahil on dilde izlenebilir. Seslendirme her dilde İngilizcedir ve kapatılabilir.
+**Türkçe:** Yazılım mühendisliği, veri ve yapay zekâ kavramlarını bir pizzacı üzerinden anlatan kısa bölümler. Software Engineering, Frontend, React, Mobile, Backend, DevOps, Data Science & ML veya AI Engineering kategorisinden bir konu seç, oynat ve izle. Bütün çizimler ve animasyonlar koddur. Bölümler Türkçe ve İngilizce dahil on dilde izlenebilir. Seslendirme her dilde İngilizcedir ve kapatılabilir.
 
 ## Episodes
 
-| Software Engineering | Frontend | Mobile | Backend | DevOps |
-| --- | --- | --- | --- | --- |
-| Algorithm | Component | Native vs cross-platform | API | Container |
-| Big O | Props | App lifecycle | Authentication & authorization | CI/CD |
-| Array & linked list | State | Navigation stack | Database | Canary & rollback |
-| Stack & queue | Event | View recycling | Transaction | Secrets |
-| Hash map | Rendering | Offline first | Cache | Infrastructure as code |
-| Binary search | Form validation | Push notification | Concurrency | DNS |
-| Recursion | Routing | Permissions | Race condition | CDN |
-| Abstraction | Responsive design | App release | Idempotency | Load balancer |
-| Coupling & cohesion | Accessibility |  | Queue | Autoscaling |
-| Dependency injection | Async data |  | Rate limiting | Monitoring |
-| Testing | Lazy loading |  | Pagination | Backup |
-| Git & version control | Infinite loading |  | Webhook |  |
-| Debugging | Virtual scrolling |  | WebSocket |  |
-| Technical debt |  |  | Microservices |  |
+| Software Engineering | Frontend | React | Mobile | Backend | DevOps |
+| --- | --- | --- | --- | --- | --- |
+| Algorithm | Component | JSX | Native vs cross-platform | API | Container |
+| Big O | Props | Render & commit | App lifecycle | Authentication & authorization | CI/CD |
+| Array & linked list | State | Virtual DOM | Navigation stack | Database | Canary & rollback |
+| Stack & queue | Event | Keys | View recycling | Transaction | Secrets |
+| Hash map | Rendering | Hooks | Offline first | Cache | Infrastructure as code |
+| Binary search | Form validation | useEffect | Push notification | Concurrency | DNS |
+| Recursion | Routing | Lifting state up | Permissions | Race condition | CDN |
+| Abstraction | Responsive design | Context | App release | Idempotency | Load balancer |
+| Coupling & cohesion | Accessibility | Memoization |  | Queue | Autoscaling |
+| Dependency injection | Async data | Server Components |  | Rate limiting | Monitoring |
+| Testing | Lazy loading |  |  | Pagination | Backup |
+| Git & version control | Infinite loading |  |  | Webhook |  |
+| Debugging | Virtual scrolling |  |  | WebSocket |  |
+| Technical debt |  |  |  | Microservices |  |
 
 | Data Science & ML | AI Engineering |
 | --- | --- |

@@ -1,0 +1,40 @@
+{
+  "question": "Como um chef que esquece tudo lembra um número?",
+  "code": [
+    "Dois hooks, sempre nesta ordem"
+  ],
+  "chapters": [
+    "O chef que esquece",
+    "Ganchos na parede",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Este chef segue a receita da primeira linha até a última e depois esquece tudo.",
+    "count": "O chef quer contar as pizzas. Mas a receita diz “comece do 0”.",
+    "stuck": "Então, depois de cada pizza, o número é 1 de novo.",
+    "hang": "Vamos pôr ganchos na parede, fora da receita. O que fica pendurado ali não some.",
+    "use": "Agora o chef pega o número do gancho, soma um e pendura de volta.",
+    "order": "Um segundo gancho guarda o molho. Os ganchos não têm nome. O chef conhece cada um pela ordem.",
+    "skip": "Se um dia o chef pular o primeiro gancho, vai confundir o molho com o número.",
+    "name": "No React, um component é uma receita que roda muitas vezes. Os Hooks, ou ganchos, são a memória dele.",
+    "state": "O mais conhecido é o useState. Quando você muda o valor dele, o component roda de novo.",
+    "rule": "Por isso os hooks têm uma regra: use sempre no começo e na mesma ordem.",
+    "own": "Numa parede só, todos os chefs dividiriam os ganchos. No React, cada component tem os seus.",
+    "recap": "Hooks em uma frase: uma memória fora da receita."
+  },
+  "words": {
+    "zero": "Comece do 0",
+    "take": "Pegue o número",
+    "bake": "Faça a pizza",
+    "add": "Some 1",
+    "put": "Pendure",
+    "count": "Número",
+    "made": "Pizzas",
+    "sauce": "Tomate",
+    "first": "1º",
+    "second": "2º",
+    "how": "Quantas?",
+    "what": "Tomate + 1?"
+  }
+}

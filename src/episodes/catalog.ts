@@ -73,6 +73,16 @@ import { offlineFirst } from './mobile/offline-first'
 import { permissions } from './mobile/permissions'
 import { pushNotification } from './mobile/push-notification'
 import { viewRecycling } from './mobile/view-recycling'
+import { context } from './react/context'
+import { hooks } from './react/hooks'
+import { jsx } from './react/jsx'
+import { keys } from './react/keys'
+import { liftingStateUp } from './react/lifting-state-up'
+import { memoization } from './react/memoization'
+import { renderCommit } from './react/render-commit'
+import { serverComponents } from './react/server-components'
+import { useEffect } from './react/use-effect'
+import { virtualDom } from './react/virtual-dom'
 import { abstraction } from './software-engineering/abstraction'
 import { algorithm } from './software-engineering/algorithm'
 import { arrayLinkedList } from './software-engineering/array-linked-list'
@@ -144,6 +154,22 @@ export const catalog: Category[] = [
       { slug: 'lazy-loading', title: 'Lazy loading', question: { en: 'Must we bring every menu before we open?', tr: 'Açılmadan önce bütün menüleri taşımalı mıyız?' }, episode: lazyLoading },
       { slug: 'infinite-loading', title: 'Infinite loading', question: { en: 'When do we bring the next ten pizzas?', tr: 'Sonraki on pizzayı ne zaman getirelim?' }, episode: infiniteLoading },
       { slug: 'virtual-scrolling', title: 'Virtual scrolling', question: { en: 'Must we hang all 10,000 cards?', tr: '10.000 kartın hepsini asmak zorunda mıyız?' }, episode: virtualScrolling },
+    ],
+  },
+  {
+    slug: 'react',
+    title: 'React',
+    concepts: [
+      { slug: 'jsx', title: 'JSX', question: { en: 'How does a note become a real pizza?', tr: 'Fişteki yazı nasıl gerçek pizzaya dönüşür?' }, episode: jsx },
+      { slug: 'render-commit', title: 'Render & commit', question: { en: 'Why plan first, and change the window later?', tr: 'Neden önce plan yapıp vitrini sonra değiştiririz?' }, episode: renderCommit },
+      { slug: 'virtual-dom', title: 'Virtual DOM', question: { en: 'Why draw on paper before we touch the window?', tr: 'Vitrine dokunmadan önce neden kâğıda çizeriz?' }, episode: virtualDom },
+      { slug: 'keys', title: 'Keys', question: { en: 'Whose note is it when the line moves?', tr: 'Sıra kayınca hangi not kimindi?' }, episode: keys },
+      { slug: 'hooks', title: 'Hooks', question: { en: 'How does a cook who forgets everything remember a number?', tr: 'Her şeyi unutan aşçı bir sayıyı nasıl hatırlar?' }, episode: hooks },
+      { slug: 'use-effect', title: 'useEffect', question: { en: 'Who turns the radio on, and who turns it off?', tr: 'Radyoyu kim açar, kim kapatır?' }, episode: useEffect },
+      { slug: 'lifting-state-up', title: 'Lifting state up', question: { en: 'How do two waiters know the same number?', tr: 'İki garson aynı sayıyı nasıl bilir?' }, episode: liftingStateUp },
+      { slug: 'context', title: 'Context', question: { en: 'How does news reach the cook without passing every hand?', tr: 'Haber elden ele dolaşmadan aşçıya nasıl ulaşır?' }, episode: context },
+      { slug: 'memoization', title: 'Memoization', question: { en: 'Why make it again if nothing changed?', tr: 'Hiçbir şey değişmediyse neden yeniden yapalım?' }, episode: memoization },
+      { slug: 'server-components', title: 'Server Components', question: { en: 'Do we cook in the kitchen or at the table?', tr: 'Pizzayı mutfakta mı yapalım, masada mı?' }, episode: serverComponents },
     ],
   },
   {

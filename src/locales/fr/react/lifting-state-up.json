@@ -1,0 +1,36 @@
+{
+  "question": "Comment deux serveuses connaissent-elles le même nombre ?",
+  "code": [
+    "Le parent garde le nombre"
+  ],
+  "chapters": [
+    "Deux carnets",
+    "Confie-le au patron",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Deux serveuses vendent la même pizza. Il reste 3 parts, et chacune l’a noté.",
+    "sell": "La serveuse de gauche vend 2 parts et écrit 1. Le carnet de droite dit encore 3.",
+    "promise": "Alors la serveuse de droite promet 3 parts à un client. Il n’en reste que 1.",
+    "up": "On recommence, sans les carnets. Seul le patron, au-dessus des deux, garde le nombre.",
+    "down": "Le patron le dit aux deux serveuses. Elles entendent toujours le même nombre.",
+    "ask": "Une serveuse qui vend une part ne change pas le nombre. Elle prévient le patron, et c’est lui qui le change.",
+    "name": "Dans React, ça s’appelle lifting state up. Le state monte chez le parent commun le plus proche.",
+    "flow": "Le nombre descend sous forme de props. Les nouvelles remontent par une fonction que le parent a donnée.",
+    "closest": "Ne le fais pas monter plus haut que nécessaire. Le boulanger d’à côté n’a pas besoin de savoir.",
+    "again": "Quand notre nombre change, seules les serveuses écoutent. React, lui, refait normalement le render de tout ce qui est sous le patron.",
+    "recap": "Lifting state up en une phrase : deux en ont besoin, alors le parent le garde."
+  },
+  "words": {
+    "owner": "Patron",
+    "left": "Serveuse 1",
+    "right": "Serveuse 2",
+    "baker": "Boulanger",
+    "sold": "1 vendue !",
+    "promise": "3 parts ?\nBien sûr !",
+    "slices": "Il reste",
+    "street": "Rue",
+    "really": "En vrai"
+  }
+}

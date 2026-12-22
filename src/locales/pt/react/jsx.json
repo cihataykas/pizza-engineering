@@ -1,0 +1,45 @@
+{
+  "question": "Como uma comanda vira uma pizza de verdade?",
+  "code": [
+    "A comanda de uma mesa"
+  ],
+  "chapters": [
+    "Papel não se come",
+    "Comandas dentro de comandas",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Um cliente pede uma pizza. O garçom não assa a pizza: ele escreve uma comanda.",
+    "slip": "A comanda diz o que a gente quer: uma pizza com molho, queijo e azeitona.",
+    "bake": "Ninguém come a comanda. A cozinha lê e faz a pizza de verdade.",
+    "nest": "Uma comanda pode ter outras dentro. Esta é da mesa inteira: duas pizzas e uma bebida.",
+    "blank": "Ela também pode ter um espaço em branco. O nome do cliente só entra no último momento.",
+    "name": "No React, essa comanda se chama JSX. Ela descreve o que deve aparecer na tela.",
+    "looks": "Parece HTML, a linguagem das páginas da web. Mas é escrito dentro do JavaScript.",
+    "translate": "O navegador não entende JSX. Então uma ferramenta traduz tudo antes de a página ir ao ar.",
+    "what": "Você só diz o que quer ver. O React descobre como colocar aquilo na tela.",
+    "fresh": "O garçom escreve uma comanda por pedido. O React recebe uma nova sempre que algo muda.",
+    "recap": "JSX em uma frase: um recado que diz como a tela deve ficar."
+  },
+  "words": {
+    "order": "Uma pizza,\npor favor!",
+    "slip": "Comanda",
+    "kitchen": "Cozinha",
+    "real": "Pizza real",
+    "parts": [
+      "Molho",
+      "Queijo",
+      "Azeitona"
+    ],
+    "table": "Mesa",
+    "drink": "Bebida",
+    "guest": "Cliente",
+    "tool": "Tradutor",
+    "browser": "Navegador",
+    "what": "O que ver",
+    "how": "Como fazer",
+    "you": "Você",
+    "anew": "Nova"
+  }
+}

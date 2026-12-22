@@ -1,0 +1,38 @@
+{
+  "question": "Comment une nouvelle arrive-t-elle au chef sans passer de main en main ?",
+  "code": [
+    "Dis-le une fois, lis-le partout en dessous"
+  ],
+  "chapters": [
+    "De main en main",
+    "Dis-le une seule fois",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Le patron a une nouvelle : ce soir, on allume des bougies. Seul le chef, tout au bout, en a besoin.",
+    "pass": "La note passe de main en main. Trois personnes la portent, mais aucune n’en a besoin.",
+    "more": "Demain, il y aura encore plus de notes. Bientôt, tout le monde au milieu a les mains pleines.",
+    "speaker": "Utilisons un canal radio. Le patron le dit une fois, et le chef a une oreillette.",
+    "free": "Au milieu, plus personne ne porte rien. Chacun fait son propre travail.",
+    "change": "Le plan change ? Tous ceux qui écoutent le savent aussitôt.",
+    "drilling": "Faire passer des props par des components qui n’en ont pas besoin, ça s’appelle le prop drilling.",
+    "name": "Le canal radio s’appelle le context. Tous les components en dessous peuvent l’écouter.",
+    "good": "C’est pratique pour ce qui sert à beaucoup de monde : la langue, les couleurs, qui est connecté.",
+    "cost": "Quand la valeur change, tous ceux qui écoutent refont leur render. Pour une ou deux étapes, de simples props sont plus claires.",
+    "recap": "Context en une phrase : dis-le une fois en haut, et on l’entend partout en dessous."
+  },
+  "words": {
+    "candles": "Bougies !",
+    "lamps": "Lampes !",
+    "owner": "Patron",
+    "cook": "Chef",
+    "what": "Pas pour moi",
+    "channel": "Canal",
+    "good": [
+      "Langue",
+      "Couleurs",
+      "Qui est là"
+    ]
+  }
+}

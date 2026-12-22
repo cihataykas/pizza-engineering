@@ -1,0 +1,38 @@
+{
+  "question": "Como a notícia chega ao chef sem passar de mão em mão?",
+  "code": [
+    "Diga uma vez, leia em qualquer lugar abaixo"
+  ],
+  "chapters": [
+    "De mão em mão",
+    "Diga uma vez só",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "O dono tem uma notícia: hoje à noite vamos acender velas. Só o chef, lá no fundo, precisa saber.",
+    "pass": "O recado vai de mão em mão. Três pessoas carregam, mas nenhuma delas precisa dele.",
+    "more": "Amanhã tem mais recados. Logo todo mundo no meio está com as mãos cheias.",
+    "speaker": "Vamos usar um canal de rádio. O dono fala uma vez, e o chef tem um fone de ouvido.",
+    "free": "Agora quem está no meio não carrega nada. Cada um só faz o seu trabalho.",
+    "change": "O plano mudou? Todo mundo que está ouvindo fica sabendo na hora.",
+    "drilling": "Passar props por components que não precisam delas se chama prop drilling.",
+    "name": "O canal de rádio se chama context. Qualquer component abaixo pode ouvir.",
+    "good": "É bom para coisas de que muitos precisam: o idioma, as cores, quem está logado.",
+    "cost": "Quando o valor muda, todos os que ouvem fazem render de novo. Para um ou dois passos, props simples são mais claras.",
+    "recap": "Context em uma frase: diga uma vez lá em cima e ouça em qualquer lugar abaixo."
+  },
+  "words": {
+    "candles": "Velas!",
+    "lamps": "Luzes!",
+    "owner": "Dono",
+    "cook": "Chef",
+    "what": "Não é meu",
+    "channel": "Canal",
+    "good": [
+      "Idioma",
+      "Cores",
+      "Quem está"
+    ]
+  }
+}

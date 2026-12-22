@@ -1,0 +1,41 @@
+{
+  "question": "¿Cocinamos en la cocina o en la mesa?",
+  "code": [
+    "Hecho en la cocina, con una parte viva"
+  ],
+  "chapters": [
+    "Cocinar en la mesa",
+    "Cocinar en la cocina",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "En esta pizzería, cada cliente hace la pizza en su propia mesa.",
+    "carry": "Así que llevamos todo hasta ahí: la harina, el horno, el libro gordo de recetas.",
+    "wait": "El cliente espera y espera, y la mesita ya está llena.",
+    "kitchen": "Mejor cocinemos en la cocina y llevemos solo la pizza terminada.",
+    "near": "Además, la cocina está justo al lado de la despensa. Traer el queso es un momento.",
+    "table": "Pero algunas cosas tienen que pasar en la mesa, como tocar la campanita.",
+    "server": "Las partes que se hacen solo en la cocina se llaman Server Components. Su código se queda en el servidor.",
+    "client": "Las partes que te responden son Client Components: un clic, un cuadro de texto, un contador.",
+    "mix": "Una página puede mezclar los dos: terminada donde lees y viva donde tocas.",
+    "names": "Los nombres engañan. Un Client Component muchas veces también se dibuja una vez en el servidor, para que lo veas antes.",
+    "recap": "Server Components en una frase: cocina en la cocina y manda solo lo que está listo."
+  },
+  "words": {
+    "flour": "Harina",
+    "oven": "Horno",
+    "book": "Recetas",
+    "sent": "Envío",
+    "wait": "Aún espero…",
+    "kitchen": "Cocina",
+    "table": "Mesa",
+    "server": "Servidor",
+    "browser": "Navegador",
+    "store": "Despensa",
+    "read": "Leer",
+    "touch": "Tocar",
+    "first": "Primer dibujo",
+    "live": "Y cobra vida"
+  }
+}
