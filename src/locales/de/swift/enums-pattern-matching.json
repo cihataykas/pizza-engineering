@@ -1,0 +1,45 @@
+{
+  "question": "In welchem Zustand kann eine Bestellung sein?",
+  "code": [
+    "Vier Zustände, und für jeden ein Plan"
+  ],
+  "chapters": [
+    "Zwei Schilder, eine Pizza",
+    "Immer nur ein Haken",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Wir kleben Schilder auf jede Bestellung: im Ofen, unterwegs, geliefert.",
+    "both": "Aber jemand vergisst, eins abzumachen. Jetzt ist diese Bestellung im Ofen und geliefert.",
+    "what": "Das kann nicht stimmen. Und niemand weiß, was als Nächstes zu tun ist.",
+    "one": "Also machen wir vier Haken an die Wand. Ein Zettel kann nur an einem davon hängen.",
+    "data": "Manche Haken brauchen etwas mehr. Im Ofen: wie viele Minuten? Unterwegs: mit wem?",
+    "rule": "Und zu jedem Haken schreiben wir auf, was zu tun ist. Auslassen dürfen wir keinen.",
+    "name": "In Swift ist das ein Enum: eine feste Liste von Cases. Ein Wert ist immer genau einer davon.",
+    "assoc": "Ein Case kann eigene Daten dabeihaben. „Im Ofen“ hat Minuten dabei. „Unterwegs“ hat einen Namen dabei.",
+    "switch": "Ein Switch schaut auf den Case und wählt den Plan. Vergisst du einen Case, lässt sich die App nicht bauen.",
+    "new": "Ein fünfter Haken hängt schnell. Im Code muss ihn auch jeder Switch lernen, der die Cases aufzählt.",
+    "recap": "Enums in einem Satz: genau eins aus einer festen Liste, und für jedes ein Plan."
+  },
+  "words": {
+    "order": "Nr. 7",
+    "fresh": "Neu",
+    "oven": "Im Ofen",
+    "way": "Unterwegs",
+    "done": "Geliefert",
+    "picked": "Abgeholt",
+    "min": "6 min",
+    "who": "mit Ada",
+    "wait": "Warten?",
+    "thank": "Danke sagen?",
+    "make": "Machen",
+    "bake": "6 min warten",
+    "ask": "Ada fragen",
+    "bye": "Danke sagen",
+    "build": "baut nicht",
+    "one": "genau einer",
+    "case": "case",
+    "plan": "Plan"
+  }
+}

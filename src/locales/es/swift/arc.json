@@ -1,0 +1,39 @@
+{
+  "question": "¿Quién apaga la luz cuando se va el último?",
+  "code": [
+    "Dos nombres, una sala"
+  ],
+  "chapters": [
+    "¿Quién la apaga?",
+    "Un contador en la puerta",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Tres amigos están en el sótano, con la luz prendida. ¿Cuándo hay que apagarla?",
+    "early": "Si la apagas demasiado pronto, alguien se queda a oscuras.",
+    "late": "Si te olvidas, queda prendida toda la noche en una sala vacía.",
+    "count": "Así que colgamos un contador en la puerta. Si entras, más uno. Si sales, menos uno.",
+    "zero": "Se va el último, y el número es cero. La luz se apaga en ese mismo momento.",
+    "name": "En Swift esto es ARC, conteo automático de referencias. Cuenta cuántos lugares sujetan un objeto.",
+    "compiler": "El más y el menos no los escribes tú. El compilador los añade a tu código.",
+    "free": "Al llegar a cero, la memoria queda libre enseguida. Nadie tiene que pasar luego a buscar basura.",
+    "class": "Cuenta los objetos hechos con una class. Un struct se copia, así que no tiene contador propio.",
+    "stay": "Nuestros clientes al final se van a casa. Dos objetos que se sujetan el uno al otro nunca llegan a cero.",
+    "recap": "ARC en una frase: el último en salir apaga la luz."
+  },
+  "words": {
+    "hey": "¡Eh!",
+    "people": "Gente",
+    "light": "Luz",
+    "wasted": "para nadie",
+    "object": "Objeto",
+    "count": "Conteo",
+    "memory": "Memoria",
+    "free": "libre",
+    "code": "Tu código",
+    "compiler": "Compilador",
+    "none": "sin contador",
+    "never": "nunca 0"
+  }
+}

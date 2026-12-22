@@ -1,0 +1,39 @@
+{
+  "question": "E se duas pessoas esperam uma pela outra?",
+  "code": [
+    "Um lado é weak"
+  ],
+  "chapters": [
+    "Primeiro você!",
+    "Um telefone já basta",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "É tarde e a pizzaria está fechada. A regra: você pode ir para casa quando ninguém segura você.",
+    "hold": "Mas o cliente segura o garçom, e o garçom segura o cliente.",
+    "stuck": "Cada um espera o outro soltar primeiro. Ficam ali a noite inteira.",
+    "let": "Então o garçom solta e guarda só o número de telefone do cliente.",
+    "home": "Agora ninguém segura o cliente, que vai para casa. Depois disso, ninguém segura o garçom também.",
+    "name": "No Swift, isso é um retain cycle. Dois objetos se seguram, e nenhuma contagem chega a zero.",
+    "leak": "Ninguém mais usa os dois, mas eles ainda ocupam memória. Isso é um leak, e os leaks vão se somando.",
+    "weak": "Então deixe um dos lados weak. Uma referência weak não conta, e o círculo se abre.",
+    "nil": "Quando o objeto some, a referência weak vira nil. Então olhe antes de usar.",
+    "see": "Na rua, alguém ia reparar nos dois. O Swift não repara. Quem tem que procurar é você.",
+    "recap": "Retain cycle em uma frase: dois que se seguram nunca vão embora, então um lado precisa ser weak."
+  },
+  "words": {
+    "closed": "Fechado",
+    "guest": "Cliente",
+    "waiter": "Garçom",
+    "after": "Você antes!",
+    "number": "Telefone",
+    "count": "Contagem",
+    "memory": "Memória",
+    "full": "cheia, sem liberar",
+    "nobody": "Alô? Ninguém.",
+    "look": "É nil?",
+    "tool": "Você procura",
+    "notice": "Swift percebe"
+  }
+}

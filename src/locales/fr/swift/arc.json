@@ -1,0 +1,39 @@
+{
+  "question": "Qui éteint la lumière quand le dernier s’en va ?",
+  "code": [
+    "Deux noms, une seule pièce"
+  ],
+  "chapters": [
+    "Qui éteint ?",
+    "Un compteur à la porte",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Trois amis sont assis à la cave, et la lumière est allumée. Quand faut-il l’éteindre ?",
+    "early": "Si on l’éteint trop tôt, quelqu’un se retrouve dans le noir.",
+    "late": "Si on l’oublie, elle brûle toute la nuit dans une pièce vide.",
+    "count": "Alors on accroche un compteur à la porte. Tu entres : plus un. Tu sors : moins un.",
+    "zero": "Le dernier s’en va, et le nombre tombe à zéro. La lumière s’éteint à cet instant précis.",
+    "name": "En Swift, c’est l’ARC, automatic reference counting. Il compte combien d’endroits tiennent un objet.",
+    "compiler": "Tu n’écris ni le plus ni le moins. Le compilateur les ajoute à ton code pour toi.",
+    "free": "À zéro, la mémoire est libérée tout de suite. Personne n’a besoin de passer plus tard ramasser les déchets.",
+    "class": "Il compte les objets créés à partir d’une class. Une struct est copiée, donc elle n’a pas de compteur à elle.",
+    "stay": "Nos amis finissent tous par rentrer. Deux objets qui se tiennent l’un l’autre n’arrivent jamais à zéro.",
+    "recap": "ARC en une phrase : le dernier qui sort éteint la lumière."
+  },
+  "words": {
+    "hey": "Hé !",
+    "people": "Amis",
+    "light": "Lumière",
+    "wasted": "pour rien",
+    "object": "Objet",
+    "count": "Compte",
+    "memory": "Mémoire",
+    "free": "libre",
+    "code": "Ton code",
+    "compiler": "Compilateur",
+    "none": "pas de compteur",
+    "never": "jamais 0"
+  }
+}

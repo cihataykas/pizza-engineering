@@ -1,0 +1,40 @@
+{
+  "question": "¿Puede una caja servir para todo?",
+  "code": [
+    "Una caja para cada tipo, con un límite"
+  ],
+  "chapters": [
+    "Tres cajas, un mismo trabajo",
+    "Un dibujo, una etiqueta vacía",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Hacemos una caja para pizza, una para pan y una para pastel. Las tres funcionan igual.",
+    "again": "Si queremos una tapa mejor, tenemos que hacer el mismo trabajo tres veces.",
+    "any": "¿Y una sola caja para lo que sea? Entonces nadie sabe qué hay dentro, y al cliente le llega jabón.",
+    "plan": "Así que dibujamos la caja una sola vez y dejamos la etiqueta vacía.",
+    "fill": "Escribe “pizza” en la etiqueta, y es una caja de pizza. Desde ahora, el jabón no entra.",
+    "name": "En Swift esto se llama generics. Escribes el código una vez y dejas abierto el lugar del tipo.",
+    "array": "Un array funciona así. Un array de pizzas solo acepta pizzas, y solo devuelve pizzas.",
+    "limit": "También puedes poner un límite. Una caja que ordena necesita cosas que se puedan comparar. Eso es un constraint.",
+    "size": "Una caja de cartón tiene un solo tamaño. Swift hace el espacio justo para cada tipo.",
+    "recap": "Generics en una frase: escríbelo una vez para todos los tipos y nunca pierdas la etiqueta."
+  },
+  "words": {
+    "pizza": "Pizza",
+    "bread": "Pan",
+    "cake": "Pastel",
+    "any": "De todo",
+    "soap": "¡¿Jabón?!",
+    "work": "Tapa nueva",
+    "times": "el mismo trabajo",
+    "plan": "Plan",
+    "once": "un solo dibujo",
+    "sort": "Ordena",
+    "compare": "se puede comparar",
+    "not": "no se puede comparar",
+    "fits": "hecho a medida",
+    "what": "¿Qué tiene?"
+  }
+}

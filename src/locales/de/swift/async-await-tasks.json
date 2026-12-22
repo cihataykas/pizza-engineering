@@ -1,0 +1,42 @@
+{
+  "question": "Wie starten wir drei Aufgaben und warten auf alle?",
+  "code": [
+    "Drei Aufgaben, ein Tablett"
+  ],
+  "chapters": [
+    "Eins nach dem anderen",
+    "Alle drei auf einmal",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Tisch 5 will eine Limo, einen Salat und eine Pizza, alles zusammen auf einem Tablett.",
+    "line": "Der Kellner startet die Limo und wartet. Dann den Salat, und wartet. Dann die Pizza.",
+    "sum": "2 Minuten, dann 3, dann 6. Der Tisch wartet 11 Minuten.",
+    "start": "Keins davon braucht die anderen. Also startet der Kellner alle drei auf einmal.",
+    "free": "Und er steht nicht herum. Er hat Zeit für einen anderen Gast.",
+    "all": "Das Tablett geht raus, wenn alle drei darauf stehen. Das dauert 6 Minuten, nicht 11.",
+    "name": "In Swift markiert await eine Stelle zum Warten. Solange kann der Thread, unser Kellner, etwas anderes tun.",
+    "child": "async let startet einen Child Task. Für eine ganze Liste von Aufgaben gibt es die Task Group.",
+    "parent": "Der Parent ist erst fertig, wenn alle seine Kinder fertig sind. Keine Aufgabe bleibt allein zurück.",
+    "cancel": "Ein Koch hört auf, wenn du rufst. In Swift geht ein Abbruch an jedes Kind weiter, aber jedes muss selbst nachsehen.",
+    "recap": "async/await in einem Satz: zusammen starten, warten, ohne herumzustehen, zusammen fertig werden."
+  },
+  "words": {
+    "lemonade": "Limo",
+    "salad": "Salat",
+    "pizza": "Pizza",
+    "min": "min",
+    "next": "Ein Wasser, bitte!",
+    "task": "Task",
+    "thread": "Thread",
+    "start": "Start",
+    "go": "weiter",
+    "other": "andere Arbeit",
+    "parent": "Parent",
+    "check": "prüft",
+    "cancel": "Abbruch",
+    "stop": "stoppt",
+    "list": "beliebig viele"
+  }
+}

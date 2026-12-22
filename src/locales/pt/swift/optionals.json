@@ -1,0 +1,40 @@
+{
+  "question": "Tem uma pizza na caixa ou não?",
+  "code": [
+    "Olhe primeiro, ou tenha um reserva"
+  ],
+  "chapters": [
+    "Cheia ou vazia?",
+    "Uma marca na tampa",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Todo pedido sai numa caixa fechada. Por fora, todas são iguais.",
+    "carry": "Hoje uma caixa ficou sem nada dentro. O garçom não sabe e leva a caixa até a mesa.",
+    "trouble": "O cliente abre e vai pegar uma fatia. Não tem nada ali.",
+    "mark": "Então a gente cria uma regra. Caixa que pode estar vazia leva uma interrogação na tampa.",
+    "look": "Se você vir a marca, olhe dentro primeiro. Tem uma pizza? Então sirva.",
+    "plan": "Está vazia? Para isso você também tem um plano: traga um pouco de pão.",
+    "name": "No Swift, essa caixa se chama optional. Ela guarda um valor, ou nil, que quer dizer nada mesmo.",
+    "type": "O ponto de interrogação faz parte do tipo. Sem ele, a caixa nunca pode estar vazia.",
+    "safe": "Com ele, você precisa abrir a caixa com cuidado: olhe com “if let” ou deixe pronto um valor extra.",
+    "force": "Nosso cliente só fica com fome. Se você abre um nil à força, com um ponto de exclamação, o app trava.",
+    "recap": "Optionals em uma frase: talvez um valor, talvez nada, então olhe antes de usar."
+  },
+  "words": {
+    "outside": "Fora",
+    "inside": "Dentro",
+    "nothing": "nada",
+    "empty": "Está vazia!",
+    "look": "Olhe dentro",
+    "serve": "Sirva",
+    "bread": "Traga pão",
+    "value": "um valor",
+    "always": "sempre cheia",
+    "maybe": "cheia, ou nil",
+    "spare": "valor extra",
+    "crash": "Travou",
+    "yum": "Pão está ótimo!"
+  }
+}

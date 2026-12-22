@@ -17,6 +17,7 @@ computer. Kokoro is fragile about versions, so they are fixed above: with Python
 
 import hashlib
 import json
+import re
 import subprocess
 import sys
 import warnings
@@ -49,10 +50,20 @@ SAY = {
     "useEffect": "[useEffect](/jˌuz əfˈɛkt/)",
     "Memoization": "[Memoization](/mˌɛmOəzˈAʃən/)",
     "memoization": "[memoization](/mˌɛmOəzˈAʃən/)",
+    "async/await": "[async await](/ˈAsˌɪŋk əwˈAt/)",
+    "async": "[async](/ˈAsˌɪŋk/)",
+    "structs": "[structs](/stɹˈʌkts/)",
+    "struct": "[struct](/stɹˈʌkt/)",
+    "Struct": "[Struct](/stɹˈʌkt/)",
+    "Enums": "[Enums](/ˈinˌʌmz/)",
+    "enum": "[enum](/ˈinˌʌm/)",
     "401": "four oh one",
     "403": "four oh three",
     "429": "four twenty-nine",
 }
+
+# The longest word first. "struct" is not the start of "structured".
+words = re.compile("(?:" + "|".join(map(re.escape, sorted(SAY, key=len, reverse=True))) + ")(?![a-z]{2})")
 
 root = Path(__file__).parents[2]
 cache = root / "node_modules/.cache/voice"
@@ -79,8 +90,7 @@ def trim(audio: np.ndarray) -> np.ndarray:
 
 
 def speak(text: str) -> np.ndarray:
-    for word, spoken in SAY.items():
-        text = text.replace(word, spoken)
+    text = words.sub(lambda match: SAY[match[0]], text)
     file = cache / f"{hashlib.sha256(f'{VOICE}|{text}'.encode()).hexdigest()[:20]}.wav"
     if not file.exists():
         parts = [result.audio.numpy() for result in pipeline()(text, voice=VOICE)]

@@ -97,6 +97,16 @@ import { stackQueue } from './software-engineering/stack-queue'
 import { technicalDebt } from './software-engineering/technical-debt'
 import { testing } from './software-engineering/testing'
 import { versionControl } from './software-engineering/version-control'
+import { actors } from './swift/actors'
+import { arc } from './swift/arc'
+import { asyncAwaitTasks } from './swift/async-await-tasks'
+import { closures } from './swift/closures'
+import { enumsPatternMatching } from './swift/enums-pattern-matching'
+import { generics } from './swift/generics'
+import { optionals } from './swift/optionals'
+import { protocols } from './swift/protocols'
+import { retainCycle } from './swift/retain-cycle'
+import { structVsClass } from './swift/struct-vs-class'
 import type { Episode } from './types'
 
 export interface Concept {
@@ -184,6 +194,22 @@ export const catalog: Category[] = [
       { slug: 'push-notification', title: 'Push notification', question: { en: 'Who tells you the pizza is ready?', tr: 'Pizzanın hazır olduğunu kim haber verir?' }, episode: pushNotification },
       { slug: 'permissions', title: 'Permissions', question: { en: 'May I come into the garden?', tr: 'Bahçeye girebilir miyim?' }, episode: permissions },
       { slug: 'app-release', title: 'App release', question: { en: 'Why do trucks have different menus?', tr: 'Neden her kamyonun menüsü farklı?' }, episode: appRelease },
+    ],
+  },
+  {
+    slug: 'swift',
+    title: 'Swift',
+    concepts: [
+      { slug: 'optionals', title: 'Optionals', question: { en: 'Is there a pizza in the box or not?', tr: 'Kutunun içinde pizza var mı, yok mu?' }, episode: optionals },
+      { slug: 'struct-vs-class', title: 'Struct vs class', question: { en: 'A menu for everyone, or one menu on the wall?', tr: 'Herkese ayrı menü mü, duvarda tek menü mü?' }, episode: structVsClass },
+      { slug: 'enums-pattern-matching', title: 'Enums & pattern matching', question: { en: 'What states can an order be in?', tr: 'Bir sipariş hangi hâllerde olabilir?' }, episode: enumsPatternMatching },
+      { slug: 'protocols', title: 'Protocols', question: { en: 'Who may call themselves a baker?', tr: 'Kim fırıncı sayılır?' }, episode: protocols },
+      { slug: 'generics', title: 'Generics', question: { en: 'Can one box fit everything?', tr: 'Tek kutu her şeye uyar mı?' }, episode: generics },
+      { slug: 'closures', title: 'Closures', question: { en: 'How do you carry a job in your pocket for later?', tr: 'Sonra yapılacak iş cepte nasıl taşınır?' }, episode: closures },
+      { slug: 'arc', title: 'ARC', question: { en: 'Who turns the light off when the last one leaves?', tr: 'Son kişi kalkınca ışığı kim kapatır?' }, episode: arc },
+      { slug: 'retain-cycle', title: 'Retain cycle', question: { en: 'What if two people wait for each other?', tr: 'İki kişi birbirini beklerse ne olur?' }, episode: retainCycle },
+      { slug: 'async-await-tasks', title: 'async/await & tasks', question: { en: 'How do we start three jobs and wait for all?', tr: 'Üç işi birden başlatıp nasıl bekleriz?' }, episode: asyncAwaitTasks },
+      { slug: 'actors', title: 'Actors', question: { en: 'Why does only one person go to the till at a time?', tr: 'Kasaya neden tek tek girilir?' }, episode: actors },
     ],
   },
   {

@@ -1,0 +1,38 @@
+{
+  "question": "Pourquoi va-t-on à la caisse un par un ?",
+  "code": [
+    "Une caisse qui protège son propre nombre"
+  ],
+  "chapters": [
+    "Deux mains dans la caisse",
+    "Un seul guichet",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "La caisse est au milieu, et tout le monde peut s’en servir. Elle affiche 100.",
+    "both": "Deux serveuses arrivent au même moment. Chacune apporte 20, et chacune lit 100.",
+    "lost": "Les deux écrivent 120. Mais il y a 140 dans le tiroir. Le nombre est faux.",
+    "booth": "Alors on met la caisse derrière une vitre, avec un seul caissier. Personne d’autre n’y touche.",
+    "turn": "Tu attends ton tour et tu donnes l’argent. La caisse affiche 120, puis 140.",
+    "name": "En Swift, c’est un actor. Il protège ses propres données et ne sert qu’un seul appel à la fois.",
+    "await": "De l’extérieur, tu écris await, car tu devras peut-être attendre ton tour.",
+    "check": "Essaie de fouiller toi-même dans le tiroir, et le compilateur t’arrête avant même que l’appli démarre.",
+    "again": "Notre caissier finit d’abord. Mais pendant qu’un actor attend, d’autres peuvent entrer. Alors vérifie encore après.",
+    "recap": "Les actors en une phrase : un guichet, un à la fois, et le nombre reste juste."
+  },
+  "words": {
+    "drawer": "Dans le tiroir",
+    "says": "La caisse dit",
+    "read": "Je lis 100",
+    "turn": "À moi ?",
+    "compiler": "Compilateur",
+    "inside": "direct",
+    "outside": "await",
+    "bank": "Allô, banque ?",
+    "before": "avant await",
+    "after": "après await",
+    "look": "vérifie !",
+    "one": "un à la fois"
+  }
+}

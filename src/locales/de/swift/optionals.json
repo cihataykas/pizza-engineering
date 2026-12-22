@@ -1,0 +1,40 @@
+{
+  "question": "Ist eine Pizza in der Schachtel oder nicht?",
+  "code": [
+    "Erst nachsehen, oder Ersatz dabeihaben"
+  ],
+  "chapters": [
+    "Voll oder leer?",
+    "Ein Zeichen auf dem Deckel",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Jede Bestellung geht in einer geschlossenen Schachtel raus. Von außen sehen alle gleich aus.",
+    "carry": "Heute wurde eine Schachtel nie gefüllt. Der Kellner weiß das nicht und trägt sie hinaus.",
+    "trouble": "Der Gast macht sie auf und greift nach einem Stück. Es ist nichts drin.",
+    "mark": "Also gilt eine Regel: Kann eine Schachtel leer sein, kommt ein Fragezeichen auf den Deckel.",
+    "look": "Siehst du das Zeichen, schau zuerst hinein. Ist eine Pizza drin? Dann servier sie.",
+    "plan": "Ist sie leer? Auch dafür hast du einen Plan: Bring etwas Brot.",
+    "name": "In Swift heißt diese Schachtel Optional. Darin steckt ein Wert oder nil, und das heißt: gar nichts.",
+    "type": "Das Fragezeichen gehört zum Typ. Ohne das Zeichen kann die Schachtel nie leer sein.",
+    "safe": "Mit dem Zeichen musst du sie vorsichtig öffnen: Schau mit „if let“ nach, oder halte einen Ersatzwert bereit.",
+    "force": "Unser Gast bleibt nur hungrig. Öffnest du ein nil mit Gewalt, mit einem Ausrufezeichen, stürzt die App ab.",
+    "recap": "Optionals in einem Satz: vielleicht ein Wert, vielleicht nichts, also schau nach, bevor du ihn benutzt."
+  },
+  "words": {
+    "outside": "Außen",
+    "inside": "Innen",
+    "nothing": "nichts",
+    "empty": "Die ist leer!",
+    "look": "Nachsehen",
+    "serve": "Servieren",
+    "bread": "Brot bringen",
+    "value": "ein Wert",
+    "always": "immer voll",
+    "maybe": "voll oder nil",
+    "spare": "Ersatzwert",
+    "crash": "Absturz",
+    "yum": "Brot geht auch!"
+  }
+}

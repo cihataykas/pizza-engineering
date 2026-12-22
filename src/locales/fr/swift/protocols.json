@@ -1,0 +1,43 @@
+{
+  "question": "Qui a le droit de se dire boulanger ?",
+  "code": [
+    "Ce qu’un boulanger doit savoir faire"
+  ],
+  "chapters": [
+    "La toque blanche",
+    "Une liste de savoir-faire",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "La pizzeria cherche un boulanger. Un chef, un robot et un grille-pain veulent le poste.",
+    "looks": "Le patron regarde seulement qui ils sont. Un chef ? Oui. Un robot ? Non.",
+    "wrong": "Pourtant, le robot cuit bien aussi. On a juste posé la mauvaise question.",
+    "list": "Alors le patron écrit plutôt une liste. Un boulanger sait faire la pâte, et sait cuire.",
+    "test": "Le chef fait les deux à la main. Le robot fait les deux à sa façon. Le grille-pain ne sait pas faire la pâte.",
+    "name": "En Swift, cette liste s’appelle un protocol. Elle dit ce que tu dois savoir faire, pas comment.",
+    "types": "Des types très différents peuvent la signer. Le compilateur vérifie la liste avant même que le programme démarre.",
+    "ext": "Une extension peut ajouter une réponse toute prête : chaque boulanger dit « Bienvenue ! », sauf s’il écrit la sienne.",
+    "promise": "Le patron peut goûter la pizza. Le compilateur, lui, voit que le savoir-faire est là, pas qu’il est bon.",
+    "recap": "Les protocols en une phrase : pas qui tu es, mais ce que tu sais faire."
+  },
+  "words": {
+    "who": "Qui es-tu ?",
+    "can": "Que sais-tu faire ?",
+    "cook": "Chef",
+    "robot": "Robot",
+    "toaster": "Grille-pain",
+    "dough": "Pétrir",
+    "bake": "Cuire",
+    "greet": "Saluer",
+    "baker": "Boulanger",
+    "hand": "à la main",
+    "motor": "au moteur",
+    "hello": "Bienvenue !",
+    "beep": "Bip ! Salut !",
+    "good": "C’est bon ?",
+    "there": "C’est là ?",
+    "compiler": "Compilateur",
+    "owner": "Patron"
+  }
+}

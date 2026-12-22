@@ -2649,6 +2649,561 @@
    "text": "App release in one line: go out step by step, and keep the old version working."
   }
  ],
+ "swift/optionals": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Every order goes out in a closed box. From the outside, they all look the same."
+  },
+  {
+   "id": "carry",
+   "start": 7.0,
+   "text": "Today one box was never filled. The waiter does not know, and carries it out."
+  },
+  {
+   "id": "trouble",
+   "start": 13.5,
+   "text": "The guest opens it and reaches for a slice. There is nothing in it."
+  },
+  {
+   "id": "mark",
+   "start": 19.5,
+   "text": "So we make a rule. A box that may be empty gets a question mark on its lid."
+  },
+  {
+   "id": "look",
+   "start": 26.0,
+   "text": "If you see the mark, look inside first. Is there a pizza? Then serve it."
+  },
+  {
+   "id": "plan",
+   "start": 32.5,
+   "text": "Is it empty? Then you have a plan for that too: bring some bread."
+  },
+  {
+   "id": "name",
+   "start": 38.5,
+   "text": "In Swift this box is called an optional. It holds a value, or nil, which means nothing at all."
+  },
+  {
+   "id": "type",
+   "start": 46.5,
+   "text": "The question mark is part of the type. Without it, the box can never be empty."
+  },
+  {
+   "id": "safe",
+   "start": 53.0,
+   "text": "With it, you must open the box safely: look with “if let”, or have a spare value ready."
+  },
+  {
+   "id": "force",
+   "start": 60.5,
+   "text": "Our guest only stays hungry. If you force a nil open with an exclamation mark, the app crashes."
+  },
+  {
+   "id": "recap",
+   "start": 68.5,
+   "text": "Optionals in one line: maybe a value, maybe nothing, so look before you use it."
+  }
+ ],
+ "swift/struct-vs-class": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "This shop has one menu, and it hangs on the wall. All the guests read the same one."
+  },
+  {
+   "id": "change",
+   "start": 7.0,
+   "text": "One guest does not like olives, and crosses out the olive pizza."
+  },
+  {
+   "id": "gone",
+   "start": 13.0,
+   "text": "Now it is gone for everyone. The others never asked for that."
+  },
+  {
+   "id": "copies",
+   "start": 18.5,
+   "text": "So let us give every guest a paper menu of their own."
+  },
+  {
+   "id": "own",
+   "start": 23.5,
+   "text": "Cross out whatever you like. The other menus stay as they were."
+  },
+  {
+   "id": "again",
+   "start": 29.0,
+   "text": "A friend wants the same list as you? We copy yours. After that, each goes its own way."
+  },
+  {
+   "id": "name",
+   "start": 36.5,
+   "text": "In Swift, a struct is copied, like the paper menu. A class is shared, like the one on the wall."
+  },
+  {
+   "id": "prefer",
+   "start": 44.5,
+   "text": "Swift likes structs best. Nobody can change your copy behind your back."
+  },
+  {
+   "id": "shared",
+   "start": 50.5,
+   "text": "Take a class when everyone must see the same thing, like the sign on the door."
+  },
+  {
+   "id": "cow",
+   "start": 57.0,
+   "text": "Paper is copied right away. A big Swift array is really copied only when someone changes it."
+  },
+  {
+   "id": "recap",
+   "start": 64.5,
+   "text": "Struct vs class in one line: a copy for each, or one thing for all."
+  }
+ ],
+ "swift/enums-pattern-matching": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "We stick signs on every order: in the oven, on the way, delivered."
+  },
+  {
+   "id": "both",
+   "start": 6.0,
+   "text": "But somebody forgets to take one off. Now this order is in the oven, and delivered."
+  },
+  {
+   "id": "what",
+   "start": 13.0,
+   "text": "That cannot be true. And nobody knows what to do next."
+  },
+  {
+   "id": "one",
+   "start": 18.0,
+   "text": "So we put four hooks on the wall. A ticket can hang on only one of them."
+  },
+  {
+   "id": "data",
+   "start": 24.5,
+   "text": "Some hooks need a little more. In the oven: how many minutes? On the way: with whom?"
+  },
+  {
+   "id": "rule",
+   "start": 31.5,
+   "text": "And for every hook we write down what to do. We may not skip one."
+  },
+  {
+   "id": "name",
+   "start": 37.5,
+   "text": "In Swift this is an enum: a fixed list of cases. A value is always exactly one of them."
+  },
+  {
+   "id": "assoc",
+   "start": 45.0,
+   "text": "A case can carry its own data. In the oven carries minutes. On the way carries a name."
+  },
+  {
+   "id": "switch",
+   "start": 52.5,
+   "text": "A switch looks at the case and picks the plan. Forget a case, and the app does not build."
+  },
+  {
+   "id": "new",
+   "start": 60.0,
+   "text": "A fifth hook is quick to hang. In code, every switch that lists the cases must learn it too."
+  },
+  {
+   "id": "recap",
+   "start": 67.5,
+   "text": "Enums in one line: exactly one from a fixed list, and a plan for each."
+  }
+ ],
+ "swift/protocols": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The shop needs a baker. A cook, a robot and a toaster want the job."
+  },
+  {
+   "id": "looks",
+   "start": 6.0,
+   "text": "The owner only looks at who they are. A cook? Yes. A robot? No."
+  },
+  {
+   "id": "wrong",
+   "start": 12.0,
+   "text": "But the robot bakes well too. We just asked the wrong question."
+  },
+  {
+   "id": "list",
+   "start": 17.5,
+   "text": "So the owner writes a list instead. A baker can make dough, and can bake."
+  },
+  {
+   "id": "test",
+   "start": 24.0,
+   "text": "The cook does both by hand. The robot does both in its own way. The toaster cannot make dough."
+  },
+  {
+   "id": "name",
+   "start": 32.0,
+   "text": "In Swift this list is called a protocol. It says what you must be able to do, not how."
+  },
+  {
+   "id": "types",
+   "start": 39.5,
+   "text": "Very different types can sign it. The compiler checks the list before the program ever runs."
+  },
+  {
+   "id": "ext",
+   "start": 47.0,
+   "text": "An extension can add a ready answer: all bakers say “Welcome!”, unless they write their own."
+  },
+  {
+   "id": "promise",
+   "start": 54.5,
+   "text": "The owner can taste the pizza. The compiler sees that a skill is there, not that it is good."
+  },
+  {
+   "id": "recap",
+   "start": 62.0,
+   "text": "Protocols in one line: not who you are, but what you can do."
+  }
+ ],
+ "swift/generics": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "We make a box for pizza, a box for bread and a box for cake. All three work the same way."
+  },
+  {
+   "id": "again",
+   "start": 7.5,
+   "text": "If we want a better lid, we have to do the same work three times."
+  },
+  {
+   "id": "any",
+   "start": 13.5,
+   "text": "What about one box for anything? Then nobody knows what is in it, and the guest gets soap."
+  },
+  {
+   "id": "plan",
+   "start": 21.0,
+   "text": "So we draw the box only once, and leave its label empty."
+  },
+  {
+   "id": "fill",
+   "start": 26.5,
+   "text": "Write “pizza” on the label, and it is a pizza box. From now on, soap cannot go in."
+  },
+  {
+   "id": "name",
+   "start": 33.5,
+   "text": "In Swift this is called generics. You write the code once, with an open place for the type."
+  },
+  {
+   "id": "array",
+   "start": 41.0,
+   "text": "An array works like this. An array of pizzas takes only pizzas, and gives back only pizzas."
+  },
+  {
+   "id": "limit",
+   "start": 48.5,
+   "text": "You can also set a limit. A box that sorts needs things that can be compared. This is a constraint."
+  },
+  {
+   "id": "size",
+   "start": 56.5,
+   "text": "A cardboard box has one size. Swift makes the right amount of room for each type."
+  },
+  {
+   "id": "recap",
+   "start": 63.5,
+   "text": "Generics in one line: write it once for every type, and never lose the label."
+  }
+ ],
+ "swift/closures": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "In the pizza garden, table 4 has ordered. The pizza needs ten minutes in the oven."
+  },
+  {
+   "id": "stand",
+   "start": 7.0,
+   "text": "If the waiter stands at the oven, the other table has to wait."
+  },
+  {
+   "id": "forget",
+   "start": 12.5,
+   "text": "If the waiter walks away, the helper at the oven does not know whose pizza it is."
+  },
+  {
+   "id": "card",
+   "start": 19.5,
+   "text": "So the waiter writes a card, “Take it to table 4”, and gives it to the helper."
+  },
+  {
+   "id": "pocket",
+   "start": 26.0,
+   "text": "The helper puts it in a pocket. Nothing happens yet, and the waiter is free."
+  },
+  {
+   "id": "run",
+   "start": 32.5,
+   "text": "The pizza is ready. Now the helper takes out the card and does what it says."
+  },
+  {
+   "id": "name",
+   "start": 39.0,
+   "text": "In Swift this card is called a closure: a piece of work that you can hand over, like any value."
+  },
+  {
+   "id": "capture",
+   "start": 47.0,
+   "text": "It holds on to things from the place where it was written, like the table. That is a capture."
+  },
+  {
+   "id": "use",
+   "start": 55.0,
+   "text": "You meet closures everywhere: what a button does, or how a list is sorted."
+  },
+  {
+   "id": "live",
+   "start": 61.5,
+   "text": "Ink does not change. But if the table number changes later, the closure sees the new one."
+  },
+  {
+   "id": "recap",
+   "start": 69.0,
+   "text": "Closures in one line: a job for later that carries what it needs."
+  }
+ ],
+ "swift/arc": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Three friends sit in the cellar, and the light is on. When should it go off?"
+  },
+  {
+   "id": "early",
+   "start": 6.5,
+   "text": "Turn it off too early, and somebody sits in the dark."
+  },
+  {
+   "id": "late",
+   "start": 11.5,
+   "text": "Forget about it, and it burns all night in an empty room."
+  },
+  {
+   "id": "count",
+   "start": 17.0,
+   "text": "So we hang a counter at the door. Come in: plus one. Go out: minus one."
+  },
+  {
+   "id": "zero",
+   "start": 23.0,
+   "text": "The last one leaves, and the number is zero. The light goes off at that very moment."
+  },
+  {
+   "id": "name",
+   "start": 30.0,
+   "text": "In Swift this is ARC, automatic reference counting. It counts how many places hold an object."
+  },
+  {
+   "id": "compiler",
+   "start": 38.0,
+   "text": "You do not write the plus and the minus. The compiler adds them to your code for you."
+  },
+  {
+   "id": "free",
+   "start": 45.0,
+   "text": "At zero, the memory is free at once. Nobody has to come by later to look for rubbish."
+  },
+  {
+   "id": "class",
+   "start": 52.0,
+   "text": "It counts objects made from a class. A struct is copied, so it has no counter of its own."
+  },
+  {
+   "id": "stay",
+   "start": 59.5,
+   "text": "Our guests all go home in the end. Two objects that hold each other never reach zero."
+  },
+  {
+   "id": "recap",
+   "start": 66.5,
+   "text": "ARC in one line: the last one out turns off the light."
+  }
+ ],
+ "swift/retain-cycle": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "It is late and the shop is closed. The rule: you can go home when nobody holds you."
+  },
+  {
+   "id": "hold",
+   "start": 7.0,
+   "text": "But the guest holds the waiter, and the waiter holds the guest."
+  },
+  {
+   "id": "stuck",
+   "start": 12.5,
+   "text": "Each waits for the other to let go first. They stand there all night."
+  },
+  {
+   "id": "let",
+   "start": 18.5,
+   "text": "So the waiter lets go, and keeps only the guest’s phone number."
+  },
+  {
+   "id": "home",
+   "start": 24.0,
+   "text": "Now nobody holds the guest, who goes home. After that, nobody holds the waiter either."
+  },
+  {
+   "id": "name",
+   "start": 31.5,
+   "text": "In Swift this is a retain cycle. Two objects hold each other, so no count gets to zero."
+  },
+  {
+   "id": "leak",
+   "start": 39.0,
+   "text": "Nobody uses them any more, but they still take up memory. That is a leak, and leaks add up."
+  },
+  {
+   "id": "weak",
+   "start": 46.5,
+   "text": "So make one side weak. A weak reference does not count, and the circle is open."
+  },
+  {
+   "id": "nil",
+   "start": 53.5,
+   "text": "When the object is gone, the weak reference turns into nil. So look before you use it."
+  },
+  {
+   "id": "see",
+   "start": 61.0,
+   "text": "In the street, somebody would notice the two. Swift does not. You have to look for them yourself."
+  },
+  {
+   "id": "recap",
+   "start": 69.0,
+   "text": "Retain cycle in one line: two that hold each other never leave, so one must hold weakly."
+  }
+ ],
+ "swift/async-await-tasks": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Table 5 wants a lemonade, a salad and a pizza, all together on one tray."
+  },
+  {
+   "id": "line",
+   "start": 6.5,
+   "text": "The waiter starts the lemonade and waits. Then the salad, and waits. Then the pizza."
+  },
+  {
+   "id": "sum",
+   "start": 13.5,
+   "text": "2 minutes, and 3, and 6. The table waits for 11 minutes."
+  },
+  {
+   "id": "start",
+   "start": 18.5,
+   "text": "None of them needs the others. So the waiter starts all three at once."
+  },
+  {
+   "id": "free",
+   "start": 24.5,
+   "text": "And the waiter does not stand still. There is time for another guest."
+  },
+  {
+   "id": "all",
+   "start": 30.5,
+   "text": "The tray goes out when all three are on it. That takes 6 minutes, not 11."
+  },
+  {
+   "id": "name",
+   "start": 37.0,
+   "text": "In Swift, await marks a place to wait. Meanwhile the thread, our waiter, can do other work."
+  },
+  {
+   "id": "child",
+   "start": 44.5,
+   "text": "async let starts one child task. For a whole list of jobs, there is the task group."
+  },
+  {
+   "id": "parent",
+   "start": 51.5,
+   "text": "The parent ends only after all its children. No job is left behind alone."
+  },
+  {
+   "id": "cancel",
+   "start": 58.0,
+   "text": "A cook stops when you shout. In Swift a cancel goes down to every child, but each must check for it."
+  },
+  {
+   "id": "recap",
+   "start": 66.5,
+   "text": "async/await in one line: start together, wait without standing still, finish together."
+  }
+ ],
+ "swift/actors": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The till stands in the middle, and everyone may use it. It says 100."
+  },
+  {
+   "id": "both",
+   "start": 6.0,
+   "text": "Two waiters come at the same moment. Each brings 20, and each reads 100."
+  },
+  {
+   "id": "lost",
+   "start": 12.5,
+   "text": "Both write 120. But there are 140 in the drawer. The number is wrong."
+  },
+  {
+   "id": "booth",
+   "start": 18.5,
+   "text": "So we put the till behind glass, with one cashier. Nobody else touches it."
+  },
+  {
+   "id": "turn",
+   "start": 25.0,
+   "text": "You wait for your turn and hand in the money. The till says 120, and then 140."
+  },
+  {
+   "id": "name",
+   "start": 31.5,
+   "text": "In Swift this is an actor. It guards its own data, and only one caller is served at a time."
+  },
+  {
+   "id": "await",
+   "start": 39.0,
+   "text": "From outside you write await, because you may have to wait for your turn."
+  },
+  {
+   "id": "check",
+   "start": 45.5,
+   "text": "Try to reach into the drawer yourself, and the compiler stops you before the app runs."
+  },
+  {
+   "id": "again",
+   "start": 53.0,
+   "text": "Our cashier finishes first. While an actor awaits inside, others may come in, so check again after."
+  },
+  {
+   "id": "recap",
+   "start": 61.0,
+   "text": "Actors in one line: one window, one at a time, and the number stays right."
+  }
+ ],
  "backend/api": [
   {
    "id": "open",

@@ -1,0 +1,45 @@
+{
+  "question": "Em que estados um pedido pode estar?",
+  "code": [
+    "Quatro estados e um plano para cada um"
+  ],
+  "chapters": [
+    "Duas etiquetas, uma pizza",
+    "Um gancho por vez",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "A gente cola etiquetas em cada pedido: no forno, a caminho, entregue.",
+    "both": "Mas alguém esquece de tirar uma. Agora este pedido está no forno e também entregue.",
+    "what": "Isso não pode ser verdade. E ninguém sabe o que fazer agora.",
+    "one": "Então a gente põe quatro ganchos na parede. Uma comanda só pode ficar em um deles.",
+    "data": "Alguns ganchos precisam de algo a mais. No forno: quantos minutos? A caminho: com quem?",
+    "rule": "E para cada gancho a gente anota o que fazer. Não vale pular nenhum.",
+    "name": "No Swift, isso é um enum: uma lista fixa de cases. Um valor é sempre exatamente um deles.",
+    "assoc": "Um case pode levar seus próprios dados. No forno leva minutos. A caminho leva um nome.",
+    "switch": "Um switch olha o case e escolhe o plano. Se você esquece um case, o app não compila.",
+    "new": "Pendurar um quinto gancho é rápido. No código, todo switch que lista os cases também precisa aprender o novo.",
+    "recap": "Enums em uma frase: exatamente um de uma lista fixa, e um plano para cada um."
+  },
+  "words": {
+    "order": "Pedido 7",
+    "fresh": "Novo",
+    "oven": "No forno",
+    "way": "A caminho",
+    "done": "Entregue",
+    "picked": "Retirado",
+    "min": "6 min",
+    "who": "com Ada",
+    "wait": "Espero?",
+    "thank": "Agradeço?",
+    "make": "Prepare",
+    "bake": "Espere 6 min",
+    "ask": "Chame Ada",
+    "bye": "Agradeça",
+    "build": "não compila",
+    "one": "exatamente um",
+    "case": "case",
+    "plan": "plano"
+  }
+}

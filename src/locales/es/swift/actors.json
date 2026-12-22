@@ -1,0 +1,38 @@
+{
+  "question": "¿Por qué solo una persona a la vez usa la caja?",
+  "code": [
+    "Una caja que cuida su propio número"
+  ],
+  "chapters": [
+    "Dos manos en la caja",
+    "Una sola ventanilla",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "La caja está en el medio, y todos pueden usarla. Dice 100.",
+    "both": "Dos camareras llegan al mismo tiempo. Cada una trae 20, y cada una lee 100.",
+    "lost": "Las dos escriben 120. Pero en el cajón hay 140. El número está mal.",
+    "booth": "Así que ponemos la caja detrás de un vidrio, con una sola persona a cargo. Nadie más la toca.",
+    "turn": "Esperas tu turno y entregas el dinero. La caja dice 120, y luego 140.",
+    "name": "En Swift esto es un actor. Cuida sus propios datos y atiende una sola llamada a la vez.",
+    "await": "Desde fuera escribes await, porque quizá tengas que esperar tu turno.",
+    "check": "Si intentas meter la mano en el cajón, el compilador te frena antes de que la app arranque.",
+    "again": "En nuestra caja, primero se termina con uno. Durante un await dentro del actor, otros pueden entrar: revisa otra vez después.",
+    "recap": "Actors en una frase: una ventanilla, de uno en uno, y el número siempre está bien."
+  },
+  "words": {
+    "drawer": "En el cajón",
+    "says": "La caja dice",
+    "read": "Dice 100",
+    "turn": "¿Me toca?",
+    "compiler": "Compilador",
+    "inside": "directo",
+    "outside": "await",
+    "bank": "¿Hola, banco?",
+    "before": "antes de await",
+    "after": "tras await",
+    "look": "¡revisa!",
+    "one": "de uno en uno"
+  }
+}

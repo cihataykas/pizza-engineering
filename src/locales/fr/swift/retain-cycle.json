@@ -1,0 +1,39 @@
+{
+  "question": "Et si deux personnes s’attendent l’une l’autre ?",
+  "code": [
+    "Un des deux tient en weak"
+  ],
+  "chapters": [
+    "Après toi !",
+    "Un numéro de téléphone suffit",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Il est tard et la pizzeria est fermée. La règle : tu peux rentrer quand personne ne te tient.",
+    "hold": "Mais le client tient la serveuse, et la serveuse tient le client.",
+    "stuck": "Chacun attend que l’autre lâche en premier. Ils restent là toute la nuit.",
+    "let": "Alors la serveuse lâche, et garde seulement le numéro de téléphone du client.",
+    "home": "Plus personne ne tient le client, il rentre chez lui. Du coup, plus personne ne tient la serveuse non plus.",
+    "name": "En Swift, c’est un retain cycle. Deux objets se tiennent l’un l’autre, alors aucun compte n’arrive à zéro.",
+    "leak": "Plus personne ne s’en sert, mais ils occupent encore de la mémoire. C’est un leak, et les leaks s’accumulent.",
+    "weak": "Alors rends un côté weak. Une référence weak ne compte pas, et le cercle s’ouvre.",
+    "nil": "Quand l’objet a disparu, la référence weak devient nil. Alors regarde avant de t’en servir.",
+    "see": "Dans la rue, quelqu’un remarquerait ces deux-là. Swift, non. C’est à toi de les chercher.",
+    "recap": "Retain cycle en une phrase : deux qui se tiennent ne partent jamais, alors l’un doit tenir en weak."
+  },
+  "words": {
+    "closed": "Fermé",
+    "guest": "Client",
+    "waiter": "Serveuse",
+    "after": "Après toi !",
+    "number": "Numéro",
+    "count": "Compte",
+    "memory": "Mémoire",
+    "full": "pleine, jamais vidée",
+    "nobody": "Allô ? Personne.",
+    "look": "C’est nil ?",
+    "tool": "À toi de chercher",
+    "notice": "Swift le voit"
+  }
+}

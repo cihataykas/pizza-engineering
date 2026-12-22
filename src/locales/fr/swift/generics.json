@@ -1,0 +1,40 @@
+{
+  "question": "Une seule boîte peut-elle tout contenir ?",
+  "code": [
+    "Une boîte pour tous les types, avec une limite"
+  ],
+  "chapters": [
+    "Trois boîtes, un seul rôle",
+    "Un dessin, une étiquette vide",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "On fabrique une boîte à pizza, une boîte à pain et une boîte à gâteau. Les trois marchent pareil.",
+    "again": "Si on veut un meilleur couvercle, il faut faire le même travail trois fois.",
+    "any": "Et une seule boîte pour tout ? Alors personne ne sait ce qu’il y a dedans, et le client reçoit du savon.",
+    "plan": "Alors on dessine la boîte une seule fois, et on laisse son étiquette vide.",
+    "fill": "Écris « pizza » sur l’étiquette, et c’est une boîte à pizza. À partir de là, le savon n’y entre plus.",
+    "name": "En Swift, ça s’appelle les generics. Tu écris le code une fois, avec une place libre pour le type.",
+    "array": "Un array marche comme ça. Un array de pizzas n’accepte que des pizzas, et ne rend que des pizzas.",
+    "limit": "Tu peux aussi fixer une limite. Une boîte qui trie a besoin de choses qu’on peut comparer. C’est une constraint.",
+    "size": "Une boîte en carton n’a qu’une taille. Swift prévoit juste la place qu’il faut pour chaque type.",
+    "recap": "Les generics en une phrase : écris-le une fois pour tous les types, sans jamais perdre l’étiquette."
+  },
+  "words": {
+    "pizza": "Pizza",
+    "bread": "Pain",
+    "cake": "Gâteau",
+    "any": "Tout",
+    "soap": "Du savon ?!",
+    "work": "Couvercles",
+    "times": "le même travail",
+    "plan": "Plan",
+    "once": "dessiné une fois",
+    "sort": "Trie",
+    "compare": "se compare",
+    "not": "ne se compare pas",
+    "fits": "sur mesure",
+    "what": "Quoi dedans ?"
+  }
+}

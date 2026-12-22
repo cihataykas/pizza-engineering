@@ -1,0 +1,40 @@
+{
+  "question": "Y a-t-il une pizza dans la boîte, ou pas ?",
+  "code": [
+    "Regarde d’abord, ou prévois un secours"
+  ],
+  "chapters": [
+    "Pleine ou vide ?",
+    "Une marque sur le couvercle",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Chaque commande part dans une boîte fermée. De l’extérieur, elles se ressemblent toutes.",
+    "carry": "Aujourd’hui, une boîte n’a jamais été remplie. La serveuse ne le sait pas et l’apporte.",
+    "trouble": "Le client l’ouvre et tend la main pour prendre une part. Il n’y a rien dedans.",
+    "mark": "Alors on fixe une règle. Si une boîte peut être vide, on met un point d’interrogation dessus.",
+    "look": "Si tu vois la marque, regarde d’abord dedans. Il y a une pizza ? Alors sers-la.",
+    "plan": "Elle est vide ? Tu as aussi un plan pour ça : apporte du pain.",
+    "name": "En Swift, cette boîte s’appelle un optional. Elle contient une valeur, ou nil, qui veut dire rien du tout.",
+    "type": "Le point d’interrogation fait partie du type. Sans lui, la boîte ne peut jamais être vide.",
+    "safe": "Avec lui, tu dois ouvrir la boîte prudemment : regarde avec « if let », ou prévois une valeur de secours.",
+    "force": "Notre client a juste encore faim. Mais si tu forces un nil avec un point d’exclamation, l’appli plante.",
+    "recap": "Les optionals en une phrase : peut-être une valeur, peut-être rien, alors regarde avant de t’en servir."
+  },
+  "words": {
+    "outside": "Dehors",
+    "inside": "Dedans",
+    "nothing": "rien",
+    "empty": "C’est vide !",
+    "look": "Regarde",
+    "serve": "Sers-la",
+    "bread": "Sers du pain",
+    "value": "une valeur",
+    "always": "toujours pleine",
+    "maybe": "pleine, ou nil",
+    "spare": "en secours",
+    "crash": "Crash",
+    "yum": "Le pain, ça va !"
+  }
+}

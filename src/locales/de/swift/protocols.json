@@ -1,0 +1,43 @@
+{
+  "question": "Wer darf sich Bäcker nennen?",
+  "code": [
+    "Was ein Bäcker können muss"
+  ],
+  "chapters": [
+    "Die weiße Mütze",
+    "Eine Liste, was man können muss",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Der Laden braucht einen Bäcker. Ein Koch, ein Roboter und ein Toaster wollen die Stelle.",
+    "looks": "Die Chefin schaut nur, wer sie sind. Ein Koch? Ja. Ein Roboter? Nein.",
+    "wrong": "Aber der Roboter backt auch gut. Wir haben nur die falsche Frage gestellt.",
+    "list": "Also schreibt die Chefin lieber eine Liste. Ein Bäcker kann Teig machen und kann backen.",
+    "test": "Der Koch macht beides von Hand. Der Roboter macht beides auf seine Art. Der Toaster kann keinen Teig machen.",
+    "name": "In Swift heißt diese Liste Protocol. Sie sagt, was du können musst, aber nicht, wie.",
+    "types": "Ganz verschiedene Typen können sie unterschreiben. Der Compiler prüft die Liste, noch bevor das Programm läuft.",
+    "ext": "Eine Extension kann eine fertige Antwort mitgeben: Alle Bäcker sagen „Willkommen!“, außer sie schreiben eine eigene.",
+    "promise": "Die Chefin kann die Pizza probieren. Der Compiler sieht nur, dass jemand etwas kann, nicht, ob es gut wird.",
+    "recap": "Protocols in einem Satz: nicht, wer du bist, sondern was du kannst."
+  },
+  "words": {
+    "who": "Wer bist du?",
+    "can": "Was kannst du?",
+    "cook": "Koch",
+    "robot": "Roboter",
+    "toaster": "Toaster",
+    "dough": "Teig machen",
+    "bake": "Backen",
+    "greet": "Grüßen",
+    "baker": "Bäcker",
+    "hand": "von Hand",
+    "motor": "mit Motor",
+    "hello": "Willkommen!",
+    "beep": "Piep! Hallo!",
+    "good": "Ist es gut?",
+    "there": "Ist es da?",
+    "compiler": "Compiler",
+    "owner": "Chefin"
+  }
+}
