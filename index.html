@@ -6,10 +6,50 @@
     <meta name="description" content="Software engineering concepts, explained in a pizza shop." />
     <meta name="color-scheme" content="light dark" />
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <style>
+      .loading { position: fixed; inset: 0; display: grid; place-items: center; background: light-dark(#fff, #0f1b18); color-scheme: light dark; }
+      .loading svg { width: min(11rem, 45vw); overflow: visible; }
+      .loading use { animation: slice 2.4s cubic-bezier(0.3, 1.4, 0.5, 1) calc(var(--i) * 0.09s) infinite both; }
+      @keyframes slice {
+        0% { opacity: 0; transform: translateY(-16px) scale(0.7); }
+        14%, 58% { opacity: 1; transform: none; }
+        72%, 100% { opacity: 0; transform: translateY(-16px) scale(0.7); }
+      }
+      @media (prefers-reduced-motion: reduce) { .loading use { animation: none; } }
+    </style>
     <title>Pizza Engineering</title>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <!-- A pizza, slice by slice, until the app is here. -->
+      <div class="loading" role="status" aria-label="Pizza Engineering">
+        <svg viewBox="-32 -32 64 64" aria-hidden="true">
+          <defs>
+            <clipPath id="cut"><path d="M0 0L-15.3 -37.0A40 40 0 0 1 15.3 -37.0Z" /></clipPath>
+            <g id="slice" clip-path="url(#cut)">
+              <path d="M-8.0 -23.0Q-6.1 -23.8 -5.7 -25.9L-5.2 -28.6Q-4.8 -30.6 -1.9 -30.6L1.9 -30.6Q4.8 -30.6 5.2 -28.6L5.7 -25.9Q6.1 -23.8 8.0 -23.0L10.6 -22.0Q12.5 -21.2 14.2 -22.3L16.5 -23.9Q18.2 -25.1 20.3 -23.0L23.0 -20.3Q25.1 -18.2 23.9 -16.5L22.3 -14.2Q21.2 -12.5 22.0 -10.6L23.0 -8.0Q23.8 -6.1 25.9 -5.7L28.6 -5.2Q30.6 -4.8 30.6 -1.9L30.6 1.9Q30.6 4.8 28.6 5.2L25.9 5.7Q23.8 6.1 23.0 8.0L22.0 10.6Q21.2 12.5 22.3 14.2L23.9 16.5Q25.1 18.2 23.0 20.3L20.3 23.0Q18.2 25.1 16.5 23.9L14.2 22.3Q12.5 21.2 10.6 22.0L8.0 23.0Q6.1 23.8 5.7 25.9L5.2 28.6Q4.8 30.6 1.9 30.6L-1.9 30.6Q-4.8 30.6 -5.2 28.6L-5.7 25.9Q-6.1 23.8 -8.0 23.0L-10.6 22.0Q-12.5 21.2 -14.2 22.3L-16.5 23.9Q-18.2 25.1 -20.3 23.0L-23.0 20.3Q-25.1 18.2 -23.9 16.5L-22.3 14.2Q-21.2 12.5 -22.0 10.6L-23.0 8.0Q-23.8 6.1 -25.9 5.7L-28.6 5.2Q-30.6 4.8 -30.6 1.9L-30.6 -1.9Q-30.6 -4.8 -28.6 -5.2L-25.9 -5.7Q-23.8 -6.1 -23.0 -8.0L-22.0 -10.6Q-21.2 -12.5 -22.3 -14.2L-23.9 -16.5Q-25.1 -18.2 -23.0 -20.3L-20.3 -23.0Q-18.2 -25.1 -16.5 -23.9L-14.2 -22.3Q-12.5 -21.2 -10.6 -22.0Z" fill="#cf8f42" />
+              <circle r="23.4" fill="#eab96d" />
+              <circle r="21.8" fill="#d8412f" />
+              <circle r="20" fill="#ffd66b" />
+              <circle cy="-14" r="4" fill="#a82718" />
+              <circle cy="-14" r="3.1" fill="#d8412f" />
+              <path d="M-1.6-7.6Q1.6-9.4 2-5Q-1.6-4.4-1.6-7.6Z" fill="#2b8a57" />
+              <path d="M-9.3 -22.5L0 0L9.3 -22.5" fill="none" stroke="#cf8f42" stroke-width="0.7" />
+            </g>
+          </defs>
+          <g>
+            <g transform="rotate(0)"><use href="#slice" style="--i: 0" /></g>
+            <g transform="rotate(45)"><use href="#slice" style="--i: 1" /></g>
+            <g transform="rotate(90)"><use href="#slice" style="--i: 2" /></g>
+            <g transform="rotate(135)"><use href="#slice" style="--i: 3" /></g>
+            <g transform="rotate(180)"><use href="#slice" style="--i: 4" /></g>
+            <g transform="rotate(225)"><use href="#slice" style="--i: 5" /></g>
+            <g transform="rotate(270)"><use href="#slice" style="--i: 6" /></g>
+            <g transform="rotate(315)"><use href="#slice" style="--i: 7" /></g>
+          </g>
+        </svg>
+      </div>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

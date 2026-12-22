@@ -85,9 +85,13 @@ The voice is `af_heart` from [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-
 
 ## Deploy
 
-The site is at [pizzaengineering.cihataykas.com](https://pizzaengineering.cihataykas.com), on Cloudflare. The **Deploy** workflow puts it there. It runs only when someone starts it by hand on `main`, and it needs two repository secrets: `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`.
+The site is at [pizzaengineering.cihataykas.com](https://pizzaengineering.cihataykas.com), on Cloudflare. Every pull request that is merged into `main` goes online by itself: the **Release** workflow works out the next version, runs all checks, deploys, looks at the live site and then makes a GitHub release. Nobody can push to `main` directly.
 
-To put your own copy online, change the name and the address in `wrangler.jsonc` and in the last step of `.github/workflows/deploy.yml`.
+The version comes from the title of the pull request: `feat: …` raises the middle number, `feat!: …` the first one, and everything else the last one.
+
+The workflow needs two repository secrets: `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`.
+
+To put your own copy online, change the name and the address in `wrangler.jsonc` and in the last step of `.github/workflows/release.yml`.
 
 ## Add an episode
 
@@ -95,4 +99,6 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md). You need one folder and one line in the
 
 ## License
 
-Code is under the [MIT License](LICENSE). Scripts and drawings are under [CC BY 4.0](LICENSE-CONTENT.md).
+Free for learning and teaching, not for commercial use. Code is under the [PolyForm Noncommercial License 1.0.0](LICENSE). Scripts, voice files and drawings are under [CC BY-NC-SA 4.0](LICENSE-CONTENT.md).
+
+Made by Cihat, [@cihataykas on X](https://x.com/cihataykas).

@@ -1,16 +1,20 @@
 import { useEffect, useRef, useState } from 'react'
-import { inLang, languages, type Lang } from '../engine/language'
+import { AUTHOR_X, REPO, VERSION } from '../about'
+import { inLang, type Lang } from '../engine/language'
 import { catalog, type Entry } from '../episodes/catalog'
 import { ui } from '../i18n'
 import { categoryIcons, icons, TopicIcon } from './icons'
+import { LanguageSelect } from './LanguageSelect'
+import { Mark } from './Links'
 
 interface Props {
   entry: Entry
   lang: Lang
   onLang: (lang: Lang) => void
+  onIntro: () => void
 }
 
-export function Sidebar({ entry, lang, onLang }: Props) {
+export function Sidebar({ entry, lang, onLang, onIntro }: Props) {
   const t = ui[lang]
   const current = entry.category.slug
   const [open, setOpen] = useState<string[]>([current])
@@ -42,26 +46,15 @@ export function Sidebar({ entry, lang, onLang }: Props) {
 
   return (
     <aside>
-      <div className="brand">
+      <button className="brand" onClick={onIntro}>
         <img src={`${import.meta.env.BASE_URL}logo.svg`} alt="" width="72" height="72" />
-        <div>
+        <span>
           <strong>Pizza Engineering</strong>
-          <p>{t.tagline}</p>
-        </div>
-      </div>
+          <small>{t.tagline}</small>
+        </span>
+      </button>
 
-      <label className="langs">
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M12 3A9 9 0 1 0 12.01 3ZM3.5 9H20.5M3.5 15H20.5M12 3Q7.5 7.5 7.5 12T12 21Q16.5 16.5 16.5 12T12 3" />
-        </svg>
-        <select value={lang} aria-label={t.language} onChange={(e) => onLang(e.target.value as Lang)}>
-          {languages.map(({ code, name }) => (
-            <option key={code} value={code} lang={code}>
-              {name}
-            </option>
-          ))}
-        </select>
-      </label>
+      <LanguageSelect lang={lang} onLang={onLang} />
 
       <button className="now" data-category={current} onClick={showCurrent}>
         <TopicIcon drawing={icons[entry.concept.slug]} />
@@ -114,6 +107,12 @@ export function Sidebar({ entry, lang, onLang }: Props) {
           )
         })}
       </nav>
+
+      <footer>
+        <a href={REPO} target="_blank" rel="noreferrer" aria-label="GitHub" title="GitHub"><Mark name="github" /></a>
+        <a href={AUTHOR_X} target="_blank" rel="noreferrer" aria-label="X: @cihataykas" title="@cihataykas"><Mark name="x" /></a>
+        <small>{VERSION ? <a href={`${REPO}/releases`} target="_blank" rel="noreferrer">v{VERSION}</a> : 'dev'}</small>
+      </footer>
     </aside>
   )
 }
