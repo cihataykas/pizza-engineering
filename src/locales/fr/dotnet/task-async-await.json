@@ -1,0 +1,43 @@
+{
+  "question": "Comment libérer un chef pendant qu’il attend ?",
+  "code": [
+    "Le thread repart pendant que la database travaille"
+  ],
+  "chapters": [
+    "Des chefs qui ne font qu’attendre",
+    "Un banc et une note",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Deux chefs, deux commandes. Les deux pizzas sont au four, et les deux chefs restent là à attendre.",
+    "third": "Les commandes 3 et 4 arrivent. Il y a de la place au four, mais aucun chef n’est libre.",
+    "hire": "On pourrait engager plus de chefs. Mais ils coûtent cher, et ils resteraient plantés là aussi.",
+    "note": "Nouvelle règle : colle une note sur le four qui dit la suite, et retourne sur le banc.",
+    "take": "Les chefs 1 et 2 sont donc de nouveau libres, et commencent tout de suite les commandes 3 et 4.",
+    "ready": "La pizza 1 est prête. Un chef libre lit la note et la termine. Ça peut être un autre chef.",
+    "name": "En .NET, les chefs sont des threads et le banc est le thread pool. Une Task est un travail en cours.",
+    "await": "« await » veut dire : j’attends ici, mon thread peut donc partir. Plus tard, un thread du pool continue.",
+    "many": "C’est comme ça qu’un serveur web peut servir bien plus de requêtes avec les mêmes quelques threads.",
+    "fast": "Aucune pizza ne cuit plus vite comme ça. Et pétrir, c’est travailler, pas attendre : ce chef reste occupé.",
+    "recap": "Task et async/await en une phrase : pendant qu’un travail attend, laisse le thread faire autre chose."
+  },
+  "words": {
+    "cook": "Chef {n}",
+    "waits": "attend",
+    "free": "libre",
+    "bench": "Libres",
+    "orders": "Commandes",
+    "next": "Ensuite",
+    "done": "prête",
+    "requests": "Requêtes",
+    "threads": "Threads",
+    "before": "Avant",
+    "bake": "Cuire",
+    "knead": "Pétrir",
+    "oven": "four",
+    "busy": "occupé",
+    "cost": "Coût",
+    "note": "Note"
+  }
+}

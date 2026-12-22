@@ -1,0 +1,46 @@
+{
+  "question": "Quelles portes une commande passe-t-elle, et dans quel ordre ?",
+  "code": [
+    "Deux portes, puis la cuisine"
+  ],
+  "chapters": [
+    "Directement au chef",
+    "Un couloir avec des portes",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Chaque commande va directement au chef, même celle de gens qui ne sont pas sur notre liste.",
+    "checks": "Alors le chef vérifie les noms et note les heures, encore et encore, pour chaque commande.",
+    "forget": "Pendant ce temps, la pizza brûle. Et un jour, on oublie une vérification.",
+    "in": "Alors on construit un couloir. La porte 1 note l’heure, la porte 2 vérifie le nom, puis vient la cuisine.",
+    "out": "La pizza revient par le même chemin : porte 2, puis porte 1, qui note combien de temps ça a pris.",
+    "back": "Pas sur la liste ? La porte 2 renvoie la commande. La cuisine n’en entend jamais parler.",
+    "name": "ASP.NET Core est la partie de .NET pour le web. Là, ça s’appelle la request pipeline.",
+    "middle": "Chaque porte est un middleware. Il peut regarder, ajouter quelque chose, faire passer ou arrêter.",
+    "order": "L’ordre compte. D’abord, on cherche qui c’est. Seulement après, on décide ce qu’il peut faire.",
+    "lines": "De vraies portes ne bougent pas. Dans le code, une ligne au mauvais endroit, et la vérification arrive trop tard.",
+    "recap": "Request pipeline en une phrase : on entre par chaque porte, et on ressort par les mêmes."
+  },
+  "words": {
+    "cook": "Cuire",
+    "check": "Nom",
+    "clock": "Heure",
+    "kitchen": "Cuisine",
+    "name": "Nom ?",
+    "list": "Liste",
+    "min": "8 min",
+    "who": "Qui ?",
+    "may": "Permis ?",
+    "late": "trop tard",
+    "look": "regarder",
+    "add": "ajouter",
+    "pass": "passer",
+    "stop": "arrêter",
+    "burnt": "Brûlée !",
+    "not": "Pas sur la liste",
+    "job": "Le temps du chef",
+    "door": "Porte {n}",
+    "forgot": "oublié"
+  }
+}

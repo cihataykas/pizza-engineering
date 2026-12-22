@@ -1,0 +1,49 @@
+{
+  "question": "Quem recolhe os pratos vazios?",
+  "code": [
+    "A memória é limpa para você, os arquivos você fecha"
+  ],
+  "chapters": [
+    "Pratos por todo lado",
+    "Uma pergunta por prato",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Os clientes comem, se levantam e vão embora. Os pratos vazios ficam na mesa.",
+    "full": "Chegam mais clientes, chegam mais pratos. Logo não tem lugar para uma pizza nova.",
+    "wrong": "Então um chef recolhe tudo, com pressa, e leva um prato enquanto o cliente ainda está comendo!",
+    "ask": "Então a gente chama um coletor, que faz uma pergunta sobre cada prato: alguém ainda segura este?",
+    "take": "Se alguém segura, ele fica. Se ninguém segura, ele sai.",
+    "young": "A maioria dos pratos acaba rápido. Por isso os novos são conferidos sempre, e os velhos, raramente.",
+    "name": "No .NET, isso é garbage collection. Um objeto que o programa não consegue mais alcançar é removido.",
+    "gen": "Objetos novos são generation 0. Os que ficam passam para a 1 e depois para a 2, que é a menos conferida.",
+    "pause": "Enquanto ele trabalha, o programa pode ter que parar. Quase sempre a pausa é tão curta que ninguém nota.",
+    "using": "Não deixe arquivos e conexões para ele. A palavra “using” fecha os dois logo após o uso.",
+    "hold": "A gente vê quando um prato está vazio. O .NET não: o que você ainda segura fica, precisando ou não.",
+    "recap": "Garbage collection em uma frase: o que ninguém consegue alcançar é recolhido para você."
+  },
+  "words": {
+    "room": "Espaço na mesa",
+    "hey": "Ei!",
+    "held": "Alguém segura?",
+    "yes": "Sim: fica",
+    "no": "Não: sai",
+    "young": "Novos",
+    "older": "Meio velhos",
+    "old": "Velhos",
+    "visits": "Visitas",
+    "program": "Programa",
+    "guest": "Cliente",
+    "order": "Pedido",
+    "bill": "Conta",
+    "file": "Arquivo",
+    "link": "Conexão",
+    "open": "aberto",
+    "closed": "fechado",
+    "right": "logo após o uso",
+    "memory": "Memória",
+    "held2": "você ainda segura",
+    "full": "Cheia!"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "question": "Qui parle au cahier à notre place ?",
+  "code": [
+    "Lis une commande, change-la, enregistre-la"
+  ],
+  "chapters": [
+    "Une commande, plusieurs lignes",
+    "Un employé pour le cahier",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Pour le chef, la commande 7 est une seule chose : Ada, deux pizzas. Dans le cahier, ça fait trois lignes.",
+    "apart": "Alors le chef démonte chaque commande, écrit ligne après ligne, et plus tard il la remonte.",
+    "slip": "Ça prend du temps. Et un seul nombre à la mauvaise ligne suffit pour rater une pizza.",
+    "clerk": "Alors on prend un employé. « Commande 7, merci ! » L’employé lit les lignes et donne une seule commande.",
+    "watch": "Maintenant, le chef change deux choses. L’employé n’écrit pas encore, mais il retient les deux.",
+    "save": "« Enregistre ! » Et les deux changements entrent ensemble dans le cahier.",
+    "name": "Cet employé, c’est Entity Framework Core, ou EF Core. Il change les lignes en objets C#, et inversement.",
+    "track": "Retenir, c’est le change tracking. SaveChanges envoie tout ensemble : tout, ou rien.",
+    "sql": "Tu demandes en C#. EF Core traduit ta question en SQL, la langue de la database.",
+    "trips": "Un vrai employé râlerait pour 51 trajets et 50 commandes. EF Core, non. Demande tout d’un coup.",
+    "recap": "EF Core en une phrase : tu travailles avec des objets, il s’occupe des lignes."
+  },
+  "words": {
+    "orders": "Commandes",
+    "pizzas": "Pizzas",
+    "no": "N°",
+    "guest": "Client",
+    "pizza": "Pizza",
+    "please": "Commande 7,\nmerci !",
+    "save": "Enregistre !",
+    "one": "1 commande",
+    "rows": "3 lignes",
+    "clerk": "Employé",
+    "remembered": "Retenu",
+    "written": "Écrit",
+    "object": "Objet C#",
+    "table": "Lignes",
+    "all": "tout",
+    "none": "rien",
+    "ask": "Commande 7 ?",
+    "trips": "Trajets",
+    "single": "Une par une",
+    "once": "D’un coup",
+    "database": "Database"
+  }
+}

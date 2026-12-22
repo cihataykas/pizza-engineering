@@ -1,0 +1,44 @@
+{
+  "question": "Comment dire « les pas chères au fromage, dans l’ordre » ?",
+  "code": [
+    "La question, presque mot pour mot"
+  ],
+  "chapters": [
+    "Une question et une longue liste",
+    "Trois postes",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Un client demande : quelles pizzas ont du fromage et coûtent moins de 90 ? La moins chère d’abord, merci.",
+    "steps": "La serveuse prend carte après carte, écrit, barre, et commence une nouvelle liste.",
+    "lost": "Ça marche. Mais avec tant de petites étapes, plus personne ne voit quelle était la question.",
+    "where": "Alors on construit une chaîne. Le poste 1 ne laisse passer que les pizzas au fromage à moins de 90.",
+    "sort": "Le poste 2 les range par prix. Le poste 3 ne note que leurs noms.",
+    "idle": "Et tant que personne ne demande la liste, la chaîne ne bouge pas. Personne ne travaille pour rien.",
+    "name": "En C#, ça s’appelle LINQ. Les trois postes sont Where, OrderBy et Select.",
+    "what": "Tu décris ce que tu veux, pas chaque petite étape. Les mêmes mots marchent pour les listes et les databases.",
+    "deferred": "Écrire la chaîne ne la démarre pas. Elle tourne quand tu utilises le résultat ou appelles ToList.",
+    "twice": "Une liste sur papier est finie. La chaîne, elle, repart à chaque demande, alors garde le résultat.",
+    "recap": "LINQ en une phrase : dis ce que tu veux d’une liste, et reçois-le quand tu le demandes."
+  },
+  "words": {
+    "ask": "Au fromage, sous 90,\nmoins chère d’abord ?",
+    "list": "Liste {n}",
+    "cheese": "sous 90",
+    "sort": "par prix",
+    "pick": "noms",
+    "all": "Toutes les pizzas",
+    "result": "Résultat",
+    "please": "La liste,\nmerci !",
+    "waits": "en attente",
+    "runs": "en marche",
+    "what": "La question ?",
+    "paper": "Sur papier",
+    "chain": "Chaîne",
+    "data": "Database",
+    "array": "Liste",
+    "once": "une fois",
+    "steps": "Étapes"
+  }
+}

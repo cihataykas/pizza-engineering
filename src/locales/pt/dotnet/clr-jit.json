@@ -1,0 +1,42 @@
+{
+  "question": "Quem traduz a receita para esta cozinha?",
+  "code": [
+    "Um método é traduzido no primeiro uso"
+  ],
+  "chapters": [
+    "Uma receita, muitas cozinhas",
+    "Um tradutor no local",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "A gente escreve uma receita só para todas as nossas cozinhas. Mas cada cozinha fala a sua própria língua.",
+    "stuck": "O chef daqui olha e não entende uma palavra. O forno continua vazio.",
+    "all": "Escrever de novo para cada cozinha? Aí, a cada mudança pequena, é preciso reescrever todas.",
+    "plain": "Então a gente manda uma versão intermediária, bem simples. E em cada cozinha tem um tradutor.",
+    "first": "Quando uma página é necessária pela primeira vez, o tradutor traduz. Isso leva um instante.",
+    "next": "Depois ela fica pendurada na parede. Daí em diante, o chef pode começar na hora.",
+    "dotnet": "Esta cozinha é o .NET. Por alguns anos ele se chamou .NET Core. Sua linguagem mais conhecida é C#.",
+    "il": "Seu código C# vira IL, a linguagem intermediária. O CLR é a parte que roda esse código.",
+    "jit": "O JIT é o tradutor. Ele transforma cada pedaço de código em código de máquina no primeiro uso.",
+    "tier": "Um pedaço é usado muitas e muitas vezes? Então o JIT faz uma segunda versão, que roda mais rápido.",
+    "stop": "Uma página na parede dura anos. O código de máquina do JIT some quando o programa para.",
+    "recap": "CLR e JIT em uma frase: mande uma versão só e traduza onde e quando precisar."
+  },
+  "words": {
+    "recipe": "Receita",
+    "kitchen": "Cozinha {n}",
+    "translator": "Tradutor",
+    "what": "???",
+    "change": "Mudanças",
+    "first": "1ª vez",
+    "second": "2ª vez",
+    "often": "Muitas vezes",
+    "translate": "Traduzir",
+    "bake": "Assar",
+    "code": "código de máquina",
+    "run1": "Segunda",
+    "run2": "Terça",
+    "stopped": "Fim"
+  }
+}

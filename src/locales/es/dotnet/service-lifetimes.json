@@ -1,0 +1,41 @@
+{
+  "question": "¿Una tabla de cortar para todos o una nueva por pedido?",
+  "code": [
+    "Tres palabras que dicen cuánto dura"
+  ],
+  "chapters": [
+    "Una tabla para todos",
+    "¿Cuánto tiempo se queda?",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Tenemos una sola tabla de cortar para todos los pedidos. El pedido 1 es una pizza con pescado.",
+    "smell": "El pedido 2 solo quiere verduras. Pero la tabla todavía huele a pescado.",
+    "new": "Entonces, ¿todo debería ser nuevo en cada pedido? Nadie construye un horno nuevo para cada pizza.",
+    "oven": "Así que lo decidimos para cada cosa. Un horno para todos los pedidos, mientras la pizzería esté abierta.",
+    "board": "Una tabla por pedido. Cuando el pedido está listo, la tabla se va a lavar.",
+    "gloves": "¿Y los guantes? Nuevos cada vez que alguien los pide, aunque sea dos veces en un mismo pedido.",
+    "single": ".NET llama services a estas cosas. El horno es un singleton: uno para todo el programa.",
+    "scoped": "La tabla es scoped: una por request. Todos los que trabajan en ese request la comparten.",
+    "trans": "Los guantes son transient: unos nuevos cada vez que alguien los pide.",
+    "hold": "Una regla: un singleton no debe quedarse con algo scoped. La tabla 1 se quedaría para todos los pedidos.",
+    "see": "Una tabla atascada en el horno se ve enseguida. En el código no, así que .NET puede revisarlo mientras desarrollas.",
+    "recap": "Service lifetimes en una frase: ¿es para todos, para un request o para un solo uso?"
+  },
+  "words": {
+    "order": "Pedido {n}",
+    "oven": "Horno",
+    "board": "Tabla",
+    "gloves": "Guantes",
+    "wash": "Lavar",
+    "yuck": "¡¿Pescado?!",
+    "onlyone": "Solo uno",
+    "always": "Siempre nuevo",
+    "all": "para todos",
+    "one": "por request",
+    "each": "cada vez",
+    "warn": ".NET: ¡cuidado!",
+    "program": "Programa"
+  }
+}

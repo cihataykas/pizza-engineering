@@ -1,0 +1,48 @@
+{
+  "question": "Quem faz a massa quando a pizzaria está cheia?",
+  "code": [
+    "Olhe a cada minuto, pare quando pedirem"
+  ],
+  "chapters": [
+    "Acabou a massa",
+    "Alguém na sala dos fundos",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "A pizzaria está cheia. Cada pizza usa uma bola de massa da bacia.",
+    "empty": "De repente, a bacia está vazia. O chef tem que parar e fazer massa nova.",
+    "queue": "Agora ninguém recebe pizza. Todo mundo espera por um trabalho que nem pediu.",
+    "back": "Então o chef 2 trabalha na sala dos fundos e faz massa o dia todo. Nenhum cliente precisa pedir.",
+    "full": "A bacia está cheia? Então o chef 2 descansa e olha de novo mais tarde. Lá na frente, o trabalho nunca para.",
+    "close": "Na hora de fechar, o dono diz: pare, por favor. O chef 2 termina a última bola e limpa tudo.",
+    "name": "No .NET, isso é um background service. Ele começa com o programa e roda ao lado dos requests.",
+    "use": "Ele manda emails, apaga arquivos velhos ou carrega preços novos. Ninguém precisa esperar por ele.",
+    "stop": "Quando o programa desliga, o service recebe um sinal e um tempinho para terminar.",
+    "crash": "A massa sobrevive a um apagão. Um trabalho que só está na memória, não. Anote as tarefas importantes.",
+    "recap": "Background service em uma frase: trabalho que roda ao lado dos requests, sem nenhum cliente esperando."
+  },
+  "words": {
+    "cook": "Chef {n}",
+    "dough": "Massa",
+    "back": "Sala dos fundos",
+    "rests": "descansa",
+    "stop": "Pare, por favor!",
+    "closed": "Fechado",
+    "open": "Aberto",
+    "requests": "Requests",
+    "service": "Service",
+    "mail": "emails",
+    "files": "arquivos velhos",
+    "prices": "preços",
+    "start": "Início",
+    "end": "Fim",
+    "guests": "Clientes",
+    "wait": "esperam",
+    "memory": "Na memória",
+    "written": "Anotado",
+    "todo": "A fazer",
+    "finish": "termina",
+    "when": "Quando?"
+  }
+}

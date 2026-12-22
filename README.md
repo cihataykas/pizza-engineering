@@ -12,11 +12,11 @@
 
 </div>
 
-Software engineering, data and AI concepts, explained in a pizza shop. Pick a topic from Software Engineering, Frontend, React, Mobile, Swift, Android, Backend, Node.js, DevOps, Data Science & ML or AI Engineering, press play, and watch a short episode that a 12-year-old can follow.
+Software engineering, data and AI concepts, explained in a pizza shop. Pick a topic from Software Engineering, Frontend, React, Mobile, Swift, Android, Backend, Node.js, .NET, DevOps, Data Science & ML or AI Engineering, press play, and watch a short episode that a 12-year-old can follow.
 
 There are no videos here. Every drawing and every movement is code. Every episode can be watched in ten languages: English, Chinese, Hindi, Spanish, Arabic, French, Portuguese, German, Japanese and Turkish. The voice is English in all of them, and can be turned off.
 
-**Türkçe:** Yazılım mühendisliği, veri ve yapay zekâ kavramlarını bir pizzacı üzerinden anlatan kısa bölümler. Software Engineering, Frontend, React, Mobile, Swift, Android, Backend, Node.js, DevOps, Data Science & ML veya AI Engineering kategorisinden bir konu seç, oynat ve izle. Bütün çizimler ve animasyonlar koddur. Bölümler Türkçe ve İngilizce dahil on dilde izlenebilir. Seslendirme her dilde İngilizcedir ve kapatılabilir.
+**Türkçe:** Yazılım mühendisliği, veri ve yapay zekâ kavramlarını bir pizzacı üzerinden anlatan kısa bölümler. Software Engineering, Frontend, React, Mobile, Swift, Android, Backend, Node.js, .NET, DevOps, Data Science & ML veya AI Engineering kategorisinden bir konu seç, oynat ve izle. Bütün çizimler ve animasyonlar koddur. Bölümler Türkçe ve İngilizce dahil on dilde izlenebilir. Seslendirme her dilde İngilizcedir ve kapatılabilir.
 
 ## Episodes
 
@@ -66,22 +66,22 @@ There are no videos here. Every drawing and every movement is code. Every episod
 | async/await & tasks | WorkManager |
 | Actors | Device fragmentation & App Bundle |
 
-| Backend | Node.js | DevOps |
-| --- | --- | --- |
-| API | Event loop | Container |
-| Authentication & authorization | Non-blocking I/O | CI/CD |
-| Database | Callback, promise & async/await | Canary & rollback |
-| Transaction | Blocking the event loop | Secrets |
-| Cache | Modules & npm | Infrastructure as code |
-| Concurrency | Middleware | DNS |
-| Race condition | Streams | CDN |
-| Idempotency | Backpressure | Load balancer |
-| Queue | Worker threads | Autoscaling |
-| Rate limiting | Cluster | Monitoring |
-| Pagination |  | Backup |
-| Webhook |  |  |
-| WebSocket |  |  |
-| Microservices |  |  |
+| Backend | Node.js | .NET | DevOps |
+| --- | --- | --- | --- |
+| API | Event loop | CLR & JIT | Container |
+| Authentication & authorization | Non-blocking I/O | Garbage collection | CI/CD |
+| Database | Callback, promise & async/await | Value & reference types | Canary & rollback |
+| Transaction | Blocking the event loop | LINQ | Secrets |
+| Cache | Modules & npm | Task & async/await | Infrastructure as code |
+| Concurrency | Middleware | Request pipeline | DNS |
+| Race condition | Streams | Service lifetimes | CDN |
+| Idempotency | Backpressure | Entity Framework Core | Load balancer |
+| Queue | Worker threads | Migrations | Autoscaling |
+| Rate limiting | Cluster | Background service | Monitoring |
+| Pagination |  |  | Backup |
+| Webhook |  |  |  |
+| WebSocket |  |  |  |
+| Microservices |  |  |  |
 
 Each one takes about a minute and a half.
 

@@ -1,0 +1,46 @@
+{
+  "question": "Une copie de la recette, ou son adresse ?",
+  "code": [
+    "La struct est copiée, la class est partagée"
+  ],
+  "chapters": [
+    "Qui a mis du piment ?",
+    "Une copie ou l’adresse ?",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Le chef 1 garde une recette sur l’étagère 7, et dit au chef 2 : tu la trouveras là.",
+    "chili": "Le chef 2 aime quand ça pique. Il va à l’étagère 7 et écrit « piment » sur la recette.",
+    "hot": "Le chef 1 fait la même pizza que d’habitude. Elle pique beaucoup trop ! Les deux utilisaient la même feuille.",
+    "copy": "Cette fois, le chef 2 reçoit une copie. Du piment sur la copie ne change pas la première recette.",
+    "both": "Il y a donc deux façons de transmettre quelque chose : donner une copie, ou donner l’adresse.",
+    "size": "Une petite note est vite copiée. Pour un gros livre, l’adresse, c’est mieux.",
+    "struct": "En C#, une struct est un value type. Celui qui la reçoit a sa propre copie.",
+    "class": "Une class est un reference type. Tu transmets la référence : l’adresse d’un seul objet partagé.",
+    "usual": "Les nombres et les dates sont des structs. Les choses plus grandes, comme un client ou une commande, sont en général des classes.",
+    "look": "À la pizzeria, tu vois ce que tu tiens. Dans le code, les deux se ressemblent, alors tu dois connaître le type.",
+    "recap": "Value et reference types en une phrase : une struct est copiée, une class est partagée."
+  },
+  "words": {
+    "recipe": "recette",
+    "cook": "Chef {n}",
+    "tomato": "Tomate",
+    "cheese": "Fromage",
+    "chili": "Piment",
+    "shelf": "Étagère 7",
+    "copy": "Copie",
+    "address": "Adresse",
+    "one": "une recette",
+    "two": "deux recettes",
+    "note": "Note",
+    "book": "Livre",
+    "number": "Nombre",
+    "date": "Date",
+    "guest": "Client",
+    "order": "Commande",
+    "same": "Dans le code",
+    "which": "Laquelle ?",
+    "hot": "Ça pique !"
+  }
+}

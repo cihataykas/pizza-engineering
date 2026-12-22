@@ -1,0 +1,43 @@
+{
+  "question": "Wie wird ein Koch frei, während er wartet?",
+  "code": [
+    "Der Thread geht zurück, während die Datenbank arbeitet"
+  ],
+  "chapters": [
+    "Köche, die nur warten",
+    "Eine Bank und ein Zettel",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Zwei Köche, zwei Bestellungen. Beide Pizzen sind im Ofen, und beide Köche stehen da und warten.",
+    "third": "Bestellung 3 und 4 kommen herein. Im Ofen ist Platz, aber kein Koch ist frei.",
+    "hire": "Wir könnten mehr Köche einstellen. Aber die kosten viel und würden auch nur herumstehen.",
+    "note": "Neue Regel: Kleb einen Zettel an den Ofen, auf dem steht, wie es weitergeht, und setz dich wieder auf die Bank.",
+    "take": "So sind Koch 1 und 2 wieder frei und fangen gleich mit Bestellung 3 und 4 an.",
+    "ready": "Pizza 1 ist fertig gebacken. Ein freier Koch liest den Zettel und macht den Rest. Es darf auch ein anderer sein.",
+    "name": "In .NET sind die Köche Threads, und die Bank ist der Thread Pool. Ein Task ist eine Aufgabe, die gerade läuft.",
+    "await": "„await“ heißt: Ich warte hier, mein Thread darf also gehen. Später macht einer aus dem Pool weiter.",
+    "many": "So kann ein Webserver mit denselben paar Threads viel mehr Requests bedienen.",
+    "fast": "Schneller backt dadurch keine Pizza. Und Kneten ist Arbeit, kein Warten: Dieser Koch bleibt beschäftigt.",
+    "recap": "Task und async/await in einem Satz: Wartet eine Aufgabe, lass den Thread etwas anderes tun."
+  },
+  "words": {
+    "cook": "Koch {n}",
+    "waits": "wartet",
+    "free": "frei",
+    "bench": "Frei",
+    "orders": "Bestellungen",
+    "next": "Danach",
+    "done": "fertig",
+    "requests": "Requests",
+    "threads": "Threads",
+    "before": "Vorher",
+    "bake": "Backen",
+    "knead": "Kneten",
+    "oven": "Ofen",
+    "busy": "beschäftigt",
+    "cost": "Kosten",
+    "note": "Zettel"
+  }
+}

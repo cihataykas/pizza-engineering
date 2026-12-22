@@ -5217,6 +5217,591 @@
    "text": "Cluster in one line: the same program several times, behind one door."
   }
  ],
+ "dotnet/clr-jit": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "We write one recipe for all our kitchens. But every kitchen speaks its own language."
+  },
+  {
+   "id": "stuck",
+   "start": 7.0,
+   "text": "The cook here looks at it and cannot read a word. The oven stays empty."
+  },
+  {
+   "id": "all",
+   "start": 13.0,
+   "text": "Write it again for every kitchen? Then every small change means writing them all again."
+  },
+  {
+   "id": "plain",
+   "start": 20.5,
+   "text": "So we send one simple in-between version. And in every kitchen sits a translator."
+  },
+  {
+   "id": "first",
+   "start": 27.5,
+   "text": "When a page is needed for the first time, the translator translates it. That takes a moment."
+  },
+  {
+   "id": "next",
+   "start": 35.0,
+   "text": "Then it hangs on the wall. From now on, the cook can start at once."
+  },
+  {
+   "id": "dotnet",
+   "start": 41.0,
+   "text": "This kitchen is .NET. For a few years it was called .NET Core. Its best known language is C#."
+  },
+  {
+   "id": "il",
+   "start": 49.0,
+   "text": "Your C# code is turned into IL, the in-between language. The CLR is the part that runs it."
+  },
+  {
+   "id": "jit",
+   "start": 56.5,
+   "text": "The JIT is the translator. It turns each piece of code into machine code when it is first used."
+  },
+  {
+   "id": "tier",
+   "start": 64.5,
+   "text": "Is a piece used again and again? Then the JIT makes a second version, which runs faster."
+  },
+  {
+   "id": "stop",
+   "start": 72.0,
+   "text": "A page on the wall stays for years. Machine code from the JIT is gone when the program stops."
+  },
+  {
+   "id": "recap",
+   "start": 80.0,
+   "text": "CLR and JIT in one line: send one version, translate it where and when it is needed."
+  }
+ ],
+ "dotnet/garbage-collection": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Guests eat, stand up and go. Their empty plates stay on the table."
+  },
+  {
+   "id": "full",
+   "start": 6.0,
+   "text": "More guests come, more plates come. Soon there is no room for a new pizza."
+  },
+  {
+   "id": "wrong",
+   "start": 12.5,
+   "text": "So a cook clears up, in a hurry, and takes a plate while the guest is still eating!"
+  },
+  {
+   "id": "ask",
+   "start": 19.5,
+   "text": "So we get a collector, who asks one question about every plate: does anyone still hold it?"
+  },
+  {
+   "id": "take",
+   "start": 27.0,
+   "text": "If someone holds it, it stays. If nobody does, it goes."
+  },
+  {
+   "id": "young",
+   "start": 32.0,
+   "text": "Most plates are done quickly. So new plates are checked often, and old ones rarely."
+  },
+  {
+   "id": "name",
+   "start": 39.0,
+   "text": "In .NET this is garbage collection. An object that the program can no longer reach is removed."
+  },
+  {
+   "id": "gen",
+   "start": 47.0,
+   "text": "New objects are generation 0. Those that stay move on to 1 and then 2, which is checked least."
+  },
+  {
+   "id": "pause",
+   "start": 55.0,
+   "text": "While it works, the program may have to stop. Usually this pause is too short to notice."
+  },
+  {
+   "id": "using",
+   "start": 62.5,
+   "text": "Do not leave files and connections to it. The word “using” closes them right after use."
+  },
+  {
+   "id": "hold",
+   "start": 70.0,
+   "text": "We see when a plate is empty. .NET does not: what you still hold stays, needed or not."
+  },
+  {
+   "id": "recap",
+   "start": 77.5,
+   "text": "Garbage collection in one line: what nobody can reach is cleared away for you."
+  }
+ ],
+ "dotnet/value-reference-types": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Cook 1 keeps a recipe on shelf 7, and tells cook 2: you can find it there."
+  },
+  {
+   "id": "chili",
+   "start": 6.5,
+   "text": "Cook 2 likes it hot, goes to shelf 7 and writes “chili” on the recipe."
+  },
+  {
+   "id": "hot",
+   "start": 12.5,
+   "text": "Cook 1 makes the same pizza as always. It is far too hot! Both were using one sheet."
+  },
+  {
+   "id": "copy",
+   "start": 19.5,
+   "text": "This time cook 2 gets a copy. Chili on the copy does not change the first recipe."
+  },
+  {
+   "id": "both",
+   "start": 26.5,
+   "text": "So there are two ways to pass something on: give a copy, or give the address."
+  },
+  {
+   "id": "size",
+   "start": 33.0,
+   "text": "A small note is quick to copy. For a thick book, the address is better."
+  },
+  {
+   "id": "struct",
+   "start": 39.0,
+   "text": "In C#, a struct is a value type. Whoever gets it has a copy of their own."
+  },
+  {
+   "id": "class",
+   "start": 45.5,
+   "text": "A class is a reference type. You pass on the reference: the address of one shared object."
+  },
+  {
+   "id": "usual",
+   "start": 53.0,
+   "text": "Numbers and dates are structs. Bigger things, like a guest or an order, are usually classes."
+  },
+  {
+   "id": "look",
+   "start": 60.5,
+   "text": "In the shop you see what you hold. In code both look the same, so you must know the type."
+  },
+  {
+   "id": "recap",
+   "start": 68.0,
+   "text": "Value and reference types in one line: a struct is copied, a class is shared."
+  }
+ ],
+ "dotnet/linq": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "A guest asks: which pizzas have cheese and cost less than 90? The cheapest first, please."
+  },
+  {
+   "id": "steps",
+   "start": 7.5,
+   "text": "The waiter takes card after card, writes, crosses out, and starts a new list."
+  },
+  {
+   "id": "lost",
+   "start": 14.0,
+   "text": "It works. But in so many small steps, nobody can see what the question was."
+  },
+  {
+   "id": "where",
+   "start": 20.5,
+   "text": "So we build a line. Station 1 lets through only pizzas with cheese that cost less than 90."
+  },
+  {
+   "id": "sort",
+   "start": 28.0,
+   "text": "Station 2 puts them in order of price. Station 3 writes down only their names."
+  },
+  {
+   "id": "idle",
+   "start": 34.5,
+   "text": "And until someone asks for the list, the line stands still. Nobody works for nothing."
+  },
+  {
+   "id": "name",
+   "start": 41.5,
+   "text": "In C# this is called LINQ. The three stations are Where, OrderBy and Select."
+  },
+  {
+   "id": "what",
+   "start": 48.0,
+   "text": "You describe what you want, not each small step. The same words work for lists and databases."
+  },
+  {
+   "id": "deferred",
+   "start": 56.0,
+   "text": "Writing the chain does not start it. It runs when you use the result or call ToList."
+  },
+  {
+   "id": "twice",
+   "start": 63.0,
+   "text": "A list on paper is finished. The chain runs again each time you ask, so keep the result."
+  },
+  {
+   "id": "recap",
+   "start": 70.5,
+   "text": "LINQ in one line: say what you want from a list, and get it when you ask."
+  }
+ ],
+ "dotnet/task-async-await": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Two cooks, two orders. Both pizzas are in the oven, and both cooks stand there and wait."
+  },
+  {
+   "id": "third",
+   "start": 7.5,
+   "text": "Orders 3 and 4 come in. There is room in the oven, but no cook is free."
+  },
+  {
+   "id": "hire",
+   "start": 13.5,
+   "text": "We could hire more cooks. But they cost a lot, and they would only stand there too."
+  },
+  {
+   "id": "note",
+   "start": 20.5,
+   "text": "New rule: stick a note on the oven that says what comes next, and go back to the bench."
+  },
+  {
+   "id": "take",
+   "start": 28.0,
+   "text": "So cooks 1 and 2 are free again, and start orders 3 and 4 right away."
+  },
+  {
+   "id": "ready",
+   "start": 34.0,
+   "text": "Pizza 1 is ready. A free cook reads the note and finishes it. It can be a different one."
+  },
+  {
+   "id": "name",
+   "start": 41.5,
+   "text": "In .NET the cooks are threads and the bench is the thread pool. A Task is a job on its way."
+  },
+  {
+   "id": "await",
+   "start": 49.0,
+   "text": "“await” means: I am waiting here, so my thread may go. Later, one from the pool carries on."
+  },
+  {
+   "id": "many",
+   "start": 56.5,
+   "text": "That is how a web server can serve many more requests with the same few threads."
+  },
+  {
+   "id": "fast",
+   "start": 63.5,
+   "text": "No pizza bakes faster this way. And kneading is work, not waiting: that cook stays busy."
+  },
+  {
+   "id": "recap",
+   "start": 71.0,
+   "text": "Task and async/await in one line: while a job waits, let the thread do something else."
+  }
+ ],
+ "dotnet/request-pipeline": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Every order goes straight to the cook, even from people who are not on our list."
+  },
+  {
+   "id": "checks",
+   "start": 7.0,
+   "text": "So the cook checks names and writes down times, again and again, for every order."
+  },
+  {
+   "id": "forget",
+   "start": 14.0,
+   "text": "Meanwhile the pizza burns. And one day, a check is forgotten."
+  },
+  {
+   "id": "in",
+   "start": 19.5,
+   "text": "So we build a corridor. Door 1 notes the time, door 2 checks the name, then comes the kitchen."
+  },
+  {
+   "id": "out",
+   "start": 27.5,
+   "text": "The pizza comes back the same way: door 2, then door 1, which notes how long it took."
+  },
+  {
+   "id": "back",
+   "start": 34.5,
+   "text": "Not on the list? Door 2 sends the order back. The kitchen never hears of it."
+  },
+  {
+   "id": "name",
+   "start": 41.0,
+   "text": "ASP.NET Core is the part of .NET for the web. There, this is called the request pipeline."
+  },
+  {
+   "id": "middle",
+   "start": 48.5,
+   "text": "Each door is a middleware. It can look, add something, pass it on, or stop it."
+  },
+  {
+   "id": "order",
+   "start": 55.5,
+   "text": "The order matters. First find out who it is. Only then decide what they may do."
+  },
+  {
+   "id": "lines",
+   "start": 62.5,
+   "text": "Real doors stay where they are. In code, one line in the wrong place and the check is too late."
+  },
+  {
+   "id": "recap",
+   "start": 70.5,
+   "text": "Request pipeline in one line: in through every door, and back out through the same ones."
+  }
+ ],
+ "dotnet/service-lifetimes": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "We have one cutting board for all orders. Order 1 is a pizza with fish."
+  },
+  {
+   "id": "smell",
+   "start": 6.0,
+   "text": "Order 2 wants only vegetables. But the board still smells of fish."
+  },
+  {
+   "id": "new",
+   "start": 12.0,
+   "text": "Should everything be new for each order, then? Nobody builds a new oven for every pizza."
+  },
+  {
+   "id": "oven",
+   "start": 19.5,
+   "text": "So we decide for each thing. One oven for all orders, as long as the shop is open."
+  },
+  {
+   "id": "board",
+   "start": 26.5,
+   "text": "One board per order. When the order is done, the board goes to the wash."
+  },
+  {
+   "id": "gloves",
+   "start": 33.0,
+   "text": "And gloves? New ones every time somebody asks, even twice in one order."
+  },
+  {
+   "id": "single",
+   "start": 39.0,
+   "text": ".NET calls these things services. The oven is a singleton: one for the whole program."
+  },
+  {
+   "id": "scoped",
+   "start": 46.0,
+   "text": "The board is scoped: one per request. Everybody who works on that request shares it."
+  },
+  {
+   "id": "trans",
+   "start": 53.0,
+   "text": "The gloves are transient: a new one every time someone asks."
+  },
+  {
+   "id": "hold",
+   "start": 58.5,
+   "text": "One rule: a singleton must not keep a scoped one. Board 1 would then stay for every order."
+  },
+  {
+   "id": "see",
+   "start": 66.0,
+   "text": "A board stuck in the oven is easy to see. In code it is not, so .NET can check while you develop."
+  },
+  {
+   "id": "recap",
+   "start": 74.0,
+   "text": "Service lifetimes in one line: is it for everyone, for one request, or for one use?"
+  }
+ ],
+ "dotnet/ef-core": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "For the cook, order 7 is one thing: Ada, two pizzas. In the notebook it is three rows."
+  },
+  {
+   "id": "apart",
+   "start": 7.5,
+   "text": "So the cook takes every order apart, writes row after row, and later puts it together again."
+  },
+  {
+   "id": "slip",
+   "start": 15.0,
+   "text": "That takes time. And one number in the wrong row is enough for a wrong pizza."
+  },
+  {
+   "id": "clerk",
+   "start": 21.5,
+   "text": "So we get a clerk. “Order 7, please!” The clerk reads the rows and hands over one order."
+  },
+  {
+   "id": "watch",
+   "start": 29.0,
+   "text": "Now the cook changes two things. The clerk does not write yet, but remembers both."
+  },
+  {
+   "id": "save",
+   "start": 36.0,
+   "text": "“Save it!” And both changes go into the notebook together."
+  },
+  {
+   "id": "name",
+   "start": 41.5,
+   "text": "This clerk is Entity Framework Core, or EF Core. It turns rows into C# objects, and back."
+  },
+  {
+   "id": "track",
+   "start": 49.0,
+   "text": "Remembering is change tracking. SaveChanges sends everything together: all of it, or nothing."
+  },
+  {
+   "id": "sql",
+   "start": 57.0,
+   "text": "You ask in C#. EF Core turns your question into SQL, the language of the database."
+  },
+  {
+   "id": "trips",
+   "start": 64.0,
+   "text": "A real clerk would complain about 51 trips for 50 orders. EF Core does not. Ask for all at once."
+  },
+  {
+   "id": "recap",
+   "start": 72.0,
+   "text": "EF Core in one line: you work with objects, it takes care of the rows."
+  }
+ ],
+ "dotnet/migrations": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "From today we deliver to your home. But our notebook has no column for the address."
+  },
+  {
+   "id": "hand",
+   "start": 7.0,
+   "text": "The owner draws one by hand. In this shop, everything works."
+  },
+  {
+   "id": "others",
+   "start": 12.5,
+   "text": "But our other two shops have their own notebooks. There, the column is still missing."
+  },
+  {
+   "id": "card",
+   "start": 19.5,
+   "text": "So we write every change on a card with a number. Card 3 says: add the address."
+  },
+  {
+   "id": "with",
+   "start": 26.5,
+   "text": "The cards travel with the recipes. A shop that gets the new recipe gets the cards too."
+  },
+  {
+   "id": "run",
+   "start": 34.0,
+   "text": "Each notebook knows its last card, and gets only the missing ones, in order."
+  },
+  {
+   "id": "name",
+   "start": 40.5,
+   "text": "In EF Core these cards are called migrations. You change a class, and EF Core writes the card."
+  },
+  {
+   "id": "history",
+   "start": 48.5,
+   "text": "The database keeps a small table of the ones that have run. So each one runs only once."
+  },
+  {
+   "id": "fresh",
+   "start": 56.0,
+   "text": "They are kept with the code. So even a brand-new database can be built, from card 1 onwards."
+  },
+  {
+   "id": "danger",
+   "start": 63.5,
+   "text": "Torn paper can be glued. A dropped column takes its data with it. Read the card, make a backup."
+  },
+  {
+   "id": "recap",
+   "start": 71.5,
+   "text": "Migrations in one line: change every database in the same small steps, in the same order."
+  }
+ ],
+ "dotnet/background-service": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The shop is full. Every pizza takes a ball of dough from the tub."
+  },
+  {
+   "id": "empty",
+   "start": 6.0,
+   "text": "Then the tub is empty. The cook has to stop and make new dough first."
+  },
+  {
+   "id": "queue",
+   "start": 12.0,
+   "text": "Nobody gets a pizza now. Everybody waits for work they did not even ask for."
+  },
+  {
+   "id": "back",
+   "start": 18.5,
+   "text": "So cook 2 works in the back room and makes dough all day. No guest has to ask for it."
+  },
+  {
+   "id": "full",
+   "start": 25.5,
+   "text": "Is the tub full? Then cook 2 rests and looks again later. In front, the work never stops."
+  },
+  {
+   "id": "close",
+   "start": 33.0,
+   "text": "At closing time the owner says: please stop. Cook 2 finishes the last ball and cleans up."
+  },
+  {
+   "id": "name",
+   "start": 40.5,
+   "text": "In .NET this is a background service. It starts with the program and runs beside the requests."
+  },
+  {
+   "id": "use",
+   "start": 48.5,
+   "text": "It sends emails, deletes old files or loads new prices. Nobody has to wait for it."
+  },
+  {
+   "id": "stop",
+   "start": 55.5,
+   "text": "When the program shuts down, the service gets a signal and a little time to finish."
+  },
+  {
+   "id": "crash",
+   "start": 62.5,
+   "text": "Dough survives a power cut. Work that is only in memory does not. Write important jobs down."
+  },
+  {
+   "id": "recap",
+   "start": 70.0,
+   "text": "Background service in one line: work that runs beside the requests, while no guest waits for it."
+  }
+ ],
  "devops/container": [
   {
    "id": "open",

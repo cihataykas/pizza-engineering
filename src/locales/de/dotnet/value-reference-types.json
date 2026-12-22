@@ -1,0 +1,46 @@
+{
+  "question": "Eine Kopie vom Rezept oder seine Adresse?",
+  "code": [
+    "Das Struct wird kopiert, die Class wird geteilt"
+  ],
+  "chapters": [
+    "Wer hat Chili reingetan?",
+    "Eine Kopie oder die Adresse?",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Koch 1 hat ein Rezept in Regal 7 und sagt zu Koch 2: Dort findest du es.",
+    "chili": "Koch 2 mag es scharf, geht zu Regal 7 und schreibt „Chili“ auf das Rezept.",
+    "hot": "Koch 1 macht dieselbe Pizza wie immer. Sie ist viel zu scharf! Beide haben dasselbe Blatt benutzt.",
+    "copy": "Diesmal bekommt Koch 2 eine Kopie. Chili auf der Kopie ändert das erste Rezept nicht.",
+    "both": "Man kann also auf zwei Arten etwas weitergeben: eine Kopie geben oder die Adresse geben.",
+    "size": "Ein kleiner Zettel ist schnell kopiert. Bei einem dicken Buch ist die Adresse besser.",
+    "struct": "In C# ist ein Struct ein Value Type. Wer es bekommt, hat seine eigene Kopie.",
+    "class": "Eine Class ist ein Reference Type. Du gibst die Referenz weiter: die Adresse von einem gemeinsamen Objekt.",
+    "usual": "Zahlen und Datumsangaben sind Structs. Größeres, wie ein Gast oder eine Bestellung, ist meistens eine Class.",
+    "look": "Im Laden siehst du, was du in der Hand hast. Im Code sieht beides gleich aus, also musst du den Typ kennen.",
+    "recap": "Value und Reference Types in einem Satz: Ein Struct wird kopiert, eine Class wird geteilt."
+  },
+  "words": {
+    "recipe": "Rezept",
+    "cook": "Koch {n}",
+    "tomato": "Tomate",
+    "cheese": "Käse",
+    "chili": "Chili",
+    "shelf": "Regal 7",
+    "copy": "Kopie",
+    "address": "Adresse",
+    "one": "ein Rezept",
+    "two": "zwei Rezepte",
+    "note": "Zettel",
+    "book": "Buch",
+    "number": "Zahl",
+    "date": "Datum",
+    "guest": "Gast",
+    "order": "Bestellung",
+    "same": "Im Code",
+    "which": "Welches?",
+    "hot": "Scharf!"
+  }
+}

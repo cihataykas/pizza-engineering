@@ -62,6 +62,16 @@ import { infrastructureAsCode } from './devops/infrastructure-as-code'
 import { loadBalancer } from './devops/load-balancer'
 import { monitoring } from './devops/monitoring'
 import { secrets } from './devops/secrets'
+import { backgroundService } from './dotnet/background-service'
+import { clrJit } from './dotnet/clr-jit'
+import { efCore } from './dotnet/ef-core'
+import { garbageCollection } from './dotnet/garbage-collection'
+import { linq } from './dotnet/linq'
+import { migrations } from './dotnet/migrations'
+import { requestPipeline } from './dotnet/request-pipeline'
+import { serviceLifetimes } from './dotnet/service-lifetimes'
+import { taskAsyncAwait } from './dotnet/task-async-await'
+import { valueReferenceTypes } from './dotnet/value-reference-types'
 import { accessibility } from './frontend/accessibility'
 import { asyncData } from './frontend/async-data'
 import { component } from './frontend/component'
@@ -282,6 +292,22 @@ export const catalog: Category[] = [
       { slug: 'backpressure', title: 'Backpressure', question: { en: 'What if plates arrive faster than we can wash them?', tr: 'Tabaklar yıkadığımızdan hızlı gelirse ne olur?' }, episode: backpressure },
       { slug: 'worker-threads', title: 'Worker threads', question: { en: 'How do we send heavy work to the back room?', tr: 'Ağır işi arka odaya nasıl veririz?' }, episode: workerThreads },
       { slug: 'cluster', title: 'Cluster', question: { en: 'What if one waiter is not enough?', tr: 'Tek garson yetmeyince ne yaparız?' }, episode: cluster },
+    ],
+  },
+  {
+    slug: 'dotnet',
+    title: '.NET',
+    concepts: [
+      { slug: 'clr-jit', title: 'CLR & JIT', question: { en: 'Who translates the recipe for this kitchen?', tr: 'Tarifi bu mutfağın diline kim çevirir?' }, episode: clrJit },
+      { slug: 'garbage-collection', title: 'Garbage collection', question: { en: 'Who clears the empty plates?', tr: 'Boş tabakları kim toplar?' }, episode: garbageCollection },
+      { slug: 'value-reference-types', title: 'Value & reference types', question: { en: 'A copy of the recipe, or its address?', tr: 'Tarifin kopyası mı, adresi mi?' }, episode: valueReferenceTypes },
+      { slug: 'linq', title: 'LINQ', question: { en: 'How do we say “the cheap ones with cheese, in order”?', tr: '“Peynirli ve ucuz olanları sırala” nasıl denir?' }, episode: linq },
+      { slug: 'task-async-await', title: 'Task & async/await', question: { en: 'How is a cook set free while waiting?', tr: 'Beklerken aşçı nasıl boşa çıkar?' }, episode: taskAsyncAwait },
+      { slug: 'request-pipeline', title: 'Request pipeline', question: { en: 'Which doors does an order pass, and in which order?', tr: 'Sipariş hangi kapılardan, hangi sırayla geçer?' }, episode: requestPipeline },
+      { slug: 'service-lifetimes', title: 'Service lifetimes', question: { en: 'One cutting board for all, or a new one per order?', tr: 'Kesme tahtası herkese bir tane mi, her siparişe yeni mi?' }, episode: serviceLifetimes },
+      { slug: 'ef-core', title: 'Entity Framework Core', question: { en: 'Who talks to the notebook for us?', tr: 'Defterle bizim yerimize kim konuşur?' }, episode: efCore },
+      { slug: 'migrations', title: 'Migrations', question: { en: 'How does the notebook get a new column?', tr: 'Deftere yeni sütun nasıl eklenir?' }, episode: migrations },
+      { slug: 'background-service', title: 'Background service', question: { en: 'Who makes the dough while the shop is busy?', tr: 'Dükkân doluyken hamuru kim hazırlar?' }, episode: backgroundService },
     ],
   },
   {

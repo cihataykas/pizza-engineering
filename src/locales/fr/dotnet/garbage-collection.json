@@ -1,0 +1,49 @@
+{
+  "question": "Qui débarrasse les assiettes vides ?",
+  "code": [
+    "La mémoire se vide pour toi, les fichiers, tu les fermes"
+  ],
+  "chapters": [
+    "Des assiettes partout",
+    "Une question par assiette",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Les clients mangent, se lèvent et s’en vont. Leurs assiettes vides restent sur la table.",
+    "full": "D’autres clients arrivent, d’autres assiettes aussi. Bientôt, il n’y a plus de place pour une nouvelle pizza.",
+    "wrong": "Alors un chef débarrasse, trop vite, et prend une assiette alors que le client mange encore !",
+    "ask": "On prend donc un ramasseur, qui pose une question par assiette : est-ce que quelqu’un la tient encore ?",
+    "take": "Si quelqu’un la tient, elle reste. Si personne ne la tient, elle part.",
+    "young": "La plupart des assiettes sont vite finies. On regarde donc souvent les nouvelles, et rarement les anciennes.",
+    "name": "En .NET, c’est la garbage collection. Un objet que le programme ne peut plus atteindre est enlevé.",
+    "gen": "Les nouveaux objets sont en génération 0. Ceux qui restent passent en 1, puis en 2, la moins souvent vérifiée.",
+    "pause": "Pendant ce travail, le programme doit parfois s’arrêter. En général, la pause est trop courte pour se voir.",
+    "using": "Ne lui laisse pas les fichiers et les connexions. Le mot « using » les ferme juste après usage.",
+    "hold": "Nous, on voit qu’une assiette est vide. .NET, non : ce que tu tiens encore reste, utile ou pas.",
+    "recap": "Garbage collection en une phrase : ce que personne ne peut atteindre est débarrassé pour toi."
+  },
+  "words": {
+    "room": "Place sur la table",
+    "hey": "Hé !",
+    "held": "On la tient ?",
+    "yes": "Oui : reste",
+    "no": "Non : part",
+    "young": "Nouvelles",
+    "older": "Plus vieilles",
+    "old": "Vieilles",
+    "visits": "Visites",
+    "program": "Programme",
+    "guest": "Client",
+    "order": "Commande",
+    "bill": "Addition",
+    "file": "Fichier",
+    "link": "Connexion",
+    "open": "ouvert",
+    "closed": "fermé",
+    "right": "juste après usage",
+    "memory": "Mémoire",
+    "held2": "encore tenu",
+    "full": "Plein !"
+  }
+}

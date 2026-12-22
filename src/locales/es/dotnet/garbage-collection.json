@@ -1,0 +1,49 @@
+{
+  "question": "¿Quién recoge los platos vacíos?",
+  "code": [
+    "La memoria se limpia sola, los archivos los cierras tú"
+  ],
+  "chapters": [
+    "Platos por todas partes",
+    "Una pregunta por plato",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Los clientes comen, se levantan y se van. Sus platos vacíos se quedan en la mesa.",
+    "full": "Llegan más clientes, llegan más platos. Pronto no hay sitio para otra pizza.",
+    "wrong": "Así que un chef recoge, con prisa, ¡y se lleva un plato mientras el cliente aún está comiendo!",
+    "ask": "Así que traemos a un recolector, que hace una pregunta por cada plato: ¿alguien lo sujeta todavía?",
+    "take": "Si alguien lo sujeta, se queda. Si no lo sujeta nadie, se va.",
+    "young": "La mayoría de los platos se acaban rápido. Por eso los nuevos se revisan a menudo, y los viejos pocas veces.",
+    "name": "En .NET esto es garbage collection. Un objeto al que el programa ya no puede llegar se elimina.",
+    "gen": "Los objetos nuevos son generation 0. Los que se quedan pasan a la 1 y luego a la 2, que es la que menos se revisa.",
+    "pause": "Mientras trabaja, el programa quizá tenga que parar. Casi siempre es una pausa tan corta que no se nota.",
+    "using": "No le dejes los archivos ni las conexiones. La palabra “using” los cierra justo después de usarlos.",
+    "hold": "Nosotros vemos si un plato está vacío. .NET no: lo que aún sujetas se queda, lo necesites o no.",
+    "recap": "Garbage collection en una frase: lo que nadie puede alcanzar se recoge por ti."
+  },
+  "words": {
+    "room": "Sitio en la mesa",
+    "hey": "¡Eh!",
+    "held": "¿Lo sujetan?",
+    "yes": "Sí: se queda",
+    "no": "No: se va",
+    "young": "Nuevos",
+    "older": "Algo viejos",
+    "old": "Viejos",
+    "visits": "Visitas",
+    "program": "Programa",
+    "guest": "Cliente",
+    "order": "Pedido",
+    "bill": "Cuenta",
+    "file": "Archivo",
+    "link": "Conexión",
+    "open": "abierto",
+    "closed": "cerrado",
+    "right": "justo tras usarlo",
+    "memory": "Memoria",
+    "held2": "aún lo sujetas",
+    "full": "¡Llena!"
+  }
+}
