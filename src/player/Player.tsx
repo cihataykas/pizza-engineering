@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { activeAt, type Lang } from '../engine/timeline'
+import { activeAt, clamp, type Lang } from '../engine/timeline'
 import type { Entry } from '../episodes/catalog'
 import { ui } from '../i18n'
 import { highlight } from './highlight'
@@ -31,8 +31,12 @@ export function Player({ entry, lang, autoplay, onPrevious, onNext }: Props) {
   const [full, setFull] = useState(false)
   // On a phone the full text would push the episode list far down the page.
   const [wide] = useState(() => matchMedia('(min-width: 901px)').matches)
+  /** The moment under the mouse on the progress bar. */
+  const [hover, setHover] = useState<number>()
   const cue = activeAt(script.cues, time)
   const chapter = activeAt(script.chapters, time)
+  const pointed = hover === undefined ? undefined : activeAt(script.chapters, hover)
+  const share = (seconds: number) => `${(seconds / script.duration) * 100}%`
   const action = ended ? t.replay : playing ? t.pause : t.play
 
   useEffect(() => {
@@ -97,10 +101,28 @@ export function Player({ entry, lang, autoplay, onPrevious, onNext }: Props) {
             aria-label={t.seek}
             aria-valuetext={`${clockText(time)}, ${chapter.title[lang]}`}
             onChange={(e) => seek(Number(e.target.value))}
-            style={{ '--done': `${(time / script.duration) * 100}%` } as React.CSSProperties}
+            onPointerMove={(e) => {
+              const box = e.currentTarget.getBoundingClientRect()
+              setHover(clamp((e.clientX - box.left) / box.width) * script.duration)
+            }}
+            onPointerLeave={() => setHover(undefined)}
+            onPointerCancel={() => setHover(undefined)}
+            style={{ '--done': share(time) } as React.CSSProperties}
           />
+          {pointed && hover !== undefined && (
+            <>
+              <u style={{ left: share(pointed.start), width: share(pointed.end - pointed.start) }} />
+              <output
+                aria-hidden="true"
+                style={{ '--x': share(hover), '--chars': pointed.title[lang].length + 6 } as React.CSSProperties}
+              >
+                {pointed.title[lang]}
+                <small>{clockText(hover)}</small>
+              </output>
+            </>
+          )}
           {script.chapters.slice(1).map((c) => (
-            <i key={c.start} style={{ left: `${(c.start / script.duration) * 100}%` }} />
+            <i key={c.start} style={{ left: share(c.start) }} />
           ))}
         </div>
 

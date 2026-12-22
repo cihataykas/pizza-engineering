@@ -34,6 +34,7 @@ TAIL = 0.35  # the least silence after it
 SAY = {
     "CI/CD": "[CI/CD](/sˌi ˈI sˌi dˈi/)",
     "iOS": "[iOS](/ˌI ˌO ˈɛs/)",
+    "Funghi": "[Funghi](/fˈuŋɡi/)",
     "nginx": "[nginx](/ˈɛnʤən ˈɛks/)",
     "DNS": "[DNS](/dˌi ˌɛn ˈɛs/)",
     "CDN": "[CDN](/sˌi dˌi ˈɛn/)",
