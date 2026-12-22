@@ -11,7 +11,6 @@ import { catalog, playlist } from './episodes/catalog'
 import { categoryIcons, icons } from './nav/icons'
 import { makePages } from './pages'
 import voice from './player/voice.json'
-import turkishVoice from './player/voice.tr.json'
 import { sound } from './sound/kit'
 
 // A busy computer is no reason to fail.
@@ -27,11 +26,9 @@ it('has every category, and every topic has an episode, an icon, a voice and its
   expect(new Set(playlist.map((entry) => entry.path)).size).toBe(catalog.flatMap((category) => category.concepts).length)
   for (const { path, category, concept, episode } of playlist) {
     expect(categoryIcons[category.slug] && icons[concept.slug], path).toBeDefined()
-    // If this fails, a line has changed: run `npm run voice` for English, or `npm run voice -- tr` for Turkish.
-    for (const [lang, folder, said] of [['en', '', voice], ['tr', 'tr/', turkishVoice]] as const) {
-      expect(voices).toContain(`/public/voice/${folder}${path}.mp3`)
-      expect((said as Record<string, unknown>)[path]).toEqual(episode.script.cues.map(({ id, start, text }) => ({ id, start, text: text[lang] })))
-    }
+    expect(voices).toContain(`/public/voice/${path}.mp3`)
+    // If this fails, an English line has changed: run `npm run voice`.
+    expect((voice as Record<string, unknown>)[path]).toEqual(episode.script.cues.map(({ id, start, text }) => ({ id, start, text: text.en })))
     for (const { code } of languages) {
       if (code !== 'en' && code !== 'tr') expect(translations).toContain(`./locales/${code}/${path}.json`)
     }

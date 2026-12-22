@@ -9,9 +9,11 @@ import { Defs } from '../shop/Defs'
 import { STAGE } from '../shop/Kitchen'
 import { textUnits } from '../shop/measure'
 import { useEffects } from '../sound/useEffects'
+import { CaptionMenu } from './CaptionMenu'
 import { Icon } from './Icon'
 import { CARD, cardSounds, isFull, TitleCard } from './TitleCard'
 import { useClock } from './useClock'
+import { useSwitch } from './useSwitch'
 
 const SPEEDS = [0.75, 1, 1.25, 1.5]
 /** The code examples are hidden until they are good enough. */
@@ -33,16 +35,17 @@ interface Props {
 export function Player({ entry, lang, autoplay, next, onPrevious, onNext }: Props) {
   const { script, Scene, code } = entry.episode
   const t = ui[lang]
-  const [sound, setSound] = useState(() => localStorage.getItem('sound') !== 'off')
-  // Turkish has its own voice. In the other languages the voice is English, and only the captions are in the chosen one.
-  const voice = sound ? `${import.meta.env.BASE_URL}voice/${lang === 'tr' ? 'tr/' : ''}${entry.path}.mp3` : undefined
+  const [sound, toggleSound] = useSwitch('sound', true)
+  const [big, toggleBig] = useSwitch('big-captions', false)
+  const [black, toggleBlack] = useSwitch('black-background', false)
+  // The voice is English in every language. The captions are in the chosen one.
+  const voice = sound ? `${import.meta.env.BASE_URL}voice/${entry.path}.mp3` : undefined
   const clock = useClock(script.duration, { autoplay, voice, lead: CARD })
   const { playing, ended, toggle, skip, seek } = clock
   const time = Math.max(0, clock.time)
-  const [effects, setEffects] = useState(() => localStorage.getItem('effects') !== 'off')
   const sounds = useMemo(() => [...cardSounds, ...(entry.episode.sounds ?? [])], [entry])
   // The narrator comes first: next to the voice, the effects are quieter.
-  useEffects(sounds, { time: clock.time, playing, speed: clock.speed, volume: effects ? (sound ? 0.55 : 0.9) : 0 })
+  useEffects(sounds, { time: clock.time, playing, speed: clock.speed, volume: sound ? 0.55 : 0 })
   const frame = useRef<HTMLDivElement>(null)
   const [full, setFull] = useState(() => document.fullscreenElement !== null)
   // On a phone the full text would push the episode list far down the page.
@@ -91,16 +94,6 @@ export function Player({ entry, lang, autoplay, next, onPrevious, onNext }: Prop
     return () => window.removeEventListener('keydown', onKey)
   }, [toggle, skip])
 
-  const toggleSound = () => {
-    localStorage.setItem('sound', sound ? 'off' : 'on')
-    setSound(!sound)
-  }
-
-  const toggleEffects = () => {
-    localStorage.setItem('effects', effects ? 'off' : 'on')
-    setEffects(!effects)
-  }
-
   const toggleFull = () => {
     if (document.fullscreenElement) void document.exitFullscreen()
     // Not the player itself: it is a new one for every topic, and full screen would end with it.
@@ -109,7 +102,7 @@ export function Player({ entry, lang, autoplay, next, onPrevious, onNext }: Prop
 
   return (
     <>
-      <div className="player" ref={frame} dir="ltr">
+      <div className={`player${big ? ' big' : ''}${black ? ' black' : ''}`} ref={frame} dir="ltr">
         <div className="stage" onClick={toggle}>
           <svg viewBox={`0 0 ${STAGE.width} ${STAGE.height}`} role="img" aria-label={inLang(cue.text, lang)}>
             <Defs />
@@ -192,9 +185,7 @@ export function Player({ entry, lang, autoplay, next, onPrevious, onNext }: Prop
           <button onClick={toggleSound} aria-label={sound ? t.mute : t.unmute} title={sound ? t.mute : t.unmute}>
             <Icon name={sound ? 'sound' : 'muted'} />
           </button>
-          <button onClick={toggleEffects} aria-label={effects ? t.effectsOff : t.effectsOn} title={effects ? t.effectsOff : t.effectsOn}>
-            <Icon name={effects ? 'effects' : 'noEffects'} />
-          </button>
+          <CaptionMenu lang={lang} big={big} black={black} onBig={toggleBig} onBlack={toggleBlack} />
           <select
             value={clock.speed}
             aria-label={t.speed}
