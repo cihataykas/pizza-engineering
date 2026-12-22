@@ -25,8 +25,8 @@ export function Player({ entry, lang, autoplay, onPrevious, onNext }: Props) {
   const { script, Scene, code } = entry.episode
   const t = ui[lang]
   const [sound, setSound] = useState(() => localStorage.getItem('sound') !== 'off')
-  // Only English has a voice for now.
-  const voice = lang === 'en' && sound ? `${import.meta.env.BASE_URL}voice/${entry.path}.mp3` : undefined
+  // The voice is English in every language. The captions are in the chosen one.
+  const voice = sound ? `${import.meta.env.BASE_URL}voice/${entry.path}.mp3` : undefined
   const clock = useClock(script.duration, { autoplay, voice })
   const { time, playing, ended, toggle, skip, seek } = clock
   const frame = useRef<HTMLDivElement>(null)
@@ -142,11 +142,9 @@ export function Player({ entry, lang, autoplay, onPrevious, onNext }: Props) {
             {clockText(time)} / {clockText(script.duration)}
           </span>
           <span className="chapter" dir="auto">{inLang(chapter.title, lang)}</span>
-          {lang === 'en' && (
-            <button onClick={toggleSound} aria-label={sound ? t.mute : t.unmute} title={sound ? t.mute : t.unmute}>
-              <Icon name={sound ? 'sound' : 'muted'} />
-            </button>
-          )}
+          <button onClick={toggleSound} aria-label={sound ? t.mute : t.unmute} title={sound ? t.mute : t.unmute}>
+            <Icon name={sound ? 'sound' : 'muted'} />
+          </button>
           <select
             value={clock.speed}
             aria-label={t.speed}
