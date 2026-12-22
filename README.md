@@ -72,6 +72,7 @@ src/nav/        the topic list and its icons
 src/player/     play, pause, seek, captions, voice
 public/voice/   one English sound file per episode
 tools/voice/    makes those files from the scripts
+worker/         sends the sound files on Cloudflare
 ```
 
 ## The voice
@@ -79,6 +80,12 @@ tools/voice/    makes those files from the scripts
 `npm run voice` reads the English lines from the scripts and makes the sound files on your own computer. It needs [uv](https://docs.astral.sh/uv/) and ffmpeg. The first run downloads the model, about 330 MB. After that, only changed lines are made again.
 
 The voice is `af_heart` from [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0). It is a computer voice.
+
+## Deploy
+
+The site is at [pizzaengineering.cihataykas.com](https://pizzaengineering.cihataykas.com), on Cloudflare. The **Deploy** workflow puts it there. It runs only when someone starts it by hand on `main`, and it needs two repository secrets: `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`.
+
+To put your own copy online, change the name and the address in `wrangler.jsonc` and in the last step of `.github/workflows/deploy.yml`.
 
 ## Add an episode
 

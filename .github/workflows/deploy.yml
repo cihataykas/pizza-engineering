@@ -1,0 +1,43 @@
+# Puts the site on Cloudflare (pizzaengineering.cihataykas.com). It runs only by hand:
+# Actions, Deploy, Run workflow. Nothing is deployed on push.
+name: Deploy
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run check
+      - run: npx --yes wrangler@4.177.0 deploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      # A new address needs a moment for its certificate.
+      - name: Look at the live site
+        run: |
+          site=https://pizzaengineering.cihataykas.com
+          for i in $(seq 1 18); do
+            if curl -fsS "$site/" | grep -q '<title>Pizza Engineering</title>'; then
+              test "$(curl -s -o /dev/null -w '%{http_code}' -H 'Range: bytes=0-99' "$site/voice/backend/api.mp3")" = 206
+              exit
+            fi
+            sleep 10
+          done
+          exit 1

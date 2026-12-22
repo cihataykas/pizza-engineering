@@ -1,0 +1,48 @@
+import { describe, expect, it } from 'vitest'
+import worker, { parseRange } from './index'
+
+const file = (status = 200) => ({
+  ASSETS: { fetch: async () => new Response(status === 200 ? '0123456789' : 'no', { status, headers: { ETag: '"a"' } }) },
+})
+const get = (headers: Record<string, string> = {}, status?: number) =>
+  worker.fetch(new Request('https://pizza.test/voice/backend/api.mp3', { headers }), file(status))
+
+describe('parseRange', () => {
+  it.each([
+    ['bytes=0-', [0, 9]],
+    ['bytes=2-4', [2, 4]],
+    ['bytes=4-99', [4, 9]],
+    ['bytes=-3', [7, 9]],
+    ['bytes=-99', [0, 9]],
+    ['bytes=10-', 'outside'],
+    ['bytes=-0', 'outside'],
+    ['bytes=4-2', undefined],
+    ['bytes=-', undefined],
+    ['bytes=0-1,4-5', undefined],
+    [null, undefined],
+  ])('reads %s', (header, range) => expect(parseRange(header, 10)).toEqual(range))
+})
+
+describe('the voice files', () => {
+  it('sends the whole file and says that parts are possible', async () => {
+    const answer = await get()
+    expect([answer.status, answer.headers.get('Accept-Ranges'), await answer.text()]).toEqual([200, 'bytes', '0123456789'])
+  })
+
+  it('sends only the part that was asked for', async () => {
+    const answer = await get({ Range: 'bytes=2-4' })
+    expect([answer.status, answer.headers.get('Content-Range'), await answer.text()]).toEqual([206, 'bytes 2-4/10', '234'])
+  })
+
+  it('sends the whole file when it changed since the last part', async () => {
+    expect((await get({ Range: 'bytes=2-4', 'If-Range': '"old"' })).status).toBe(200)
+    expect((await get({ Range: 'bytes=2-4', 'If-Range': '"a"' })).status).toBe(206)
+  })
+
+  it('refuses a part after the end', async () => {
+    const answer = await get({ Range: 'bytes=10-' })
+    expect([answer.status, answer.headers.get('Content-Range')]).toEqual([416, 'bytes */10'])
+  })
+
+  it('passes a missing file on', async () => expect((await get({ Range: 'bytes=0-' }, 404)).status).toBe(404))
+})
