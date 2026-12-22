@@ -8,11 +8,16 @@ There are no videos or image files here. Every drawing and every movement is cod
 
 ## Episodes
 
-| Category | Ready | Planned |
+| Frontend | Backend | DevOps |
 | --- | --- | --- |
-| Frontend | | Component, State, Rendering, Async data |
-| Backend | **Concurrency** | API, Database, Cache, Race condition, Queue |
-| DevOps | | Container, CI/CD, Load balancer, Monitoring |
+| Component | API | Container |
+| State | Database | CI/CD |
+| Rendering | Cache | Load balancer |
+| Async data | Concurrency | Monitoring |
+| | Race condition | |
+| | Queue | |
+
+Each one takes about a minute and a half, and can be watched in English or Turkish.
 
 ## Run it
 
@@ -31,7 +36,7 @@ The whole picture is a function of one number: the time in seconds. `<Scene time
 
 ```
 src/engine/     the timeline: cues, chapters, easing
-src/shop/       the pizza shop: cook, customers, oven, pizza, chart
+src/shop/       the pizza shop: people, kitchen, storefront, pizza, chart, code card
 src/episodes/   one folder per concept, plus the catalog
 src/player/     play, pause, seek, captions
 ```

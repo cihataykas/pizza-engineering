@@ -96,3 +96,11 @@ export function follow(frames: readonly Keyframe[], time: number, curve = (x: nu
   if (!a) return b[1]
   return mix(a[1], b[1], curve((time - a[0]) / (b[0] - a[0])))
 }
+
+/** Short forms, so that a script file reads like a script. */
+export const cue = (id: string, seconds: number, en: string, tr: string): CueInput => ({ id, seconds, text: { en, tr } })
+export const chapter = (en: string, tr: string, cues: CueInput[]): ChapterInput => ({ title: { en, tr }, cues })
+
+/** How visible something is that lives from one cue to another (or to the end). */
+export const during = (script: Script, time: number, from: string, to?: string) =>
+  between(time, script.at(from), to ? script.at(to) : script.duration + 1)
