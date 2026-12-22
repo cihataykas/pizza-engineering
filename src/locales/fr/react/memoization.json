@@ -1,0 +1,44 @@
+{
+  "question": "Pourquoi refaire si rien n’a changé ?",
+  "code": [
+    "Refait seulement si les props changent"
+  ],
+  "chapters": [
+    "Tout refaire",
+    "Pose d’abord la question",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Le patron change une seule chose : la soupe du jour.",
+    "redo": "Alors la cuisine refait tout : la soupe, la salade et la sauce.",
+    "waste": "Mais la salade et la sauce sont exactement comme avant. Tout ce travail n’a servi à rien.",
+    "ask": "Posons d’abord une question : les ingrédients sont-ils les mêmes que la dernière fois ?",
+    "keep": "Les mêmes ? Alors on sert le bol qui est déjà prêt.",
+    "make": "Pas les mêmes ? C’est seulement là qu’on refait.",
+    "name": "Garder un résultat pour s’en resservir, ça s’appelle la memoization.",
+    "memo": "Avec memo, React saute un component dont les props sont les mêmes qu’avant.",
+    "twins": "Attention. Deux listes de courses avec les mêmes mots restent deux listes. React en voit une nouvelle.",
+    "cost": "Garder et comparer, ça a aussi un prix. Pour un petit travail, refais-le, tout simplement.",
+    "compiler": "Aujourd’hui, un outil appelé React Compiler peut ajouter ça pour toi.",
+    "recap": "Memoization en une phrase : rien n’a changé, alors prends ce qui est prêt."
+  },
+  "words": {
+    "soup": "Soupe",
+    "salad": "Salade",
+    "sauce": "Sauce",
+    "tomato": "Tomate",
+    "lentil": "Lentilles",
+    "today": "Du jour :",
+    "same": "Pareil ?",
+    "work": "Fait",
+    "ready": "Prête",
+    "again": "Refaire",
+    "list": [
+      "Lait",
+      "Œufs"
+    ],
+    "tiny": "Petit job",
+    "big": "Gros job"
+  }
+}

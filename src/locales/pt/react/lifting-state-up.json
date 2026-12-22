@@ -1,0 +1,36 @@
+{
+  "question": "Como dois garçons sabem o mesmo número?",
+  "code": [
+    "O parent guarda o número"
+  ],
+  "chapters": [
+    "Dois bloquinhos",
+    "Deixe com o dono",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Dois garçons vendem da mesma pizza. Sobraram 3 fatias, e os dois anotaram isso.",
+    "sell": "O garçom da esquerda vende 2 fatias e anota 1. O bloquinho da direita ainda diz 3.",
+    "promise": "Então o garçom da direita promete 3 fatias a um cliente. Só tem 1.",
+    "up": "Vamos começar de novo. Nada de bloquinhos. Só o dono, que fica acima dos dois, guarda o número.",
+    "down": "O dono conta para os dois garçons. Eles sempre ouvem o mesmo número.",
+    "ask": "O garçom que vende uma fatia não muda o número: ele avisa o dono. Quem muda é o dono.",
+    "name": "No React, isso se chama lifting state up, ou subir o state. Ele vai para o parent mais próximo dos dois.",
+    "flow": "O número desce como props. A notícia sobe, por uma função que o parent deu a eles.",
+    "closest": "Suba só até onde precisa. O padeiro da casa ao lado não precisa saber.",
+    "again": "Aqui, quando o número muda, só os garçons escutam. O React costuma fazer de novo o render de tudo o que está abaixo do dono.",
+    "recap": "Lifting state up em uma frase: se dois precisam, quem guarda é o parent."
+  },
+  "words": {
+    "owner": "Dono",
+    "left": "Garçom 1",
+    "right": "Garçom 2",
+    "baker": "Padeiro",
+    "sold": "Vendi 1!",
+    "promise": "3 fatias?\nClaro!",
+    "slices": "Sobraram",
+    "street": "Rua",
+    "really": "Certo"
+  }
+}

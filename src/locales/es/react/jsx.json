@@ -1,0 +1,45 @@
+{
+  "question": "¿Cómo se vuelve pizza lo que dice una hoja?",
+  "code": [
+    "La hoja de pedido de una mesa"
+  ],
+  "chapters": [
+    "El papel no se come",
+    "Hojas dentro de hojas",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Un cliente pide una pizza. La camarera no la hornea: escribe una hoja de pedido.",
+    "slip": "La hoja dice lo que queremos: una pizza con salsa, queso y olivas.",
+    "bake": "La hoja no se come. La cocina la lee y hace la pizza de verdad.",
+    "nest": "Una hoja puede tener otras dentro. Esta es de una mesa entera: dos pizzas y una bebida.",
+    "blank": "También puede tener un espacio en blanco. El nombre del cliente se escribe al final.",
+    "name": "En React, esta hoja se llama JSX. Describe lo que debe verse en la pantalla.",
+    "looks": "Se parece a HTML, el lenguaje de las páginas web. Pero se escribe dentro de JavaScript.",
+    "translate": "Un navegador no entiende JSX. Por eso una herramienta lo traduce antes de publicar la página.",
+    "what": "Tú solo dices qué quieres ver. React se encarga de cómo ponerlo ahí.",
+    "fresh": "La camarera escribe una hoja por pedido. React recibe una nueva cada vez que algo cambia.",
+    "recap": "JSX en una frase: una nota que dice cómo debe verse la pantalla."
+  },
+  "words": {
+    "order": "¡Una pizza,\nporfa!",
+    "slip": "Hoja",
+    "kitchen": "Cocina",
+    "real": "Pizza real",
+    "parts": [
+      "Salsa",
+      "Queso",
+      "Olivas"
+    ],
+    "table": "Mesa",
+    "drink": "Bebida",
+    "guest": "Cliente",
+    "tool": "Traductor",
+    "browser": "Navegador",
+    "what": "Qué ver",
+    "how": "Cómo hacerlo",
+    "you": "Tú",
+    "anew": "Nueva"
+  }
+}

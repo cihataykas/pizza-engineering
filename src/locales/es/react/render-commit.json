@@ -1,0 +1,36 @@
+{
+  "question": "¿Por qué planear antes de cambiar la ventana?",
+  "code": [
+    "Dos cambios, un solo render"
+  ],
+  "chapters": [
+    "Tres idas a la ventana",
+    "Primero planea, luego cambia",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "En la ventana cuelgan tres fichas del menú.",
+    "notes": "Llegan tres notas juntas: una pizza nueva, un precio nuevo y un nombre nuevo.",
+    "messy": "El dueño corre tres veces a la ventana. Mientras tanto, los clientes la ven a medio hacer.",
+    "plan": "Ahora el dueño lee primero las tres notas y dibuja un solo plan, atrás.",
+    "hidden": "Desde fuera nadie ve el plan. Si está mal, se tira a la basura y ya.",
+    "once": "Luego va una sola vez a la ventana, y todo cambia en el mismo momento.",
+    "render": "Hacer el plan se llama render. React pregunta a tus components qué debe verse en la pantalla.",
+    "commit": "Llevar el plan a la ventana se llama commit. Solo entonces cambia la página.",
+    "batch": "Tres notas compartieron un plan. Eso se llama batching, y ahorra mucho trabajo.",
+    "same": "No todo plan termina en la ventana. Si nada es distinto, React no toca la página.",
+    "fast": "Nuestro dueño hace esto unas pocas veces al día. React puede hacerlo muchas veces por segundo.",
+    "recap": "Render y commit en una frase: planea atrás y luego cámbialo todo de una vez."
+  },
+  "words": {
+    "trips": "Idas",
+    "notes": "Notas",
+    "plan": "Plan",
+    "window": "Ventana",
+    "odd": "¿Esa es\nla Napoli?",
+    "same": "Nada nuevo",
+    "stay": "No va",
+    "second": "1 segundo"
+  }
+}

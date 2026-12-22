@@ -1,0 +1,40 @@
+{
+  "question": "Wie merkt sich ein Koch, der alles vergisst, eine Zahl?",
+  "code": [
+    "Zwei Hooks, immer in dieser Reihenfolge"
+  ],
+  "chapters": [
+    "Der vergessliche Koch",
+    "Haken an der Wand",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Dieser Koch folgt einem Rezept von der ersten bis zur letzten Zeile. Dann vergisst er alles.",
+    "count": "Der Koch will die Pizzen zählen. Aber im Rezept steht: „Fang bei 0 an“.",
+    "stuck": "Also steht die Zahl nach jeder Pizza wieder auf 1.",
+    "hang": "Machen wir Haken an die Wand, außerhalb des Rezepts. Was dort hängt, bleibt dort.",
+    "use": "Jetzt nimmt der Koch die Zahl vom Haken, zählt eins dazu und hängt sie zurück.",
+    "order": "An einem zweiten Haken hängt die Soße. Die Haken haben keine Namen. Der Koch erkennt sie an der Reihenfolge.",
+    "skip": "Lässt der Koch eines Tages den ersten Haken aus, hält er die Soße für die Zahl.",
+    "name": "In React ist eine Component ein Rezept, das immer wieder abläuft. Hooks (Haken) sind ihr Gedächtnis.",
+    "state": "Der bekannteste ist useState. Änderst du seinen Wert, läuft die Component noch einmal ab.",
+    "rule": "Darum gibt es für Hooks eine Regel: Benutze sie immer ganz oben und in derselben Reihenfolge.",
+    "own": "An einer einzigen Wand müssten sich alle Köche die Haken teilen. In React hat jede Component ihre eigenen.",
+    "recap": "Hooks in einem Satz: ein Gedächtnis außerhalb des Rezepts."
+  },
+  "words": {
+    "zero": "Fang bei 0 an",
+    "take": "Nimm die Zahl",
+    "bake": "Mach eine Pizza",
+    "add": "Zähl 1 dazu",
+    "put": "Häng sie auf",
+    "count": "Zahl",
+    "made": "Pizzen",
+    "sauce": "Tomate",
+    "first": "1.",
+    "second": "2.",
+    "how": "Wie viele?",
+    "what": "Tomate + 1?"
+  }
+}

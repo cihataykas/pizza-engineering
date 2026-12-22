@@ -1,0 +1,40 @@
+{
+  "question": "De quem é o recado quando a fila anda?",
+  "code": [
+    "Uma key que é do cliente"
+  ],
+  "chapters": [
+    "Pelo lugar",
+    "Pelo nome",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Três clientes esperam na fila. Em cima de cada um tem um recado com o que ele quer.",
+    "place": "A gente conhece os recados pelo lugar: primeiro, segundo, terceiro.",
+    "jump": "Um cliente novo entra na frente. Agora todo mundo está um lugar mais para trás.",
+    "wrong": "Mas os recados não saíram do lugar. Agora todos estão em cima do cliente errado.",
+    "tag": "Vamos começar de novo. Cada cliente ganha uma etiqueta com o nome, e o recado leva o mesmo nome.",
+    "again": "O cliente novo entra na frente outra vez. Agora cada recado segue o seu cliente.",
+    "name": "Numa lista do React, essa etiqueta se chama key. Ela diz ao React qual item é qual.",
+    "index": "Se você usar o lugar na fila como key, o velho erro volta.",
+    "random": "Uma key sorteada a cada vez também é ruim. O React acha que todos são novos e recomeça do zero.",
+    "good": "Uma boa key é da própria coisa e nunca muda, como o número de um pedido.",
+    "scope": "Duas pessoas podem ter o mesmo nome. Duas keys da mesma lista, nunca.",
+    "recap": "Keys em uma frase: conheça as coisas por quem elas são, não por onde estão."
+  },
+  "words": {
+    "wishes": [
+      "Sem azeitona",
+      "Mais queijo",
+      "Bem quente"
+    ],
+    "small": "Pequena",
+    "place": "Lugar",
+    "note": "Recado",
+    "wrong": "Esse não\né meu!",
+    "name": "Nome",
+    "list": "Lista",
+    "number": "Pedido"
+  }
+}

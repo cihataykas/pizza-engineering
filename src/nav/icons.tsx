@@ -1,7 +1,7 @@
 /**
  * One small drawing per topic. `fill` is the soft color behind, `line` the pen.
  * Topics show the idea or its pizza version. Categories show what it runs on:
- * a browser, a phone, a server. Software Engineering is a lab flask.
+ * a browser, a phone, a server. Software Engineering is a lab flask, React an atom.
  */
 interface Drawing {
   fill?: string
@@ -13,6 +13,10 @@ const both = (shape: string, line = ''): Drawing => ({ fill: shape, line: shape 
 export const categoryIcons: Record<string, Drawing> = {
   'software-engineering': both('M9 3H15V8L20.5 19Q21 21 19 21H5Q3 21 3.5 19L9 8Z', 'M7.5 3H16.5M6 14.5H18M10 17.8H10.01M13.5 17.2H13.51'),
   frontend: both('M2.5 4H21.5V20H2.5Z', 'M2.5 8.5H21.5M5.5 6.25H5.51M8.2 6.25H8.21M10.9 6.25H10.91M6 12H12M6 15.5H10M15 12H18V16H15Z'),
+  react: {
+    fill: 'M12 9.6A2.4 2.4 0 1 0 12.01 9.6Z',
+    line: 'M12 9.6A2.4 2.4 0 1 0 12.01 9.6ZM2 12A10 3.9 0 1 0 22 12A10 3.9 0 1 0 2 12ZM7 3.34A10 3.9 60 1 0 17 20.66A10 3.9 60 1 0 7 3.34ZM17 3.34A10 3.9 120 1 0 7 20.66A10 3.9 120 1 0 17 3.34Z',
+  },
   mobile: both('M8.5 2H15.5A2 2 0 0 1 17.5 4V20A2 2 0 0 1 15.5 22H8.5A2 2 0 0 1 6.5 20V4A2 2 0 0 1 8.5 2Z', 'M10.5 4.8H13.5M11 19H13'),
   backend: both('M3 3H21V9H3ZM3 9H21V15H3ZM3 15H21V21H3Z', 'M6.5 6H6.51M6.5 12H6.51M6.5 18H6.51M12 6H17.5M12 12H17.5M12 18H17.5'),
   devops: both('M3 7H21V19H3Z', 'M7.5 7V19M12 7V19M16.5 7V19M8 7L12 3L16 7'),
@@ -50,6 +54,17 @@ export const icons: Record<string, Drawing> = {
   'lazy-loading': both('M6.5 11A5.5 5.5 0 1 1 17.5 11Z', 'M7.5 11L12 21.5L16.5 11'),
   'infinite-loading': both('M5 3H19V12H5Z', 'M8.5 7.5H15.5M12 15V21.5M9 18.5L12 21.5L15 18.5'),
   'virtual-scrolling': both('M3 7H21V17H3Z', 'M7 12H17M7 3H9M11 3H13M15 3H17M7 21H9M11 21H13M15 21H17'),
+  // React
+  jsx: both('M5 3H19V21L16.7 19.4L14.3 21L12 19.4L9.7 21L7.3 19.4L5 21Z', 'M10 8L7.8 10.5L10 13M14 8L16.2 10.5L14 13'),
+  'render-commit': both('M3 4H10V14H3ZM14 10H21V20H14Z', 'M5.5 7.5H7.5M5.5 10.5H7.5M12.5 6H17.5V9M15.4 7L17.5 9.2L19.6 7M16 15L17.2 16.3L19.2 13.8'),
+  'virtual-dom': both('M9 3H15V8H9ZM3 16H9V21H3ZM15 16H21V21H15Z', 'M12 8V12M6 16V12H18V16'),
+  keys: both('M4 7H14L21 12L14 17H4Z', 'M7.5 12H7.51M11 12H15'),
+  hooks: both('M3 3H21V7H3Z', 'M12 7V12.5A4 4 0 1 1 8 16.5'),
+  'use-effect': both('M3 9H21V20H3Z', 'M7 9L17 3.5M8.5 11.8A2.7 2.7 0 1 0 8.51 11.8M15 12.5H18M15 16.5H18'),
+  'lifting-state-up': both('M8.5 3H15.5V9H8.5Z', 'M4.5 20V15.5L8 11.5M19.5 20V15.5L16 11.5M8 14.5V11.5H5M16 14.5V11.5H19'),
+  context: both('M12 14A2 2 0 1 0 12.01 14Z', 'M12 18V21.5M8 19A5 5 0 0 1 8 11.5M16 19A5 5 0 0 0 16 11.5M5 21A9.5 9.5 0 0 1 5 8.5M19 21A9.5 9.5 0 0 0 19 8.5'),
+  memoization: both('M3 12H21Q20 20 14 20H10Q4 20 3 12Z', 'M8.5 6.5L11 9L16 3.5'),
+  'server-components': both('M3 3H21V9H3Z', 'M6.5 6H6.51M12 6H17.5M12 9V13.5M9.8 11.6L12 13.8L14.2 11.6M4 21A8 4.5 0 0 1 20 21Z'),
   // Mobile
   'native-cross-platform': both('M4 3H10V13H4ZM14 3H20V13H14Z', 'M7 13V17H17V13M12 17V21.5'),
   'app-lifecycle': { fill: 'M4 4H20V12H4Z', line: 'M4 4H20V20H4ZM4 8H20M4 12H20M12 12V14.5' },

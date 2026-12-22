@@ -1,0 +1,41 @@
+{
+  "question": "Qui allume la radio, et qui l’éteint ?",
+  "code": [
+    "Allumée après l’ouverture, éteinte à la fermeture"
+  ],
+  "chapters": [
+    "Une radio de trop",
+    "Quand on ouvre, quand on ferme",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Le chef aime travailler en musique. Il écrit dans la recette : allume une radio.",
+    "more": "Mais la recette recommence à chaque pizza. Alors chaque pizza allume une radio de plus.",
+    "loud": "Trois pizzas, trois radios. Maintenant, plus personne n’entend les clients.",
+    "once": "Sortons ça de la recette. Allume une seule radio, une fois la pizzeria ouverte.",
+    "close": "Et note aussi comment ranger : quand la pizzeria ferme, éteins la radio.",
+    "station": "Les clients veulent une autre station ? Éteins d’abord l’ancienne, puis allume la nouvelle.",
+    "name": "Dans React, ça s’appelle useEffect. Il sert aux choses en dehors de React, comme un minuteur ou une messagerie.",
+    "list": "Tu lui donnes la liste de ce dont il dépend. Si rien n’a changé dans la liste, il ne se relance pas.",
+    "cleanup": "Éteindre la radio, ça s’appelle le cleanup. Si tu l’oublies, les anciennes connexions restent ouvertes.",
+    "without": "Souvent, on n’en a pas besoin. Pour calculer une addition, fais simplement le total pendant le render.",
+    "recap": "useEffect en une phrase : lance quelque chose à l’extérieur, et range derrière toi."
+  },
+  "words": {
+    "radio": "Radio",
+    "shop": "Pizzeria",
+    "open": "Ouvert",
+    "closed": "Fermé",
+    "hello": "Allô ?!",
+    "on": "allumer",
+    "off": "éteindre",
+    "list": "Liste",
+    "same": "pareil",
+    "skip": "rien à faire",
+    "changed": "changé",
+    "again": "relancer",
+    "forgot": "oublié",
+    "bill": "Addition"
+  }
+}

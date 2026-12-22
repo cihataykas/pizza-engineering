@@ -1,0 +1,40 @@
+{
+  "question": "Comment un chef qui oublie tout peut-il retenir un nombre ?",
+  "code": [
+    "Deux hooks, toujours dans cet ordre"
+  ],
+  "chapters": [
+    "Le chef qui oublie tout",
+    "Des crochets au mur",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Ce chef suit une recette de la première à la dernière ligne, puis il oublie tout.",
+    "count": "Il veut compter les pizzas. Mais la recette dit : « Commence à 0 ».",
+    "stuck": "Alors, après chaque pizza, le nombre est de nouveau 1.",
+    "hang": "Posons des crochets au mur, en dehors de la recette. Ce qu’on y accroche y reste.",
+    "use": "Maintenant, le chef prend le nombre sur le crochet, ajoute un, et le raccroche.",
+    "order": "Un deuxième crochet garde la sauce. Les crochets n’ont pas de nom. Le chef les reconnaît à leur ordre.",
+    "skip": "Si un jour le chef saute le premier crochet, il prend la sauce pour le nombre.",
+    "name": "Dans React, un component est une recette qui recommence sans cesse. Ses crochets, les Hooks, sont sa mémoire.",
+    "state": "Le plus connu, c’est useState. Quand tu changes sa valeur, le component s’exécute à nouveau.",
+    "rule": "C’est pour ça que les Hooks ont une règle. Utilise-les toujours tout en haut, et dans le même ordre.",
+    "own": "Sur un seul mur, tous les chefs partageraient les crochets. Dans React, chaque component a les siens.",
+    "recap": "Les Hooks en une phrase : une mémoire en dehors de la recette."
+  },
+  "words": {
+    "zero": "Commence à 0",
+    "take": "Prends le nombre",
+    "bake": "Fais une pizza",
+    "add": "Ajoute 1",
+    "put": "Raccroche-le",
+    "count": "Nombre",
+    "made": "Pizzas",
+    "sauce": "Tomate",
+    "first": "1er",
+    "second": "2e",
+    "how": "Combien ?",
+    "what": "Tomate + 1 ?"
+  }
+}

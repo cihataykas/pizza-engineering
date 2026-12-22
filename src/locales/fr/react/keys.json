@@ -1,0 +1,40 @@
+{
+  "question": "À qui est cette note quand la file avance ?",
+  "code": [
+    "Une key qui appartient au client"
+  ],
+  "chapters": [
+    "Reconnaître par la place",
+    "Reconnaître par le nom",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Trois clients font la queue. Au-dessus de chacun, une note dit ce qu’il souhaite.",
+    "place": "On reconnaît les notes à leur place : première, deuxième, troisième.",
+    "jump": "Un nouveau client arrive tout devant. Maintenant, tout le monde recule d’une place.",
+    "wrong": "Mais les notes n’ont pas bougé. Elles sont toutes au-dessus du mauvais client.",
+    "tag": "On recommence. Chaque client reçoit un badge avec son nom, et on écrit le même nom sur sa note.",
+    "again": "Le nouveau client passe encore devant. Cette fois, chaque note suit son client.",
+    "name": "Dans une liste React, ce badge s’appelle une key. Elle dit à React quel élément est lequel.",
+    "index": "Si tu prends la place dans la file comme key, la vieille erreur revient.",
+    "random": "Une key au hasard à chaque fois, c’est mauvais aussi. React croit que tout est nouveau et repart de zéro.",
+    "good": "Une bonne key appartient à la chose elle-même et ne change jamais, comme un numéro de commande.",
+    "scope": "Deux personnes peuvent avoir le même nom. Deux keys d’une même liste, jamais.",
+    "recap": "Les keys en une phrase : reconnais les choses à ce qu’elles sont, pas à leur place."
+  },
+  "words": {
+    "wishes": [
+      "Sans olives",
+      "Plus de fromage",
+      "Très chaude"
+    ],
+    "small": "Une petite",
+    "place": "Place",
+    "note": "Note",
+    "wrong": "Ce n’est pas\nla mienne !",
+    "name": "Nom",
+    "list": "Liste",
+    "number": "Numéro"
+  }
+}

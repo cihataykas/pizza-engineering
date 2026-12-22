@@ -1,0 +1,41 @@
+{
+  "question": "Wer macht das Radio an, und wer macht es aus?",
+  "code": [
+    "An nach dem Öffnen, aus beim Schließen"
+  ],
+  "chapters": [
+    "Ein Radio zu viel",
+    "Wenn wir öffnen, wenn wir schließen",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Der Koch mag Musik bei der Arbeit. Er schreibt ins Rezept: Mach ein Radio an.",
+    "more": "Aber das Rezept läuft bei jeder Pizza neu ab. Also macht jede Pizza noch ein Radio an.",
+    "loud": "Drei Pizzen, drei Radios. Jetzt hört niemand mehr die Gäste.",
+    "once": "Nehmen wir das aus dem Rezept heraus. Mach ein einziges Radio an, wenn der Laden geöffnet hat.",
+    "close": "Und schreib auf, wie man aufräumt: Wenn der Laden schließt, mach das Radio aus.",
+    "station": "Die Gäste wollen einen anderen Sender? Erst den alten ausmachen, dann den neuen an.",
+    "name": "In React heißt das useEffect. Es ist für Dinge außerhalb von React, zum Beispiel einen Timer oder einen Chat.",
+    "list": "Du gibst ihm eine Liste mit allem, wovon es abhängt. Hat sich darin nichts geändert, läuft es nicht noch mal.",
+    "cleanup": "Das Radio auszumachen heißt Cleanup. Vergisst du es, bleiben alte Verbindungen offen.",
+    "without": "Für vieles brauchst du es nicht. Eine Rechnung zählst du einfach beim Render zusammen.",
+    "recap": "useEffect in einem Satz: Starte draußen etwas, und räum hinter dir auf."
+  },
+  "words": {
+    "radio": "Radio",
+    "shop": "Laden",
+    "open": "Offen",
+    "closed": "Zu",
+    "hello": "Hallo?!",
+    "on": "an",
+    "off": "aus",
+    "list": "Liste",
+    "same": "gleich",
+    "skip": "nichts tun",
+    "changed": "geändert",
+    "again": "noch mal",
+    "forgot": "vergessen",
+    "bill": "Rechnung"
+  }
+}

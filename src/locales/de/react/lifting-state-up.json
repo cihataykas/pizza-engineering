@@ -1,0 +1,36 @@
+{
+  "question": "Woher kennen zwei Kellner dieselbe Zahl?",
+  "code": [
+    "Der Parent merkt sich die Zahl"
+  ],
+  "chapters": [
+    "Zwei Notizblöcke",
+    "Gib sie der Chefin",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Zwei Kellner verkaufen von derselben Pizza. Es sind noch 3 Stücke da, und beide haben das aufgeschrieben.",
+    "sell": "Der linke Kellner verkauft 2 Stücke und schreibt 1 auf. Auf dem rechten Block steht immer noch 3.",
+    "promise": "Also verspricht der rechte Kellner einem Gast 3 Stücke. Es gibt aber nur noch 1.",
+    "up": "Noch mal von vorn. Die Blöcke kommen weg. Nur die Chefin, die über beiden steht, merkt sich die Zahl.",
+    "down": "Die Chefin sagt sie beiden Kellnern. So hören sie immer dieselbe Zahl.",
+    "ask": "Wer ein Stück verkauft, ändert die Zahl nicht selbst, sondern sagt der Chefin Bescheid. Sie ändert die Zahl.",
+    "name": "In React heißt das Lifting State Up. Der State zieht zum nächsten gemeinsamen Parent um, also eine Ebene höher.",
+    "flow": "Die Zahl geht als Props nach unten. Neuigkeiten gehen nach oben, über eine Funktion vom Parent.",
+    "closest": "Heb den State nur so hoch wie nötig. Der Bäcker nebenan muss nichts davon wissen.",
+    "again": "Ändert sich unsere Zahl, hören nur die Kellner zu. React macht normalerweise für alles unter der Chefin einen neuen Render.",
+    "recap": "Lifting State Up in einem Satz: Zwei brauchen es, also merkt es sich der Parent."
+  },
+  "words": {
+    "owner": "Chefin",
+    "left": "Kellner 1",
+    "right": "Kellner 2",
+    "baker": "Bäcker",
+    "sold": "1 verkauft!",
+    "promise": "3 Stücke?\nKlar!",
+    "slices": "Noch da",
+    "street": "Straße",
+    "really": "Echt"
+  }
+}

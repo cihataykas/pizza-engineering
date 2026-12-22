@@ -1,0 +1,41 @@
+{
+  "question": "Kochen wir in der Küche oder am Tisch?",
+  "code": [
+    "In der Küche gemacht, mit einem lebendigen Teil"
+  ],
+  "chapters": [
+    "Am Tisch kochen",
+    "In der Küche kochen",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "In diesem Laden macht jeder Gast die Pizza an seinem eigenen Tisch.",
+    "carry": "Also tragen wir alles dorthin: das Mehl, den Ofen, das dicke Rezeptbuch.",
+    "wait": "Der Gast wartet und wartet, und der kleine Tisch ist schon voll.",
+    "kitchen": "Kochen wir lieber in der Küche und bringen nur die fertige Pizza hinaus.",
+    "near": "Die Küche liegt auch direkt neben dem Lager. Den Käse zu holen dauert nur einen Moment.",
+    "table": "Aber manches muss am Tisch passieren, zum Beispiel das Klingeln mit der Glocke.",
+    "server": "Teile, die nur in der Küche entstehen, heißen Server Components. Ihr Code bleibt auf dem Server.",
+    "client": "Teile, die auf dich reagieren, sind Client Components: ein Klick, ein Textfeld, ein Zähler.",
+    "mix": "Eine Seite kann beides mischen: fertig, wo du liest, und lebendig, wo du tippst.",
+    "names": "Die Namen können täuschen. Auch eine Client Component wird oft einmal auf dem Server gezeichnet, damit du sie früher siehst.",
+    "recap": "Server Components in einem Satz: in der Küche kochen und nur schicken, was fertig ist."
+  },
+  "words": {
+    "flour": "Mehl",
+    "oven": "Ofen",
+    "book": "Rezepte",
+    "sent": "Gesendet",
+    "wait": "Ich warte…",
+    "kitchen": "Küche",
+    "table": "Tisch",
+    "server": "Server",
+    "browser": "Browser",
+    "store": "Lager",
+    "read": "Zum Lesen",
+    "touch": "Zum Tippen",
+    "first": "Erstes Bild",
+    "live": "Dann lebt es"
+  }
+}

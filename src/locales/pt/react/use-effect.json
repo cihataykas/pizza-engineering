@@ -1,0 +1,41 @@
+{
+  "question": "Quem liga o rádio, e quem desliga?",
+  "code": [
+    "Liga depois de abrir, desliga ao fechar"
+  ],
+  "chapters": [
+    "Rádio demais",
+    "Na hora de abrir e de fechar",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "O chef gosta de trabalhar com música e escreve na receita: ligue um rádio.",
+    "more": "Mas a receita roda de novo a cada pizza. Então cada pizza liga mais um rádio.",
+    "loud": "Três pizzas, três rádios. Agora ninguém consegue ouvir os clientes.",
+    "once": "Vamos tirar isso da receita. Ligue um rádio só, depois que a pizzaria abrir.",
+    "close": "E anote também como arrumar tudo: quando a pizzaria fechar, desligue o rádio.",
+    "station": "Os clientes querem outra estação? Primeiro desligue a antiga, depois ligue a nova.",
+    "name": "No React, isso se chama useEffect. Serve para coisas fora do React, como um timer ou um chat.",
+    "list": "Você dá a ele uma lista do que ele precisa vigiar. Se nada na lista mudou, ele não roda de novo.",
+    "cleanup": "Desligar o rádio se chama cleanup. Se você esquecer, as conexões antigas continuam abertas.",
+    "without": "Muita coisa não precisa disso. Para somar uma conta, é só somar durante o render.",
+    "recap": "useEffect em uma frase: comece algo lá fora e depois arrume a bagunça."
+  },
+  "words": {
+    "radio": "Rádio",
+    "shop": "Loja",
+    "open": "Aberta",
+    "closed": "Fechada",
+    "hello": "Alô?!",
+    "on": "liga",
+    "off": "desliga",
+    "list": "Lista",
+    "same": "igual",
+    "skip": "pula",
+    "changed": "mudou",
+    "again": "de novo",
+    "forgot": "esqueceu",
+    "bill": "Conta"
+  }
+}

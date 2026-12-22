@@ -1,0 +1,44 @@
+{
+  "question": "Pourquoi dessiner sur papier avant de toucher à la vitrine ?",
+  "code": [
+    "Même place, autre objet"
+  ],
+  "chapters": [
+    "Les vrais objets sont lourds",
+    "Compare en partant du haut",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Dans notre vitrine, il y a de vrais objets : un panneau, et une étagère avec trois pizzas.",
+    "heavy": "Déplacer de vrais objets, c’est lent et fatigant. Dessiner sur papier, c’est rapide.",
+    "copy": "Alors le patron garde une copie sur papier. On y voit ce qu’il y a, et ce qui est dans quoi.",
+    "second": "Quelque chose doit changer. Le patron dessine une deuxième copie et compare les deux en partant du haut.",
+    "same-kind": "Il y avait un panneau, et il y en a toujours un. Il reste donc là, et seul son texte change.",
+    "other-kind": "Il y avait une étagère, mais maintenant c’est une table. L’étagère s’en va, avec tout ce qu’il y a dessus.",
+    "name": "La copie sur papier s’appelle le virtual DOM. La vraie page dans le navigateur, c’est le DOM.",
+    "compare": "Comparer l’ancienne copie avec la nouvelle, ça s’appelle la reconciliation.",
+    "forget": "Ce qui s’en va oublie tout. Si un champ de texte est remplacé, les mots tapés dedans sont perdus.",
+    "cost": "Le virtual DOM n’est pas magique. Dessiner et comparer, ça prend aussi du temps.",
+    "recap": "Le virtual DOM en une phrase : compare sur papier, puis touche seulement ce qui est différent."
+  },
+  "words": {
+    "before": "Ouvert",
+    "now": "Fête !",
+    "window": "Vitrine",
+    "sign": "Panneau",
+    "shelf": "Étagère",
+    "table": "Table",
+    "real": "Déplacer",
+    "paper": "Dessiner",
+    "old": "Avant",
+    "next": "Après",
+    "stays": "reste",
+    "goes": "part",
+    "draw": "Dessiner",
+    "compare": "Comparer",
+    "change": "Changer",
+    "typed": "Bonjour A",
+    "heavy": "Lourd !"
+  }
+}

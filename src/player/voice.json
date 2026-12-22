@@ -1603,6 +1603,596 @@
    "text": "Virtual scrolling in one line: draw only what people can see."
   }
  ],
+ "react/jsx": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "A guest orders a pizza. The waiter does not bake it. The waiter writes a slip."
+  },
+  {
+   "id": "slip",
+   "start": 6.5,
+   "text": "The slip says what we want: a pizza with sauce, cheese and olives."
+  },
+  {
+   "id": "bake",
+   "start": 12.5,
+   "text": "You cannot eat the slip. The kitchen reads it and makes the real pizza."
+  },
+  {
+   "id": "nest",
+   "start": 18.5,
+   "text": "A slip can hold other slips. This one is for a whole table: two pizzas and a drink."
+  },
+  {
+   "id": "blank",
+   "start": 25.5,
+   "text": "It can also have a blank. The name of the guest is filled in at the last moment."
+  },
+  {
+   "id": "name",
+   "start": 32.5,
+   "text": "In React, this slip is called JSX. It describes what should be on the screen."
+  },
+  {
+   "id": "looks",
+   "start": 39.0,
+   "text": "It looks like HTML, the language of web pages. But it is written inside JavaScript."
+  },
+  {
+   "id": "translate",
+   "start": 46.0,
+   "text": "A browser cannot read JSX. So a tool translates it before the page goes out."
+  },
+  {
+   "id": "what",
+   "start": 52.5,
+   "text": "You only say what you want to see. React works out how to put it there."
+  },
+  {
+   "id": "fresh",
+   "start": 58.5,
+   "text": "A waiter writes one slip per order. React gets a new one every time something changes."
+  },
+  {
+   "id": "recap",
+   "start": 66.0,
+   "text": "JSX in one line: a note that says what the screen should look like."
+  }
+ ],
+ "react/render-commit": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Three menu cards hang in the shop window."
+  },
+  {
+   "id": "notes",
+   "start": 5.0,
+   "text": "Three notes arrive together: a new pizza, a new price, a new name."
+  },
+  {
+   "id": "messy",
+   "start": 11.0,
+   "text": "The owner runs to the window three times. In between, guests see a half-finished window."
+  },
+  {
+   "id": "plan",
+   "start": 18.5,
+   "text": "Now the owner reads all three notes first, and draws one plan at the back."
+  },
+  {
+   "id": "hidden",
+   "start": 25.0,
+   "text": "Nobody outside sees the plan. If it is wrong, it can go in the bin."
+  },
+  {
+   "id": "once",
+   "start": 31.0,
+   "text": "Then there is one trip to the window, and everything changes at the same moment."
+  },
+  {
+   "id": "render",
+   "start": 38.0,
+   "text": "Making the plan is called render. React asks your components what should be on the screen."
+  },
+  {
+   "id": "commit",
+   "start": 45.5,
+   "text": "Taking the plan to the window is called commit. Only now does the page change."
+  },
+  {
+   "id": "batch",
+   "start": 52.0,
+   "text": "Three notes shared one plan. That is called batching, and it saves a lot of work."
+  },
+  {
+   "id": "same",
+   "start": 59.0,
+   "text": "A plan does not always lead to a trip. If nothing is different, React leaves the page alone."
+  },
+  {
+   "id": "fast",
+   "start": 66.5,
+   "text": "Our owner does this a few times a day. React can do it many times in one second."
+  },
+  {
+   "id": "recap",
+   "start": 73.5,
+   "text": "Render and commit in one line: plan at the back, then change it all at once."
+  }
+ ],
+ "react/virtual-dom": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Real things stand in our window: a sign, and a shelf with three pizzas."
+  },
+  {
+   "id": "heavy",
+   "start": 6.0,
+   "text": "Moving real things is slow and heavy work. Drawing on paper is quick."
+  },
+  {
+   "id": "copy",
+   "start": 12.0,
+   "text": "So the owner keeps a copy on paper. It shows what is there, and what is inside what."
+  },
+  {
+   "id": "second",
+   "start": 19.0,
+   "text": "Something should change. The owner draws a second copy, and compares the two from the top."
+  },
+  {
+   "id": "same-kind",
+   "start": 26.5,
+   "text": "There was a sign, and there still is a sign. So it stays, and only its words change."
+  },
+  {
+   "id": "other-kind",
+   "start": 33.5,
+   "text": "There was a shelf, but now there is a table. So the shelf goes, with everything on it."
+  },
+  {
+   "id": "name",
+   "start": 41.0,
+   "text": "The copy on paper is called the virtual DOM. The real page in the browser is the DOM."
+  },
+  {
+   "id": "compare",
+   "start": 48.0,
+   "text": "Comparing the old copy with the new one is called reconciliation."
+  },
+  {
+   "id": "forget",
+   "start": 54.0,
+   "text": "What goes away also forgets. If a text box is replaced, the words typed in it are lost."
+  },
+  {
+   "id": "cost",
+   "start": 61.5,
+   "text": "The virtual DOM is not magic. Drawing and comparing take time too."
+  },
+  {
+   "id": "recap",
+   "start": 67.5,
+   "text": "The virtual DOM in one line: compare on paper, then touch only what is different."
+  }
+ ],
+ "react/keys": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Three guests wait in line. Above each one hangs a note with their wish."
+  },
+  {
+   "id": "place",
+   "start": 6.0,
+   "text": "We know the notes by their place: first, second, third."
+  },
+  {
+   "id": "jump",
+   "start": 11.0,
+   "text": "A new guest comes in at the front. Now everyone stands one place further."
+  },
+  {
+   "id": "wrong",
+   "start": 17.5,
+   "text": "But the notes did not move. Now all of them hang above the wrong guest."
+  },
+  {
+   "id": "tag",
+   "start": 23.5,
+   "text": "Let us start again. Each guest gets a name tag, and the same name goes on the note."
+  },
+  {
+   "id": "again",
+   "start": 30.5,
+   "text": "The new guest comes to the front again. This time every note follows its guest."
+  },
+  {
+   "id": "name",
+   "start": 37.5,
+   "text": "In a React list, this name tag is called a key. It tells React which item is which."
+  },
+  {
+   "id": "index",
+   "start": 44.5,
+   "text": "If you use the place in the line as the key, the old mistake comes back."
+  },
+  {
+   "id": "random",
+   "start": 51.0,
+   "text": "A new random key every time is bad too. React thinks everyone is new, and starts over."
+  },
+  {
+   "id": "good",
+   "start": 58.5,
+   "text": "A good key belongs to the thing itself and never changes, like an order number."
+  },
+  {
+   "id": "scope",
+   "start": 65.5,
+   "text": "People may share a name. In one list, two keys must never be the same."
+  },
+  {
+   "id": "recap",
+   "start": 71.5,
+   "text": "Keys in one line: know things by who they are, not by where they stand."
+  }
+ ],
+ "react/hooks": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "This cook follows a recipe from the first line to the last, and then forgets everything."
+  },
+  {
+   "id": "count",
+   "start": 7.5,
+   "text": "The cook wants to count the pizzas. But the recipe says “start at 0”."
+  },
+  {
+   "id": "stuck",
+   "start": 13.5,
+   "text": "So after every pizza, the count is 1 again."
+  },
+  {
+   "id": "hang",
+   "start": 18.5,
+   "text": "Let us put hooks on the wall, outside the recipe. What hangs there stays there."
+  },
+  {
+   "id": "use",
+   "start": 25.5,
+   "text": "Now the cook takes the number from the hook, adds one, and hangs it back."
+  },
+  {
+   "id": "order",
+   "start": 32.0,
+   "text": "A second hook keeps the sauce. The hooks have no names. The cook knows them by their order."
+  },
+  {
+   "id": "skip",
+   "start": 39.5,
+   "text": "If the cook skips the first hook one day, the sauce is taken for the number."
+  },
+  {
+   "id": "name",
+   "start": 46.0,
+   "text": "In React, a component is a recipe that runs again and again. Hooks are its memory."
+  },
+  {
+   "id": "state",
+   "start": 53.0,
+   "text": "The best known one is useState. When you change its value, the component runs again."
+  },
+  {
+   "id": "rule",
+   "start": 60.0,
+   "text": "That is why hooks have a rule. Always use them at the top, and in the same order."
+  },
+  {
+   "id": "own",
+   "start": 67.0,
+   "text": "On one wall, all cooks would share the hooks. In React, every component has its own."
+  },
+  {
+   "id": "recap",
+   "start": 74.0,
+   "text": "Hooks in one line: a memory outside the recipe."
+  }
+ ],
+ "react/use-effect": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The cook likes music at work, and writes in the recipe: turn on a radio."
+  },
+  {
+   "id": "more",
+   "start": 6.5,
+   "text": "But the recipe runs again for every pizza. So every pizza turns on one more radio."
+  },
+  {
+   "id": "loud",
+   "start": 13.5,
+   "text": "Three pizzas, three radios. Now nobody can hear the guests."
+  },
+  {
+   "id": "once",
+   "start": 19.0,
+   "text": "Let us take it out of the recipe. Turn on one radio, after the shop has opened."
+  },
+  {
+   "id": "close",
+   "start": 26.0,
+   "text": "And write down how to clean up: when the shop closes, turn the radio off."
+  },
+  {
+   "id": "station",
+   "start": 32.5,
+   "text": "The guests want another station? First turn the old one off, then the new one on."
+  },
+  {
+   "id": "name",
+   "start": 39.5,
+   "text": "In React this is called useEffect. It is for things outside React, like a timer or a chat."
+  },
+  {
+   "id": "list",
+   "start": 47.0,
+   "text": "You give it a list of what it depends on. If nothing in the list changed, it does not run again."
+  },
+  {
+   "id": "cleanup",
+   "start": 55.0,
+   "text": "Turning the radio off is called the cleanup. Forget it, and old connections stay open."
+  },
+  {
+   "id": "without",
+   "start": 62.5,
+   "text": "Many things do not need it. To add up a bill, simply add it up while you render."
+  },
+  {
+   "id": "recap",
+   "start": 69.5,
+   "text": "useEffect in one line: start something outside, and clean up after yourself."
+  }
+ ],
+ "react/lifting-state-up": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Two waiters sell from the same pizza. There are 3 slices left, and both have written it down."
+  },
+  {
+   "id": "sell",
+   "start": 8.0,
+   "text": "The left waiter sells 2 slices and writes 1. The right notepad still says 3."
+  },
+  {
+   "id": "promise",
+   "start": 14.5,
+   "text": "So the right waiter promises 3 slices to a guest. There is only 1."
+  },
+  {
+   "id": "up",
+   "start": 20.5,
+   "text": "Let us start again. The notepads go away. Only the owner, above them both, keeps the number."
+  },
+  {
+   "id": "down",
+   "start": 28.0,
+   "text": "The owner tells both waiters. They always hear the same number."
+  },
+  {
+   "id": "ask",
+   "start": 33.5,
+   "text": "A waiter who sells a slice does not change the number, but tells the owner. The owner changes it."
+  },
+  {
+   "id": "name",
+   "start": 41.5,
+   "text": "In React this is called lifting state up. The state moves to the closest parent they share."
+  },
+  {
+   "id": "flow",
+   "start": 49.0,
+   "text": "The number goes down as props. The news goes up, through a function the parent gave them."
+  },
+  {
+   "id": "closest",
+   "start": 56.5,
+   "text": "Lift it only as high as you need. The baker next door does not have to know."
+  },
+  {
+   "id": "again",
+   "start": 63.0,
+   "text": "When our number changes, only the waiters listen. React normally renders everything below the owner again."
+  },
+  {
+   "id": "recap",
+   "start": 71.5,
+   "text": "Lifting state up in one line: two need it, so the parent keeps it."
+  }
+ ],
+ "react/context": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The owner has news: tonight we light candles. Only the cook at the far end needs it."
+  },
+  {
+   "id": "pass",
+   "start": 7.0,
+   "text": "The note goes from hand to hand. Three people carry it, but none of them needs it."
+  },
+  {
+   "id": "more",
+   "start": 14.0,
+   "text": "Tomorrow there are more notes. Soon everyone in the middle has full hands."
+  },
+  {
+   "id": "speaker",
+   "start": 20.5,
+   "text": "Let us use a radio channel. The owner says it once, and the cook has an earpiece."
+  },
+  {
+   "id": "free",
+   "start": 27.5,
+   "text": "The people in the middle carry nothing now. They just do their own work."
+  },
+  {
+   "id": "change",
+   "start": 34.0,
+   "text": "The plan changes? Everyone who listens knows it at once."
+  },
+  {
+   "id": "drilling",
+   "start": 39.0,
+   "text": "Passing props through components that do not need them is called prop drilling."
+  },
+  {
+   "id": "name",
+   "start": 46.0,
+   "text": "The radio channel is called context. Any component below can listen to it."
+  },
+  {
+   "id": "good",
+   "start": 52.5,
+   "text": "It is good for things that many need: the language, the colors, who is logged in."
+  },
+  {
+   "id": "cost",
+   "start": 59.5,
+   "text": "Every listener renders again when the value changes. For one or two steps, plain props are clearer."
+  },
+  {
+   "id": "recap",
+   "start": 67.5,
+   "text": "Context in one line: say it once at the top, and hear it anywhere below."
+  }
+ ],
+ "react/memoization": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The owner changes one thing: the soup of the day."
+  },
+  {
+   "id": "redo",
+   "start": 5.0,
+   "text": "Then the kitchen makes everything again: the soup, the salad and the sauce."
+  },
+  {
+   "id": "waste",
+   "start": 11.5,
+   "text": "But the salad and the sauce came out just as before. That work was for nothing."
+  },
+  {
+   "id": "ask",
+   "start": 18.5,
+   "text": "Let us ask a question first: are the ingredients the same as last time?"
+  },
+  {
+   "id": "keep",
+   "start": 24.5,
+   "text": "The same? Then we serve the bowl that is ready."
+  },
+  {
+   "id": "make",
+   "start": 29.5,
+   "text": "Not the same? Only then do we make it again."
+  },
+  {
+   "id": "name",
+   "start": 34.5,
+   "text": "Keeping a result to use it again is called memoization."
+  },
+  {
+   "id": "memo",
+   "start": 39.5,
+   "text": "With memo, React skips a component whose props are the same as before."
+  },
+  {
+   "id": "twins",
+   "start": 45.5,
+   "text": "Take care. Two shopping lists with the same words are still two lists. React sees a new one."
+  },
+  {
+   "id": "cost",
+   "start": 53.0,
+   "text": "Keeping and comparing have a price too. For a small job, simply do it again."
+  },
+  {
+   "id": "compiler",
+   "start": 59.5,
+   "text": "Today, a tool called React Compiler can add this for you."
+  },
+  {
+   "id": "recap",
+   "start": 65.0,
+   "text": "Memoization in one line: nothing changed, so use what is ready."
+  }
+ ],
+ "react/server-components": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "In this shop, every guest makes the pizza at their own table."
+  },
+  {
+   "id": "carry",
+   "start": 5.5,
+   "text": "So we carry everything there: the flour, the oven, the thick recipe book."
+  },
+  {
+   "id": "wait",
+   "start": 12.0,
+   "text": "The guest waits and waits, and the small table is already full."
+  },
+  {
+   "id": "kitchen",
+   "start": 17.5,
+   "text": "Let us cook in the kitchen, and carry out only the finished pizza."
+  },
+  {
+   "id": "near",
+   "start": 23.5,
+   "text": "The kitchen is right next to the storeroom too, so getting the cheese takes a moment."
+  },
+  {
+   "id": "table",
+   "start": 30.5,
+   "text": "But some things have to happen at the table, like ringing the bell."
+  },
+  {
+   "id": "server",
+   "start": 36.5,
+   "text": "Parts made only in the kitchen are called Server Components. Their code stays on the server."
+  },
+  {
+   "id": "client",
+   "start": 44.0,
+   "text": "Parts that react to you are Client Components: a click, a text box, a counter."
+  },
+  {
+   "id": "mix",
+   "start": 50.5,
+   "text": "One page can mix the two: finished where you read, and live where you touch."
+  },
+  {
+   "id": "names",
+   "start": 57.0,
+   "text": "The names can fool you. A Client Component is often drawn once on the server too, so you see it sooner."
+  },
+  {
+   "id": "recap",
+   "start": 65.5,
+   "text": "Server Components in one line: cook in the kitchen, send only what is ready."
+  }
+ ],
  "mobile/native-cross-platform": [
   {
    "id": "open",
