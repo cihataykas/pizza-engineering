@@ -18,8 +18,9 @@ New episodes, better explanations, translations and drawings are all welcome. Fo
 4. Reuse the parts in `src/shop`. If you need a new prop, add it there so that others can use it too.
 5. Add your episode to its concept in `src/episodes/catalog.ts`.
 6. Look at every line at once on the contact sheet. Run `npm run dev` and open `/sheet.html?ep=backend/cache&lang=en`. Add `&at=0.3` to see an earlier moment of each line.
+7. Run `npm run voice` to make the English voice. Do this again whenever you change an English line. If the model says a word wrong, add it to `SAY` in `tools/voice/generate.py`. If you cannot run it, say so in your pull request.
 
-The tests in `catalog.test.tsx` pick up your episode automatically. They check that every line stays on screen long enough to read, and that every half second can be drawn.
+The tests in `catalog.test.tsx` pick up your episode automatically. They check that every line stays on screen long enough to read, that every half second can be drawn, and that the voice matches the script.
 
 ## Details that matter
 

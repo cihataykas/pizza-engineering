@@ -2,9 +2,9 @@
 
 Software engineering concepts, explained in a pizza shop. Pick a topic from Frontend, Backend or DevOps, press play, and watch a short episode that a 12-year-old can follow.
 
-There are no videos or image files here. Every drawing and every movement is code.
+There are no videos or image files here. Every drawing and every movement is code. The English episodes also have a voice.
 
-**Türkçe:** Yazılım mühendisliği kavramlarını bir pizzacı üzerinden anlatan kısa bölümler. Frontend, Backend veya DevOps'tan bir konu seç, oynat ve izle. Bütün çizimler ve animasyonlar koddur. Bölümler Türkçe ve İngilizce izlenebilir.
+**Türkçe:** Yazılım mühendisliği kavramlarını bir pizzacı üzerinden anlatan kısa bölümler. Frontend, Backend veya DevOps'tan bir konu seç, oynat ve izle. Bütün çizimler ve animasyonlar koddur. Bölümler Türkçe ve İngilizce izlenebilir. Seslendirme şimdilik yalnızca İngilizcede var.
 
 ## Episodes
 
@@ -34,12 +34,22 @@ npm run dev
 
 The whole picture is a function of one number: the time in seconds. `<Scene time={42} />` always draws the same frame. That is why you can pause, rewind, change the speed, or test any moment of an episode.
 
+While the voice plays, the sound file keeps the time, so the picture and the words cannot drift apart.
+
 ```
 src/engine/     the timeline: cues, chapters, easing
 src/shop/       the pizza shop: people, kitchen, storefront, pizza, chart, code card
 src/episodes/   one folder per concept, plus the catalog
-src/player/     play, pause, seek, captions
+src/player/     play, pause, seek, captions, voice
+public/voice/   one English sound file per episode
+tools/voice/    makes those files from the scripts
 ```
+
+## The voice
+
+`npm run voice` reads the English lines from the scripts and makes the sound files on your own computer. It needs [uv](https://docs.astral.sh/uv/) and ffmpeg. The first run downloads the model, about 330 MB. After that, only changed lines are made again.
+
+The voice is `af_heart` from [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0). It is a computer voice.
 
 ## Add an episode
 
