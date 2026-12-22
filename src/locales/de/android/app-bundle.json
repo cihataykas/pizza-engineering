@@ -1,0 +1,48 @@
+{
+  "question": "Schicken wir jedem Handy dasselbe Paket?",
+  "code": [
+    "Die älteste Version und eine Datei für den Store"
+  ],
+  "chapters": [
+    "Ein Paket für alle",
+    "Eine Kiste, viele Pakete",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Wir verschicken unser Pizza-Set mit der Post. Aber keine Küche ist wie die andere.",
+    "all": "Also kommt in jedes Paket alles: alle Tellergrößen, alle Sprachen, alle Stecker.",
+    "heavy": "Das Paket ist schwer, und jeder Gast benutzt nur einen kleinen Teil davon.",
+    "crate": "Jetzt schicken wir eine große Kiste ans Lager. Darin ist alles sortiert.",
+    "pick": "Kleiner Teller, Türkisch, runder Stecker? Das Lager packt genau diese drei ein.",
+    "other": "Die nächste Küche ist anders. Sie bekommt ein anderes Paket aus derselben Kiste.",
+    "many": "Es gibt Tausende verschiedene Android-Geräte. Das heißt Device Fragmentation.",
+    "name": "Die große Kiste ist ein Android App Bundle. Der Store macht daraus für jedes Handy ein kleines Paket.",
+    "parts": "Er sucht die Bilder für deinen Bildschirm aus, deine Sprache und den Code für deinen Prozessor.",
+    "min": "Auch die Android-Versionen sind verschieden. Du wählst die älteste, auf der deine App noch läuft.",
+    "test": "Ein Teller, der passt, ist in Ordnung. Eine App, die passt, kann trotzdem abstürzen. Teste sie also auf mehreren Handys.",
+    "recap": "App Bundle in einem Satz: alles einmal schicken, und jedes Handy bekommt nur seinen Teil."
+  },
+  "words": {
+    "kitchen": "Küche",
+    "used": "Benutzt",
+    "plate": "Teller",
+    "language": "Sprache",
+    "plug": "Stecker",
+    "all": "alle 9",
+    "box": "Paket",
+    "bundle": "App Bundle",
+    "store": "Store",
+    "pictures": "Bilder",
+    "code": "Prozessor-Code",
+    "phones": "Handys",
+    "screens": "Bildschirm",
+    "work": "Arbeit",
+    "minimum": "Älteste Version",
+    "fits": "Passt",
+    "works": "Läuft",
+    "once": "einmal",
+    "order": "Bestellen",
+    "phone": "Handy"
+  }
+}

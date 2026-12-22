@@ -1,0 +1,41 @@
+{
+  "question": "Qui garde les notes pendant qu’on reconstruit la pièce ?",
+  "code": [
+    "Les notes restent en dehors de l’écran"
+  ],
+  "chapters": [
+    "Tu peux répéter ?",
+    "La serveuse à la porte",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "La commande est posée sur la table : deux pizzas, sans oignons, extra fromage.",
+    "gone": "Puis la pièce est reconstruite. La table s’en va, et la note avec elle.",
+    "again": "Alors le client doit tout redire, à chaque fois.",
+    "waiter": "Cette fois, la serveuse garde la note, et elle se tient en dehors de la pièce.",
+    "rebuild": "L’ancienne pièce s’en va, une nouvelle arrive. La serveuse ne bouge pas.",
+    "ask": "La nouvelle pièce demande à la serveuse, et un instant plus tard, la commande est de retour sur la table.",
+    "name": "Sur Android, cette serveuse s’appelle un ViewModel. Il garde ce que l’écran affiche.",
+    "outlive": "L’activity peut être refaite plein de fois. Le ViewModel reste jusqu’à ce que tu partes vraiment.",
+    "work": "Il peut aussi charger le menu. Si tu tournes le téléphone, le chargement continue, tout simplement.",
+    "process": "Si le système ferme toute l’appli, le ViewModel disparaît aussi. Il te faut alors le saved state ou un stockage.",
+    "recap": "ViewModel en une phrase : il garde les notes pendant que l’écran est reconstruit."
+  },
+  "words": {
+    "note": [
+      "2 pizzas",
+      "sans oignons",
+      "extra fromage"
+    ],
+    "what": "C’était quoi,\nla commande ?",
+    "again": "Deux pizzas,\nsans oignons…",
+    "told": "Dit",
+    "once": "Dit une fois",
+    "menu": "Menu",
+    "turns": "téléphone tourné",
+    "leave": "tu pars",
+    "turned": "Téléphone tourné",
+    "ended": "Appli fermée"
+  }
+}

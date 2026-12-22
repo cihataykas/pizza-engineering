@@ -13,6 +13,16 @@ import { rag } from './ai-engineering/rag'
 import { structuredOutput } from './ai-engineering/structured-output'
 import { token } from './ai-engineering/token'
 import { toolUse } from './ai-engineering/tool-use'
+import { activity } from './android/activity'
+import { appBundle } from './android/app-bundle'
+import { configurationChange } from './android/configuration-change'
+import { coroutines } from './android/coroutines'
+import { flow } from './android/flow'
+import { intent } from './android/intent'
+import { jetpackCompose } from './android/jetpack-compose'
+import { room } from './android/room'
+import { viewModel } from './android/view-model'
+import { workmanager } from './android/workmanager'
 import { api } from './backend/api'
 import { authentication } from './backend/authentication'
 import { cache } from './backend/cache'
@@ -220,6 +230,22 @@ export const catalog: Category[] = [
       { slug: 'retain-cycle', title: 'Retain cycle', question: { en: 'What if two people wait for each other?', tr: 'İki kişi birbirini beklerse ne olur?' }, episode: retainCycle },
       { slug: 'async-await-tasks', title: 'async/await & tasks', question: { en: 'How do we start three jobs and wait for all?', tr: 'Üç işi birden başlatıp nasıl bekleriz?' }, episode: asyncAwaitTasks },
       { slug: 'actors', title: 'Actors', question: { en: 'Why does only one person go to the till at a time?', tr: 'Kasaya neden tek tek girilir?' }, episode: actors },
+    ],
+  },
+  {
+    slug: 'android',
+    title: 'Android',
+    concepts: [
+      { slug: 'activity', title: 'Activity', question: { en: 'Which room is the guest in?', tr: 'Müşteri hangi odada?' }, episode: activity },
+      { slug: 'intent', title: 'Intent', question: { en: 'How do we ask another shop for help?', tr: 'Başka bir dükkândan nasıl iş isteriz?' }, episode: intent },
+      { slug: 'jetpack-compose', title: 'Jetpack Compose', question: { en: 'Do we change one plate, or lay the whole table again?', tr: 'Değişen tabağı mı yenileriz, bütün masayı mı?' }, episode: jetpackCompose },
+      { slug: 'configuration-change', title: 'Configuration change', question: { en: 'Why does everything vanish when the room turns?', tr: 'Oda dönünce masadakiler neden kaybolur?' }, episode: configurationChange },
+      { slug: 'view-model', title: 'ViewModel', question: { en: 'Who keeps the notes while the room is rebuilt?', tr: 'Oda yeniden kurulurken notları kim tutar?' }, episode: viewModel },
+      { slug: 'coroutines', title: 'Coroutines', question: { en: 'How does a cook leave a job half done and come back?', tr: 'Aşçı işi yarım bırakıp nasıl geri döner?' }, episode: coroutines },
+      { slug: 'flow', title: 'Flow', question: { en: 'How does news travel on a belt?', tr: 'Haber bandın üstünde nasıl akar?' }, episode: flow },
+      { slug: 'room', title: 'Room', question: { en: 'Which notebook keeps the orders on the phone?', tr: 'Siparişler telefonda hangi defterde durur?' }, episode: room },
+      { slug: 'workmanager', title: 'WorkManager', question: { en: 'How is a job finished if the phone goes off?', tr: 'Telefon kapansa da iş nasıl biter?' }, episode: workmanager },
+      { slug: 'app-bundle', title: 'Device fragmentation & App Bundle', question: { en: 'Do we send every phone the same box?', tr: 'Her telefona aynı kutuyu mu yollarız?' }, episode: appBundle },
     ],
   },
   {

@@ -1,0 +1,41 @@
+{
+  "question": "Quem guarda as anotações enquanto a sala é refeita?",
+  "code": [
+    "As anotações ficam fora da tela"
+  ],
+  "chapters": [
+    "Repita, por favor",
+    "O garçom na porta",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "O pedido está em cima da mesa: duas pizzas, sem cebola, com mais queijo.",
+    "gone": "Aí a sala é refeita. A mesa vai embora, e o papel vai junto.",
+    "again": "Então o cliente tem que dizer tudo de novo, toda santa vez.",
+    "waiter": "Desta vez, quem guarda o papel é o garçom, que fica do lado de fora da sala.",
+    "rebuild": "A sala antiga sai, e chega uma nova. O garçom não sai do lugar.",
+    "ask": "A sala nova pergunta ao garçom, e num instante o pedido está na mesa outra vez.",
+    "name": "No Android, esse garçom se chama ViewModel. Ele guarda o que a tela mostra.",
+    "outlive": "A activity pode ser refeita muitas vezes. O ViewModel fica até você sair de verdade.",
+    "work": "Ele também pode carregar o menu. Se você vira o celular, o carregamento continua numa boa.",
+    "process": "Se o sistema encerra o app inteiro, o ViewModel também some. Aí você precisa de saved state ou de salvar no celular.",
+    "recap": "ViewModel em uma frase: guarda as anotações enquanto a tela é feita de novo."
+  },
+  "words": {
+    "note": [
+      "2 pizzas",
+      "sem cebola",
+      "mais queijo"
+    ],
+    "what": "Qual era\no pedido?",
+    "again": "Duas pizzas,\nsem cebola…",
+    "told": "Dito",
+    "once": "Dito uma vez",
+    "menu": "Menu",
+    "turns": "celular virado",
+    "leave": "você sai",
+    "turned": "Celular virado",
+    "ended": "App encerrado"
+  }
+}

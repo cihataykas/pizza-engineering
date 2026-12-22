@@ -1,0 +1,47 @@
+{
+  "question": "Warum ist alles weg, wenn sich der Raum dreht?",
+  "code": [
+    "Ein Wert geht verloren, einer wird gerettet"
+  ],
+  "chapters": [
+    "Der Raum, der sich dreht",
+    "Eine kleine Schachtel",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Dieser kleine Raum kann sich drehen. Ein Gast schreibt gerade eine Bestellung an die Wand.",
+    "turn": "Jetzt kippt er auf die Seite. Der alte Raum wird abgebaut, und ein breiter wird gebaut.",
+    "lost": "Tisch und Lampe sind wieder da. Aber die Bestellung ist leer, und der Gast muss neu anfangen.",
+    "why": "Tisch und Lampe stehen im Bauplan. Die Worte vom Gast nicht.",
+    "box": "Also legen wir die Bestellung vor dem Drehen in eine kleine Schachtel und bewahren sie draußen auf.",
+    "unpack": "Der neue Raum macht die Schachtel auf, und die Bestellung steht wieder an der Wand.",
+    "name": "Das ist ein Configuration Change. Du drehst das Handy, änderst die Sprache oder schaltest auf Dunkel um.",
+    "destroy": "Normalerweise zerstört Android dann die Activity und erstellt eine neue, die passt.",
+    "saved": "Was nur in der alten steckte, ist verloren. Die kleine Schachtel heißt Saved State.",
+    "fast": "Bauleute brauchen Tage. Android braucht ein Blinzeln, und das übersiehst du leicht. Dreh also beim Testen das Handy.",
+    "recap": "Configuration Change in einem Satz: Der Bildschirm wird neu gebaut, also bewahr nichts nur dort auf."
+  },
+  "words": {
+    "order": "Bestellung",
+    "table": "Tisch",
+    "lamp": "Lampe",
+    "before": "Vorher",
+    "after": "Nachher",
+    "plan": "Plan",
+    "my": "Meine Bestellung?!",
+    "turn": "Gedreht",
+    "language": "Sprache",
+    "dark": "Dunkelmodus",
+    "old": "Alte Activity",
+    "fresh": "Neue Activity",
+    "inside": "Nur drinnen",
+    "box": "In der Schachtel",
+    "lost": "verloren",
+    "kept": "noch da",
+    "builders": "Bauleute",
+    "days": "Tage",
+    "blink": "ein Blinzeln",
+    "built": "Neu gebaut"
+  }
+}

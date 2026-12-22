@@ -1,0 +1,47 @@
+{
+  "question": "Pourquoi tout disparaît quand la pièce tourne ?",
+  "code": [
+    "Une valeur est perdue, une autre est sauvée"
+  ],
+  "chapters": [
+    "La pièce qui tourne",
+    "Une petite boîte",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Cette petite pièce peut tourner. Un client écrit sa commande sur le mur.",
+    "turn": "Maintenant, elle bascule sur le côté. On démonte l’ancienne pièce et on en construit une large.",
+    "lost": "La table et la lampe sont revenues. Mais la commande est vide, et le client doit recommencer.",
+    "why": "La table et la lampe sont sur le plan de construction. Les mots du client, non.",
+    "box": "Alors, avant que la pièce tourne, on met la commande dans une petite boîte, gardée dehors.",
+    "unpack": "La nouvelle pièce ouvre la boîte, et la commande est de nouveau sur le mur.",
+    "name": "C’est un configuration change. Tu tournes le téléphone, changes sa langue ou passes en mode sombre.",
+    "destroy": "Normalement, Android détruit alors l’activity et en crée une nouvelle, à la bonne taille.",
+    "saved": "Ce qui n’était que dans l’ancienne est perdu. La petite boîte s’appelle le saved state.",
+    "fast": "Des ouvriers mettent des jours. Android, un clin d’œil, et tu peux le rater. Alors tourne le téléphone quand tu testes.",
+    "recap": "Configuration change en une phrase : l’écran est reconstruit, alors ne garde rien uniquement dedans."
+  },
+  "words": {
+    "order": "Commande",
+    "table": "Table",
+    "lamp": "Lampe",
+    "before": "Avant",
+    "after": "Après",
+    "plan": "Plan",
+    "my": "Ma commande ?!",
+    "turn": "Tourné",
+    "language": "Langue",
+    "dark": "Mode sombre",
+    "old": "Ancienne activity",
+    "fresh": "Nouvelle activity",
+    "inside": "Juste dedans",
+    "box": "Dans la boîte",
+    "lost": "perdu",
+    "kept": "gardé",
+    "builders": "Ouvriers",
+    "days": "des jours",
+    "blink": "un clin d’œil",
+    "built": "Reconstruit"
+  }
+}

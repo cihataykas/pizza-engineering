@@ -1,0 +1,46 @@
+{
+  "question": "Comment demander de l’aide à une autre boutique ?",
+  "code": [
+    "Un avec un nom, un sans nom"
+  ],
+  "chapters": [
+    "Une photo de la pizza",
+    "Une note pour la rue",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Un client veut une photo de la pizza. Mais nous, on est une pizzeria. On n’a pas d’appareil photo.",
+    "buy": "Faut-il en acheter un et apprendre à s’en servir ? Et le client suivant demande un plan.",
+    "street": "Pourtant, dans notre rue, il y a des boutiques qui ne font que ça, toute la journée.",
+    "note": "Alors on écrit une note : « Prendre une photo ». On la donne au patron, qui connaît toute la rue.",
+    "choose": "Deux boutiques savent prendre des photos. Le client en choisit une.",
+    "back": "Cette boutique fait le travail, et la photo revient chez nous.",
+    "name": "Sur Android, une note comme ça s’appelle un intent. Elle dit ce qu’il faut faire, pas comment.",
+    "explicit": "Avec un nom dessus, il est explicit. C’est comme ça qu’une appli ouvre ses propres activities.",
+    "implicit": "Sans nom, il est implicit. Android cherche les applis qui savent le faire, et tu peux choisir.",
+    "nobody": "Dans notre rue, quelqu’un peut toujours aider. Un téléphone n’a pas forcément l’appli qu’il faut, alors prévois ce cas.",
+    "recap": "Intent en une phrase : dis ce qu’il te faut, et Android trouve qui sait le faire."
+  },
+  "words": {
+    "photo": "Une photo, merci !",
+    "map": "Et un plan ?",
+    "can": "On sait",
+    "take": "Prendre une photo",
+    "what": "Quoi",
+    "thing": "Avec",
+    "pizza": "la pizza",
+    "how": "Comment",
+    "yours": "tu décides",
+    "which": "Laquelle ?",
+    "back": "Résultat",
+    "order": "Écran commande",
+    "pay": "Écran paiement",
+    "app": "Notre appli",
+    "none": "Aucune appli",
+    "tell": "Prévenir la personne",
+    "need": "Il me faut…",
+    "found": "Appli",
+    "nameless": "sans nom"
+  }
+}

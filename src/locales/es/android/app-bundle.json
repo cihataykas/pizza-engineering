@@ -1,0 +1,48 @@
+{
+  "question": "¿Le mandamos a cada teléfono la misma caja?",
+  "code": [
+    "La versión más vieja y un archivo para la tienda"
+  ],
+  "chapters": [
+    "Una caja para todos",
+    "Un cajón, muchas cajas",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Mandamos nuestro kit de pizza por correo. Pero no hay dos cocinas iguales.",
+    "all": "Así que cada caja lleva de todo: todos los tamaños de plato, todos los idiomas, todos los enchufes.",
+    "heavy": "La caja pesa mucho, y cada cliente usa solo una pequeña parte.",
+    "crate": "Ahora mandamos un solo cajón grande al almacén. Dentro, todo está ordenado.",
+    "pick": "¿Plato pequeño, turco, enchufe redondo? El almacén empaca justo esas tres cosas.",
+    "other": "La siguiente cocina es distinta. Recibe otra caja, sacada del mismo cajón.",
+    "many": "Hay miles de aparatos Android distintos. Eso se llama device fragmentation.",
+    "name": "El cajón grande es un Android App Bundle. Con él, la tienda hace un paquete pequeño para cada teléfono.",
+    "parts": "Elige las imágenes para tu pantalla, tu idioma y el código para tu procesador, el chip.",
+    "min": "Las versiones de Android también cambian. Tú eliges la más vieja en la que tu app aún funciona.",
+    "test": "Si un plato cabe, todo bien. Una app que cabe aún puede fallar, así que pruébala en varios teléfonos.",
+    "recap": "App Bundle en una frase: mándalo todo una vez, y cada teléfono recibe solo su parte."
+  },
+  "words": {
+    "kitchen": "Cocina",
+    "used": "Usado",
+    "plate": "Plato",
+    "language": "Idioma",
+    "plug": "Enchufe",
+    "all": "los 9",
+    "box": "Caja",
+    "bundle": "App Bundle",
+    "store": "Tienda",
+    "pictures": "Imágenes",
+    "code": "Código del chip",
+    "phones": "Teléfonos",
+    "screens": "Pantalla",
+    "work": "Trabajo",
+    "minimum": "La versión más vieja",
+    "fits": "Cabe",
+    "works": "Funciona",
+    "once": "una vez",
+    "order": "Pedir",
+    "phone": "Teléfono"
+  }
+}

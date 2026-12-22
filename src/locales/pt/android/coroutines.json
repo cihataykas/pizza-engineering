@@ -1,0 +1,46 @@
+{
+  "question": "Como um chef deixa uma tarefa pela metade e volta depois?",
+  "code": [
+    "Duas tarefas que esperam sem ocupar uma thread"
+  ],
+  "chapters": [
+    "De olho no forno",
+    "Um marcador de página",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "A primeira pizza está no forno. O chef fica na frente dele, esperando.",
+    "stuck": "Chegam mais dois pedidos. O chef está com as mãos livres, mas não sai do lugar.",
+    "many": "Um chef para cada pedido? Logo a cozinha estaria cheia de chefs esperando.",
+    "mark": "Vamos pôr um marcador na tarefa: continue daqui quando estiver assada. Agora o chef está livre.",
+    "next": "O chef começa o segundo pedido, e depois o terceiro.",
+    "resume": "Plim! A primeira pizza está assada. O chef abre a tarefa 1 no marcador e termina.",
+    "name": "Em Kotlin, a linguagem do Android, uma tarefa assim se chama coroutine.",
+    "suspend": "Ela para no marcador: isso é suspend. Mais tarde ela continua: isso é resume.",
+    "thread": "O chef é uma thread. Uma coroutine que espera não ocupa nenhuma, então milhares podem esperar.",
+    "scope": "Toda coroutine vive num scope, por exemplo uma tela. Se ele fecha, as tarefas são canceladas.",
+    "heavy": "Um marcador só ajuda enquanto você espera. Uma tarefa pesada continua ocupando uma thread.",
+    "recap": "Coroutines em uma frase: tarefas que podem fazer uma pausa sem atrasar ninguém."
+  },
+  "words": {
+    "steps": [
+      "Massa",
+      "Forno",
+      "Final"
+    ],
+    "cook": "Chef",
+    "stuck": "parado",
+    "works": "trabalha",
+    "free": "livre",
+    "cooks": "chefs esperam",
+    "work": "trabalho",
+    "wait": "espera",
+    "waiting": "Esperar",
+    "screen": "Tela",
+    "cancelled": "cancelada",
+    "heavy": "Tarefa pesada",
+    "busy": "thread ocupada",
+    "idle": "thread livre"
+  }
+}

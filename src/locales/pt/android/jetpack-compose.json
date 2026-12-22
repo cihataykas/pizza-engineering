@@ -1,0 +1,38 @@
+{
+  "question": "A gente troca um prato ou põe a mesa toda de novo?",
+  "code": [
+    "Um pedido novo, e só um prato roda de novo"
+  ],
+  "chapters": [
+    "E a conta?",
+    "Um cartão para cada parte",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Quatro clientes, quatro pratos e uma conta no meio da mesa.",
+    "hand": "O cliente 2 quer outra pizza. O garçom troca o prato, mas esquece a conta.",
+    "all": "Para garantir, o garçom põe a mesa toda de novo. Cinco tarefas por uma mudança pequena.",
+    "cards": "Agora cada parte tem um cartão. Ele diz como a parte é e quais pedidos ela lê.",
+    "change": "O cliente 2 muda o pedido outra vez. Quem lê o pedido 2? Só o prato 2 e a conta.",
+    "two": "Então só esses dois são feitos de novo. Os outros três ficam como estão.",
+    "name": "No Android, isso é o Jetpack Compose. Você descreve cada parte da tela com uma função.",
+    "state": "O que pode mudar se chama state. O Compose lembra qual função leu esse state.",
+    "again": "O state muda, e só aquelas funções rodam de novo: recomposition. As outras são puladas.",
+    "often": "Um prato muda de vez em quando. Uma função pode rodar muitas vezes por segundo, então deixe ela leve.",
+    "recap": "Jetpack Compose em uma frase: descreva a mesa, e só o que mudou é posto de novo."
+  },
+  "words": {
+    "bill": "Conta",
+    "plate": "Prato",
+    "changed": "Mudou",
+    "work": "Trabalho",
+    "reads": "lê",
+    "order": "Pedido",
+    "again": "de novo",
+    "skipped": "pulado",
+    "second": "1 segundo",
+    "waiter": "Prato",
+    "fn": "Função"
+  }
+}

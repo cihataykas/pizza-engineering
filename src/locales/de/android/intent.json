@@ -1,0 +1,46 @@
+{
+  "question": "Wie bitten wir einen anderen Laden um Hilfe?",
+  "code": [
+    "Einer mit Namen, einer ohne"
+  ],
+  "chapters": [
+    "Ein Foto von der Pizza",
+    "Ein Zettel für die Straße",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Ein Gast möchte ein Foto von der Pizza. Aber wir sind ein Pizzaladen. Wir haben keine Kamera.",
+    "buy": "Sollen wir eine Kamera kaufen und lernen, wie sie geht? Und der nächste Gast fragt nach einer Karte.",
+    "street": "Dabei gibt es in unserer Straße Läden, die den ganzen Tag genau das machen.",
+    "note": "Also schreiben wir einen Zettel: „Foto machen“. Den bekommt die Chefin, sie kennt die ganze Straße.",
+    "choose": "Zwei Läden können Fotos machen. Der Gast sucht sich einen aus.",
+    "back": "Dieser Laden erledigt die Aufgabe, und das Foto kommt zu uns zurück.",
+    "name": "Bei Android heißt so ein Zettel Intent. Er sagt, was getan werden soll, nicht wie.",
+    "explicit": "Steht ein Name darauf, ist er explicit. So öffnet eine App ihre eigenen Activities.",
+    "implicit": "Ohne Namen ist er implicit. Android sucht Apps, die das können, und du darfst vielleicht wählen.",
+    "nobody": "In unserer Straße kann immer jemand helfen. Auf einem Handy gibt es vielleicht keine passende App. Rechne also damit.",
+    "recap": "Intent in einem Satz: Sag, was du brauchst, und Android findet, wer es kann."
+  },
+  "words": {
+    "photo": "Ein Foto, bitte!",
+    "map": "Und eine Karte?",
+    "can": "Wir können",
+    "take": "Foto machen",
+    "what": "Was",
+    "thing": "Womit",
+    "pizza": "mit der Pizza",
+    "how": "Wie",
+    "yours": "wie du willst",
+    "which": "Welcher?",
+    "back": "Ergebnis",
+    "order": "Bestellseite",
+    "pay": "Bezahlseite",
+    "app": "Unsere App",
+    "none": "Keine App da",
+    "tell": "Bescheid sagen",
+    "need": "Ich brauche…",
+    "found": "App",
+    "nameless": "ohne Namen"
+  }
+}

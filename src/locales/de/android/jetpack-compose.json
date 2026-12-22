@@ -1,0 +1,38 @@
+{
+  "question": "Wechseln wir einen Teller oder decken wir den ganzen Tisch neu?",
+  "code": [
+    "Eine neue Bestellung, und nur ein Teller läuft neu"
+  ],
+  "chapters": [
+    "Und die Rechnung?",
+    "Eine Karte für jeden Teil",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Vier Gäste, vier Teller und eine Rechnung mitten auf dem Tisch.",
+    "hand": "Gast 2 will eine andere Pizza. Der Kellner wechselt den Teller, vergisst aber die Rechnung.",
+    "all": "Zur Sicherheit deckt der Kellner den ganzen Tisch neu. Fünf Aufgaben für eine kleine Änderung.",
+    "cards": "Jetzt hat jeder Teil eine Karte. Darauf steht, wie er aussieht und welche Bestellungen er liest.",
+    "change": "Gast 2 ändert die Bestellung noch mal. Wer liest Bestellung 2? Nur Teller 2 und die Rechnung.",
+    "two": "Also werden nur diese zwei neu gemacht. Die anderen drei bleiben, wie sie sind.",
+    "name": "Bei Android ist das Jetpack Compose. Du beschreibst jeden Teil des Bildschirms mit einer Funktion.",
+    "state": "Was sich ändern kann, heißt State. Compose merkt sich, welche Funktion ihn gelesen hat.",
+    "again": "Ändert sich der State, laufen nur diese Funktionen neu: Recomposition. Die anderen werden übersprungen.",
+    "often": "Ein Teller ändert sich ab und zu. Eine Funktion kann viele Male pro Sekunde laufen, also halte sie leicht.",
+    "recap": "Jetpack Compose in einem Satz: Beschreib den Tisch, und nur was sich geändert hat, wird neu gedeckt."
+  },
+  "words": {
+    "bill": "Rechnung",
+    "plate": "Teller",
+    "changed": "Geändert",
+    "work": "Arbeit",
+    "reads": "liest",
+    "order": "Bestellung",
+    "again": "neu",
+    "skipped": "ausgelassen",
+    "second": "1 Sekunde",
+    "waiter": "Teller",
+    "fn": "Funktion"
+  }
+}

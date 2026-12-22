@@ -1,0 +1,56 @@
+{
+  "question": "Comment finir une tâche si le téléphone s’éteint ?",
+  "code": [
+    "Une tâche qui attend le Wi-Fi et un chargeur"
+  ],
+  "chapters": [
+    "La lumière s’éteint",
+    "Une carte sur le tableau",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Le soir, le chef commence une longue tâche : envoyer dix photos au bureau principal.",
+    "off": "Puis la lumière s’éteint. La tâche s’arrête en plein milieu, et le chef rentre chez lui.",
+    "lost": "Le matin, personne ne s’en souvient. La tâche n’était que dans la tête du chef.",
+    "card": "Cette fois, on écrit une carte et on l’épingle au tableau : quoi faire, et ce qu’il faut pour ça.",
+    "wait": "Il n’y a pas encore d’internet, alors la carte attend. Elle reste là, même dans le noir.",
+    "done": "Maintenant, il y a internet, et du courant aussi. Le patron le voit et appelle le chef.",
+    "name": "Sur Android, ce tableau s’appelle WorkManager. Il enregistre les tâches, donc elles survivent à un redémarrage.",
+    "needs": "Ce dont une tâche a besoin s’appelle une constraint : du Wi-Fi, un chargeur ou assez de batterie.",
+    "retry": "Ça n’a pas marché ? La tâche peut demander un nouvel essai, et chaque fois l’attente s’allonge.",
+    "time": "Notre patron peut dire : à huit heures pile. WorkManager, non. Android choisit le moment, pour économiser la batterie.",
+    "recap": "WorkManager en une phrase : note la tâche, et elle sera faite quand ce sera le bon moment."
+  },
+  "words": {
+    "photos": "Photos",
+    "job": [
+      "Envoyer",
+      "10 photos"
+    ],
+    "what": "Quelle tâche ?",
+    "written": "Noté",
+    "none": "rien",
+    "task": "Tâche",
+    "needs": "Il faut",
+    "send": "Envoyer photos",
+    "internet": "Internet",
+    "power": "Courant",
+    "waits": "attend",
+    "go": "Chef, à toi !",
+    "saved": "Enregistré",
+    "restart": "Redémarrage",
+    "there": "Toujours là",
+    "wifi": "Wi-Fi",
+    "charging": "En charge",
+    "battery": "Batterie ok",
+    "wait": "attendre",
+    "longer": "attendre plus longtemps",
+    "eight": "À 8:00 !",
+    "owner": "Patron",
+    "some": "à un moment, par ici",
+    "write": "Noter",
+    "moment": "Bon moment",
+    "done": "Fait"
+  }
+}

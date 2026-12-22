@@ -1,0 +1,52 @@
+{
+  "question": "Wie reisen Neuigkeiten auf einem Band?",
+  "code": [
+    "Drei Werte, einer nach dem anderen"
+  ],
+  "chapters": [
+    "Eine Antwort reicht nicht",
+    "Ein Band bis zum Tisch",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Der Gast fragt nach der Pizza. Der Koch antwortet einmal: Sie ist noch Teig.",
+    "old": "Etwas später ist sie im Ofen. Aber der Gast hat immer noch die alte Antwort.",
+    "ask": "Will er mehr wissen, muss er immer wieder fragen.",
+    "belt": "Bauen wir ein Band. Immer wenn etwas passiert, legt der Koch eine Karte darauf.",
+    "empty": "Niemand am Ende? Dann steht das Band still. Es läuft los, wenn ein Gast kommt.",
+    "board": "Eine Tafel zeigt immer die letzte Karte. Auch ein später Gast sieht sie sofort.",
+    "name": "In Kotlin heißt dieses Band Flow. Es bringt mit der Zeit viele Werte, nicht nur einen.",
+    "collect": "Die Werte abzuholen heißt collect. Ein einfacher Flow ist cold: Er startet erst, wenn du sie abholst.",
+    "state": "Die Tafel ist ein StateFlow. Er hat immer den neuesten Wert, und genau den braucht ein Bildschirm.",
+    "slow": "Ein echtes Band läuft weiter, wenn du langsam bist. Ein Flow wartet auf dich, ein StateFlow springt zum Neuesten.",
+    "recap": "Flow in einem Satz: Werte, die immer weiter kommen, solange jemand sie abholt."
+  },
+  "words": {
+    "news": [
+      "Teig",
+      "Ofen",
+      "Fertig"
+    ],
+    "how": "Was macht\nmeine Pizza?",
+    "now": "Und jetzt?",
+    "pizza": "Pizza",
+    "knows": "Gast weiß",
+    "guest": "Gast",
+    "belt": "Band",
+    "nobody": "niemand",
+    "here": "da",
+    "stands": "steht still",
+    "runs": "läuft",
+    "last": "Neueste",
+    "late": "Später Gast",
+    "one": "Ein Wert",
+    "many": "Flow",
+    "first": "Gast 1",
+    "second": "Gast 2",
+    "real": "Echtes Band",
+    "piles": "Karten stapeln sich",
+    "waits": "wartet auf dich",
+    "skips": "nur das Neueste"
+  }
+}

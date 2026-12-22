@@ -1,0 +1,59 @@
+{
+  "question": "¿En qué sala está el cliente?",
+  "code": [
+    "Qué hacer cuando la pantalla se abre y se va"
+  ],
+  "chapters": [
+    "Todas las lámparas prendidas",
+    "Alguien avisa a la sala",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Nuestra pizzería tiene tres salas: una para pedir, una para comer y una para pagar.",
+    "all": "Todas están siempre listas, con la lámpara prendida. Pero el cliente solo puede estar en una.",
+    "waste": "Así que dos salas trabajan para nadie, y la cuenta de la luz crece.",
+    "enter": "Ahora el dueño le cuenta a cada sala lo que pasa. ¿Viene un cliente? ¡Pon la mesa, prende la lámpara!",
+    "leave": "El cliente pasa a pagar. La sala también se entera: lámpara apagada, pero la mesa sigue puesta.",
+    "clear": "Si el dueño necesita el espacio, se vacía una sala sin clientes.",
+    "name": "En Android, una sala así se llama activity: una pantalla de la app, o una forma de entrar en ella.",
+    "states": "Android le avisa de cada paso: creada, visible, en pausa, detenida, destruida.",
+    "system": "Cuando falta memoria, el sistema puede cerrar una app que no ves. Así que guarda pronto.",
+    "one": "Nuestra pizzería tiene una sala para cada paso. Muchas apps modernas usan una sola activity para todas sus pantallas.",
+    "recap": "Activity en una frase: una sala de la app, y Android dice cuándo se abre y se cierra."
+  },
+  "words": {
+    "rooms": [
+      "Pedir",
+      "Comer",
+      "Pagar"
+    ],
+    "lamp": "Lámpara",
+    "guest": "Cliente",
+    "table": "Mesa",
+    "on": "prendida",
+    "off": "apagada",
+    "set": "puesta",
+    "empty": "vacía",
+    "here": "aquí",
+    "coming": "¡Viene un\ncliente!",
+    "leaving": "¡El cliente\nse fue!",
+    "space": "¡Necesito\nel espacio!",
+    "states": [
+      "Creada",
+      "Visible",
+      "En pausa",
+      "Detenida",
+      "Destruida"
+    ],
+    "memory": "Memoria",
+    "shop": "Nuestra app",
+    "other": [
+      "Cámara",
+      "Mapa",
+      "Juego"
+    ],
+    "saved": "Guardado",
+    "screens": "Una activity, tres pantallas"
+  }
+}

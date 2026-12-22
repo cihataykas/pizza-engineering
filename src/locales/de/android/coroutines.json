@@ -1,0 +1,46 @@
+{
+  "question": "Wie lässt ein Koch eine halbe Aufgabe liegen und kommt zurück?",
+  "code": [
+    "Zwei Aufgaben, die warten, ohne einen Thread zu belegen"
+  ],
+  "chapters": [
+    "Den Ofen anstarren",
+    "Ein Lesezeichen",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Die erste Pizza ist im Ofen. Der Koch steht davor und wartet.",
+    "stuck": "Zwei weitere Bestellungen kommen. Der Koch hat die Hände frei, rührt sich aber nicht.",
+    "many": "Für jede Bestellung ein Koch? Dann wäre die Küche bald voller Köche, die warten.",
+    "mark": "Legen wir ein Lesezeichen in die Aufgabe: hier weiter, wenn sie gebacken ist. Jetzt ist der Koch frei.",
+    "next": "Der Koch fängt mit der zweiten Bestellung an und dann mit der dritten.",
+    "resume": "Ding! Die erste Pizza ist gebacken. Der Koch schlägt Aufgabe 1 beim Lesezeichen auf und macht sie fertig.",
+    "name": "In Kotlin, der Sprache von Android, heißt so eine Aufgabe Coroutine.",
+    "suspend": "Am Lesezeichen hält sie an: Das ist suspend. Später geht sie weiter: Das ist resume.",
+    "thread": "Der Koch ist ein Thread. Eine wartende Coroutine belegt keinen, also können Tausende warten.",
+    "scope": "Jede Coroutine lebt in einem Scope, zum Beispiel einem Bildschirm. Geht der zu, werden ihre Aufgaben abgebrochen.",
+    "heavy": "Ein Lesezeichen hilft nur beim Warten. Schwere Arbeit hält einen Thread trotzdem beschäftigt.",
+    "recap": "Coroutines in einem Satz: Aufgaben, die Pause machen können, ohne jemanden aufzuhalten."
+  },
+  "words": {
+    "steps": [
+      "Teig",
+      "Ofen",
+      "Rest"
+    ],
+    "cook": "Koch",
+    "stuck": "hängt fest",
+    "works": "arbeitet",
+    "free": "frei",
+    "cooks": "Köche warten",
+    "work": "Arbeit",
+    "wait": "warten",
+    "waiting": "Warten",
+    "screen": "Bildschirm",
+    "cancelled": "abgebrochen",
+    "heavy": "Schwere Arbeit",
+    "busy": "Thread belegt",
+    "idle": "Thread frei"
+  }
+}

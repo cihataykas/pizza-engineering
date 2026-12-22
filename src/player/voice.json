@@ -3204,6 +3204,591 @@
    "text": "Actors in one line: one window, one at a time, and the number stays right."
   }
  ],
+ "android/activity": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Our shop has three rooms: one to order, one to eat, one to pay."
+  },
+  {
+   "id": "all",
+   "start": 6.0,
+   "text": "Every room is always ready, with its lamp on. But the guest can only be in one."
+  },
+  {
+   "id": "waste",
+   "start": 13.0,
+   "text": "So two rooms work for nobody, and the electricity bill grows."
+  },
+  {
+   "id": "enter",
+   "start": 18.5,
+   "text": "Now the owner tells each room what is going on. A guest is coming? Set the table, lamp on!"
+  },
+  {
+   "id": "leave",
+   "start": 26.0,
+   "text": "The guest goes on to pay. The room hears that too: lamp off, but the table stays set."
+  },
+  {
+   "id": "clear",
+   "start": 33.0,
+   "text": "If the owner needs the space, a room without guests is cleared."
+  },
+  {
+   "id": "name",
+   "start": 39.0,
+   "text": "On Android, a room like this is called an activity: one screen of the app, or one way into it."
+  },
+  {
+   "id": "states",
+   "start": 47.0,
+   "text": "Android tells it every step: created, visible, paused, stopped, destroyed."
+  },
+  {
+   "id": "system",
+   "start": 54.0,
+   "text": "When memory runs short, the system may close an app that you do not see. So save early."
+  },
+  {
+   "id": "one",
+   "start": 61.5,
+   "text": "Our shop has a room for every step. Many modern apps use one activity for all their screens."
+  },
+  {
+   "id": "recap",
+   "start": 69.0,
+   "text": "Activity in one line: a room of the app, and Android says when it opens and closes."
+  }
+ ],
+ "android/intent": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "A guest wants a photo of the pizza. But we are a pizza shop. We have no camera."
+  },
+  {
+   "id": "buy",
+   "start": 7.0,
+   "text": "Should we buy a camera and learn to use it? And the next guest asks for a map."
+  },
+  {
+   "id": "street",
+   "start": 13.5,
+   "text": "Yet in our street there are shops that do exactly this, all day long."
+  },
+  {
+   "id": "note",
+   "start": 19.5,
+   "text": "So we write a note: “Take a photo”. We give it to the owner, who knows the whole street."
+  },
+  {
+   "id": "choose",
+   "start": 27.0,
+   "text": "Two shops can take photos. The guest chooses one of them."
+  },
+  {
+   "id": "back",
+   "start": 32.5,
+   "text": "That shop does the job, and the photo comes back to us."
+  },
+  {
+   "id": "name",
+   "start": 37.5,
+   "text": "On Android such a note is called an intent. It says what should be done, not how."
+  },
+  {
+   "id": "explicit",
+   "start": 44.5,
+   "text": "With a name on it, it is explicit. That is how an app opens its own activities."
+  },
+  {
+   "id": "implicit",
+   "start": 51.5,
+   "text": "Without a name it is implicit. Android looks for apps that can do it, and you may choose."
+  },
+  {
+   "id": "nobody",
+   "start": 59.0,
+   "text": "In our street somebody can always help. A phone may have no app for it, so be ready for that."
+  },
+  {
+   "id": "recap",
+   "start": 67.0,
+   "text": "Intent in one line: say what you need, and Android finds who can do it."
+  }
+ ],
+ "android/jetpack-compose": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Four guests, four plates, and one bill in the middle of the table."
+  },
+  {
+   "id": "hand",
+   "start": 6.0,
+   "text": "Guest 2 wants another pizza. The waiter changes the plate, but forgets the bill."
+  },
+  {
+   "id": "all",
+   "start": 13.0,
+   "text": "To be safe, the waiter lays the whole table again. Five jobs for one small change."
+  },
+  {
+   "id": "cards",
+   "start": 20.0,
+   "text": "Now every part has a card. It says how the part looks, and which orders it reads."
+  },
+  {
+   "id": "change",
+   "start": 27.0,
+   "text": "Guest 2 changes the order again. Who reads order 2? Only plate 2 and the bill."
+  },
+  {
+   "id": "two",
+   "start": 33.5,
+   "text": "So only these two are made again. The other three stay as they are."
+  },
+  {
+   "id": "name",
+   "start": 39.5,
+   "text": "On Android this is Jetpack Compose. You describe every part of the screen with a function."
+  },
+  {
+   "id": "state",
+   "start": 47.0,
+   "text": "What can change is called state. Compose remembers which function has read it."
+  },
+  {
+   "id": "again",
+   "start": 53.5,
+   "text": "The state changes, and only those functions run again: recomposition. The others are skipped."
+  },
+  {
+   "id": "often",
+   "start": 61.5,
+   "text": "A plate changes once in a while. A function can run many times a second, so keep it light."
+  },
+  {
+   "id": "recap",
+   "start": 69.0,
+   "text": "Jetpack Compose in one line: describe the table, and only what changed is laid again."
+  }
+ ],
+ "android/configuration-change": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "This little room can turn. A guest is writing an order on the wall."
+  },
+  {
+   "id": "turn",
+   "start": 6.0,
+   "text": "Now it turns on its side. The old room is taken down, and a wide one is built."
+  },
+  {
+   "id": "lost",
+   "start": 12.5,
+   "text": "The table and the lamp are back. But the order is empty, and the guest must start again."
+  },
+  {
+   "id": "why",
+   "start": 20.0,
+   "text": "The table and the lamp are in the building plan. The words of the guest are not."
+  },
+  {
+   "id": "box",
+   "start": 27.0,
+   "text": "So before the room turns, we put the order in a small box and keep it outside."
+  },
+  {
+   "id": "unpack",
+   "start": 33.5,
+   "text": "The new room opens the box, and the order is on the wall again."
+  },
+  {
+   "id": "name",
+   "start": 39.0,
+   "text": "This is a configuration change. You turn the phone, change its language or switch to dark mode."
+  },
+  {
+   "id": "destroy",
+   "start": 47.0,
+   "text": "Normally Android then destroys the activity and creates a new one that fits."
+  },
+  {
+   "id": "saved",
+   "start": 53.5,
+   "text": "What was only inside the old one is lost. The small box is called saved state."
+  },
+  {
+   "id": "fast",
+   "start": 60.0,
+   "text": "Builders need days. Android needs a blink, and you may miss it. So turn the phone when you test."
+  },
+  {
+   "id": "recap",
+   "start": 68.0,
+   "text": "Configuration change in one line: the screen is built again, so keep nothing only there."
+  }
+ ],
+ "android/view-model": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The order lies on the table: two pizzas, no onions, extra cheese."
+  },
+  {
+   "id": "gone",
+   "start": 6.0,
+   "text": "Then the room is built again. The table goes, and the note goes with it."
+  },
+  {
+   "id": "again",
+   "start": 12.5,
+   "text": "So the guest has to say everything again, every single time."
+  },
+  {
+   "id": "waiter",
+   "start": 18.0,
+   "text": "This time the waiter keeps the note, and stands outside the room."
+  },
+  {
+   "id": "rebuild",
+   "start": 24.0,
+   "text": "The old room goes, and a new one comes. The waiter does not move."
+  },
+  {
+   "id": "ask",
+   "start": 30.0,
+   "text": "The new room asks the waiter, and a moment later the order is on the table again."
+  },
+  {
+   "id": "name",
+   "start": 37.0,
+   "text": "On Android this waiter is called a ViewModel. It holds what the screen shows."
+  },
+  {
+   "id": "outlive",
+   "start": 43.5,
+   "text": "The activity can be made again many times. The ViewModel stays until you really leave."
+  },
+  {
+   "id": "work",
+   "start": 51.0,
+   "text": "It can load the menu too. If you turn the phone, the loading just goes on."
+  },
+  {
+   "id": "process",
+   "start": 57.5,
+   "text": "If the system ends the whole app, the ViewModel is gone too. Then you need saved state or storage."
+  },
+  {
+   "id": "recap",
+   "start": 65.5,
+   "text": "ViewModel in one line: it keeps the notes while the screen is built again."
+  }
+ ],
+ "android/coroutines": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The first pizza is in the oven. The cook stands in front of it and waits."
+  },
+  {
+   "id": "stuck",
+   "start": 6.5,
+   "text": "Two more orders arrive. The cook has free hands, but does not move."
+  },
+  {
+   "id": "many",
+   "start": 12.5,
+   "text": "One cook for every order? The kitchen would soon be full of cooks who wait."
+  },
+  {
+   "id": "mark",
+   "start": 19.0,
+   "text": "Let us put a bookmark in the job: go on from here when it is baked. Now the cook is free."
+  },
+  {
+   "id": "next",
+   "start": 26.5,
+   "text": "The cook starts the second order, and then the third."
+  },
+  {
+   "id": "resume",
+   "start": 31.5,
+   "text": "Ding! The first pizza is baked. The cook opens job 1 at the bookmark and finishes it."
+  },
+  {
+   "id": "name",
+   "start": 38.5,
+   "text": "In Kotlin, the language of Android, a job like this is called a coroutine."
+  },
+  {
+   "id": "suspend",
+   "start": 45.0,
+   "text": "It stops at the bookmark: that is suspend. Later it goes on: that is resume."
+  },
+  {
+   "id": "thread",
+   "start": 51.5,
+   "text": "The cook is a thread. A waiting coroutine does not hold one, so thousands can wait."
+  },
+  {
+   "id": "scope",
+   "start": 58.5,
+   "text": "Every coroutine lives in a scope, for example a screen. If that closes, its jobs are cancelled."
+  },
+  {
+   "id": "heavy",
+   "start": 66.5,
+   "text": "A bookmark only helps while you wait. Heavy work still keeps a thread busy."
+  },
+  {
+   "id": "recap",
+   "start": 73.0,
+   "text": "Coroutines in one line: jobs that can pause without holding anybody up."
+  }
+ ],
+ "android/flow": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The guest asks about the pizza. The cook answers once: it is still dough."
+  },
+  {
+   "id": "old",
+   "start": 6.5,
+   "text": "A little later it is in the oven. But the guest still holds the old answer."
+  },
+  {
+   "id": "ask",
+   "start": 13.0,
+   "text": "To know more, the guest has to ask again and again."
+  },
+  {
+   "id": "belt",
+   "start": 18.0,
+   "text": "Let us build a belt. Whenever something happens, the cook puts a card on it."
+  },
+  {
+   "id": "empty",
+   "start": 24.5,
+   "text": "Nobody at the end? Then the belt stands still. It starts when a guest comes."
+  },
+  {
+   "id": "board",
+   "start": 31.0,
+   "text": "A board shows the last card all the time. Even a late guest sees it at once."
+  },
+  {
+   "id": "name",
+   "start": 37.5,
+   "text": "In Kotlin this belt is called a flow. It brings many values over time, not just one."
+  },
+  {
+   "id": "collect",
+   "start": 44.5,
+   "text": "Taking the values is called collect. A plain flow is cold: it only starts when you collect."
+  },
+  {
+   "id": "state",
+   "start": 52.0,
+   "text": "The board is a StateFlow. It always has the latest value, and that is what a screen needs."
+  },
+  {
+   "id": "slow",
+   "start": 59.5,
+   "text": "A real belt runs on if you are slow. A flow waits for you, and a StateFlow skips to the latest."
+  },
+  {
+   "id": "recap",
+   "start": 67.5,
+   "text": "Flow in one line: values that keep coming while somebody takes them."
+  }
+ ],
+ "android/room": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "All our orders are in one big notebook. It stays, even when the shop closes."
+  },
+  {
+   "id": "ask",
+   "start": 6.5,
+   "text": "The notebook only answers exact questions. The waiter writes one wrong letter and gets nothing."
+  },
+  {
+   "id": "late",
+   "start": 14.5,
+   "text": "And we notice it only now, while a guest is waiting."
+  },
+  {
+   "id": "check",
+   "start": 19.5,
+   "text": "So the notebook gets a helper, who reads all our questions before the shop opens."
+  },
+  {
+   "id": "rows",
+   "start": 26.5,
+   "text": "The question is right now, and the helper brings the answer as finished cards."
+  },
+  {
+   "id": "live",
+   "start": 33.0,
+   "text": "When a new order is written down, the helper brings a new card without being asked."
+  },
+  {
+   "id": "name",
+   "start": 40.0,
+   "text": "On Android this helper is called Room. That is just its name. It has nothing to do with rooms."
+  },
+  {
+   "id": "sqlite",
+   "start": 48.0,
+   "text": "Below it is SQLite, the database in your phone. Room checks the questions while the app is built."
+  },
+  {
+   "id": "flow",
+   "start": 56.0,
+   "text": "It can answer with a flow. Then the screen changes by itself when the data changes."
+  },
+  {
+   "id": "main",
+   "start": 63.0,
+   "text": "Reading takes time. So normally Room refuses to work on the thread that draws the screen."
+  },
+  {
+   "id": "migrate",
+   "start": 70.5,
+   "text": "We have one notebook, but every phone has its own. A new column needs written steps: a migration."
+  },
+  {
+   "id": "recap",
+   "start": 78.5,
+   "text": "Room in one line: a helper that looks after the notebook in your phone."
+  }
+ ],
+ "android/workmanager": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "In the evening the cook starts a long job: sending ten photos to the main office."
+  },
+  {
+   "id": "off",
+   "start": 7.0,
+   "text": "Then the lights go out. The job stops in the middle, and the cook goes home."
+  },
+  {
+   "id": "lost",
+   "start": 13.5,
+   "text": "In the morning nobody remembers it. The job was only in the cook’s head."
+  },
+  {
+   "id": "card",
+   "start": 20.0,
+   "text": "This time we write a card and pin it to the board: what to do, and what it needs."
+  },
+  {
+   "id": "wait",
+   "start": 27.0,
+   "text": "There is no internet yet, so the card waits. It stays there even in the dark."
+  },
+  {
+   "id": "done",
+   "start": 33.5,
+   "text": "Now there is internet, and power too. The owner sees it and calls the cook."
+  },
+  {
+   "id": "name",
+   "start": 40.0,
+   "text": "On Android this board is called WorkManager. It saves the jobs, so they survive a restart."
+  },
+  {
+   "id": "needs",
+   "start": 47.5,
+   "text": "What a job needs is called a constraint: Wi-Fi, charging or enough battery."
+  },
+  {
+   "id": "retry",
+   "start": 54.0,
+   "text": "It did not work? The job can ask for another try, and each time the wait gets longer."
+  },
+  {
+   "id": "time",
+   "start": 61.0,
+   "text": "Our owner can say: at eight sharp. WorkManager cannot. Android picks the moment, to save battery."
+  },
+  {
+   "id": "recap",
+   "start": 69.0,
+   "text": "WorkManager in one line: write the job down, and it is done when the moment is right."
+  }
+ ],
+ "android/app-bundle": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "We send our pizza set by post. But no two kitchens are the same."
+  },
+  {
+   "id": "all",
+   "start": 6.0,
+   "text": "So every box gets everything: all plate sizes, all languages, all plugs."
+  },
+  {
+   "id": "heavy",
+   "start": 13.0,
+   "text": "The box is heavy, and each guest uses only a small part of it."
+  },
+  {
+   "id": "crate",
+   "start": 18.5,
+   "text": "Now we send one big crate to the warehouse. Inside, everything is sorted."
+  },
+  {
+   "id": "pick",
+   "start": 25.0,
+   "text": "Small plate, Turkish, round plug? The warehouse packs exactly these three."
+  },
+  {
+   "id": "other",
+   "start": 31.5,
+   "text": "The next kitchen is different. It gets another box from the same crate."
+  },
+  {
+   "id": "many",
+   "start": 37.5,
+   "text": "There are thousands of different Android devices. That is called device fragmentation."
+  },
+  {
+   "id": "name",
+   "start": 45.0,
+   "text": "The big crate is an Android App Bundle. The store makes a small package from it for each phone."
+  },
+  {
+   "id": "parts",
+   "start": 53.0,
+   "text": "It picks the pictures for your screen, your language, and the code for your processor."
+  },
+  {
+   "id": "min",
+   "start": 60.5,
+   "text": "Android versions differ too. You choose the oldest one that your app still works on."
+  },
+  {
+   "id": "test",
+   "start": 67.5,
+   "text": "A plate that fits is fine. An app that fits can still break, so test it on several phones."
+  },
+  {
+   "id": "recap",
+   "start": 75.0,
+   "text": "App Bundle in one line: send everything once, and each phone gets only its part."
+  }
+ ],
  "backend/api": [
   {
    "id": "open",

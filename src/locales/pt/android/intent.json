@@ -1,0 +1,46 @@
+{
+  "question": "Como a gente pede ajuda a outra loja?",
+  "code": [
+    "Um com nome, um sem nome"
+  ],
+  "chapters": [
+    "Uma foto da pizza",
+    "Um recado para a rua",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Um cliente quer uma foto da pizza. Mas a gente é uma pizzaria. Não tem câmera aqui.",
+    "buy": "Será que a gente compra uma câmera e aprende a usar? E o próximo cliente pede um mapa.",
+    "street": "Só que na nossa rua tem lojas que fazem exatamente isso, o dia inteiro.",
+    "note": "Então a gente escreve um recado: “Tire uma foto”. E entrega ao dono, que conhece a rua toda.",
+    "choose": "Duas lojas sabem tirar fotos. O cliente escolhe uma delas.",
+    "back": "Aquela loja faz o trabalho, e a foto volta para a gente.",
+    "name": "No Android, um recado assim se chama intent. Ele diz o que deve ser feito, não como.",
+    "explicit": "Com um nome, ele é explicit. É assim que um app abre as próprias activities.",
+    "implicit": "Sem nome, ele é implicit. O Android procura apps que sabem fazer aquilo, e talvez você possa escolher.",
+    "nobody": "Na nossa rua sempre tem alguém que ajuda. Um celular pode não ter um app para isso, então esteja pronto.",
+    "recap": "Intent em uma frase: diga do que precisa, e o Android acha quem sabe fazer."
+  },
+  "words": {
+    "photo": "Uma foto, por favor!",
+    "map": "E um mapa?",
+    "can": "Podemos",
+    "take": "Tire uma foto",
+    "what": "O quê",
+    "thing": "De quê",
+    "pizza": "da pizza",
+    "how": "Como",
+    "yours": "você decide",
+    "which": "Qual?",
+    "back": "Resultado",
+    "order": "Tela de pedido",
+    "pay": "Tela de pagamento",
+    "app": "Nosso app",
+    "none": "Nenhum app",
+    "tell": "Avise o usuário",
+    "need": "Preciso…",
+    "found": "App",
+    "nameless": "sem nome"
+  }
+}

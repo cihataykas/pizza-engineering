@@ -21,7 +21,7 @@ const translations = Object.keys(import.meta.glob('./locales/*/*/*.json'))
 
 it('has every category, and every topic has an episode, an icon, a voice and its translations', () => {
   expect(catalog.map((category) => category.title)).toEqual([
-    'Software Engineering', 'Frontend', 'React', 'Mobile', 'Swift', 'Backend', 'Node.js', 'DevOps', 'Data Science & ML', 'AI Engineering',
+    'Software Engineering', 'Frontend', 'React', 'Mobile', 'Swift', 'Android', 'Backend', 'Node.js', 'DevOps', 'Data Science & ML', 'AI Engineering',
   ])
   expect(new Set(playlist.map((entry) => entry.path)).size).toBe(catalog.flatMap((category) => category.concepts).length)
   for (const { path, category, concept, episode } of playlist) {

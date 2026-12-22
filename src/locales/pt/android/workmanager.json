@@ -1,0 +1,56 @@
+{
+  "question": "Como uma tarefa termina se o celular desliga?",
+  "code": [
+    "Uma tarefa que espera o Wi-Fi e o carregador"
+  ],
+  "chapters": [
+    "A luz acaba",
+    "Um cartão no quadro",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "À noite, o chef começa uma tarefa longa: enviar dez fotos para o escritório central.",
+    "off": "Aí a luz acaba. A tarefa para no meio, e o chef vai para casa.",
+    "lost": "De manhã ninguém lembra. A tarefa só estava na cabeça do chef.",
+    "card": "Desta vez a gente escreve um cartão e prende no quadro: o que fazer e do que precisa.",
+    "wait": "Ainda não tem internet, então o cartão espera. Ele fica ali até no escuro.",
+    "done": "Agora tem internet, e luz também. O dono vê e chama o chef.",
+    "name": "No Android, esse quadro se chama WorkManager. Ele salva as tarefas, então elas sobrevivem a um reinício.",
+    "needs": "O que uma tarefa precisa se chama constraint: Wi-Fi, estar carregando ou bateria suficiente.",
+    "retry": "Não deu certo? A tarefa pode pedir outra tentativa, e a cada vez a espera fica maior.",
+    "time": "Nosso dono pode dizer: às oito em ponto. O WorkManager não. O Android escolhe a hora, para poupar bateria.",
+    "recap": "WorkManager em uma frase: anote a tarefa, e ela é feita quando chega a hora certa."
+  },
+  "words": {
+    "photos": "Fotos",
+    "job": [
+      "Enviar",
+      "10 fotos"
+    ],
+    "what": "Que tarefa?",
+    "written": "Escrito",
+    "none": "nada",
+    "task": "Tarefa",
+    "needs": "Precisa",
+    "send": "Enviar fotos",
+    "internet": "Internet",
+    "power": "Luz",
+    "waits": "espera",
+    "go": "Chef, vem cá!",
+    "saved": "Salva",
+    "restart": "Reinício",
+    "there": "Ainda lá",
+    "wifi": "Wi-Fi",
+    "charging": "Carregando",
+    "battery": "Bateria boa",
+    "wait": "espera",
+    "longer": "espera mais",
+    "eight": "Às 8:00!",
+    "owner": "Dono",
+    "some": "em algum momento",
+    "write": "Escreva",
+    "moment": "Hora certa",
+    "done": "Feito"
+  }
+}

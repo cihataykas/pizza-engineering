@@ -1,0 +1,41 @@
+{
+  "question": "Wer behält die Notizen, während der Raum neu gebaut wird?",
+  "code": [
+    "Die Notizen bleiben außerhalb des Bildschirms"
+  ],
+  "chapters": [
+    "Sag es bitte noch mal",
+    "Der Kellner an der Tür",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Die Bestellung liegt auf dem Tisch: zwei Pizzen, ohne Zwiebeln, extra Käse.",
+    "gone": "Dann wird der Raum neu gebaut. Der Tisch verschwindet und der Zettel mit ihm.",
+    "again": "Also muss der Gast alles noch mal sagen, jedes einzelne Mal.",
+    "waiter": "Diesmal behält der Kellner den Zettel und steht außerhalb des Raums.",
+    "rebuild": "Der alte Raum verschwindet, ein neuer kommt. Der Kellner rührt sich nicht.",
+    "ask": "Der neue Raum fragt den Kellner, und gleich darauf liegt die Bestellung wieder auf dem Tisch.",
+    "name": "Bei Android heißt dieser Kellner ViewModel. Es behält, was der Bildschirm zeigt.",
+    "outlive": "Die Activity kann viele Male neu gemacht werden. Das ViewModel bleibt, bis du wirklich gehst.",
+    "work": "Es kann auch die Speisekarte laden. Drehst du das Handy, lädt sie einfach weiter.",
+    "process": "Beendet das System die ganze App, ist auch das ViewModel weg. Dann brauchst du Saved State oder musst speichern.",
+    "recap": "ViewModel in einem Satz: Es behält die Notizen, während der Bildschirm neu gebaut wird."
+  },
+  "words": {
+    "note": [
+      "2 Pizzen",
+      "ohne Zwiebeln",
+      "extra Käse"
+    ],
+    "what": "Was war die\nBestellung?",
+    "again": "Zwei Pizzen,\nohne Zwiebeln…",
+    "told": "Gesagt",
+    "once": "Einmal gesagt",
+    "menu": "Karte",
+    "turns": "Handy gedreht",
+    "leave": "du gehst",
+    "turned": "Handy gedreht",
+    "ended": "App beendet"
+  }
+}
