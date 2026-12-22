@@ -1,5 +1,7 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef, useState, type MouseEvent } from 'react'
 import { AUTHOR_X, REPO, VERSION } from '../about'
+import { address } from '../address'
+import { count } from '../count'
 import { inLang, type Lang } from '../engine/language'
 import { catalog, type Entry } from '../episodes/catalog'
 import { ui } from '../i18n'
@@ -11,10 +13,11 @@ interface Props {
   entry: Entry
   lang: Lang
   onLang: (lang: Lang) => void
-  onIntro: () => void
+  /** Shows another page. '' is the letter from the author. */
+  onGo: (path: string) => void
 }
 
-export function Sidebar({ entry, lang, onLang, onIntro }: Props) {
+export function Sidebar({ entry, lang, onLang, onGo }: Props) {
   const t = ui[lang]
   const current = entry.category.slug
   const [open, setOpen] = useState<string[]>([current])
@@ -41,18 +44,26 @@ export function Sidebar({ entry, lang, onLang, onIntro }: Props) {
     requestAnimationFrame(() => list.current?.querySelector('[aria-current]')?.scrollIntoView({ block: 'center' }))
   }
 
+  /** A plain click stays in the app. With a key held down, the browser opens a new tab as usual. */
+  const follow = (event: MouseEvent, path: string) => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
+    event.preventDefault()
+    onGo(path)
+    scrollTo(0, 0)
+  }
+
   const toggle = (slug: string) =>
     setOpen((all) => (all.includes(slug) ? all.filter((s) => s !== slug) : [...all, slug]))
 
   return (
     <aside>
-      <button className="brand" onClick={onIntro}>
+      <a className="brand" href={address(lang)} onClick={(e) => follow(e, '')}>
         <img src={`${import.meta.env.BASE_URL}logo.svg`} alt="" width="72" height="72" />
         <span>
           <strong>Pizza Engineering</strong>
           <small>{t.tagline}</small>
         </span>
-      </button>
+      </a>
 
       <LanguageSelect lang={lang} onLang={onLang} />
 
@@ -95,7 +106,7 @@ export function Sidebar({ entry, lang, onLang, onIntro }: Props) {
                   return (
                     <li key={concept.slug}>
                       {concept.episode ? (
-                        <a href={`#/${to}`} aria-current={entry.path === to ? 'page' : undefined}>{body}</a>
+                        <a href={address(lang, to)} onClick={(e) => follow(e, to)} aria-current={entry.path === to ? 'page' : undefined}>{body}</a>
                       ) : (
                         <div className="soon">{body}</div>
                       )}
@@ -109,8 +120,8 @@ export function Sidebar({ entry, lang, onLang, onIntro }: Props) {
       </nav>
 
       <footer>
-        <a href={REPO} target="_blank" rel="noreferrer" aria-label="GitHub" title="GitHub"><Mark name="github" /></a>
-        <a href={AUTHOR_X} target="_blank" rel="noreferrer" aria-label="X: @cihataykas" title="@cihataykas"><Mark name="x" /></a>
+        <a href={REPO} onClick={() => count('github', lang)} target="_blank" rel="noreferrer" aria-label="GitHub" title="GitHub"><Mark name="github" /></a>
+        <a href={AUTHOR_X} onClick={() => count('x', lang)} target="_blank" rel="noreferrer" aria-label="X: @cihataykas" title="@cihataykas"><Mark name="x" /></a>
         <small>{VERSION ? <a href={`${REPO}/releases`} target="_blank" rel="noreferrer">v{VERSION}</a> : 'dev'}</small>
       </footer>
     </aside>

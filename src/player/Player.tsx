@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { count } from '../count'
 import { inLang, type Lang } from '../engine/language'
 import { activeAt, clamp } from '../engine/timeline'
 import type { Entry } from '../episodes/catalog'
@@ -40,6 +41,15 @@ export function Player({ entry, lang, autoplay, onPrevious, onNext }: Props) {
   const pointed = hover === undefined ? undefined : activeAt(script.chapters, hover)
   const share = (seconds: number) => `${(seconds / script.duration) * 100}%`
   const action = ended ? t.replay : playing ? t.pause : t.play
+
+  // Count an episode once when it starts and once when it is over.
+  const counted = useRef({ play: false, finish: false })
+  useEffect(() => {
+    const what = ended ? 'finish' : 'play'
+    if ((!playing && !ended) || counted.current[what]) return
+    counted.current[what] = true
+    count(what, lang, entry.path)
+  }, [playing, ended, lang, entry])
 
   useEffect(() => {
     if (ended && onNext) onNext()

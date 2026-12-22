@@ -1,5 +1,6 @@
 // pizzaengineering.cihataykas.com: the built site (dist/) as plain files on Cloudflare. Only the voice files go
-// through a few lines of code (worker/index.ts). The domain and its DNS record come with the deploy.
+// and the counter
+// go through a few lines of code (worker/index.ts). The domain and its DNS record come with the deploy.
 {
   "name": "pizza-engineering",
   "main": "worker/index.ts",
@@ -11,6 +12,9 @@
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
-    "run_worker_first": ["/voice/*"]
-  }
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/voice/*", "/count"]
+  },
+  // What was watched, without who watched it.
+  "analytics_engine_datasets": [{ "binding": "COUNTS", "dataset": "pizza_engineering" }]
 }
