@@ -31,6 +31,7 @@ svg .code, pre { font-family: 'Atkinson Hyperlegible Mono Variable', ui-monospac
 [data-category='frontend'] { --hue: light-dark(#b0301f, #ff9b85); }
 [data-category='react'] { --hue: light-dark(#3b51a8, #aebcff); }
 [data-category='mobile'] { --hue: light-dark(#8a5a00, #ffd66b); }
+[data-category='swift'] { --hue: light-dark(#a2470c, #ffb07c); }
 [data-category='backend'] { --hue: light-dark(#1f7044, #8fd9ab); }
 [data-category='devops'] { --hue: light-dark(#1f5f85, #93cdf0); }
 [data-category='data-science'] { --hue: light-dark(#94306a, #f3a6cf); }

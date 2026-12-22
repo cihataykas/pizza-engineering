@@ -1,0 +1,38 @@
+{
+  "question": "Por que só uma pessoa usa o caixa por vez?",
+  "code": [
+    "Um caixa que cuida do próprio número"
+  ],
+  "chapters": [
+    "Duas mãos no caixa",
+    "Um guichê só",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "O caixa fica no meio, e todo mundo pode usar. Ele diz 100.",
+    "both": "Dois garçons chegam no mesmo instante. Cada um traz 20, e cada um lê 100.",
+    "lost": "Os dois escrevem 120. Mas na gaveta tem 140. O número está errado.",
+    "booth": "Então o caixa vai para trás de um vidro, com uma pessoa só. Ninguém mais mexe nele.",
+    "turn": "Você espera a sua vez e entrega o dinheiro. O caixa diz 120, e depois 140.",
+    "name": "No Swift, isso é um actor. Ele protege os próprios dados e atende uma chamada por vez.",
+    "await": "De fora, você escreve await, porque talvez precise esperar a sua vez.",
+    "check": "Tente pôr a mão na gaveta, e o compilador barra você antes mesmo de o app rodar.",
+    "again": "No nosso caixa, um termina antes do outro. Durante um await dentro do actor, outros podem entrar: confira de novo depois.",
+    "recap": "Actors em uma frase: um guichê, um de cada vez, e o número fica certo."
+  },
+  "words": {
+    "drawer": "Na gaveta",
+    "says": "O caixa diz",
+    "read": "Diz 100",
+    "turn": "Minha vez?",
+    "compiler": "Compilador",
+    "inside": "direto",
+    "outside": "await",
+    "bank": "Alô, banco?",
+    "before": "antes do await",
+    "after": "após o await",
+    "look": "confira!",
+    "one": "um de cada vez"
+  }
+}

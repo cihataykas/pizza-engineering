@@ -12,47 +12,76 @@
 
 </div>
 
-Software engineering, data and AI concepts, explained in a pizza shop. Pick a topic from Software Engineering, Frontend, React, Mobile, Backend, DevOps, Data Science & ML or AI Engineering, press play, and watch a short episode that a 12-year-old can follow.
+Software engineering, data and AI concepts, explained in a pizza shop. Pick a topic from Software Engineering, Frontend, React, Mobile, Swift, Backend, DevOps, Data Science & ML or AI Engineering, press play, and watch a short episode that a 12-year-old can follow.
 
 There are no videos here. Every drawing and every movement is code. Every episode can be watched in ten languages: English, Chinese, Hindi, Spanish, Arabic, French, Portuguese, German, Japanese and Turkish. The voice is English in all of them, and can be turned off.
 
-**Türkçe:** Yazılım mühendisliği, veri ve yapay zekâ kavramlarını bir pizzacı üzerinden anlatan kısa bölümler. Software Engineering, Frontend, React, Mobile, Backend, DevOps, Data Science & ML veya AI Engineering kategorisinden bir konu seç, oynat ve izle. Bütün çizimler ve animasyonlar koddur. Bölümler Türkçe ve İngilizce dahil on dilde izlenebilir. Seslendirme her dilde İngilizcedir ve kapatılabilir.
+**Türkçe:** Yazılım mühendisliği, veri ve yapay zekâ kavramlarını bir pizzacı üzerinden anlatan kısa bölümler. Software Engineering, Frontend, React, Mobile, Swift, Backend, DevOps, Data Science & ML veya AI Engineering kategorisinden bir konu seç, oynat ve izle. Bütün çizimler ve animasyonlar koddur. Bölümler Türkçe ve İngilizce dahil on dilde izlenebilir. Seslendirme her dilde İngilizcedir ve kapatılabilir.
 
 ## Episodes
 
-| Software Engineering | Frontend | React | Mobile | Backend | DevOps |
-| --- | --- | --- | --- | --- | --- |
-| Algorithm | Component | JSX | Native vs cross-platform | API | Container |
-| Big O | Props | Render & commit | App lifecycle | Authentication & authorization | CI/CD |
-| Array & linked list | State | Virtual DOM | Navigation stack | Database | Canary & rollback |
-| Stack & queue | Event | Keys | View recycling | Transaction | Secrets |
-| Hash map | Rendering | Hooks | Offline first | Cache | Infrastructure as code |
-| Binary search | Form validation | useEffect | Push notification | Concurrency | DNS |
-| Recursion | Routing | Lifting state up | Permissions | Race condition | CDN |
-| Abstraction | Responsive design | Context | App release | Idempotency | Load balancer |
-| Coupling & cohesion | Accessibility | Memoization |  | Queue | Autoscaling |
-| Dependency injection | Async data | Server Components |  | Rate limiting | Monitoring |
-| Testing | Lazy loading |  |  | Pagination | Backup |
-| Git & version control | Infinite loading |  |  | Webhook |  |
-| Debugging | Virtual scrolling |  |  | WebSocket |  |
-| Technical debt |  |  |  | Microservices |  |
+| Software Engineering | Data Science & ML | AI Engineering |
+| --- | --- | --- |
+| Algorithm | Data cleaning | LLM |
+| Big O | Mean & median | Token |
+| Array & linked list | Correlation & causation | Context window |
+| Stack & queue | A/B testing | Prompt engineering |
+| Hash map | Regression | Hallucination |
+| Binary search | Features & labels | Embedding |
+| Recursion | Train & test split | RAG |
+| Abstraction | Overfitting | Structured output |
+| Coupling & cohesion | Decision tree | Tool use |
+| Dependency injection | Clustering | Agent |
+| Testing | Precision & recall | MCP |
+| Git & version control | Gradient descent | Evals |
+| Debugging | Neural network | Prompt injection |
+| Technical debt | Data drift | Fine-tuning |
 
-| Data Science & ML | AI Engineering |
+| Frontend | React | Mobile |
+| --- | --- | --- |
+| Component | JSX | Native vs cross-platform |
+| Props | Render & commit | App lifecycle |
+| State | Virtual DOM | Navigation stack |
+| Event | Keys | View recycling |
+| Rendering | Hooks | Offline first |
+| Form validation | useEffect | Push notification |
+| Routing | Lifting state up | Permissions |
+| Responsive design | Context | App release |
+| Accessibility | Memoization |  |
+| Async data | Server Components |  |
+| Lazy loading |  |  |
+| Infinite loading |  |  |
+| Virtual scrolling |  |  |
+
+| Swift |
+| --- |
+| Optionals |
+| Struct vs class |
+| Enums & pattern matching |
+| Protocols |
+| Generics |
+| Closures |
+| ARC |
+| Retain cycle |
+| async/await & tasks |
+| Actors |
+
+| Backend | DevOps |
 | --- | --- |
-| Data cleaning | LLM |
-| Mean & median | Token |
-| Correlation & causation | Context window |
-| A/B testing | Prompt engineering |
-| Regression | Hallucination |
-| Features & labels | Embedding |
-| Train & test split | RAG |
-| Overfitting | Structured output |
-| Decision tree | Tool use |
-| Clustering | Agent |
-| Precision & recall | MCP |
-| Gradient descent | Evals |
-| Neural network | Prompt injection |
-| Data drift | Fine-tuning |
+| API | Container |
+| Authentication & authorization | CI/CD |
+| Database | Canary & rollback |
+| Transaction | Secrets |
+| Cache | Infrastructure as code |
+| Concurrency | DNS |
+| Race condition | CDN |
+| Idempotency | Load balancer |
+| Queue | Autoscaling |
+| Rate limiting | Monitoring |
+| Pagination | Backup |
+| Webhook |  |
+| WebSocket |  |
+| Microservices |  |
 
 Each one takes about a minute and a half.
 

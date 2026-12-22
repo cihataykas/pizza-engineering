@@ -1,0 +1,39 @@
+{
+  "question": "Was, wenn zwei Leute aufeinander warten?",
+  "code": [
+    "Eine Seite hält nur weak"
+  ],
+  "chapters": [
+    "Nach dir!",
+    "Eine Telefonnummer reicht",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Es ist spät, und der Laden ist zu. Die Regel: Du darfst nach Hause, wenn dich niemand festhält.",
+    "hold": "Aber der Gast hält den Kellner fest, und der Kellner hält den Gast fest.",
+    "stuck": "Jeder wartet, dass der andere zuerst loslässt. So stehen sie die ganze Nacht da.",
+    "let": "Also lässt der Kellner los und behält nur die Telefonnummer vom Gast.",
+    "home": "Jetzt hält niemand mehr den Gast fest, und er geht nach Hause. Danach hält auch den Kellner niemand mehr fest.",
+    "name": "In Swift ist das ein Retain Cycle. Zwei Objekte halten sich gegenseitig fest, also kommt kein Zähler auf null.",
+    "leak": "Niemand benutzt sie mehr, aber sie brauchen immer noch Speicher. Das ist ein Leak, und Leaks sammeln sich an.",
+    "weak": "Also mach eine Seite weak. Eine weak-Referenz zählt nicht mit, und der Kreis ist offen.",
+    "nil": "Ist das Objekt weg, wird die weak-Referenz zu nil. Also schau nach, bevor du sie benutzt.",
+    "see": "Auf der Straße würden die zwei jemandem auffallen. Swift fallen sie nicht auf. Du musst sie selbst suchen.",
+    "recap": "Retain Cycle in einem Satz: Zwei, die sich festhalten, gehen nie, also darf einer nur weak halten."
+  },
+  "words": {
+    "closed": "Zu",
+    "guest": "Gast",
+    "waiter": "Kellner",
+    "after": "Nach dir!",
+    "number": "Nummer",
+    "count": "Zähler",
+    "memory": "Speicher",
+    "full": "voll, nie wieder frei",
+    "nobody": "Hallo? Niemand.",
+    "look": "Ist es nil?",
+    "tool": "Du suchst selbst",
+    "notice": "Swift merkt es"
+  }
+}

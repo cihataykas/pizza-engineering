@@ -1,0 +1,39 @@
+{
+  "question": "Wer macht das Licht aus, wenn der Letzte geht?",
+  "code": [
+    "Zwei Namen, ein Raum"
+  ],
+  "chapters": [
+    "Wer macht es aus?",
+    "Ein Zähler an der Tür",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Drei Freunde sitzen im Keller, und das Licht ist an. Wann soll es ausgehen?",
+    "early": "Geht es zu früh aus, sitzt jemand im Dunkeln.",
+    "late": "Vergisst man es, brennt es die ganze Nacht in einem leeren Raum.",
+    "count": "Also hängen wir einen Zähler an die Tür. Kommst du rein: plus eins. Gehst du raus: minus eins.",
+    "zero": "Der Letzte geht, und die Zahl ist null. Genau in diesem Moment geht das Licht aus.",
+    "name": "In Swift heißt das ARC, automatic reference counting. Es zählt, wie viele Stellen ein Objekt festhalten.",
+    "compiler": "Das Plus und das Minus schreibst du nicht selbst. Der Compiler baut sie für dich in deinen Code ein.",
+    "free": "Bei null ist der Speicher sofort frei. Niemand muss später vorbeikommen und den Müll suchen.",
+    "class": "Gezählt werden Objekte aus einer Class. Ein Struct wird kopiert, also hat es keinen eigenen Zähler.",
+    "stay": "Unsere Gäste gehen am Ende alle nach Hause. Zwei Objekte, die sich gegenseitig festhalten, kommen nie auf null.",
+    "recap": "ARC in einem Satz: Wer als Letzter geht, macht das Licht aus."
+  },
+  "words": {
+    "hey": "Hey!",
+    "people": "Leute",
+    "light": "Licht",
+    "wasted": "umsonst",
+    "object": "Objekt",
+    "count": "Zähler",
+    "memory": "Speicher",
+    "free": "frei",
+    "code": "Dein Code",
+    "compiler": "Compiler",
+    "none": "kein Zähler",
+    "never": "nie 0"
+  }
+}

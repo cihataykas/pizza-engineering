@@ -1,0 +1,39 @@
+{
+  "question": "¿Y si dos personas se esperan la una a la otra?",
+  "code": [
+    "Un lado es weak"
+  ],
+  "chapters": [
+    "¡Primero tú!",
+    "Basta con un teléfono",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Es tarde y la pizzería está cerrada. La regla: puedes irte a casa cuando nadie te sujeta.",
+    "hold": "Pero el cliente sujeta a la camarera, y la camarera sujeta al cliente.",
+    "stuck": "Cada uno espera a que el otro suelte primero. Se quedan ahí toda la noche.",
+    "let": "Así que la camarera suelta, y solo guarda el teléfono del cliente.",
+    "home": "Ahora nadie sujeta al cliente, que se va a casa. Después, tampoco nadie sujeta a la camarera.",
+    "name": "En Swift esto es un retain cycle. Dos objetos se sujetan el uno al otro, y ningún conteo llega a cero.",
+    "leak": "Ya nadie los usa, pero siguen ocupando memoria. Eso es un leak, y los leaks se van acumulando.",
+    "weak": "Así que haz weak uno de los lados. Una referencia weak no cuenta, y el círculo se abre.",
+    "nil": "Cuando el objeto ya no está, la referencia weak pasa a ser nil. Así que mira antes de usarla.",
+    "see": "En la calle, alguien se fijaría en esos dos. Swift no. Tienes que buscarlos tú.",
+    "recap": "Retain cycle en una frase: dos que se sujetan nunca se van, así que un lado debe ser weak."
+  },
+  "words": {
+    "closed": "Cerrado",
+    "guest": "Cliente",
+    "waiter": "Camarera",
+    "after": "¡Primero tú!",
+    "number": "Teléfono",
+    "count": "Conteo",
+    "memory": "Memoria",
+    "full": "llena, sin liberar",
+    "nobody": "¿Hola? Nadie.",
+    "look": "¿Es nil?",
+    "tool": "Lo buscas tú",
+    "notice": "Swift lo nota"
+  }
+}

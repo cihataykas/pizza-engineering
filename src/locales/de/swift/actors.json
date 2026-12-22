@@ -1,0 +1,38 @@
+{
+  "question": "Warum geht immer nur einer an die Kasse?",
+  "code": [
+    "Eine Kasse, die ihre eigene Zahl bewacht"
+  ],
+  "chapters": [
+    "Zwei Hände in der Kasse",
+    "Ein Schalter",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Die Kasse steht in der Mitte, und alle dürfen sie benutzen. Sie zeigt 100.",
+    "both": "Zwei Kellner kommen im selben Moment. Jeder bringt 20, und jeder liest 100.",
+    "lost": "Beide schreiben 120. Aber in der Schublade liegen 140. Die Zahl ist falsch.",
+    "booth": "Also stellen wir die Kasse hinter Glas, mit einem Kassierer. Sonst fasst sie niemand an.",
+    "turn": "Du wartest, bis du dran bist, und gibst das Geld ab. Die Kasse zeigt 120 und dann 140.",
+    "name": "In Swift ist das ein Actor. Er bewacht seine eigenen Daten und bedient immer nur einen Aufruf auf einmal.",
+    "await": "Von außen schreibst du await, denn vielleicht musst du warten, bis du dran bist.",
+    "check": "Greif selbst in die Schublade, und der Compiler stoppt dich, noch bevor die App läuft.",
+    "again": "Unser Kassierer macht erst fertig. Wartet aber ein Actor mit await, können andere hinein. Prüf danach also noch mal.",
+    "recap": "Actors in einem Satz: ein Schalter, immer nur einer, und die Zahl bleibt richtig."
+  },
+  "words": {
+    "drawer": "In der Schublade",
+    "says": "Kasse zeigt",
+    "read": "Da steht 100",
+    "turn": "Jetzt ich?",
+    "compiler": "Compiler",
+    "inside": "direkt",
+    "outside": "await",
+    "bank": "Hallo, Bank?",
+    "before": "vor await",
+    "after": "nach await",
+    "look": "prüf neu!",
+    "one": "immer nur einer"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "question": "¿Quién puede llamarse panadero?",
+  "code": [
+    "Lo que un panadero debe saber hacer"
+  ],
+  "chapters": [
+    "El gorro blanco",
+    "Una lista de habilidades",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "La pizzería necesita un panadero. Un chef, un robot y una tostadora se ofrecen.",
+    "looks": "El dueño solo mira quiénes son. ¿Un chef? Sí. ¿Un robot? No.",
+    "wrong": "Pero el robot también hornea bien. Es que hicimos la pregunta equivocada.",
+    "list": "Así que el dueño escribe una lista. Un panadero sabe hacer masa y sabe hornear.",
+    "test": "El chef hace las dos cosas a mano. El robot las hace a su manera. La tostadora no sabe hacer masa.",
+    "name": "En Swift esta lista se llama protocol. Dice qué debes saber hacer, no cómo.",
+    "types": "Tipos muy distintos pueden firmarla. El compilador revisa la lista antes de que el programa arranque.",
+    "ext": "Una extension puede añadir una respuesta ya lista: todos los panaderos dicen “¡Bienvenido!”, si no escriben la suya.",
+    "promise": "El dueño puede probar la pizza. El compilador ve que la habilidad está, no que sea buena.",
+    "recap": "Protocols en una frase: no quién eres, sino qué sabes hacer."
+  },
+  "words": {
+    "who": "¿Quién eres?",
+    "can": "¿Qué sabes hacer?",
+    "cook": "Chef",
+    "robot": "Robot",
+    "toaster": "Tostadora",
+    "dough": "Hacer masa",
+    "bake": "Hornear",
+    "greet": "Saludar",
+    "baker": "Panadero",
+    "hand": "a mano",
+    "motor": "con motor",
+    "hello": "¡Bienvenido!",
+    "beep": "¡Bip! ¡Hola!",
+    "good": "¿Es buena?",
+    "there": "¿Está?",
+    "compiler": "Compilador",
+    "owner": "Dueño"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "question": "Wie trägt man eine Aufgabe für später in der Tasche?",
+  "code": [
+    "Eine Aufgabe für später, die sich den Tisch merkt"
+  ],
+  "chapters": [
+    "Nicht jetzt, sondern später",
+    "Eine Karte mit einer Aufgabe",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Im Pizzagarten hat Tisch 4 bestellt. Die Pizza braucht zehn Minuten im Ofen.",
+    "stand": "Bleibt der Kellner am Ofen stehen, muss der andere Tisch warten.",
+    "forget": "Geht der Kellner weg, weiß der Helfer am Ofen nicht, wem die Pizza gehört.",
+    "card": "Also schreibt der Kellner eine Karte, „Bring sie zu Tisch 4“, und gibt sie dem Helfer.",
+    "pocket": "Der Helfer steckt sie in die Tasche. Noch passiert nichts, und der Kellner ist frei.",
+    "run": "Die Pizza ist fertig. Jetzt holt der Helfer die Karte heraus und tut, was darauf steht.",
+    "name": "In Swift heißt diese Karte Closure: ein Stück Arbeit, das du weitergeben kannst wie jeden anderen Wert.",
+    "capture": "Sie hält Dinge von dort fest, wo sie geschrieben wurde, zum Beispiel den Tisch. Das ist ein Capture.",
+    "use": "Closures triffst du überall: was ein Knopf macht oder wie eine Liste sortiert wird.",
+    "live": "Tinte ändert sich nicht. Aber ändert sich die Tischnummer später, sieht die Closure die neue.",
+    "recap": "Closures in einem Satz: eine Aufgabe für später, die alles Nötige dabeihat."
+  },
+  "words": {
+    "hello": "Hallo?",
+    "whose": "Für wen?",
+    "take": "Bring sie zu",
+    "table": "Tisch",
+    "waiter": "Kellner",
+    "oven": "Ofen",
+    "stuck": "steht und wartet",
+    "free": "frei für andere",
+    "write": "schreiben",
+    "run": "machen",
+    "min": "10 min",
+    "later": "10 min später",
+    "knows": "Merkt sich",
+    "button": "Knopf",
+    "list": "Liste",
+    "tap": "was passiert",
+    "order": "was zuerst kommt",
+    "ink": "Karte",
+    "now": "Tisch jetzt"
+  }
+}

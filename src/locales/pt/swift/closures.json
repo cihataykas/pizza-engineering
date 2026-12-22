@@ -1,0 +1,46 @@
+{
+  "question": "Como levar no bolso uma tarefa para depois?",
+  "code": [
+    "Uma tarefa para depois que lembra a mesa"
+  ],
+  "chapters": [
+    "Agora não, depois",
+    "Um cartão com uma tarefa",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "No jardim da pizzaria, a mesa 4 fez o pedido. A pizza precisa de dez minutos no forno.",
+    "stand": "Se o garçom fica parado no forno, a outra mesa tem que esperar.",
+    "forget": "Se o garçom sai dali, o ajudante do forno não sabe de quem é a pizza.",
+    "card": "Então o garçom escreve um cartão, “Leve para a mesa 4”, e entrega ao ajudante.",
+    "pocket": "O ajudante guarda o cartão no bolso. Nada acontece ainda, e o garçom está livre.",
+    "run": "A pizza está pronta. Agora o ajudante tira o cartão do bolso e faz o que está escrito.",
+    "name": "No Swift, esse cartão se chama closure: uma tarefa que você pode entregar, como qualquer valor.",
+    "capture": "Ela guarda coisas do lugar onde foi escrita, como a mesa. Isso é um capture.",
+    "use": "Tem closure em todo canto: o que um botão faz, ou como uma lista é ordenada.",
+    "live": "Tinta não muda. Mas, se o número da mesa mudar depois, a closure vê o novo.",
+    "recap": "Closures em uma frase: uma tarefa para depois que leva junto o que precisa."
+  },
+  "words": {
+    "hello": "Olá?",
+    "whose": "De quem é?",
+    "take": "Leve para",
+    "table": "Mesa",
+    "waiter": "Garçom",
+    "oven": "Forno",
+    "stuck": "fica esperando",
+    "free": "atende outros",
+    "write": "escreva",
+    "run": "faça",
+    "min": "10 min",
+    "later": "10 min depois",
+    "knows": "Ela lembra da",
+    "button": "Botão",
+    "list": "Lista",
+    "tap": "o que fazer",
+    "order": "qual vem antes",
+    "ink": "Cartão",
+    "now": "Mesa agora"
+  }
+}

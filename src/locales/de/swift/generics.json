@@ -1,0 +1,40 @@
+{
+  "question": "Passt in eine Schachtel einfach alles?",
+  "code": [
+    "Eine Schachtel für jeden Typ, mit einer Grenze"
+  ],
+  "chapters": [
+    "Drei Schachteln, eine Aufgabe",
+    "Eine Zeichnung, ein leeres Etikett",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Wir bauen eine Schachtel für Pizza, eine für Brot und eine für Kuchen. Alle drei funktionieren gleich.",
+    "again": "Wollen wir einen besseren Deckel, müssen wir dieselbe Arbeit dreimal machen.",
+    "any": "Und eine Schachtel für alles? Dann weiß niemand, was drin ist, und der Gast bekommt Seife.",
+    "plan": "Also zeichnen wir die Schachtel nur einmal und lassen das Etikett leer.",
+    "fill": "Schreib „Pizza“ auf das Etikett, und es ist eine Pizzaschachtel. Ab jetzt kommt keine Seife mehr hinein.",
+    "name": "In Swift heißt das Generics. Du schreibst den Code einmal und lässt eine Stelle für den Typ frei.",
+    "array": "So funktioniert ein Array. Ein Array für Pizzen nimmt nur Pizzen an und gibt nur Pizzen zurück.",
+    "limit": "Du kannst auch eine Grenze setzen. Eine Schachtel, die sortiert, braucht Dinge, die man vergleichen kann. Das ist ein Constraint.",
+    "size": "Ein Pappkarton hat nur eine Größe. Swift macht für jeden Typ genau so viel Platz, wie er braucht.",
+    "recap": "Generics in einem Satz: einmal für jeden Typ schreiben und nie das Etikett verlieren."
+  },
+  "words": {
+    "pizza": "Pizza",
+    "bread": "Brot",
+    "cake": "Kuchen",
+    "any": "Alles",
+    "soap": "Seife?!",
+    "work": "Deckel",
+    "times": "dieselbe Arbeit",
+    "plan": "Plan",
+    "once": "einmal gezeichnet",
+    "sort": "Sortiert",
+    "compare": "vergleichbar",
+    "not": "nicht vergleichbar",
+    "fits": "nach Maß",
+    "what": "Was ist drin?"
+  }
+}

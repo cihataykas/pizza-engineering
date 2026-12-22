@@ -1,0 +1,40 @@
+{
+  "question": "¿Hay una pizza en la caja o no?",
+  "code": [
+    "Mira primero, o ten un repuesto"
+  ],
+  "chapters": [
+    "¿Llena o vacía?",
+    "Una marca en la tapa",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Cada pedido sale en una caja cerrada. Por fuera, todas se ven iguales.",
+    "carry": "Hoy una caja se quedó sin llenar. La camarera no lo sabe y la lleva a la mesa.",
+    "trouble": "El cliente la abre y busca un trozo. No hay nada dentro.",
+    "mark": "Así que ponemos una regla. Una caja que puede estar vacía lleva un signo de pregunta en la tapa.",
+    "look": "Si ves la marca, mira dentro primero. ¿Hay una pizza? Entonces sírvela.",
+    "plan": "¿Está vacía? Para eso también tienes un plan: trae un poco de pan.",
+    "name": "En Swift esta caja se llama optional. Guarda un valor, o nil, que significa nada de nada.",
+    "type": "El signo de pregunta es parte del tipo. Sin él, la caja nunca puede estar vacía.",
+    "safe": "Con él, debes abrir la caja con cuidado: mira con “if let” o ten listo un valor extra.",
+    "force": "Nuestro cliente solo se queda con hambre. Si abres un nil a la fuerza, con un signo de exclamación, la app se cierra.",
+    "recap": "Optionals en una frase: quizá un valor, quizá nada, así que mira antes de usarlo."
+  },
+  "words": {
+    "outside": "Fuera",
+    "inside": "Dentro",
+    "nothing": "nada",
+    "empty": "¡Está vacía!",
+    "look": "Mira dentro",
+    "serve": "Sírvela",
+    "bread": "Trae pan",
+    "value": "un valor",
+    "always": "siempre llena",
+    "maybe": "llena, o nil",
+    "spare": "valor extra",
+    "crash": "Se cierra",
+    "yum": "¡Con pan basta!"
+  }
+}

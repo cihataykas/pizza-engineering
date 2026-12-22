@@ -1,0 +1,39 @@
+{
+  "question": "¿Un menú para cada uno o uno solo en la pared?",
+  "code": [
+    "Una copia, y una cosa compartida"
+  ],
+  "chapters": [
+    "Un menú en la pared",
+    "Un menú para cada cliente",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Esta pizzería tiene un solo menú, y cuelga en la pared. Todos los clientes leen el mismo.",
+    "change": "A un cliente no le gustan las olivas, y tacha la pizza de olivas.",
+    "gone": "Ahora desapareció para todos. Los demás nunca pidieron eso.",
+    "copies": "Así que démosle a cada cliente su propio menú de papel.",
+    "own": "Tacha lo que quieras. Los otros menús se quedan como estaban.",
+    "again": "¿Alguien quiere la misma lista que tú? Copiamos la tuya. Después, cada una va por su lado.",
+    "name": "En Swift, un struct se copia, como el menú de papel. Una class se comparte, como el de la pared.",
+    "prefer": "Swift prefiere los structs. Nadie puede cambiar tu copia a tus espaldas.",
+    "shared": "Usa una class cuando todos deben ver lo mismo, como el letrero de la puerta.",
+    "cow": "El papel se copia enseguida. Un array grande de Swift solo se copia de verdad cuando alguien lo cambia.",
+    "recap": "Struct vs class en una frase: una copia para cada uno, o una sola cosa para todos."
+  },
+  "words": {
+    "menu": "Menú",
+    "no": "¡Sin olivas!",
+    "where": "¿Y la\nOliva?",
+    "closed": "Cerrado",
+    "open": "Abierto",
+    "yours": "Tuyo",
+    "mine": "Mío",
+    "same": "¡Uno igual,\nporfa!",
+    "array": "array grande",
+    "shared": "aún es uno",
+    "write": "alguien escribe",
+    "real": "ahora dos"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "question": "Como começar três tarefas e esperar todas?",
+  "code": [
+    "Três tarefas, uma bandeja"
+  ],
+  "chapters": [
+    "Uma depois da outra",
+    "As três de uma vez",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "A mesa 5 quer uma limonada, uma salada e uma pizza, tudo junto numa bandeja só.",
+    "line": "O garçom começa a limonada e espera. Depois a salada, e espera. Depois a pizza.",
+    "sum": "2 minutos, mais 3, mais 6. A mesa espera 11 minutos.",
+    "start": "Nenhuma precisa das outras. Então o garçom começa as três de uma vez.",
+    "free": "E ele não fica parado. Dá tempo de atender outro cliente.",
+    "all": "A bandeja sai quando as três estão nela. Isso leva 6 minutos, não 11.",
+    "name": "No Swift, await marca um lugar de espera. Enquanto isso, a thread, o nosso garçom, pode fazer outra coisa.",
+    "child": "async let começa uma child task só. Para uma lista inteira de tarefas, existe o task group.",
+    "parent": "O parent só termina depois de todas as suas child tasks. Nenhuma tarefa fica sozinha.",
+    "cancel": "Um chef para quando você grita. No Swift, um cancel desce até cada child task, mas cada uma precisa conferir se ele chegou.",
+    "recap": "async/await em uma frase: começar juntas, esperar sem ficar parado, terminar juntas."
+  },
+  "words": {
+    "lemonade": "Limonada",
+    "salad": "Salada",
+    "pizza": "Pizza",
+    "min": "min",
+    "next": "Água, por favor!",
+    "task": "Task",
+    "thread": "Thread",
+    "start": "começa",
+    "go": "segue",
+    "other": "outra coisa",
+    "parent": "Parent",
+    "check": "confere",
+    "cancel": "cancel",
+    "stop": "para",
+    "list": "quantas quiser"
+  }
+}

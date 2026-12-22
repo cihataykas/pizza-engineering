@@ -1,0 +1,39 @@
+{
+  "question": "Eine Karte für jeden oder eine an der Wand?",
+  "code": [
+    "Eine Kopie und eine gemeinsame Sache"
+  ],
+  "chapters": [
+    "Eine Karte an der Wand",
+    "Eine Karte für jeden Gast",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Dieser Laden hat eine einzige Speisekarte, und die hängt an der Wand. Alle Gäste lesen dieselbe.",
+    "change": "Ein Gast mag keine Oliven und streicht die Olivenpizza durch.",
+    "gone": "Jetzt ist sie für alle weg. Darum hatten die anderen nie gebeten.",
+    "copies": "Also geben wir jedem Gast eine eigene Karte aus Papier.",
+    "own": "Streich durch, was du willst. Die anderen Karten bleiben, wie sie waren.",
+    "again": "Ein Freund will die gleiche Liste wie du? Wir kopieren deine. Danach geht jede ihren eigenen Weg.",
+    "name": "In Swift wird ein Struct kopiert, wie die Karte aus Papier. Eine Class wird geteilt, wie die an der Wand.",
+    "prefer": "Swift mag Structs am liebsten. Niemand kann deine Kopie heimlich ändern.",
+    "shared": "Nimm eine Class, wenn alle dasselbe sehen müssen, so wie das Schild an der Tür.",
+    "cow": "Papier wird sofort kopiert. Ein großes Array in Swift wird erst richtig kopiert, wenn jemand es ändert.",
+    "recap": "Struct vs Class in einem Satz: für jeden eine Kopie oder eins für alle."
+  },
+  "words": {
+    "menu": "Karte",
+    "no": "Keine Oliven!",
+    "where": "Wo ist\nOliva?",
+    "closed": "Zu",
+    "open": "Offen",
+    "yours": "Deine",
+    "mine": "Meine",
+    "same": "Die gleiche,\nbitte!",
+    "array": "großes Array",
+    "shared": "nur eins",
+    "write": "jemand schreibt",
+    "real": "jetzt zwei"
+  }
+}

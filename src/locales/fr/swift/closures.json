@@ -1,0 +1,46 @@
+{
+  "question": "Comment garder une tâche dans sa poche pour plus tard ?",
+  "code": [
+    "Une tâche pour plus tard qui retient la table"
+  ],
+  "chapters": [
+    "Pas maintenant, plus tard",
+    "Une carte avec une tâche",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Dans le jardin de la pizzeria, la table 4 a commandé. La pizza doit rester dix minutes au four.",
+    "stand": "Si la serveuse reste devant le four, l’autre table doit attendre.",
+    "forget": "Si elle s’en va, l’aide qui surveille le four ne sait pas à qui est la pizza.",
+    "card": "Alors la serveuse écrit une carte, « Porter à la table 4 », et la donne à l’aide.",
+    "pocket": "L’aide la met dans sa poche. Rien ne se passe encore, et la serveuse est libre.",
+    "run": "La pizza est prête. Maintenant, l’aide sort la carte et fait ce qui est écrit.",
+    "name": "En Swift, cette carte s’appelle une closure : un bout de travail que tu peux donner, comme n’importe quelle valeur.",
+    "capture": "Elle garde des choses de l’endroit où elle a été écrite, comme la table. C’est une capture.",
+    "use": "Tu croises des closures partout : ce que fait un bouton, ou comment on trie une liste.",
+    "live": "L’encre ne change pas. Mais si le numéro de table change plus tard, la closure voit le nouveau.",
+    "recap": "Les closures en une phrase : une tâche pour plus tard, qui emporte ce qu’il lui faut."
+  },
+  "words": {
+    "hello": "Ohé ?",
+    "whose": "Pour qui ?",
+    "take": "Porter à la",
+    "table": "Table",
+    "waiter": "Serveuse",
+    "oven": "Four",
+    "stuck": "reste et attend",
+    "free": "disponible",
+    "write": "écrire",
+    "run": "faire",
+    "min": "10 min",
+    "later": "10 min après",
+    "knows": "Elle retient",
+    "button": "Bouton",
+    "list": "Liste",
+    "tap": "quoi faire",
+    "order": "qui passe avant",
+    "ink": "Carte",
+    "now": "Maintenant"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "question": "Dans quels états peut être une commande ?",
+  "code": [
+    "Quatre états, et un plan pour chacun"
+  ],
+  "chapters": [
+    "Deux étiquettes, une pizza",
+    "Un seul crochet à la fois",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "On colle des étiquettes sur chaque commande : au four, en route, livrée.",
+    "both": "Mais quelqu’un oublie d’en enlever une. Maintenant, cette commande est au four, et livrée.",
+    "what": "C’est impossible. Et personne ne sait quoi faire ensuite.",
+    "one": "Alors on pose quatre crochets au mur. Un ticket ne peut être accroché qu’à un seul.",
+    "data": "Certains crochets demandent un détail en plus. Au four : combien de minutes ? En route : avec qui ?",
+    "rule": "Et pour chaque crochet, on note ce qu’il faut faire. Interdit d’en sauter un.",
+    "name": "En Swift, c’est un enum : une liste fixe de cases. Une valeur est toujours exactement l’une d’elles.",
+    "assoc": "Une case peut porter ses propres données. « Au four » porte des minutes. « En route » porte un nom.",
+    "switch": "Un switch regarde la case et choisit le plan. Si tu oublies une case, l’appli ne compile pas.",
+    "new": "Un cinquième crochet, c’est vite posé. Dans le code, chaque switch qui énumère les cases doit l’apprendre aussi.",
+    "recap": "Les enums en une phrase : exactement un choix dans une liste fixe, et un plan pour chacun."
+  },
+  "words": {
+    "order": "Commande 7",
+    "fresh": "Nouvelle",
+    "oven": "Au four",
+    "way": "En route",
+    "done": "Livrée",
+    "picked": "Retirée",
+    "min": "6 min",
+    "who": "avec Ada",
+    "wait": "Attendre ?",
+    "thank": "Dire merci ?",
+    "make": "Préparer",
+    "bake": "Attendre 6 min",
+    "ask": "Voir Ada",
+    "bye": "Dire merci",
+    "build": "ne compile pas",
+    "one": "exactement un",
+    "case": "case",
+    "plan": "plan"
+  }
+}
