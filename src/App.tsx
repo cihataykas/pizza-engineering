@@ -1,16 +1,21 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { direction, type Lang } from './engine/language'
 import { playlist } from './episodes/catalog'
+import { Intro } from './intro/Intro'
 import { loadLanguage } from './locales/load'
 import { Sidebar } from './nav/Sidebar'
 import { Player } from './player/Player'
 
 const readPath = () => location.hash.replace(/^#\/?/, '')
 
+export const seenIntro = () => localStorage.getItem('intro') === 'seen'
+
 export function App({ startLang }: { startLang: Lang }) {
   const [lang, setLang] = useState(startLang)
   const [path, setPath] = useState(readPath)
   const [moved, setMoved] = useState(false)
+  /** A new visitor reads the letter first. A click on the logo shows it again. */
+  const [intro, setIntro] = useState(() => !seenIntro())
   const index = Math.max(0, playlist.findIndex((entry) => entry.path === path))
   const entry = playlist[index]!
 
@@ -26,9 +31,9 @@ export function App({ startLang }: { startLang: Lang }) {
   useEffect(() => {
     document.documentElement.lang = lang
     document.documentElement.dir = direction(lang)
-    document.title = `${entry.concept.title} · Pizza Engineering`
+    if (!intro) document.title = `${entry.concept.title} · Pizza Engineering`
     localStorage.setItem('lang', lang)
-  }, [lang, entry])
+  }, [lang, entry, intro])
 
   /** The page keeps its language until the new one has arrived. */
   const wanted = useRef(lang)
@@ -46,9 +51,19 @@ export function App({ startLang }: { startLang: Lang }) {
   const onPrevious = useCallback(() => previous && go(previous.path), [previous, go])
   const onNext = useCallback(() => next && go(next.path), [next, go])
 
+  if (intro) {
+    const onStart = () => {
+      localStorage.setItem('intro', 'seen')
+      setMoved(false)
+      setIntro(false)
+      scrollTo(0, 0)
+    }
+    return <Intro lang={lang} onLang={onLang} onStart={onStart} />
+  }
+
   return (
     <div className="app">
-      <Sidebar entry={entry} lang={lang} onLang={onLang} />
+      <Sidebar entry={entry} lang={lang} onLang={onLang} onIntro={() => setIntro(true)} />
 
       <main>
         <Player
