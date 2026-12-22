@@ -40,7 +40,7 @@ export const ui: Record<Lang, Ui> = {
     tagline: 'Yazılım mühendisliği, bir pizzacıda anlatılıyor.',
     play: 'Oynat', pause: 'Duraklat', replay: 'Baştan izle', previous: 'Önceki bölüm', next: 'Sonraki bölüm',
     seek: 'Bölümdeki konum', speed: 'Hız', fullscreen: 'Tam ekran', exitFullscreen: 'Tam ekrandan çık',
-    mute: 'İngilizce sesi kapat', unmute: 'İngilizce sesi aç',
+    mute: 'Sesi kapat', unmute: 'Sesi aç',
     effectsOff: 'Ses efektlerini kapat', effectsOn: 'Ses efektlerini aç', upNext: 'Sıradaki konu',
     soon: 'yakında', transcript: 'Bölümde anlatılanlar', code: 'Gerçek kodda', language: 'Dil', episodes: 'Bölümler',
     watching: 'Şu an izlenen',
