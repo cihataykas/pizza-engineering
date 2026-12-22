@@ -14,9 +14,9 @@
 
 Software engineering, data and AI concepts, explained in a pizza shop. Pick a topic from Software Engineering, Frontend, Mobile, Backend, DevOps, Data Science & ML or AI Engineering, press play, and watch a short episode that a 12-year-old can follow.
 
-There are no videos here. Every drawing and every movement is code. Every episode can be watched in ten languages: English, Chinese, Hindi, Spanish, Arabic, French, Portuguese, German, Japanese and Turkish. The voice is Turkish in Turkish and English in the other nine, and can be turned off.
+There are no videos here. Every drawing and every movement is code. Every episode can be watched in ten languages: English, Chinese, Hindi, Spanish, Arabic, French, Portuguese, German, Japanese and Turkish. The voice is English in all of them, and can be turned off.
 
-**Türkçe:** Yazılım mühendisliği, veri ve yapay zekâ kavramlarını bir pizzacı üzerinden anlatan kısa bölümler. Software Engineering, Frontend, Mobile, Backend, DevOps, Data Science & ML veya AI Engineering kategorisinden bir konu seç, oynat ve izle. Bütün çizimler ve animasyonlar koddur. Bölümler Türkçe ve İngilizce dahil on dilde izlenebilir. Seslendirme Türkçede Türkçe, diğer dillerde İngilizcedir ve kapatılabilir.
+**Türkçe:** Yazılım mühendisliği, veri ve yapay zekâ kavramlarını bir pizzacı üzerinden anlatan kısa bölümler. Software Engineering, Frontend, Mobile, Backend, DevOps, Data Science & ML veya AI Engineering kategorisinden bir konu seç, oynat ve izle. Bütün çizimler ve animasyonlar koddur. Bölümler Türkçe ve İngilizce dahil on dilde izlenebilir. Seslendirme her dilde İngilizcedir ve kapatılabilir.
 
 ## Episodes
 
@@ -83,20 +83,16 @@ src/locales/    the other eight languages, one file per episode
 src/nav/        the topic list and its icons
 src/player/     play, pause, seek, captions, voice
 src/sound/      the sound effects, made in code
-public/voice/   one English sound file per episode, and the Turkish ones in tr/
+public/voice/   one English sound file per episode
 tools/voice/    makes those files from the scripts
 worker/         sends the sound files on Cloudflare
 ```
 
-## The voices
+## The voice
 
 `npm run voice` reads the English lines from the scripts and makes the sound files on your own computer. It needs [uv](https://docs.astral.sh/uv/) and ffmpeg. The first run downloads the model, about 330 MB. After that, only changed lines are made again.
 
-The English voice is `af_heart` from [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0).
-
-`npm run voice -- tr` makes the Turkish voice. It needs a Mac with an Apple chip, about 7 GB for the models, and some hours for all lines. It is [VoxCPM2](https://huggingface.co/openbmb/VoxCPM2) (Apache 2.0), speaking with the voice of the English narrator. A second model, [Whisper](https://huggingface.co/openai/whisper-large-v3-turbo), listens to every line, and a line that went wrong is said again.
-
-Both are computer voices.
+The voice is `af_heart` from [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0). It is a computer voice.
 
 ## Deploy
 
