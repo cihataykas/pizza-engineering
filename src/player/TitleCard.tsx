@@ -5,6 +5,10 @@ import { STAGE } from '../shop/Kitchen'
 
 /** How long the card is on screen before the episode begins, in seconds. */
 export const CARD = 2.6
+const FADE = { in: 0.2, out: 0.4 }
+
+/** Whether the card hides the whole scene at this moment of the clock. */
+export const isFull = (clock: number) => clock >= FADE.in - CARD && clock <= -FADE.out
 
 /** The clock of an episode starts at -CARD. */
 export const cardSounds: Effect[] = [{ at: 0.35 - CARD, name: 'hello' }]
@@ -14,7 +18,7 @@ export function TitleCard({ time, category, title }: { time: number; category: s
   const [logo, name] = [ramp(time, 0.15, 0.6), ramp(time, 0.55, 0.5)]
   const x = STAGE.width / 2
   return (
-    <g opacity={Math.min(ramp(time, 0, 0.2), 1 - ramp(time, CARD - 0.4, 0.4))}>
+    <g opacity={Math.min(ramp(time, 0, FADE.in), 1 - ramp(time, CARD - FADE.out, FADE.out))}>
       <rect width={STAGE.width} height={STAGE.height} fill="#10241f" />
       <g transform={`translate(${x} 190) rotate(${(1 - logo) * -70 + time * 5}) scale(${0.6 + logo * 0.4})`} opacity={logo}>
         <image href={`${import.meta.env.BASE_URL}logo.svg`} x={-105} y={-105} width={210} height={210} />

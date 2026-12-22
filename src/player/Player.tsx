@@ -10,7 +10,7 @@ import { STAGE } from '../shop/Kitchen'
 import { textUnits } from '../shop/measure'
 import { useEffects } from '../sound/useEffects'
 import { Icon } from './Icon'
-import { CARD, cardSounds, TitleCard } from './TitleCard'
+import { CARD, cardSounds, isFull, TitleCard } from './TitleCard'
 import { useClock } from './useClock'
 
 const SPEEDS = [0.75, 1, 1.25, 1.5]
@@ -113,7 +113,8 @@ export function Player({ entry, lang, autoplay, next, onPrevious, onNext }: Prop
         <div className="stage" onClick={toggle}>
           <svg viewBox={`0 0 ${STAGE.width} ${STAGE.height}`} role="img" aria-label={inLang(cue.text, lang)}>
             <Defs />
-            <Scene time={time} lang={lang} />
+            {/* Under the full card, the edge of the scene would shine through as a thin line. */}
+            {!isFull(clock.time) && <Scene time={time} lang={lang} />}
             {clock.time < 0 && <TitleCard time={clock.time + CARD} category={entry.category.title} title={entry.concept.title} />}
           </svg>
           {!playing && clock.time === -CARD && (
