@@ -45,6 +45,20 @@ import { offlineFirst } from './mobile/offline-first'
 import { permissions } from './mobile/permissions'
 import { pushNotification } from './mobile/push-notification'
 import { viewRecycling } from './mobile/view-recycling'
+import { abstraction } from './software-engineering/abstraction'
+import { algorithm } from './software-engineering/algorithm'
+import { arrayLinkedList } from './software-engineering/array-linked-list'
+import { bigO } from './software-engineering/big-o'
+import { binarySearch } from './software-engineering/binary-search'
+import { couplingCohesion } from './software-engineering/coupling-cohesion'
+import { debugging } from './software-engineering/debugging'
+import { dependencyInjection } from './software-engineering/dependency-injection'
+import { hashMap } from './software-engineering/hash-map'
+import { recursion } from './software-engineering/recursion'
+import { stackQueue } from './software-engineering/stack-queue'
+import { technicalDebt } from './software-engineering/technical-debt'
+import { testing } from './software-engineering/testing'
+import { versionControl } from './software-engineering/version-control'
 import type { Episode } from './types'
 
 export interface Concept {
@@ -65,6 +79,26 @@ export interface Category {
 
 /** The order is the order people should watch them in. */
 export const catalog: Category[] = [
+  {
+    slug: 'software-engineering',
+    title: 'Software Engineering',
+    concepts: [
+      { slug: 'algorithm', title: 'Algorithm', question: { en: 'How do two cooks bake the same pizza?', tr: 'İki aşçı aynı pizzayı nasıl yapar?' }, episode: algorithm },
+      { slug: 'big-o', title: 'Big O', question: { en: 'What if 10 guests become 1,000?', tr: '10 müşteri 1.000 olursa ne olur?' }, episode: bigO },
+      { slug: 'array-linked-list', title: 'Array & linked list', question: { en: 'Numbered shelf or a chain of boxes?', tr: 'Numaralı raf mı, zincir gibi kutular mı?' }, episode: arrayLinkedList },
+      { slug: 'stack-queue', title: 'Stack & queue', question: { en: 'Who goes first, the first or the last?', tr: 'Önce ilk gelen mi, son gelen mi?' }, episode: stackQueue },
+      { slug: 'hash-map', title: 'Hash map', question: { en: 'How do you find one coat in 500?', tr: '500 palto içinden biri nasıl bulunur?' }, episode: hashMap },
+      { slug: 'binary-search', title: 'Binary search', question: { en: 'How do you find a name in ten looks?', tr: 'On bakışta bir isim nasıl bulunur?' }, episode: binarySearch },
+      { slug: 'recursion', title: 'Recursion', question: { en: 'What is inside the box in the box?', tr: 'Kutunun içindeki kutuda ne var?' }, episode: recursion },
+      { slug: 'abstraction', title: 'Abstraction', question: { en: 'Must you know how the oven works?', tr: 'Fırının içini bilmen gerekir mi?' }, episode: abstraction },
+      { slug: 'coupling-cohesion', title: 'Coupling & cohesion', question: { en: 'Why does one drawer open them all?', tr: 'Neden bir çekmece hepsini açıyor?' }, episode: couplingCohesion },
+      { slug: 'dependency-injection', title: 'Dependency injection', question: { en: 'Who brings the cook an oven?', tr: 'Aşçıya fırını kim getirir?' }, episode: dependencyInjection },
+      { slug: 'testing', title: 'Testing', question: { en: 'Taste the dough, or the whole pizza?', tr: 'Hamuru mu tatmalı, bütün pizzayı mı?' }, episode: testing },
+      { slug: 'version-control', title: 'Git & version control', question: { en: 'What if two cooks change one recipe?', tr: 'İki aşçı aynı tarifi değiştirirse?' }, episode: versionControl },
+      { slug: 'debugging', title: 'Debugging', question: { en: 'Why is the pizza burnt?', tr: 'Pizza neden yandı?' }, episode: debugging },
+      { slug: 'technical-debt', title: 'Technical debt', question: { en: 'Can the dishes wait until tomorrow?', tr: 'Bulaşık yarına kalsa olur mu?' }, episode: technicalDebt },
+    ],
+  },
   {
     slug: 'frontend',
     title: 'Frontend',

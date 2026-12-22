@@ -1,29 +1,29 @@
 # Pizza Engineering
 
-Software engineering concepts, explained in a pizza shop. Pick a topic from Frontend, Mobile, Backend or DevOps, press play, and watch a short episode that a 12-year-old can follow.
+Software engineering concepts, explained in a pizza shop. Pick a topic from Software Engineering, Frontend, Mobile, Backend or DevOps, press play, and watch a short episode that a 12-year-old can follow.
 
 There are no videos or image files here. Every drawing and every movement is code. The English episodes also have a voice.
 
-**Türkçe:** Yazılım mühendisliği kavramlarını bir pizzacı üzerinden anlatan kısa bölümler. Frontend, Mobile, Backend veya DevOps'tan bir konu seç, oynat ve izle. Bütün çizimler ve animasyonlar koddur. Bölümler Türkçe ve İngilizce izlenebilir. Seslendirme şimdilik yalnızca İngilizcede var.
+**Türkçe:** Yazılım mühendisliği kavramlarını bir pizzacı üzerinden anlatan kısa bölümler. Software Engineering, Frontend, Mobile, Backend veya DevOps'tan bir konu seç, oynat ve izle. Bütün çizimler ve animasyonlar koddur. Bölümler Türkçe ve İngilizce izlenebilir. Seslendirme şimdilik yalnızca İngilizcede var.
 
 ## Episodes
 
-| Frontend | Mobile | Backend | DevOps |
-| --- | --- | --- | --- |
-| Component | Native vs cross-platform | API | Container |
-| Props | App lifecycle | Authentication & authorization | CI/CD |
-| State | Navigation stack | Database | Canary & rollback |
-| Event | View recycling | Transaction | Secrets |
-| Rendering | Offline first | Cache | Infrastructure as code |
-| Form validation | Push notification | Concurrency | DNS |
-| Routing | Permissions | Race condition | CDN |
-| Responsive design | App release | Idempotency | Load balancer |
-| Accessibility |  | Queue | Autoscaling |
-| Async data |  | Rate limiting | Monitoring |
-| Lazy loading |  | Pagination | Backup |
-| Infinite loading |  | Webhook |  |
-| Virtual scrolling |  | WebSocket |  |
-|  |  | Microservices |  |
+| Software Engineering | Frontend | Mobile | Backend | DevOps |
+| --- | --- | --- | --- | --- |
+| Algorithm | Component | Native vs cross-platform | API | Container |
+| Big O | Props | App lifecycle | Authentication & authorization | CI/CD |
+| Array & linked list | State | Navigation stack | Database | Canary & rollback |
+| Stack & queue | Event | View recycling | Transaction | Secrets |
+| Hash map | Rendering | Offline first | Cache | Infrastructure as code |
+| Binary search | Form validation | Push notification | Concurrency | DNS |
+| Recursion | Routing | Permissions | Race condition | CDN |
+| Abstraction | Responsive design | App release | Idempotency | Load balancer |
+| Coupling & cohesion | Accessibility |  | Queue | Autoscaling |
+| Dependency injection | Async data |  | Rate limiting | Monitoring |
+| Testing | Lazy loading |  | Pagination | Backup |
+| Git & version control | Infinite loading |  | Webhook |  |
+| Debugging | Virtual scrolling |  | WebSocket |  |
+| Technical debt |  |  | Microservices |  |
 
 Each one takes about a minute and a quarter, and can be watched in English or Turkish.
 
