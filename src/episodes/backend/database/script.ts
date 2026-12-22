@@ -40,9 +40,6 @@ export const script = buildScript([
     cue('index', 7,
       'An index is like the one at the back of a book. It takes you straight to the row.',
       'Index, kitabın arkasındaki dizin gibidir. Seni doğrudan o satıra götürür.'),
-    cue('code', 9,
-      'In SQL you say what you want, not how to find it.',
-      'SQL’de nasıl bulunacağını değil, ne istediğini yazarsın.'),
   ]),
   chapter('Where the pizza stops helping', 'Pizza örneği nerede yetmiyor?', [
     cue('many', 8,

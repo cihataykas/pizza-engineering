@@ -1,18 +1,17 @@
 import { during, ramp, type Lang } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
-import { CodeCard } from '../../../shop/Code'
 import { Arrow, Bubble, Cut, Mark, Node, Plate, textWidth } from '../../../shop/Labels'
 import { color } from '../../../shop/palette'
 import { OWNER, Person } from '../../../shop/People'
 import { Jar } from '../../../shop/Props'
 import { PAVEMENT, Storefront } from '../../../shop/Storefront'
 import type { SceneProps } from '../../types'
-import { code, script } from './script'
+import { script } from './script'
 
 const { at } = script
 const words = {
-  en: { olives: 'Olives', window: 'Window', menu: 'Menu', till: 'Till', gone: 'Sold out', order: 'Olives,\nplease!', none: 'Sorry…', jars: 'Jars', isZero: 'olives === 0' },
-  tr: { olives: 'Zeytin', window: 'Vitrin', menu: 'Menü', till: 'Kasa', gone: 'Bitti', order: 'Zeytinli\nlütfen!', none: 'Kalmadı…', jars: 'Kavanoz', isZero: 'olives === 0' },
+  en: { olives: 'Olives', window: 'Window', menu: 'Menu', till: 'Till', gone: 'Sold out', order: 'Olives,\nplease!', none: 'Sorry…', jars: 'Jars', isZero: 'olives = 0?' },
+  tr: { olives: 'Zeytin', window: 'Vitrin', menu: 'Menü', till: 'Kasa', gone: 'Bitti', order: 'Zeytinli\nlütfen!', none: 'Kalmadı…', jars: 'Kavanoz', isZero: 'olives = 0?' },
 } satisfies Record<Lang, Record<string, string>>
 
 const SIGN_X = [440, 630, 820] as const
@@ -79,11 +78,10 @@ export function Scene({ time, lang }: SceneProps) {
             })}
             <path d={`M322 400H${322 + 498 * ramp(time, at('notebook') + 1.2, 1.4)}`} stroke={color.counter} strokeWidth={4} />
             <Notebook value={lost > 0.5 ? '?' : String(count)} active={show('rule', 'derived')} />
-            <Node x={535} y={400} text={w.isZero} mono size={21} fill={color.cheese} opacity={show('derived', 'code')} />
+            <Node x={535} y={400} text={w.isZero} mono size={21} fill={color.cheese} opacity={show('derived', 'forget')} />
           </g>
         )}
       </Board>
-      <CodeCard source={code} title="React" opacity={show('code', 'forget')} />
       <Cut time={time} at={[at('notebook')]} />
     </>
   )

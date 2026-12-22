@@ -1,6 +1,5 @@
 import { clamp, during, ease, follow, mix, ramp, type Lang } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
-import { CodeCard } from '../../../shop/Code'
 import { COUNTER_Y, STAGE } from '../../../shop/Kitchen'
 import { Arrow, Bubble, Cut, Mark, Node, Plate } from '../../../shop/Labels'
 import { color } from '../../../shop/palette'
@@ -8,7 +7,7 @@ import { Cook, Person } from '../../../shop/People'
 import { Pizza } from '../../../shop/Pizza'
 import { Bench, PlainWall } from '../../../shop/Station'
 import type { SceneProps } from '../../types'
-import { code, script } from './script'
+import { script } from './script'
 
 const { at } = script
 const words = {
@@ -89,7 +88,6 @@ export function Scene({ time, lang }: SceneProps) {
       <Board>
         <Pipeline time={time} w={w} belt={belt} reached={after('name') ? 4 : shown ? reached : 0} stopped={stopped} version={!belt ? (early >= 1 ? 2 : 1) : served ? 3 : 1} />
       </Board>
-      <CodeCard source={code} title="GitHub Actions" opacity={show('code', 'blind')} size={22} />
       <Cut time={time} at={[at('belt')]} />
     </>
   )
@@ -168,8 +166,8 @@ function Salt({ x, y }: { x: number; y: number }) {
 function Pipeline({ time, w, belt, reached, stopped, version }: {
   time: number; w: (typeof words)[Lang]; belt: boolean; reached: number; stopped: boolean; version: number
 }) {
-  const ci = during(script, time, 'ci', 'code')
-  const cd = during(script, time, 'cd', 'code')
+  const ci = during(script, time, 'ci', 'blind')
+  const cd = during(script, time, 'cd', 'blind')
   return (
     <g>
       {belt && steps.map((step, i) => {

@@ -38,9 +38,6 @@ export const script = buildScript([
     cue('worker', 7,
       'The program that takes the tickets is called a worker.',
       'Fişleri alıp işi yapan programa da worker denir.'),
-    cue('code', 9,
-      'One part adds the work and moves on. Another part does it when it can.',
-      'Bir taraf işi ekleyip yoluna devam eder. Diğer taraf sırası gelince yapar.'),
   ]),
   chapter('Where the pizza stops helping', 'Pizza örneği nerede yetmiyor?', [
     cue('twice', 8,

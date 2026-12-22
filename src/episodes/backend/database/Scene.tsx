@@ -1,13 +1,12 @@
 import { clamp, during, ease, mix, ramp, type Lang } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
-import { CodeCard } from '../../../shop/Code'
 import { COUNTER_Y, SPOT } from '../../../shop/Kitchen'
 import { Arrow, Bubble, Cut, Plate } from '../../../shop/Labels'
 import { color } from '../../../shop/palette'
 import { Cook, Person } from '../../../shop/People'
 import { Room } from '../../../shop/Room'
 import type { SceneProps } from '../../types'
-import { code, script } from './script'
+import { script } from './script'
 
 const { at } = script
 const words = {
@@ -77,7 +76,6 @@ export function Scene({ time, lang }: SceneProps) {
           <Table time={time} w={w} />
         )}
       </Board>
-      <CodeCard source={code} title="SQL" opacity={show('code', 'many')} />
       <Cut time={time} at={[at('blank'), at('book')]} />
     </>
   )
@@ -127,7 +125,7 @@ function Table({ time, w }: { time: number; w: (typeof words)[Lang] }) {
   const read = clamp(scanTime / 0.8, 0, TARGET + 1)
   const indexed = ramp(time, at('index') + 0.5)
   const jump = ramp(time, at('index') + 2.6, 0.8)
-  const found = (reading && read >= TARGET + 1) || (time >= at('index') && jump >= 1 && time < at('code'))
+  const found = (reading && read >= TARGET + 1) || (time >= at('index') && jump >= 1 && time < at('many'))
   const heads = [w.id, w.guest, w.pizza, w.paid]
   const sorted = rows.toSorted((a, b) => a.guest.localeCompare(b.guest))
 

@@ -39,9 +39,6 @@ export const script = buildScript([
     cue('stale', 8,
       'But slices get old. So each copy has a time limit, and then we make a new one.',
       'Ama dilimler bayatlar. Bu yüzden her kopyanın süresi vardır, sonra yenilenir.'),
-    cue('code', 9,
-      'In code: look in the cache first. If it is empty, do the slow work and keep a copy.',
-      'Kodda önce cache’e bak. Boşsa yavaş işi yap ve bir kopyasını sakla.'),
   ]),
   chapter('Where the pizza stops helping', 'Pizza örneği nerede yetmiyor?', [
     cue('copies', 7,

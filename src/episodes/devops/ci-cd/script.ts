@@ -45,9 +45,6 @@ export const script = buildScript([
     cue('cd', 7,
       'CD takes the changes that pass and delivers them to people.',
       'CD, kontrolden geçen değişiklikleri insanlara ulaştırır.'),
-    cue('code', 10,
-      'These steps run on every push. If one fails, the ones after it do not run.',
-      'Bu adımlar her push’ta çalışır. Biri başarısız olursa sonrakiler çalışmaz.'),
   ]),
   chapter('Where the pizza stops helping', 'Pizza örneği nerede yetmiyor?', [
     cue('blind', 8,

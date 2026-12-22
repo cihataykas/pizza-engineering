@@ -7,6 +7,7 @@ export const ui = {
     seek: 'Position in the episode', speed: 'Speed', fullscreen: 'Full screen', exitFullscreen: 'Exit full screen',
     mute: 'Turn the voice off', unmute: 'Turn the voice on',
     soon: 'soon', transcript: 'What the episode says', code: 'In real code', language: 'Language', episodes: 'Episodes',
+    topics: (n: number) => `${n} topics`,
   },
   tr: {
     tagline: 'Yazılım mühendisliği, bir pizzacıda anlatılıyor.',
@@ -14,8 +15,9 @@ export const ui = {
     seek: 'Bölümdeki konum', speed: 'Hız', fullscreen: 'Tam ekran', exitFullscreen: 'Tam ekrandan çık',
     mute: 'Sesi kapat', unmute: 'Sesi aç',
     soon: 'yakında', transcript: 'Bölümde anlatılanlar', code: 'Gerçek kodda', language: 'Dil', episodes: 'Bölümler',
+    topics: (n: number) => `${n} konu`,
   },
-} satisfies Record<Lang, Record<string, string>>
+} satisfies Record<Lang, Record<string, string | ((n: number) => string)>>
 
 export function initialLang(): Lang {
   const saved = localStorage.getItem('lang')

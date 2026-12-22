@@ -33,8 +33,14 @@ TAIL = 0.35  # the least silence after it
 # How to say words that the model gets wrong. The part in brackets is IPA.
 SAY = {
     "CI/CD": "[CI/CD](/sˌi ˈI sˌi dˈi/)",
+    "iOS": "[iOS](/ˌI ˌO ˈɛs/)",
     "nginx": "[nginx](/ˈɛnʤən ˈɛks/)",
-    "useState": "[useState](/jˌus stˈAt/)",
+    "DNS": "[DNS](/dˌi ˌɛn ˈɛs/)",
+    "CDN": "[CDN](/sˌi dˌi ˈɛn/)",
+    "TTL": "[TTL](/tˌi tˌi ˈɛl/)",
+    "401": "four oh one",
+    "403": "four oh three",
+    "429": "four twenty-nine",
 }
 
 root = Path(__file__).parents[2]

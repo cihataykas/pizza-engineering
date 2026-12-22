@@ -2,15 +2,13 @@ import type { ReactNode } from 'react'
 import { between, clamp, during as visible, follow, mix, ramp, type Keyframe, type Lang } from '../../../engine/timeline'
 import { Axis, Bar, Board, BOARD, minuteX, Now, RowLabel, Track } from '../../../shop/Board'
 import {
-  Clock, Counter, COUNTER_Y, CUSTOMER_X, Oven, OVEN_SLOTS, SPOT, STAGE, Tickets, Wall,
+  Clock, Counter, COUNTER_Y, CUSTOMER_X, Oven, OVEN_SLOTS, SPOT, Tickets, Wall,
 } from '../../../shop/Kitchen'
-import { CodeText } from '../../../shop/Code'
 import { Cut, Plate } from '../../../shop/Labels'
 import { color, minutes, orderColor } from '../../../shop/palette'
 import { Cook, Customer } from '../../../shop/People'
 import { Pizza } from '../../../shop/Pizza'
 import type { SceneProps } from '../../types'
-import { concurrentCode, sequentialCode } from './code'
 import {
   cookPosition, isWaiting, oneAtATime, ORDERS, pizzaAt, switching, type Job, type Plan,
 } from './kitchen'
@@ -60,7 +58,6 @@ const fastMinute: Keyframe[] = [
   // One order on paper, one on the counter, one in the oven.
   [at('mapping'), 3],
   [at('no-idle') + 0.4, 3],
-  [at('code'), fast.total + SERVED],
   [at('speed') - 0.001, fast.total + SERVED],
   [at('speed'), 3],
   [at('limit') - 0.001, 3],
@@ -108,7 +105,6 @@ export function Scene({ time, lang }: SceneProps) {
       <SlowDatabase opacity={during('limit', 'recap')} amount={ramp(time, at('limit') + 0.8, 5)} w={w} unit={unit} />
       <Compare opacity={during('recap')} grow={ramp(time, at('recap') + 0.4, 2)} w={w} unit={unit} />
 
-      <CodePanel opacity={during('code', 'speed')} time={time - at('code')} w={w} />
       <Cut time={time} at={cuts} />
     </>
   )
@@ -211,7 +207,7 @@ function TwoCooks({ time }: { time: number }) {
 /** Swaps shop words for computer words, one at a time. */
 function Labels({ time, w, cookX }: { time: number; w: Words; cookX: number }) {
   const from = at('mapping')
-  const end = at('code')
+  const end = at('speed')
   return (
     <>
       <Plate x={528} y={64} text={w.request} opacity={between(time, from + 0.8, at('no-idle') + 1)} />
@@ -329,40 +325,5 @@ function Compare({ opacity, grow, w, unit }: { opacity: number; grow: number; w:
       {row(398, slow.total, '#9db2ac')}
       {row(458, fast.total, color.counter)}
     </Board>
-  )
-}
-
-function CodePanel({ opacity, time, w }: { opacity: number; time: number; w: Words }) {
-  if (opacity <= 0) return null
-  const now = clamp((time - 1.5) / 6) * 18
-  const minute = 21
-  const side = (x: number, title: string, source: string, starts: number[]) => (
-    <g transform={`translate(${x} 0)`}>
-      <text y={82} fontSize={28} fontWeight={700} fill={color.cheese}>
-        {title}
-      </text>
-      <CodeText source={source} y={136} size={21} />
-      {starts.map((start, i) => (
-        <g key={i}>
-          <rect y={290 + i * 48} width={18 * minute} height={34} rx={4} fill="#24453e" />
-          <rect
-            x={start * minute}
-            y={290 + i * 48}
-            width={clamp(now - start, 0, 6) * minute}
-            height={34}
-            rx={4}
-            fill={orderColor[i as 0 | 1 | 2]}
-          />
-        </g>
-      ))}
-    </g>
-  )
-  return (
-    <g opacity={opacity}>
-      <rect width={STAGE.width} height={STAGE.height} fill={color.ink} />
-      {side(48, w.oneByOne, sequentialCode, [0, 6, 12])}
-      <path d="M480 56V432" stroke="#35564e" strokeWidth={2} />
-      {side(528, 'Concurrent', concurrentCode, [0, 0, 0])}
-    </g>
   )
 }

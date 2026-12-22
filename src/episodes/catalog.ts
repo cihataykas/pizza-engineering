@@ -1,18 +1,50 @@
 import type { Text } from '../engine/timeline'
 import { api } from './backend/api'
+import { authentication } from './backend/authentication'
 import { cache } from './backend/cache'
 import { concurrency } from './backend/concurrency'
 import { database } from './backend/database'
+import { idempotency } from './backend/idempotency'
+import { microservices } from './backend/microservices'
+import { pagination } from './backend/pagination'
 import { queue } from './backend/queue'
 import { raceCondition } from './backend/race-condition'
+import { rateLimiting } from './backend/rate-limiting'
+import { transaction } from './backend/transaction'
+import { webhook } from './backend/webhook'
+import { websocket } from './backend/websocket'
+import { autoscaling } from './devops/autoscaling'
+import { backup } from './devops/backup'
+import { canaryRollback } from './devops/canary-rollback'
+import { cdn } from './devops/cdn'
 import { ciCd } from './devops/ci-cd'
 import { container } from './devops/container'
+import { dns } from './devops/dns'
+import { infrastructureAsCode } from './devops/infrastructure-as-code'
 import { loadBalancer } from './devops/load-balancer'
 import { monitoring } from './devops/monitoring'
+import { secrets } from './devops/secrets'
+import { accessibility } from './frontend/accessibility'
 import { asyncData } from './frontend/async-data'
 import { component } from './frontend/component'
+import { event } from './frontend/event'
+import { formValidation } from './frontend/form-validation'
+import { infiniteLoading } from './frontend/infinite-loading'
+import { lazyLoading } from './frontend/lazy-loading'
+import { props } from './frontend/props'
 import { rendering } from './frontend/rendering'
+import { responsiveDesign } from './frontend/responsive-design'
+import { routing } from './frontend/routing'
 import { state } from './frontend/state'
+import { virtualScrolling } from './frontend/virtual-scrolling'
+import { appLifecycle } from './mobile/app-lifecycle'
+import { appRelease } from './mobile/app-release'
+import { nativeCrossPlatform } from './mobile/native-cross-platform'
+import { navigationStack } from './mobile/navigation-stack'
+import { offlineFirst } from './mobile/offline-first'
+import { permissions } from './mobile/permissions'
+import { pushNotification } from './mobile/push-notification'
+import { viewRecycling } from './mobile/view-recycling'
 import type { Episode } from './types'
 
 export interface Concept {
@@ -38,9 +70,32 @@ export const catalog: Category[] = [
     title: 'Frontend',
     concepts: [
       { slug: 'component', title: 'Component', question: { en: 'Why draw the menu card only once?', tr: 'Menü kartını neden bir kez çizeriz?' }, episode: component },
+      { slug: 'props', title: 'Props', question: { en: 'How can one stencil make every card?', tr: 'Tek kalıptan bütün kartlar nasıl çıkar?' }, episode: props },
       { slug: 'state', title: 'State', question: { en: 'How does the sign know we are out of olives?', tr: 'Tabela zeytinin bittiğini nereden bilir?' }, episode: state },
+      { slug: 'event', title: 'Event', question: { en: 'How does the waiter know someone is at the door?', tr: 'Garson kapıya birinin geldiğini nasıl anlar?' }, episode: event },
       { slug: 'rendering', title: 'Rendering', question: { en: 'Must we repaint the whole window?', tr: 'Bütün vitrini baştan mı boyamalıyız?' }, episode: rendering },
+      { slug: 'form-validation', title: 'Form validation', question: { en: 'Who catches the mistake on the order slip?', tr: 'Sipariş fişindeki hatayı kim yakalar?' }, episode: formValidation },
+      { slug: 'routing', title: 'Routing', question: { en: 'Which address opens which page?', tr: 'Hangi adres hangi sayfayı açar?' }, episode: routing },
+      { slug: 'responsive-design', title: 'Responsive design', question: { en: 'Can one menu fit every table?', tr: 'Tek menü her masaya sığar mı?' }, episode: responsiveDesign },
+      { slug: 'accessibility', title: 'Accessibility', question: { en: 'How do you order without seeing the menu?', tr: 'Menüyü görmeden nasıl sipariş verirsin?' }, episode: accessibility },
       { slug: 'async-data', title: 'Async data', question: { en: 'What do guests see while they wait?', tr: 'Müşteri beklerken ne görür?' }, episode: asyncData },
+      { slug: 'lazy-loading', title: 'Lazy loading', question: { en: 'Must we bring every menu before we open?', tr: 'Açılmadan önce bütün menüleri taşımalı mıyız?' }, episode: lazyLoading },
+      { slug: 'infinite-loading', title: 'Infinite loading', question: { en: 'When do we bring the next ten pizzas?', tr: 'Sonraki on pizzayı ne zaman getirelim?' }, episode: infiniteLoading },
+      { slug: 'virtual-scrolling', title: 'Virtual scrolling', question: { en: 'Must we hang all 10,000 cards?', tr: '10.000 kartın hepsini asmak zorunda mıyız?' }, episode: virtualScrolling },
+    ],
+  },
+  {
+    slug: 'mobile',
+    title: 'Mobile',
+    concepts: [
+      { slug: 'native-cross-platform', title: 'Native vs cross-platform', question: { en: 'One truck for every road?', tr: 'Her yola aynı kamyon mu?' }, episode: nativeCrossPlatform },
+      { slug: 'app-lifecycle', title: 'App lifecycle', question: { en: 'What happens when the shutter closes?', tr: 'Kepenk kapanınca ne olur?' }, episode: appLifecycle },
+      { slug: 'navigation-stack', title: 'Navigation stack', question: { en: 'How do we get back to the menu?', tr: 'Menüye nasıl geri döneriz?' }, episode: navigationStack },
+      { slug: 'view-recycling', title: 'View recycling', question: { en: 'Can six plates show a thousand pizzas?', tr: 'Altı tabak bin pizzaya yeter mi?' }, episode: viewRecycling },
+      { slug: 'offline-first', title: 'Offline first', question: { en: 'What if the radio is cut?', tr: 'Telsiz kesilirse ne yaparız?' }, episode: offlineFirst },
+      { slug: 'push-notification', title: 'Push notification', question: { en: 'Who tells you the pizza is ready?', tr: 'Pizzanın hazır olduğunu kim haber verir?' }, episode: pushNotification },
+      { slug: 'permissions', title: 'Permissions', question: { en: 'May I come into the garden?', tr: 'Bahçeye girebilir miyim?' }, episode: permissions },
+      { slug: 'app-release', title: 'App release', question: { en: 'Why do trucks have different menus?', tr: 'Neden her kamyonun menüsü farklı?' }, episode: appRelease },
     ],
   },
   {
@@ -48,11 +103,19 @@ export const catalog: Category[] = [
     title: 'Backend',
     concepts: [
       { slug: 'api', title: 'API', question: { en: 'Why not walk into the kitchen yourself?', tr: 'Neden mutfağa kendimiz girmiyoruz?' }, episode: api },
+      { slug: 'authentication', title: 'Authentication & authorization', question: { en: 'Who may open the safe?', tr: 'Kasayı kim açabilir?' }, episode: authentication },
       { slug: 'database', title: 'Database', question: { en: 'Where do we keep every order?', tr: 'Bütün siparişleri nerede saklarız?' }, episode: database },
+      { slug: 'transaction', title: 'Transaction', question: { en: 'What if the oven breaks after you pay?', tr: 'Parayı ödedin ama fırın bozuldu, ne olacak?' }, episode: transaction },
       { slug: 'cache', title: 'Cache', question: { en: 'Why keep a few slices ready?', tr: 'Neden birkaç dilim hazır bekler?' }, episode: cache },
       { slug: 'concurrency', title: 'Concurrency', question: { en: 'How can one cook handle three orders?', tr: 'Tek aşçı üç siparişe nasıl yetişir?' }, episode: concurrency },
       { slug: 'race-condition', title: 'Race condition', question: { en: 'Who gets the last mozzarella?', tr: 'Son mozzarella kimin olacak?' }, episode: raceCondition },
+      { slug: 'idempotency', title: 'Idempotency', question: { en: 'What if you order twice by mistake?', tr: 'Aynı siparişi iki kez yollarsan ne olur?' }, episode: idempotency },
       { slug: 'queue', title: 'Queue', question: { en: 'What if fifty orders arrive at once?', tr: 'Aynı anda elli sipariş gelirse ne olur?' }, episode: queue },
+      { slug: 'rate-limiting', title: 'Rate limiting', question: { en: 'What if one guest orders a hundred pizzas?', tr: 'Bir müşteri yüz pizza isterse ne olur?' }, episode: rateLimiting },
+      { slug: 'pagination', title: 'Pagination', question: { en: 'How do you read a book with a million orders?', tr: 'Bir milyon siparişlik defter nasıl okunur?' }, episode: pagination },
+      { slug: 'webhook', title: 'Webhook', question: { en: 'Why keep asking if it is ready?', tr: 'Neden durmadan “Hazır mı?” diye soralım?' }, episode: webhook },
+      { slug: 'websocket', title: 'WebSocket', question: { en: 'What if we never hang up the phone?', tr: 'Telefonu hiç kapatmasak ne olur?' }, episode: websocket },
+      { slug: 'microservices', title: 'Microservices', question: { en: 'One big kitchen or many small ones?', tr: 'Tek büyük mutfak mı, birkaç küçük mutfak mı?' }, episode: microservices },
     ],
   },
   {
@@ -61,8 +124,15 @@ export const catalog: Category[] = [
     concepts: [
       { slug: 'container', title: 'Container', question: { en: 'Can we pack the kitchen in a box?', tr: 'Mutfağı bir kutuya sığdırabilir miyiz?' }, episode: container },
       { slug: 'ci-cd', title: 'CI/CD', question: { en: 'Who tastes a new recipe first?', tr: 'Yeni tarifi önce kim tadar?' }, episode: ciCd },
+      { slug: 'canary-rollback', title: 'Canary & rollback', question: { en: 'Who gets the new recipe first?', tr: 'Yeni tarif önce kime gider?' }, episode: canaryRollback },
+      { slug: 'secrets', title: 'Secrets', question: { en: 'Where do we hide the sauce recipe?', tr: 'Gizli sos tarifini nereye saklarız?' }, episode: secrets },
+      { slug: 'infrastructure-as-code', title: 'Infrastructure as code', question: { en: 'Can we build the same shop again?', tr: 'Aynı dükkânı yeniden kurabilir miyiz?' }, episode: infrastructureAsCode },
+      { slug: 'dns', title: 'DNS', question: { en: 'How do you find the shop by name?', tr: 'Dükkânı adından nasıl bulursun?' }, episode: dns },
+      { slug: 'cdn', title: 'CDN', question: { en: 'Why wait for a slice from far away?', tr: 'Uzaktaki dilimi neden bekleyelim?' }, episode: cdn },
       { slug: 'load-balancer', title: 'Load balancer', question: { en: 'Which counter should you go to?', tr: 'Hangi kasaya gitmelisin?' }, episode: loadBalancer },
+      { slug: 'autoscaling', title: 'Autoscaling', question: { en: 'When do we open another counter?', tr: 'Yeni kasayı ne zaman açarız?' }, episode: autoscaling },
       { slug: 'monitoring', title: 'Monitoring', question: { en: 'How do we know the oven is too hot?', tr: 'Fırının fazla ısındığını nasıl anlarız?' }, episode: monitoring },
+      { slug: 'backup', title: 'Backup', question: { en: 'What if the order book burns?', tr: 'Sipariş defteri yanarsa?' }, episode: backup },
     ],
   },
 ]

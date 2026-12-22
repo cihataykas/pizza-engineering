@@ -1,12 +1,11 @@
 import { clamp, during, ramp, type Lang } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
-import { CodeCard } from '../../../shop/Code'
 import { Arrow, Bubble, Cut, Mark, Node, Plate, Tally } from '../../../shop/Labels'
 import { color, orderColor } from '../../../shop/palette'
 import { OWNER, Person } from '../../../shop/People'
 import { menu, MenuCard, PAVEMENT, Storefront } from '../../../shop/Storefront'
 import type { SceneProps } from '../../types'
-import { code, script } from './script'
+import { script } from './script'
 
 const { at } = script
 const words = {
@@ -71,7 +70,6 @@ export function Scene({ time, lang }: SceneProps) {
           <Stencil time={time} w={w} stamped={stamped} round={stencilRound} show={show} />
         )}
       </Board>
-      <CodeCard source={code} title="React" opacity={show('code', 'alive')} size={23} />
       <Cut time={time} at={[at('stencil')]} />
     </>
   )
@@ -84,7 +82,7 @@ function Stencil({ time, w, stamped, round, show }: {
   round: boolean
   show: (from: string, to?: string) => number
 }) {
-  const tree = show('nesting', 'code')
+  const tree = show('nesting', 'alive')
   const highlight = show('props', 'nesting')
   return (
     <g>

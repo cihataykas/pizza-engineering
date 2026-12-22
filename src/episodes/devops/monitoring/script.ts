@@ -36,9 +36,6 @@ export const script = buildScript([
     cue('words', 7,
       'Each number you follow is a metric. The bell is an alert.',
       'Takip ettiğin her sayı bir metric’tir. Çalan zil ise bir alert.'),
-    cue('code', 9,
-      'This rule says: over 450 for two minutes? Then call someone.',
-      'Bu kural der ki: iki dakika boyunca 450’nin üstündeyse birine haber ver.'),
   ]),
   chapter('Where the pizza stops helping', 'Pizza örneği nerede yetmiyor?', [
     cue('why', 8,

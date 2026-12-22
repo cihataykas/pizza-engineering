@@ -1,6 +1,5 @@
 import { clamp, during, ease, follow, mix, ramp, type Lang } from '../../../engine/timeline'
 import { Board } from '../../../shop/Board'
-import { CodeCard } from '../../../shop/Code'
 import { COUNTER_Y, SPOT } from '../../../shop/Kitchen'
 import { Arrow, Bubble, Cut, Mark, Plate } from '../../../shop/Labels'
 import { color } from '../../../shop/palette'
@@ -10,7 +9,7 @@ import { Paper } from '../../../shop/Props'
 import { Room } from '../../../shop/Room'
 import { SteelOven } from '../../../shop/Station'
 import type { SceneProps } from '../../types'
-import { code, script } from './script'
+import { script } from './script'
 
 const { at } = script
 const words = {
@@ -83,7 +82,6 @@ export function Scene({ time, lang }: SceneProps) {
         {!chaos && <Messages time={time} w={w} />}
         {chaos && <Tangle amount={enter} time={time} w={w} />}
       </Board>
-      <CodeCard source={code} title="JavaScript" opacity={show('code', 'exact')} />
       <Cut time={time} at={[at('waiter'), at('inside') + 1.6]} />
     </>
   )

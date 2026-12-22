@@ -1,6 +1,5 @@
 import { clamp, during, ease, mix, ramp, type Lang } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
-import { CodeCard } from '../../../shop/Code'
 import { COUNTER_Y, Smoke } from '../../../shop/Kitchen'
 import { Arrow, Bubble, Cut, Mark, Node, Plate } from '../../../shop/Labels'
 import { color } from '../../../shop/palette'
@@ -9,7 +8,7 @@ import { Pizza } from '../../../shop/Pizza'
 import { Paper } from '../../../shop/Props'
 import { Bench, Crate, OvenAt, Station, SteelOven } from '../../../shop/Station'
 import type { SceneProps } from '../../types'
-import { code, script } from './script'
+import { script } from './script'
 
 const { at } = script
 const words = {
@@ -77,7 +76,6 @@ export function Scene({ time, lang }: SceneProps) {
           : time >= at('shared') && time < at('recap') ? <Shared w={w} time={time} />
           : <Copies time={time} />}
       </Board>
-      <CodeCard source={code} title="Dockerfile" opacity={show('code', 'shared')} />
       <Cut time={time} at={[at('box'), at('ship') + 3.2]} />
     </>
   )

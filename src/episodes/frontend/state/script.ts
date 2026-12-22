@@ -45,9 +45,6 @@ export const script = buildScript([
     cue('derived', 7,
       '“Sold out” is not another state. You can work it out from the number.',
       '“Bitti” yazısı ayrı bir state değildir. Onu sayıya bakarak bulabilirsin.'),
-    cue('code', 9,
-      'In React, useState gives you the number and a function that changes it.',
-      'React’te useState sana sayıyı ve onu değiştiren bir fonksiyonu verir.'),
   ]),
   chapter('Where the pizza stops helping', 'Pizza örneği nerede yetmiyor?', [
     cue('forget', 8,

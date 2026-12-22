@@ -41,9 +41,6 @@ export const script = buildScript([
     cue('inside', 7,
       'The kitchen can change completely. If the menu stays the same, guests do not notice.',
       'Mutfak baştan aşağı değişebilir. Menü aynı kaldıkça müşteri fark etmez.'),
-    cue('code', 9,
-      'In code, you send a request to an address and wait for the response.',
-      'Kodda bir adrese istek gönderir ve cevabını beklersin.'),
   ]),
   chapter('Where the pizza stops helping', 'Pizza örneği nerede yetmiyor?', [
     cue('exact', 8,

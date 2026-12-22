@@ -1,13 +1,25 @@
 import { renderToStaticMarkup } from 'react-dom/server'
 import { describe, expect, it } from 'vitest'
+import { categoryIcons, icons } from '../nav/icons'
 import { catalog, playlist } from './catalog'
 import voice from '../player/voice.json'
+import type { Episode } from './types'
 
 const tracks = Object.keys(import.meta.glob('/public/voice/**/*.mp3'))
 
-/** These run for every episode, so a new one is covered as soon as it is listed. */
-describe.each(playlist)('$path', ({ path, episode }) => {
+const folders = import.meta.glob<Record<string, Episode>>('./*/*/index.ts', { eager: true })
+const episodes = Object.entries(folders).map(([file, module]) => ({
+  path: file.slice(2, -'/index.ts'.length),
+  episode: Object.values(module)[0]!,
+}))
+
+/** These run for every episode folder, so a new one is covered as soon as it exists. */
+describe.each(episodes)('$path', ({ path, episode }) => {
   const { script, Scene } = episode
+
+  it('is in the catalog', () => {
+    expect(playlist.find((entry) => entry.path === path)?.episode).toBe(episode)
+  })
 
   it('gives people time to read every line in both languages', () => {
     for (const cue of script.cues) {
@@ -37,4 +49,11 @@ describe.each(playlist)('$path', ({ path, episode }) => {
 it('has unique paths', () => {
   const paths = catalog.flatMap((c) => c.concepts.map((x) => `${c.slug}/${x.slug}`))
   expect(new Set(paths).size).toBe(paths.length)
+})
+
+it('has an icon for every topic', () => {
+  for (const category of catalog) {
+    expect(categoryIcons[category.slug], category.slug).toBeDefined()
+    for (const concept of category.concepts) expect(icons[concept.slug], concept.slug).toBeDefined()
+  }
 })

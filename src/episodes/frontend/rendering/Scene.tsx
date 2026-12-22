@@ -1,13 +1,12 @@
 import { clamp, during, ramp, type Lang } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
-import { CodeCard } from '../../../shop/Code'
 import { Bubble, Cut, Plate, Tally } from '../../../shop/Labels'
 import { color } from '../../../shop/palette'
 import { OWNER, Person } from '../../../shop/People'
 import { Pizza } from '../../../shop/Pizza'
 import { PAVEMENT, Storefront } from '../../../shop/Storefront'
 import type { SceneProps } from '../../types'
-import { code, script } from './script'
+import { script } from './script'
 
 const { at } = script
 const words = {
@@ -44,7 +43,7 @@ export function Scene({ time, lang }: SceneProps) {
     <>
       <Storefront>
         {prices.map((_, i) => (
-          <Tile key={i} index={i} spot={spot(i)} {...tile(i)} glow={i === CHANGED ? Math.max(flash, show('change', 'wipe')) : 0} tag={show('keys', 'code')} />
+          <Tile key={i} index={i} spot={spot(i)} {...tile(i)} glow={i === CHANGED ? Math.max(flash, show('change', 'wipe')) : 0} tag={show('keys', 'cost')} />
         ))}
         {slowWay && wiped > 0 && wiped < 1 && (
           <g transform={`translate(${spongeX} ${200 + Math.sin(time * 8) * 70})`}>
@@ -74,7 +73,6 @@ export function Scene({ time, lang }: SceneProps) {
           <Sketches time={time} w={w} done={patched ? 1 : 0} />
         )}
       </Board>
-      <CodeCard source={code} title="React" opacity={show('code', 'cost')} />
       <Cut time={time} at={[at('sketch')]} />
     </>
   )

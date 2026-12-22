@@ -42,9 +42,6 @@ export const script = buildScript([
     cue('health', 7,
       'It keeps asking each server: “Are you okay?” That is a health check.',
       'Her sunucuya sık sık “İyi misin?” diye sorar. Buna health check denir.'),
-    cue('code', 10,
-      'Here nginx is the host. It knows three servers and shares the work between them.',
-      'Burada kapıdaki kişi nginx. Üç sunucuyu tanır ve işi aralarında paylaştırır.'),
   ]),
   chapter('Where the pizza stops helping', 'Pizza örneği nerede yetmiyor?', [
     cue('memory', 8,

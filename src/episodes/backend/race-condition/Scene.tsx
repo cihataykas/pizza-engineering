@@ -1,6 +1,5 @@
 import { during, ease, mix, ramp, type Lang } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
-import { CodeCard } from '../../../shop/Code'
 import { COUNTER_Y } from '../../../shop/Kitchen'
 import { Bubble, Cut, Mark, Node, Plate } from '../../../shop/Labels'
 import { color, orderColor } from '../../../shop/palette'
@@ -9,7 +8,7 @@ import { Pizza } from '../../../shop/Pizza'
 import { Mozzarella } from '../../../shop/Props'
 import { Room } from '../../../shop/Room'
 import type { SceneProps } from '../../types'
-import { code, script } from './script'
+import { script } from './script'
 
 const { at } = script
 const words = {
@@ -80,7 +79,6 @@ export function Scene({ time, lang }: SceneProps) {
       <Board>
         <Steps time={time} w={w} locked={locked && (time < at('name') || time >= at('recap'))} />
       </Board>
-      <CodeCard source={code} title="SQL" opacity={show('code', 'blind')} size={23} />
       <Cut time={time} at={[at('key'), at('name'), at('recap')]} />
     </>
   )
@@ -122,7 +120,7 @@ function Steps({ time, w, locked }: { time: number; w: (typeof words)[Lang]; loc
         [{ x: 290, text: `${w.see} 1`, on: t('look', 1.5) }, { x: 620, text: w.take, on: t('clash', 1.4) }],
       ]
   const promised = locked ? (replay || time >= at('first') + 3.8 ? 1 : 0) : replay || time >= at('promise') + 0.6 ? 2 : 0
-  const gap = during(script, time, 'gap', 'code')
+  const gap = during(script, time, 'gap', 'blind')
   return (
     <g>
       {gap > 0 && (

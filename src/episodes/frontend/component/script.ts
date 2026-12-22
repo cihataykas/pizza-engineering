@@ -51,9 +51,6 @@ export const script = buildScript([
     cue('nesting', 7,
       'Components can hold other components: a menu holds cards, a card holds a price tag.',
       'Component’ler iç içe olabilir: menüde kartlar, kartta fiyat etiketi var.'),
-    cue('code', 9,
-      'In React, a component is a function. Its props come in, and a piece of the page comes out.',
-      'React’te component bir fonksiyondur. Props girer, sayfanın bir parçası çıkar.'),
   ]),
   chapter('Where the pizza stops helping', 'Pizza örneği nerede yetmiyor?', [
     cue('alive', 8,
