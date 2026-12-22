@@ -1,0 +1,49 @@
+{
+  "question": "Können Fragen entscheiden?",
+  "code": [
+    "Ein Baum wächst aus alten Bestellungen"
+  ],
+  "chapters": [
+    "Welche Pizza?",
+    "Welche Frage ist die beste?",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Ein neuer Gast kann sich nicht entscheiden. Welche Pizza soll der Kellner vorschlagen?",
+    "meat": "Der Kellner stellt eine Frage: Isst du Fleisch? Wenn nicht, passt eine Margherita.",
+    "hot": "Dieser Gast sagt Ja. Also noch eine Frage: Magst du es scharf? Ja! Dann nimm eine Diavola.",
+    "past": "Aber wer sucht die Fragen aus? Wir schauen uns 12 alte Bestellungen an und zählen einfach.",
+    "compare": "Geben wir allen eine Margherita, sind 6 falsch. Fragen wir nach dem Hut: immer noch 6. Fragen wir nach Fleisch: nur 3.",
+    "name": "Das heißt Decision Tree, also Entscheidungsbaum. Alle Gäste starten oben, und jede Antwort ist ein Ast.",
+    "machine": "Ein Computer probiert jede Frage aus und behält die beste. Dann macht er in jeder Gruppe dasselbe.",
+    "explain": "Und du kannst nachlesen, warum er so entschieden hat: isst Fleisch, mag es scharf, also eine Diavola.",
+    "deep": "Aber ein Baum mit zu vielen Fragen lernt nur auswendig: ein Hut, blaue Schuhe, ein Dienstag. Das ist Overfitting.",
+    "forest": "Darum lässt man oft viele verschiedene Bäume wachsen und dann abstimmen. Das ist ein Random Forest.",
+    "recap": "Decision Tree in einem Satz: Stell zuerst die beste Frage, und dann frag weiter."
+  },
+  "words": {
+    "hmm": "Hm…",
+    "askMeat": "Isst du\nFleisch?",
+    "askHot": "Magst du\nes scharf?",
+    "yes": "Ja",
+    "no": "Nein",
+    "yesSay": "Ja!",
+    "meat": "Mag Fleisch?",
+    "hot": "Mag es scharf?",
+    "hat": "Trägt Hut?",
+    "shoes": "Blaue Schuhe?",
+    "day": "Ein Dienstag?",
+    "before": "Keine Frage",
+    "wrong": "Falsche Pizzen",
+    "orders": "12 Bestellungen",
+    "question": "Frage",
+    "answer": "Antwort",
+    "pizza": "Pizza",
+    "tries": "falsch: {n}",
+    "old": "Alte Bestellungen",
+    "fresh": "Neuer Gast",
+    "one": "nur ein Gast",
+    "all": "Für alle"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "question": "É justo fazer as mesmas perguntas?",
+  "code": [
+    "Separe 20 de 100"
+  ],
+  "chapters": [
+    "10 de 10!",
+    "Uma caixa fechada",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "O aprendiz treina com 10 pizzas: pronta ou não pronta? A gente testa com as mesmas 10. Acertou todas!",
+    "new": "Agora a gente traz 10 pizzas novas. Desta vez, só 6 respostas estão certas.",
+    "why": "O primeiro teste era fácil demais. O aprendiz só decorou as respostas.",
+    "box": "Então, antes de começar, a gente mistura 100 fotos e tranca 20 delas numa caixa.",
+    "practice": "O aprendiz treina com as outras 80. A caixa fica fechada.",
+    "exam": "Só no fim a gente abre a caixa. 17 de 20 estão certas. Nesse número dá para confiar.",
+    "name": "Isso é um train and test split. As 80 são o training set, as 20 são o test set.",
+    "computer": "Um computador consegue decorar milhões de exemplos. Só os novos mostram o que ele aprendeu de verdade.",
+    "mix": "Não se esqueça de misturar. Senão, a caixa pode ficar com um tipo só de pizza.",
+    "peek": "E não fique espiando toda hora, senão o teste deixa de ser honesto. Para experimentar, guarde uma terceira parte.",
+    "time": "As coisas mudam com o tempo, como o clima? Então treine com dias antigos e teste com os que vieram depois.",
+    "recap": "Train and test split em uma frase: nunca teste com o que você usou no treino."
+  },
+  "words": {
+    "same": "Mesmas 10",
+    "fresh": "Novas 10",
+    "all": "Tudo certo!",
+    "hm": "Hmm…",
+    "no": "Nº {n}",
+    "ready": "pronta",
+    "seen": "já viu antes",
+    "never": "nunca viu",
+    "photos": "100 fotos",
+    "practise": "Para treinar",
+    "box": "Na caixa",
+    "closed": "Fechada!",
+    "end": "No fim",
+    "remembered": "Decorou",
+    "old": "Exemplos vistos",
+    "news": "Exemplos novos",
+    "little": "diz pouco",
+    "learned": "mostra o que ele aprendeu",
+    "unmixed": "Sem misturar",
+    "mixed": "Misturado",
+    "peeks": "Espiou",
+    "honest": "É honesto?",
+    "third": "para experimentar",
+    "earlier": "dias antigos",
+    "later": "dias seguintes",
+    "day": "Dia",
+    "train": "Treino",
+    "exam": "Teste"
+  }
+}

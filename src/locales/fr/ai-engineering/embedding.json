@@ -1,0 +1,60 @@
+{
+  "question": "Quelle pizza a presque le même goût ?",
+  "code": [
+    "Trouver le sens le plus proche"
+  ],
+  "chapters": [
+    "Une autre comme ça",
+    "La carte des goûts",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Ada adore la Volcan, mais elle est épuisée. Quelle pizza a presque le même goût ?",
+    "names": "Les noms n’aident pas. Volcan et Dragon, ça ne se ressemble pas, mais les deux sont épicées.",
+    "taste": "Alors on goûte chaque pizza et on note deux nombres : un pour l’épicé, un pour le fromage.",
+    "place": "La Volcan a 8 et 3. Ces deux nombres sont aussi un endroit sur une carte.",
+    "near": "Les pizzas qui se ressemblent sont proches. On mesure : la plus proche est la Dragon. Et elle plaît à Ada !",
+    "name": "Ça s’appelle un embedding : une liste de nombres qui est aussi un endroit sur une carte.",
+    "meaning": "Ça marche aussi pour le sens. « J’ai faim » est près de « Passons à table », sans un seul mot en commun.",
+    "model": "C’est un modèle entraîné qui trouve ces nombres. Pas deux, mais des centaines ou des milliers par texte.",
+    "nameless": "Nos nombres ont un nom, comme « épicé ». Dans un vrai embedding, un nombre tout seul n’a pas de nom simple.",
+    "similar": "Et proche veut dire semblable, pas pareil. « Four allumé » est tout près de « Four éteint ».",
+    "recap": "Embedding en une phrase : transforme le sens en un endroit, puis regarde qui habite à côté."
+  },
+  "words": {
+    "volcano": "Volcan",
+    "dragon": "Dragon",
+    "sunny": "Soleil",
+    "garden": "Jardin",
+    "cloud": "Nuage",
+    "more": "Une autre\ncomme ça !",
+    "soldOut": "épuisée",
+    "name": "Nom",
+    "taste": "Goût",
+    "hot": "épicé",
+    "spicy": "épicé",
+    "cheesy": "fromage",
+    "yum": "J’aime bien !",
+    "away": "Distance",
+    "hungry": "J’ai faim",
+    "eat": "Passons à table",
+    "rain": "Il pleut",
+    "bike": "Mon vélo est rouge",
+    "shared": "Mots communs : 0",
+    "near": "Proche",
+    "text": "Texte",
+    "model": "Modèle",
+    "ours": "Notre carte",
+    "real": "Vrai modèle",
+    "example": "par exemple",
+    "numbers": "nombres",
+    "on": "Four allumé",
+    "off": "Four éteint",
+    "similar": "Semblable",
+    "same": "Pareil",
+    "meaning": "Sens",
+    "place": "Endroit",
+    "neighbors": "Voisins"
+  }
+}

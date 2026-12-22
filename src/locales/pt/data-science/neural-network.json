@@ -1,0 +1,55 @@
+{
+  "question": "Como chefs simples resolvem algo difícil?",
+  "code": [
+    "A mesma neural network pequenininha em PyTorch"
+  ],
+  "chapters": [
+    "Isto é uma pizza?",
+    "Filas de chefs",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Esta é a foto de uma pizza? Você sabe na hora. Mas como você sabe?",
+    "dots": "Para um computador, uma foto são só pontinhos. Um chef simples fica perdido aqui.",
+    "first": "Então a gente precisa de mais chefs. A primeira fila percebe coisinhas: uma curva, um ponto vermelho, algo amarelo.",
+    "middle": "A fila seguinte junta tudo: um círculo, uma rodela de tomate, queijo derretido.",
+    "last": "O último chef escuta todos e diz: pizza, 92% de certeza!",
+    "add": "Ninguém aqui é gênio. Cada chef só soma o que escuta, e algumas vozes são mais altas.",
+    "wrong": "No começo eles eram ruins nisso. Uma bola vermelha? 86% pizza! Depois de cada erro, a gente mudou um pouco as vozes.",
+    "name": "Isso é uma neural network. Cada chef é um neuron, o volume de uma voz é um weight, e cada fila é uma layer.",
+    "deep": "Com muitas layers, vira deep learning. E o gradient descent diz como mudar cada weight.",
+    "clues": "A gente deu a cada chef uma tarefa clara. Layers de verdade acham as próprias pistas, muitas difíceis de explicar.",
+    "brain": "A ideia vem do cérebro, mas isso não é um cérebro. Para você, bastam algumas pizzas. Ela costuma precisar de milhares.",
+    "recap": "Neural network em uma frase: muitos ajudantes simples, fila após fila, resolvem algo difícil."
+  },
+  "words": {
+    "pizza": "Pizza!",
+    "how": "Mas como?",
+    "lost": "Não faço ideia…",
+    "clues": [
+      "curva",
+      "vermelho",
+      "amarelo"
+    ],
+    "parts": [
+      "círculo",
+      "tomate",
+      "queijo"
+    ],
+    "sign": "pizza?",
+    "sure": "Pizza?",
+    "voice": "Volume",
+    "practice": "Depois do treino",
+    "cook": "chef",
+    "loud": "volume",
+    "row": "fila",
+    "you": "Você",
+    "it": "Network",
+    "few": "algumas",
+    "many": "milhares",
+    "less": "cada vez melhor",
+    "dots": "vermelho, verde, azul",
+    "clue": "Pista {n}"
+  }
+}

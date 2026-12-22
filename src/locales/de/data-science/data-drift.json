@@ -1,0 +1,54 @@
+{
+  "question": "Warum wurde der gute Tipp schlechter?",
+  "code": [
+    "Auf die Fehler achten, dann vorsichtig tauschen"
+  ],
+  "chapters": [
+    "Ein guter Tipp wird schlecht",
+    "Beobachten und reparieren",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Ein Modell tippt, wie viel Teig wir brauchen: 30 Kilo am Tag. Den ganzen Sommer passt das fast genau.",
+    "school": "Dann macht nebenan eine Schule auf. Mittags wollen viele Kinder kleine Pizzen.",
+    "out": "Jetzt ist der Teig zu früh alle. Keiner hat das Modell angefasst, aber sein Tipp ist schlechter geworden.",
+    "watch": "Also schreiben wir jede Woche den Fehler auf: 4 Kilo, 8, 11. Zweimal hintereinander mehr als 5? Dann läutet eine Glocke.",
+    "train": "Wir sammeln neue Wochen, in denen es die Schule schon gibt, und trainieren das Modell noch mal.",
+    "test": "Erst ein Test mit einer Woche, die es nie gesehen hat. Das alte Modell liegt um 11 daneben, das neue nur um 1. Tauschen!",
+    "name": "Das heißt Data Drift. Das Modell ist gleich geblieben, aber die Welt hat sich geändert.",
+    "real": "Das passiert vielen Modellen. Spam denkt sich neue Tricks aus, und Leute kaufen neue Dinge.",
+    "unseen": "Wir sehen die Schule aus dem Fenster. Ein Computer sieht nur Zahlen, die sich langsam verschieben.",
+    "rain": "Und nicht jede schlechte Woche ist Drift. Vielleicht regnet es eine Woche, und dann ist alles wieder gut.",
+    "broken": "Trainier also nicht blind drauflos. Ist die Waage kaputt, lernt das Modell nur Unsinn.",
+    "recap": "Data Drift in einem Satz: Die Welt ändert sich, also braucht ein Modell Pflege, genau wie ein Ofen."
+  },
+  "words": {
+    "kilos": "{n} kg",
+    "perfect": "Passt genau!",
+    "school": "Schule",
+    "gone": "Alles weg?!",
+    "hungry": "Und wir?",
+    "needed": "gebraucht",
+    "guess": "Tipp",
+    "week": "Woche {n}",
+    "weeks": "Woche",
+    "miss": "Fehler",
+    "limit": "Grenze: {n} kg",
+    "twice": "Zweimal!",
+    "old": "Alt",
+    "fresh": "Neu",
+    "same": "Modell: alt",
+    "changed": "Welt: neu",
+    "caught": "Spam",
+    "trick": "neuer Trick",
+    "before": "früher",
+    "now": "heute",
+    "see": "Die Schule!",
+    "numbers": "Nur Zahlen",
+    "rain": "Nur Regen",
+    "nothing": "Keine Glocke",
+    "broken": "Waage kaputt",
+    "learned": "lernt"
+  }
+}

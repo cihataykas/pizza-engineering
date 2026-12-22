@@ -1,0 +1,58 @@
+{
+  "question": "La glace fait-elle vendre des pizzas ?",
+  "code": [
+    "À quel point deux choses bougent-elles ensemble ?"
+  ],
+  "chapters": [
+    "Deux choses montent",
+    "Un camion de glaces",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Chaque soir, on note combien de glaces et de pizzas on vend.",
+    "dots": "Chaque point est un soir. Les jours où on vend plus de glaces, on vend aussi plus de pizzas.",
+    "idea": "Alors le patron se dit : si je vends plus de glaces, je vendrai plus de pizzas !",
+    "truck": "Un camion entier de glaces arrive, presque gratuites. Mais il fait froid ce jour-là.",
+    "nothing": "Les glaces sont parties, mais on ne vend presque pas de pizzas. Le plan n’a pas marché.",
+    "hidden": "Qu’est-ce qu’on a oublié ? La météo ! Les soirs chauds, plus de gens sortent, et ils achètent les deux.",
+    "name": "Deux choses qui changent ensemble : c’est la correlation. Une chose qui provoque l’autre : c’est la causation.",
+    "computer": "Un ordinateur trouve des correlations dans des millions de nombres. Mais les nombres seuls ne disent pas pourquoi.",
+    "test": "Pour le savoir, change exprès une seule chose, garde tout le reste pareil, et compare.",
+    "useful": "Une correlation reste utile. 30 glaces vendues ? Alors prévois environ 45 pizzas.",
+    "reasons": "Mais dans la vraie vie, il y a plein de raisons à la fois, et certaines restent cachées. Parfois, c’est juste le hasard.",
+    "recap": "Correlation et causation en une phrase : monter ensemble ne prouve pas que l’un provoque l’autre."
+  },
+  "words": {
+    "ice": "Glaces",
+    "pizza": "Pizzas",
+    "icesSold": "Glaces vendues",
+    "pizzasSold": "Pizzas vendues",
+    "evening": "Soir {n}",
+    "sellMore": "Encore des\nglaces !",
+    "free": "C’est donné !",
+    "brr": "Brrr !",
+    "hoped": "espéré",
+    "real": "réel",
+    "why": "Pourquoi ?",
+    "cold": "Soir froid",
+    "warm": "Soir chaud",
+    "together": "montent ensemble",
+    "leads": "provoque l’autre",
+    "guests": "Plus de monde",
+    "withIce": "Avec glaces",
+    "without": "Sans glaces",
+    "same": "le même soir",
+    "almost": "presque pareil",
+    "computer": "Ordinateur",
+    "moves": "Qu’est-ce qui va ensemble ?",
+    "reason": "Cause ?",
+    "expect": "prévois",
+    "roughly": "environ {n}",
+    "weather": "Météo",
+    "holiday": "Vacances",
+    "match": "Foot",
+    "luck": "Hasard",
+    "hidden": "Caché"
+  }
+}

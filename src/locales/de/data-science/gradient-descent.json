@@ -1,0 +1,50 @@
+{
+  "question": "Wie findest du die beste Einstellung für den Ofen?",
+  "code": [
+    "Zehn kleine Schritte nach unten"
+  ],
+  "chapters": [
+    "Ein Drehknopf ohne Rezept",
+    "Ein Spaziergang im Nebel",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Der neue Ofen hat einen großen Drehknopf. Wo ist die beste Stelle? Das weiß keiner.",
+    "score": "Also schreiben wir nach jeder Pizza auf, wie schlecht sie ist. Diese blasse hier bekommt 53.",
+    "fog": "Stell dir ein Tal vor. Links und rechts ist der Knopf, und ganz unten ist die beste Pizza.",
+    "feel": "Das Tal ist voller Nebel. Aber die Füße spüren, wo es nach unten geht.",
+    "step": "Also mach einen Schritt nach unten und spür wieder nach. Von 53 auf 21, dann 9, dann 5.",
+    "big": "Sind die Schritte zu groß, springst du über die tiefste Stelle hinweg, immer hin und her.",
+    "small": "Sind sie zu klein, bist du nach zehn Schritten kaum vom Fleck gekommen.",
+    "name": "Das ist Gradient Descent. Wie schlecht es ist, heißt Loss. Die Learning Rate sagt, wie groß die Schritte sind.",
+    "millions": "Ein echtes Modell hat Millionen Knöpfe. Der Computer rechnet für jeden aus, wo es nach unten geht, und dreht alle ein bisschen.",
+    "try": "Bei einem Knopf könntest du einfach 12 Pizzen backen und alles ausprobieren. Bei 6 Knöpfen brauchst du fast 3 Millionen.",
+    "hollow": "Und im Nebel bleibst du vielleicht in einer kleinen Mulde stehen. Das tiefere Tal liegt hinter dem Hügel.",
+    "recap": "Gradient Descent in einem Satz: Spür, wo es nach unten geht, mach einen kleinen Schritt, und noch mal."
+  },
+  "words": {
+    "where": "Wo?",
+    "knob": "Knopf",
+    "bad": "Wie schlecht?",
+    "perfect": "super",
+    "awful": "eklig",
+    "best": "beste Pizza",
+    "step": "Nr.",
+    "start": "Start",
+    "down": "runter",
+    "again": "Ups!",
+    "slow": "Immer noch hier…",
+    "good": "Passend",
+    "big": "Zu groß",
+    "small": "Zu klein",
+    "after": "Nach Schritt 10",
+    "knobs": "{n} Knöpfe",
+    "one": "1 Knopf",
+    "pizzas": "Pizzen",
+    "here": "Ist es hier?",
+    "lower": "noch tiefer",
+    "all": "alle zugleich",
+    "home": "Genau hier!"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "question": "Wie viel passt auf die Theke?",
+  "code": [
+    "Was kommt auf die Theke?"
+  ],
+  "chapters": [
+    "Ein langer Abend",
+    "Behalte, was wichtig ist",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Ada sagt zum Roboter: Für mich bitte ohne Nüsse! Der Roboter legt einen Zettel auf die Theke.",
+    "fill": "Der Abend geht weiter. Mit jeder neuen Bestellung liegt ein Zettel mehr auf der Theke.",
+    "fall": "Nur sechs Zettel haben Platz. Kommt ein neuer dazu, fällt der älteste herunter.",
+    "oops": "Ada bestellt noch mal, und der Roboter streut Nüsse drauf! Er weiß nur, was auf der Theke liegt.",
+    "short": "Eine Lösung: Mach aus den alten Zetteln eine Kurzform. „Ohne Nüsse“ steht immer noch drauf.",
+    "fetch": "Noch eine Lösung: Leg alte Zettel in eine Schublade und hol nur den zurück, den du brauchst.",
+    "name": "Die Theke ist das Context Window: der ganze Text, den ein Modell auf einmal sieht, auch seine eigene Antwort.",
+    "memory": "Von einem Besuch zum nächsten merkt es sich nichts. Die App muss die Zettel jedes Mal neu auf die Theke legen.",
+    "tokens": "In echt zählt man Tokens, keine Zettel. Sind es zu viele, muss die App etwas weglassen, sonst kommt ein Fehler.",
+    "bigger": "Eine größere Theke hilft, kostet aber mehr. Und einen Zettel in der Mitte kann der Roboter trotzdem übersehen.",
+    "recap": "Context Window in einem Satz: Was nicht auf der Theke liegt, weiß das Modell nicht."
+  },
+  "words": {
+    "notes": [
+      "Ada:\nohne Nüsse",
+      "Leo:\nOliven",
+      "Mia:\n2 Pizzen",
+      "Efe:\nCola",
+      "Ben:\nBasilikum",
+      "Zoe:\n1 große",
+      "Can:\nKäse",
+      "Ali:\nto go"
+    ],
+    "ask": "Ohne Nüsse,\nbitte!",
+    "said": "Ich sagte\nohne Nüsse!",
+    "again": "Eine Pizza,\nbitte!",
+    "who": "Wer bist\ndu?",
+    "counter": "Auf der Theke",
+    "floor": "Am Boden",
+    "summary": "Kurzform:\nohne Nüsse",
+    "short": "Kurzform",
+    "drawer": "Schublade",
+    "rules": "Regeln",
+    "notesWord": "Zettel",
+    "question": "Frage",
+    "answer": "Antwort",
+    "visit": "Besuch",
+    "app": "App",
+    "nothing": "nichts",
+    "window": "Fenster",
+    "drop": "App lässt die alten weg",
+    "error": "Fehler: zu lang",
+    "cost": "Kosten",
+    "seen": "Gesehen",
+    "knows": "das Modell weiß es",
+    "unknown": "das Modell weiß es nicht",
+    "on": "Auf der Theke",
+    "off": "Nicht darauf"
+  }
+}

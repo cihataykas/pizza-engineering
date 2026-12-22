@@ -1,0 +1,56 @@
+{
+  "question": "Ele só sabe falar?",
+  "code": [
+    "O modelo pede, o programa decide"
+  ],
+  "chapters": [
+    "Ele só fala",
+    "Uma ficha de papel",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Mia pergunta: ainda tem cogumelo? O robô fala muito bem.",
+    "blind": "Mas ele não consegue olhar a despensa, nem mesmo o relógio. Só consegue chutar.",
+    "list": "Então a gente dá a ele uma lista de ferramentas, as tools: ver o estoque, ver a hora, chamar a entrega.",
+    "slip": "O robô escolhe uma e escreve uma ficha: ver o estoque, cogumelos.",
+    "run": "O ajudante da pizzaria pega a ficha, vai até a despensa e conta: 3 caixas.",
+    "answer": "O resultado volta para o robô. Agora ele pode dizer: sim, 3 caixas!",
+    "name": "Isso é tool use. O modelo pede, seu programa faz o trabalho e manda o resultado de volta.",
+    "loop": "Isso pode dar muitas voltas: uma ficha, um retorno, outra ficha, até a resposta ficar pronta.",
+    "decide": "O modelo nunca abre uma porta sozinho, e pode pedir a coisa errada. Seu programa pode dizer não.",
+    "risky": "Algumas ferramentas são arriscadas: gastam dinheiro ou apagam coisas. Antes, uma pessoa tem que dizer sim.",
+    "recap": "Tool use em uma frase: o modelo pede, seu programa decide e faz."
+  },
+  "words": {
+    "ask": "Ainda tem\ncogumelo?",
+    "hello": "Olá! Como\nposso ajudar?",
+    "guess": "Talvez… 7?",
+    "yes": "Sim, 3 caixas!",
+    "store": "Despensa",
+    "talk": "Falar",
+    "stock": "Ver estoque",
+    "clock": "Ver a hora",
+    "courier": "Chamar entrega",
+    "tools": "Tools",
+    "mushrooms": "cogumelos",
+    "result": "Retorno",
+    "boxes": "3 caixas",
+    "model": "Modelo",
+    "program": "Seu programa",
+    "asks": "pede",
+    "does": "faz",
+    "slip": "Ficha",
+    "answer": "Resposta",
+    "safe": "Abrir cofre",
+    "no": "Não!",
+    "risky": "gasta grana",
+    "free": "só olha",
+    "person": "Pessoa",
+    "may": "Posso chamar?",
+    "go": "Pode sim!",
+    "both": "decide e faz",
+    "act": "Faz",
+    "time": "19:30"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "question": "Sait-il seulement parler ?",
+  "code": [
+    "Le modèle demande, le programme décide"
+  ],
+  "chapters": [
+    "Il ne sait que parler",
+    "Un petit ticket",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Mia demande : il reste des champignons ? Pour parler, le robot est très fort.",
+    "blind": "Mais il ne peut pas aller voir dans la réserve, ni même regarder l’heure. Il peut seulement deviner.",
+    "list": "Alors on lui donne une liste d’outils : voir le stock, lire l’heure, appeler le livreur.",
+    "slip": "Le robot en choisit un et écrit un ticket : voir le stock, champignons.",
+    "run": "L’assistant de la pizzeria prend le ticket, va dans la réserve et compte : 3 boîtes.",
+    "answer": "Le résultat revient au robot. Maintenant, il peut dire : oui, 3 boîtes !",
+    "name": "C’est le tool use. Le modèle demande, ton programme fait le travail et renvoie le résultat.",
+    "loop": "Ça peut tourner plusieurs fois : un ticket, un résultat, un autre ticket, jusqu’à la réponse.",
+    "decide": "Le modèle n’ouvre jamais une porte lui-même, et il peut demander une bêtise. Ton programme a le droit de dire non.",
+    "risky": "Certains outils sont risqués : ils coûtent de l’argent ou effacent des choses. Là, un humain doit d’abord dire oui.",
+    "recap": "Tool use en une phrase : le modèle demande, ton programme décide et agit."
+  },
+  "words": {
+    "ask": "Il reste des\nchampignons ?",
+    "hello": "Bonjour !\nJe vous aide ?",
+    "guess": "Euh… 7 ?",
+    "yes": "Oui, 3 boîtes !",
+    "store": "Réserve",
+    "talk": "Parler",
+    "stock": "Voir le stock",
+    "clock": "Lire l’heure",
+    "courier": "Appel livreur",
+    "tools": "Outils",
+    "mushrooms": "champignons",
+    "result": "Résultat",
+    "boxes": "3 boîtes",
+    "model": "Modèle",
+    "program": "Ton programme",
+    "asks": "demande",
+    "does": "le fait",
+    "slip": "Ticket",
+    "answer": "Réponse",
+    "safe": "Le coffre",
+    "no": "Non !",
+    "risky": "coûte cher",
+    "free": "regarde juste",
+    "person": "Humain",
+    "may": "Je peux ?",
+    "go": "Vas-y !",
+    "both": "décide et agit",
+    "act": "Action",
+    "time": "19:30"
+  }
+}

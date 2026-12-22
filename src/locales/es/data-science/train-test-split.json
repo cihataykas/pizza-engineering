@@ -1,0 +1,56 @@
+{
+  "question": "¿Es justo hacer las mismas preguntas?",
+  "code": [
+    "Aparta 20 de 100"
+  ],
+  "chapters": [
+    "¡10 de 10!",
+    "Una caja cerrada",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "El aprendiz practica con 10 pizzas: ¿lista o aún no? Le ponemos un examen con las mismas 10. ¡Todo bien!",
+    "new": "Ahora traemos 10 pizzas nuevas. Esta vez, solo acierta 6.",
+    "why": "El primer examen era demasiado fácil. El aprendiz solo recordaba las respuestas.",
+    "box": "Así que, antes de empezar, mezclamos 100 fotos y guardamos 20 en una caja con llave.",
+    "practice": "El aprendiz practica con las otras 80. La caja sigue cerrada.",
+    "exam": "Solo la abrimos al final. Acierta 17 de 20. En ese número sí podemos confiar.",
+    "name": "Esto es un train and test split. Las 80 son el training set, y las 20, el test set.",
+    "computer": "Una computadora puede recordar millones de ejemplos. Solo los nuevos muestran lo que de verdad aprendió.",
+    "mix": "No te olvides de mezclar. Si no, en la caja puede quedar un solo tipo de pizza.",
+    "peek": "Y no mires la caja una y otra vez, o el examen deja de ser justo. Para ir probando, guarda una tercera parte.",
+    "time": "¿Las cosas cambian con el tiempo, como el clima? Practica con días viejos y haz el examen con días más nuevos.",
+    "recap": "Train and test split en una frase: nunca hagas el examen con lo que ya practicaste."
+  },
+  "words": {
+    "same": "Mismas 10",
+    "fresh": "10 nuevas",
+    "all": "¡Todo bien!",
+    "hm": "Mmm…",
+    "no": "Nº {n}",
+    "ready": "lista",
+    "seen": "ya la vio",
+    "never": "nunca vista",
+    "photos": "100 fotos",
+    "practise": "Para practicar",
+    "box": "En la caja",
+    "closed": "¡Cerrada!",
+    "end": "Al final",
+    "remembered": "De memoria",
+    "old": "Ya vistos",
+    "news": "Nuevos",
+    "little": "dice muy poco",
+    "learned": "muestra lo que aprendió",
+    "unmixed": "Sin mezclar",
+    "mixed": "Mezcladas",
+    "peeks": "Miradas",
+    "honest": "¿Es justo?",
+    "third": "para ir probando",
+    "earlier": "días viejos",
+    "later": "días más nuevos",
+    "day": "Día",
+    "train": "Practicar",
+    "exam": "Examen"
+  }
+}

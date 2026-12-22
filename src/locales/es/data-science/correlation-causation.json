@@ -1,0 +1,58 @@
+{
+  "question": "¿El helado hace vender pizza?",
+  "code": [
+    "¿Qué tanto se mueven juntas dos cosas?"
+  ],
+  "chapters": [
+    "Dos cosas que suben",
+    "Un camión lleno de helado",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Cada noche anotamos cuántos helados y cuántas pizzas vendemos.",
+    "dots": "Cada punto es una noche. Los días de más helado, también vendemos más pizza.",
+    "idea": "Entonces el dueño piensa: si vendo más helado, ¡venderé más pizza!",
+    "truck": "Llega un camión entero de helado, casi gratis. Pero hace frío.",
+    "nothing": "El helado se acaba, pero casi no vendemos pizza. El plan no funcionó.",
+    "hidden": "¿Qué se nos escapó? ¡El clima! Las noches cálidas sale más gente, y compra las dos cosas.",
+    "name": "Dos cosas que cambian juntas: eso es correlation. Una cosa que hace que pase la otra: eso es causation.",
+    "computer": "Una computadora encuentra correlations en millones de números. Pero los números solos no le dicen por qué.",
+    "test": "Para saberlo, cambia una sola cosa a propósito, deja igual lo demás y compara.",
+    "useful": "Aun así, la correlation es útil. ¿30 helados vendidos? Entonces espera unas 45 pizzas.",
+    "reasons": "Pero en la vida real hay muchas razones a la vez, y algunas no se ven. A veces es pura suerte.",
+    "recap": "Correlation y causation en una frase: que dos cosas suban juntas no prueba que una cause la otra."
+  },
+  "words": {
+    "ice": "Helado",
+    "pizza": "Pizza",
+    "icesSold": "Helados vendidos",
+    "pizzasSold": "Pizzas vendidas",
+    "evening": "Noche {n}",
+    "sellMore": "¡Más\nhelado!",
+    "free": "¡Casi gratis!",
+    "brr": "¡Brrr!",
+    "hoped": "lo esperado",
+    "real": "real",
+    "why": "¿Y por qué?",
+    "cold": "Noche fría",
+    "warm": "Noche cálida",
+    "together": "suben juntas",
+    "leads": "hace que pase",
+    "guests": "Más clientes",
+    "withIce": "Con helado",
+    "without": "Sin helado",
+    "same": "la misma noche",
+    "almost": "casi igual",
+    "computer": "Computadora",
+    "moves": "¿Qué cambia a la vez?",
+    "reason": "¿Y eso?",
+    "expect": "espera",
+    "roughly": "unas {n}",
+    "weather": "Clima",
+    "holiday": "Fiesta",
+    "match": "Fútbol",
+    "luck": "Suerte",
+    "hidden": "Oculto"
+  }
+}

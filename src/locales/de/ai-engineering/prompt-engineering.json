@@ -1,0 +1,86 @@
+{
+  "question": "Warum hat er die falsche Pizza gemacht?",
+  "code": [
+    "Eine klare Bestellung, mit mehreren Gästen getestet"
+  ],
+  "chapters": [
+    "Mach eine tolle Pizza",
+    "Eine klare Bestellung",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Ada sagt zum Roboter: Mach eine tolle Pizza! Was soll da schon schiefgehen?",
+    "five": "Wir fragen fünfmal und bekommen fünf verschiedene Pizzen. Eine ist riesig. Auf einer liegt Fisch.",
+    "why": "„Toll“ kann hundert Dinge heißen. Der Roboter weiß nicht, was du meinst. Also rät er.",
+    "who": "Also schreiben wir mehr: für Efe, sechs Jahre alt. Eine kleine Pizza. Nicht scharf, kein Fisch.",
+    "example": "Dazu kommt ein Beispiel: wie die Pizza letzte Woche. Und wie sie kommen soll: in sechs Stücken.",
+    "better": "Wir fragen wieder fünfmal. Jetzt sind vier von fünf so, wie wir sie wollten.",
+    "name": "Das ist Prompt Engineering. Ein Prompt ist der Text, den du dem Modell gibst, bevor es antwortet.",
+    "parts": "In einem guten Prompt steht: für wen, was, welche Grenzen, ein Beispiel und die Form der Antwort.",
+    "test": "Probier ihn dann mit mehreren Bestellungen aus, nicht nur mit einer. Eine gute Antwort kann auch Glück sein.",
+    "ask": "Ein echter Koch würde nachfragen: Wie groß denn? Ein Modell rät oft einfach.",
+    "magic": "Und einen Zauberspruch gibt es nicht. Klare Worte helfen, aber sie garantieren keine gute Antwort.",
+    "recap": "Prompt Engineering in einem Satz: Sag klar, was du willst, und teste es dann."
+  },
+  "words": {
+    "nice": "Mach eine\ntolle Pizza!",
+    "niceLine": "Mach eine tolle Pizza",
+    "title": "Zettel",
+    "order": [
+      "Für Efe, sechs Jahre alt",
+      "Eine kleine Pizza",
+      "Nicht scharf, kein Fisch",
+      "Wie die Pizza letzte Woche",
+      "In 6 Stücken"
+    ],
+    "parts": [
+      "Für wen",
+      "Was",
+      "Grenzen",
+      "Beispiel",
+      "Form"
+    ],
+    "vague": [
+      "riesig",
+      "mit Fisch",
+      "scharf",
+      "4 Stücke",
+      "ohne Käse"
+    ],
+    "wrong": "8 Stücke",
+    "word": "toll",
+    "means": [
+      "groß?",
+      "scharf?",
+      "billig?",
+      "hübsch?",
+      "für Kinder?"
+    ],
+    "model": "Modell",
+    "answer": "Antwort",
+    "letter": [
+      "Für Eltern mit wenig Zeit",
+      "Kürze diesen Brief",
+      "Höchstens 3 Sätze",
+      "Beispiel: „Ausflug Freitag, 9 Uhr …“",
+      "Als Liste"
+    ],
+    "one": "1 Zettel",
+    "five": "5 Zettel",
+    "luck": "Glück?",
+    "please": "Eine Pizza,\nbitte!",
+    "big": "Wie groß?",
+    "done": "Fertig!",
+    "cook": "Koch",
+    "robot": "Roboter",
+    "asks": "fragt nach",
+    "guesses": "rät",
+    "magic": "Zauberspruch",
+    "words": "Klare Worte",
+    "say": "Klar sagen",
+    "test": "Testen",
+    "fix": "Verbessern",
+    "yum": "Lecker!"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "question": "Peut-on lui apprendre notre style ?",
+  "code": [
+    "Deux des 200 exemples"
+  ],
+  "chapters": [
+    "Pas notre style",
+    "L’entraînement",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Notre chef robot est bon, mais il parle comme une lettre officielle. Chez nous, c’est court et chaleureux.",
+    "note": "On peut expliquer notre style à chaque fois. Ça marche, mais la note devient de plus en plus longue.",
+    "practice": "Alors le robot s’entraîne, avec 200 exemples de nos réponses aux clients.",
+    "after": "Maintenant, il répond tout seul dans notre style. Plus besoin de le lui dire à chaque fois.",
+    "name": "Ça s’appelle le fine-tuning : entraîner encore un peu un modèle déjà prêt, avec tes propres exemples.",
+    "computer": "Un modèle est plein de nombres. Les exemples les changent un tout petit peu, et ça devient une habitude.",
+    "facts": "C’est bien pour les habitudes, pas pour le menu du jour. Pour ce qui change, utilise le RAG : cherche, puis réponds.",
+    "compare": "Essaie toujours d’abord un meilleur prompt. Il manque des infos ? RAG. Le style ne va toujours pas ? Alors fine-tuning.",
+    "bad": "De mauvais exemples donnent de mauvaises habitudes. S’ils sont impolis, le robot le devient aussi.",
+    "worse": "Et il peut devenir moins bon pour d’autres tâches. Mesure donc avant et après, avec des evals.",
+    "recap": "Fine-tuning en une phrase : s’entraîner avec des exemples jusqu’à en faire une habitude."
+  },
+  "words": {
+    "stiff": "Cher client,\nvotre commande\nest disponible.",
+    "ours": "Pizza prête !\nViens vite !",
+    "robot": "Robot",
+    "shop": "Chez nous",
+    "note": "Notre style",
+    "noteWord": "note",
+    "question": "question",
+    "again": "Ma pizza\nest prête ?",
+    "examples": "Exemples",
+    "of": "{n} / {all}",
+    "ask": "Question",
+    "model": "Modèle",
+    "hundred": "{n} exemples",
+    "ready": "Modèle prêt",
+    "mine": "Notre modèle",
+    "numbers": "Nombres du modèle",
+    "today": "Ce soir",
+    "look": "Je regarde\nle menu !",
+    "habit": "Habitude, style",
+    "menu": "Menu du jour",
+    "tell": "Le dire à\nchaque fois",
+    "find": "Chercher\nd’abord",
+    "train": "Créer une\nhabitude",
+    "first": "essaie d’abord",
+    "facts": "infos manquantes",
+    "style": "mauvais style",
+    "rude": "Vous voulez\nquoi ?!",
+    "rudeCards": "Textes impolis",
+    "rudeRobot": "Robot impoli",
+    "before": "avant",
+    "after": "après",
+    "ourStyle": "Notre style",
+    "other": "Autres tâches",
+    "practice": "Exercices",
+    "becomes": "Habitude"
+  }
+}

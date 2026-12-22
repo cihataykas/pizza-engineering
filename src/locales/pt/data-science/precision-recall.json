@@ -1,0 +1,56 @@
+{
+  "question": "Quando um alarme é um bom alarme?",
+  "code": [
+    "Dois números para um alarme"
+  ],
+  "chapters": [
+    "Uma câmera no forno",
+    "Conte os alarmes",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Uma câmera vigia o forno. Quando ela acha que uma pizza está queimando, toca um sino.",
+    "hundred": "Hoje a gente assa 100 pizzas, e 10 delas queimam de verdade.",
+    "first": "O alarme 1 toca 20 vezes e acha 9 das 10 pizzas queimadas. Ótimo!",
+    "ignore": "Mas em 11 vezes não tinha nada queimando. Depois de um tempo, o chef nem liga mais.",
+    "second": "O alarme 2 é mais cuidadoso. Toca 5 vezes, sempre certo, mas deixa passar 5 pizzas queimadas.",
+    "never": "E um alarme que nunca toca? Ele acerta em 90 de 100 pizzas e mesmo assim não serve para nada!",
+    "recall": "Quantas das pizzas queimadas ele achou? Isso é recall. No alarme 1, 90%.",
+    "precision": "Quantos dos alarmes eram de verdade? Isso é precision. No alarme 1, só 45%.",
+    "level": "Os dois são a mesma câmera, com níveis de alarme diferentes. Mude o nível e, em geral, um número sobe e o outro desce.",
+    "cost": "Uma pizza queimada é um probleminha. Um incêndio que ninguém viu, não. Então o alarme de incêndio pode tocar demais.",
+    "spam": "Já um filtro de spam não pode jogar fora uma carta de verdade. Então ele precisa ter muita certeza.",
+    "recap": "Precision e recall em uma frase: os alarmes eram de verdade, e a gente achou tudo?"
+  },
+  "words": {
+    "pizzas": "Pizzas",
+    "burnt": "Queimou",
+    "rings": "Tocou",
+    "found": "Achou",
+    "nothing": "À toa",
+    "missed": "Perdeu",
+    "right": "Acertou",
+    "of": "{a} de {b}",
+    "again": "De novo?!",
+    "caught": "Peguei!",
+    "silent": "Nem tocou?",
+    "zzz": "Zzz…",
+    "alarm": "Alarme {n}",
+    "all": "Achou todas?",
+    "real": "Eram de verdade?",
+    "fine": "parece boa",
+    "dark": "parece queimada",
+    "level": "Nível do alarme",
+    "toast": "É só torrada!",
+    "safe": "Melhor prevenir!",
+    "inbox": "Entrada",
+    "phew": "Ufa!",
+    "fireNothing": "Toca à toa",
+    "fireMissed": "Não vê o incêndio",
+    "spamIn": "Entra spam",
+    "spamLost": "Perde uma carta",
+    "small": "chato",
+    "big": "péssimo"
+  }
+}

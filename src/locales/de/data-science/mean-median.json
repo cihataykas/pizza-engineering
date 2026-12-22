@@ -1,0 +1,52 @@
+{
+  "question": "Wie groß ist eine normale Bestellung?",
+  "code": [
+    "Gleich verteilen oder die Mitte nehmen"
+  ],
+  "chapters": [
+    "Eine große Party",
+    "Die in der Mitte",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Heute haben wir sieben Bestellungen. Sechs sind klein, und eine Party will 50 Pizzen.",
+    "question": "Die Chefin fragt: Wie viele Pizzen hat eine normale Bestellung?",
+    "mean": "Erste Idee: Wir verteilen alle Pizzen gleich. 63 Pizzen, 7 Bestellungen. Das sind 9 für jede.",
+    "nobody": "Aber schau: 9 hat keiner bestellt! Eine einzige große Party hat die Zahl hochgezogen.",
+    "line": "Zweite Idee: Wir stellen die Bestellungen in eine Reihe, von klein bis groß.",
+    "middle": "Jetzt nimm die in der Mitte. Drei sind links, drei sind rechts. Es ist die 2.",
+    "name": "Die erste Zahl, die 9, heißt Mean, auf Deutsch Durchschnitt. Die in der Mitte, die 2, heißt Median.",
+    "both": "Keine ist falsch. Der Mean sagt, wie viel Teig wir brauchen: 9 mal 7 ist 63. Der Median sagt, was ein typischer Gast will.",
+    "computer": "Auch Webseiten messen so. Eine einzige sehr langsame Seite zieht den Mean hoch, aber nicht den Median.",
+    "shape": "Hier sind zwei verschiedene Tage. Sie haben denselben Mean und denselben Median!",
+    "picture": "Eine einzelne Zahl versteckt immer etwas. Schau dir also auch das Bild mit allen Bestellungen an.",
+    "recap": "Mean und Median in einem Satz: Der Mean verteilt alles gleich, der Median steht in der Mitte."
+  },
+  "words": {
+    "party": "Es ist\nParty!",
+    "normal": "Was ist\nnormal?",
+    "pizzas": "Pizzen",
+    "orders": "Zettel",
+    "each": "je Zettel",
+    "nobody": "Keiner\nwill 9!",
+    "small": "klein",
+    "big": "groß",
+    "middle": "in der Mitte",
+    "dough": "Teig für alle",
+    "typical": "ein typischer Gast",
+    "two": "2 Pizzen,\nbitte!",
+    "page": "Seite",
+    "sec": "s",
+    "slow": "so langsam!",
+    "day": "Tag {n}",
+    "same": "Genau\ngleich?",
+    "different": "Schau, ganz\nanders!",
+    "left": "3 links",
+    "right": "3 rechts",
+    "perOrder": "Pizzen pro Bestellung",
+    "seconds": "Sekunden pro Seite",
+    "share": "gleich verteilen",
+    "stand": "in der Mitte stehen"
+  }
+}

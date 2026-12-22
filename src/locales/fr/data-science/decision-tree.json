@@ -1,0 +1,49 @@
+{
+  "question": "Des questions peuvent-elles décider ?",
+  "code": [
+    "Faire pousser un arbre avec d’anciennes commandes"
+  ],
+  "chapters": [
+    "Quelle pizza ?",
+    "Quelle est la meilleure question ?",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Un nouveau client hésite. Quelle pizza la serveuse doit-elle lui conseiller ?",
+    "meat": "La serveuse pose une question : vous mangez de la viande ? Si c’est non, une Margherita convient.",
+    "hot": "Ce client dit oui. Alors encore une question : vous aimez l’épicé ? Oui ! Prenez donc une Diavola.",
+    "past": "Mais qui choisit les questions ? On regarde 12 anciennes commandes, et on compte, tout simplement.",
+    "compare": "Une Margherita pour tous : 6 erreurs. On demande qui porte un chapeau : encore 6. Qui mange de la viande : seulement 3.",
+    "name": "Ça s’appelle un decision tree. Tous les clients partent d’en haut, et chaque réponse est une branche.",
+    "machine": "Un ordinateur essaie chaque question et garde la meilleure. Puis il recommence dans chaque groupe.",
+    "explain": "Et tu peux lire pourquoi il a décidé ça : mange de la viande, aime l’épicé, donc une Diavola.",
+    "deep": "Mais avec trop de questions, un arbre apprend juste par cœur : un chapeau, des baskets bleues, un mardi. C’est l’overfitting.",
+    "forest": "Souvent, on fait donc pousser plein d’arbres différents, et on les laisse voter. C’est une random forest.",
+    "recap": "Decision tree en une phrase : pose d’abord la meilleure question, puis recommence."
+  },
+  "words": {
+    "hmm": "Hum…",
+    "askMeat": "De la\nviande ?",
+    "askHot": "Vous aimez\nl’épicé ?",
+    "yes": "Oui",
+    "no": "Non",
+    "yesSay": "Oui !",
+    "meat": "Viande ?",
+    "hot": "Épicé ?",
+    "hat": "Chapeau ?",
+    "shoes": "Baskets bleues ?",
+    "day": "Un mardi ?",
+    "before": "Sans question",
+    "wrong": "Erreurs",
+    "orders": "12 commandes",
+    "question": "Question",
+    "answer": "Réponse",
+    "pizza": "Pizza",
+    "tries": "erreurs : {n}",
+    "old": "Commandes passées",
+    "fresh": "Nouveau client",
+    "one": "un seul client",
+    "all": "Pour tous"
+  }
+}

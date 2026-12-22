@@ -1,0 +1,48 @@
+{
+  "question": "¿Qué tipos de clientes tenemos?",
+  "code": [
+    "Tres grupos sin respuestas"
+  ],
+  "chapters": [
+    "¿Quién viene a la pizzería?",
+    "Tres banderas",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "A la pizzería viene mucha gente. El dueño se pregunta: ¿qué tipos de clientes tenemos?",
+    "nobody": "Nadie lo sabe. Ningún cliente lleva un cartel que diga “yo soy de este tipo”.",
+    "dots": "Así que ponemos a cada cliente en un mapa: cuántas veces viene y cuántas pizzas se lleva.",
+    "flags": "Ponemos tres banderas en cualquier sitio. Cada cliente va a la bandera más cercana.",
+    "move": "Luego cada bandera se mueve al centro de su grupo. Ahora algunos tienen otra más cerca, así que se cambian.",
+    "repeat": "Lo hacemos una y otra vez. En la ronda 4 ya nadie se cambia. Los grupos están listos.",
+    "name": "Esto se llama clustering: encontrar grupos. Nuestro método de las banderas se llama k-means.",
+    "unsupervised": "Nadie nos dio las respuestas correctas. Aprender sin ellas es unsupervised learning.",
+    "people": "La computadora encuentra grupos, pero no les pone nombre. Eso lo hace la gente: “familias del domingo”.",
+    "number": "También eliges tú cuántas banderas hay. Con dos banderas salen otros grupos.",
+    "truth": "Y un grupo no es la verdad sobre una persona. El mes que viene, Ada puede caer en otro.",
+    "recap": "Clustering en una frase: nadie tiene las respuestas, así que se juntan los que se parecen."
+  },
+  "words": {
+    "kinds": "¿Qué tipos de\nclientes hay?",
+    "visits": "Visitas al mes",
+    "pizzas": "Pizzas",
+    "kind": "Tipo",
+    "round": "Ronda {n}",
+    "changed": "cambian",
+    "nearest": "Clientes: a la más cercana",
+    "middle": "Banderas: al centro",
+    "again": "otra vez",
+    "with": "Con respuestas",
+    "without": "Sin respuestas",
+    "regular": "Los de siempre",
+    "family": "¿Familias del domingo?",
+    "small": "De vez en cuando",
+    "flags": "{n} banderas",
+    "now": "Este mes",
+    "next": "Próximo mes",
+    "group": "Grupo {n}",
+    "guests": "{n} clientes",
+    "done": "¡Listo!"
+  }
+}

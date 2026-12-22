@@ -1,0 +1,48 @@
+{
+  "question": "Was für Gäste haben wir eigentlich?",
+  "code": [
+    "Drei Gruppen ohne Antworten"
+  ],
+  "chapters": [
+    "Wer kommt in den Laden?",
+    "Drei Fahnen",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Viele Leute kommen in den Laden. Die Chefin fragt sich: Was für Gäste haben wir eigentlich?",
+    "nobody": "Das weiß keiner. Kein Gast trägt ein Schild, auf dem steht: „So einer bin ich.“",
+    "dots": "Also setzen wir jeden Gast auf eine Landkarte: wie oft er kommt und wie viele Pizzen er nimmt.",
+    "flags": "Wir stellen drei Fahnen auf, einfach irgendwo. Jeder Gast geht zu der Fahne, die am nächsten ist.",
+    "move": "Dann rückt jede Fahne in die Mitte ihrer Gruppe. Für manche Gäste ist jetzt eine andere Fahne näher, also wechseln sie.",
+    "repeat": "Das machen wir immer wieder. In Runde 4 wechselt keiner mehr. Die Gruppen sind fertig.",
+    "name": "Das heißt Clustering: Gruppen finden. Unser Weg mit den Fahnen heißt k-means.",
+    "unsupervised": "Keiner hat uns die richtigen Antworten gegeben. Ohne Antworten zu lernen heißt Unsupervised Learning.",
+    "people": "Der Computer findet Gruppen, gibt ihnen aber keine Namen. Das machen Menschen, zum Beispiel „Familien am Sonntag“.",
+    "number": "Du suchst auch aus, wie viele Fahnen es gibt. Mit zwei Fahnen bekommst du andere Gruppen.",
+    "truth": "Und eine Gruppe ist nicht die Wahrheit über einen Menschen. Nächsten Monat landet Ada vielleicht in einer anderen.",
+    "recap": "Clustering in einem Satz: Keiner kennt die Antworten, also bring zusammen, was sich ähnlich ist."
+  },
+  "words": {
+    "kinds": "Was für\nGäste?",
+    "visits": "Besuche im Monat",
+    "pizzas": "Pizzen",
+    "kind": "Art",
+    "round": "Runde {n}",
+    "changed": "Wechsel",
+    "nearest": "Gäste: zur nächsten Fahne",
+    "middle": "Fahnen: in die Mitte",
+    "again": "noch mal",
+    "with": "Mit Antworten",
+    "without": "Ohne Antworten",
+    "regular": "Stammgäste",
+    "family": "Familien am Sonntag?",
+    "small": "Ab und zu da",
+    "flags": "{n} Fahnen",
+    "now": "Dieser Monat",
+    "next": "Monat danach",
+    "group": "Gruppe {n}",
+    "guests": "{n} Gäste",
+    "done": "Fertig!"
+  }
+}

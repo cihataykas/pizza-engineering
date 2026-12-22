@@ -1,0 +1,63 @@
+{
+  "question": "Comment connaît-il le mot suivant ?",
+  "code": [
+    "Un mot à la fois"
+  ],
+  "chapters": [
+    "Le chef robot",
+    "Quel mot vient après ?",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Notre nouveau chef robot termine tes phrases. Mets la pizza dans le… four !",
+    "how": "Personne ne lui a donné la réponse. Alors, comment connaît-il le mot suivant ?",
+    "read": "D’abord, il a lu des millions de recettes. Il a appris quels mots se suivent souvent.",
+    "chance": "Maintenant, chaque mot qu’il connaît reçoit ses chances : 78 % pour « four », seulement 14 % pour « carton ».",
+    "pick": "Puis il en choisit un. Souvent un mot probable, mais pas à chaque fois.",
+    "again": "La phrase est maintenant plus longue, alors il recommence tout. Un mot, puis encore un.",
+    "name": "C’est un LLM, un large language model : un grand modèle de langage. Dedans, il y a des milliards de nombres.",
+    "train": "À l’entraînement, il devine le mot suivant, encore et encore. Chaque erreur change un peu les nombres.",
+    "inside": "Il ne cherche donc pas la réponse dans un livre. Il la calcule avec ces nombres.",
+    "likely": "Mais probable ne veut pas dire vrai. La plupart des clients veulent une Margherita. Ada, non.",
+    "taste": "Et un vrai chef a déjà goûté une pizza. Notre robot a seulement lu ce qu’on en dit.",
+    "recap": "LLM en une phrase : il devine le prochain bout de texte, encore et encore."
+  },
+  "words": {
+    "start": "Mets la pizza dans le",
+    "next": [
+      "four",
+      "carton",
+      "frigo",
+      "pour",
+      "et",
+      "puis",
+      "dix",
+      "cinq",
+      "vingt",
+      "minutes.",
+      "secondes.",
+      "heures."
+    ],
+    "others": "les autres",
+    "tries": "10 essais",
+    "nobody": "Personne n’a aidé",
+    "full": "Large language model",
+    "round": "Essai",
+    "right": "mot attendu",
+    "book": "Recettes",
+    "numbers": "Nombres",
+    "mine": "Ma pizza\npréférée…",
+    "guess": "Margherita !",
+    "no": "Non, Funghi !",
+    "likely": "probable",
+    "truth": "vrai",
+    "cook": "Chef",
+    "robot": "Robot",
+    "tasted": "sent, goûte, se brûle les doigts",
+    "read": "lit des mots",
+    "chances": "Chances",
+    "pick": "Choisir",
+    "longer": "Texte plus long"
+  }
+}

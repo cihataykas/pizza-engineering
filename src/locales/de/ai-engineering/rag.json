@@ -1,0 +1,58 @@
+{
+  "question": "Und wenn er erst mal nachschlägt?",
+  "code": [
+    "Erst nachschlagen, dann antworten"
+  ],
+  "chapters": [
+    "Die Antwort vom letzten Jahr",
+    "Erst nachschlagen",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Leo darf keine Nüsse essen. „Sind heute Nüsse im Pesto?“",
+    "stale": "Der Roboter hat alles letztes Jahr gelernt. Das Rezept ist neu, aber er sagt immer noch: Keine Nüsse!",
+    "find": "Und wenn er erst mal nachschlägt? Ein Helfer sucht im Ordner vom Laden die richtigen Seiten.",
+    "put": "Er findet zwei gute Seiten und legt sie auf die Theke, gleich neben die Frage.",
+    "answer": "Der Roboter liest sie zuerst. „Ja, da sind Walnüsse drin. Das steht auf Seite 12.“",
+    "name": "Das ist RAG: Retrieval-Augmented Generation. Retrieval heißt: etwas heraussuchen. Dann schreibt das Modell.",
+    "pieces": "Ein Computer schneidet lange Texte in Stücke. Er findet sie mit einer Wortsuche oder mit Embeddings.",
+    "prompt": "Die Stücke gehen zusammen mit der Frage ans Modell. Das Modell selbst lernt dabei nichts Neues.",
+    "wrong": "Bringt der Helfer aber die falsche Seite, ist auch die Antwort falsch. Und sie klingt trotzdem sicher.",
+    "source": "Zeig also immer die Quelle. Dann kann Leo selbst nachsehen und einen echten Menschen fragen, wenn es wichtig ist.",
+    "recap": "RAG in einem Satz: Schlag erst nach, dann antworte und sag, wo du es gelesen hast."
+  },
+  "words": {
+    "ask": "Nüsse im\nPesto?",
+    "no": "Keine Nüsse!",
+    "yes": "Ja, Walnüsse!",
+    "page": "Seite {n}",
+    "short": "S. {n}",
+    "source": "Quelle",
+    "sourceShort": "Es stimmt!",
+    "thanks": "Puh, danke!",
+    "last": "Früher",
+    "today": "Heute",
+    "none": "ohne Nüsse",
+    "walnuts": "Walnüsse",
+    "learned": "Roboter lernte",
+    "newRecipe": "Neues Rezept",
+    "question": "Frage",
+    "answer": "Antwort",
+    "hours": "Zeiten",
+    "recipe": "Pesto",
+    "drinks": "Getränke",
+    "allergy": "Allergien",
+    "courier": "Bote",
+    "match": "Treffer",
+    "find": "Finden",
+    "write": "Texten",
+    "model": "Modell",
+    "search": "Wortsuche",
+    "pieces": "Stücke",
+    "same": "Das Modell bleibt gleich",
+    "wrong": "Seite falsch",
+    "wrongAnswer": "Antwort falsch",
+    "look": "Nachschlagen"
+  }
+}

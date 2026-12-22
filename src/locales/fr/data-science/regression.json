@@ -1,0 +1,55 @@
+{
+  "question": "Combien de pizzas demain ?",
+  "code": [
+    "La droite avec les plus petits écarts"
+  ],
+  "chapters": [
+    "Combien de pâte ?",
+    "Trace une droite",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "On a 22 réservations pour demain. Combien de pizzas va-t-on vendre ?",
+    "dough": "Pas assez de pâte, et des clients restent affamés. Trop de pâte, et on en jette.",
+    "dots": "Alors on regarde en arrière. Chaque point est un soir : ses réservations, et les pizzas vendues.",
+    "line": "Plus de réservations, plus de pizzas. On trace une droite, le plus près possible de tous les points.",
+    "misses": "Aucune droite ne touche tous les points. Les petits traits rouges montrent l’écart avec chacun.",
+    "best": "On multiplie chaque écart par lui-même : les gros comptent donc plus. Puis on additionne tout. Le plus petit total gagne.",
+    "read": "Maintenant, on trouve 22 en bas, on monte jusqu’à la droite, et on lit : environ 54 pizzas.",
+    "name": "Ça s’appelle la regression : les jours passés donnent une droite, et la droite donne une estimation.",
+    "computer": "Un ordinateur fait ça avec des millions de points et plein d’indices : réservations, météo, jour de la semaine.",
+    "far": "Mais la droite ne sait rien loin des points. 100 réservations ? On n’a que 40 places !",
+    "curve": "Et tout n’est pas une ligne droite. Une fois la pizzeria pleine, les ventes ne montent presque plus.",
+    "recap": "Regression en une phrase : trace la droite la plus proche de tous les points, et lis ton estimation dessus."
+  },
+  "words": {
+    "tomorrow": "Demain",
+    "bookings": "réservations",
+    "pizzas": "pizzas",
+    "howMany": "Combien de\npizzas ?",
+    "little": "Pas assez",
+    "much": "Trop",
+    "hungry": "clients affamés",
+    "waste": "poubelle",
+    "noPizza": "Plus de\npizza ?",
+    "xName": "Réservations",
+    "yName": "Pizzas vendues",
+    "miss": "Écart",
+    "total": "Total",
+    "line": "Droite {n}",
+    "wins": "gagne !",
+    "roughly": "environ {n}",
+    "old": "Jours passés",
+    "drawn": "Droite",
+    "guess": "Estimé",
+    "weather": "Météo",
+    "weekday": "Jour",
+    "silly": "210 pizzas ?",
+    "seats": "{n} places",
+    "full": "c’est plein",
+    "straight": "Ligne droite",
+    "curve": "Courbe",
+    "dough": "Je prépare\nla pâte !"
+  }
+}

@@ -1,4 +1,18 @@
 import type { Text } from '../engine/timeline'
+import { agent } from './ai-engineering/agent'
+import { contextWindow } from './ai-engineering/context-window'
+import { embedding } from './ai-engineering/embedding'
+import { evals } from './ai-engineering/evals'
+import { fineTuning } from './ai-engineering/fine-tuning'
+import { hallucination } from './ai-engineering/hallucination'
+import { llm } from './ai-engineering/llm'
+import { mcp } from './ai-engineering/mcp'
+import { promptEngineering } from './ai-engineering/prompt-engineering'
+import { promptInjection } from './ai-engineering/prompt-injection'
+import { rag } from './ai-engineering/rag'
+import { structuredOutput } from './ai-engineering/structured-output'
+import { token } from './ai-engineering/token'
+import { toolUse } from './ai-engineering/tool-use'
 import { api } from './backend/api'
 import { authentication } from './backend/authentication'
 import { cache } from './backend/cache'
@@ -13,6 +27,20 @@ import { rateLimiting } from './backend/rate-limiting'
 import { transaction } from './backend/transaction'
 import { webhook } from './backend/webhook'
 import { websocket } from './backend/websocket'
+import { abTesting } from './data-science/ab-testing'
+import { clustering } from './data-science/clustering'
+import { correlationCausation } from './data-science/correlation-causation'
+import { dataCleaning } from './data-science/data-cleaning'
+import { dataDrift } from './data-science/data-drift'
+import { decisionTree } from './data-science/decision-tree'
+import { featuresLabels } from './data-science/features-labels'
+import { gradientDescent } from './data-science/gradient-descent'
+import { meanMedian } from './data-science/mean-median'
+import { neuralNetwork } from './data-science/neural-network'
+import { overfitting } from './data-science/overfitting'
+import { precisionRecall } from './data-science/precision-recall'
+import { regression } from './data-science/regression'
+import { trainTestSplit } from './data-science/train-test-split'
 import { autoscaling } from './devops/autoscaling'
 import { backup } from './devops/backup'
 import { canaryRollback } from './devops/canary-rollback'
@@ -167,6 +195,46 @@ export const catalog: Category[] = [
       { slug: 'autoscaling', title: 'Autoscaling', question: { en: 'When do we open another counter?', tr: 'Yeni kasayı ne zaman açarız?' }, episode: autoscaling },
       { slug: 'monitoring', title: 'Monitoring', question: { en: 'How do we know the oven is too hot?', tr: 'Fırının fazla ısındığını nasıl anlarız?' }, episode: monitoring },
       { slug: 'backup', title: 'Backup', question: { en: 'What if the order book burns?', tr: 'Sipariş defteri yanarsa?' }, episode: backup },
+    ],
+  },
+  {
+    slug: 'data-science',
+    title: 'Data Science & ML',
+    concepts: [
+      { slug: 'data-cleaning', title: 'Data cleaning', question: { en: 'Can we trust these order slips?', tr: 'Bu sipariş fişlerine güvenebilir miyiz?' }, episode: dataCleaning },
+      { slug: 'mean-median', title: 'Mean & median', question: { en: 'How big is a normal order?', tr: 'Normal bir sipariş ne kadar?' }, episode: meanMedian },
+      { slug: 'correlation-causation', title: 'Correlation & causation', question: { en: 'Does ice cream sell pizza?', tr: 'Dondurma pizza mı sattırıyor?' }, episode: correlationCausation },
+      { slug: 'ab-testing', title: 'A/B testing', question: { en: 'Which menu sells more?', tr: 'Hangi menü daha çok sattırır?' }, episode: abTesting },
+      { slug: 'regression', title: 'Regression', question: { en: 'How many pizzas tomorrow?', tr: 'Yarın kaç pizza satarız?' }, episode: regression },
+      { slug: 'features-labels', title: 'Features & labels', question: { en: 'How does a trainee learn what is ready?', tr: 'Çırak pizzanın piştiğini nasıl öğrenir?' }, episode: featuresLabels },
+      { slug: 'train-test-split', title: 'Train & test split', question: { en: 'Is it fair to ask the same questions?', tr: 'Aynı soruları sormak adil mi?' }, episode: trainTestSplit },
+      { slug: 'overfitting', title: 'Overfitting', question: { en: 'Can you learn too exactly?', tr: 'Fazla ezberlemek olur mu?' }, episode: overfitting },
+      { slug: 'decision-tree', title: 'Decision tree', question: { en: 'Can questions decide?', tr: 'Sorular karar verebilir mi?' }, episode: decisionTree },
+      { slug: 'clustering', title: 'Clustering', question: { en: 'What kinds of guests do we have?', tr: 'Kaç çeşit müşterimiz var?' }, episode: clustering },
+      { slug: 'precision-recall', title: 'Precision & recall', question: { en: 'When is an alarm a good alarm?', tr: 'İyi bir alarm nasıl olur?' }, episode: precisionRecall },
+      { slug: 'gradient-descent', title: 'Gradient descent', question: { en: 'How do you find the best oven setting?', tr: 'En iyi fırın ayarı nasıl bulunur?' }, episode: gradientDescent },
+      { slug: 'neural-network', title: 'Neural network', question: { en: 'How do simple cooks solve something hard?', tr: 'Basit aşçılar zor bir işi nasıl çözer?' }, episode: neuralNetwork },
+      { slug: 'data-drift', title: 'Data drift', question: { en: 'Why did the good guess get worse?', tr: 'İyi tahmin neden kötüleşti?' }, episode: dataDrift },
+    ],
+  },
+  {
+    slug: 'ai-engineering',
+    title: 'AI Engineering',
+    concepts: [
+      { slug: 'llm', title: 'LLM', question: { en: 'How does it know the next word?', tr: 'Sıradaki kelimeyi nereden biliyor?' }, episode: llm },
+      { slug: 'token', title: 'Token', question: { en: 'Does it read letters or words?', tr: 'Harf mi okur, kelime mi?' }, episode: token },
+      { slug: 'context-window', title: 'Context window', question: { en: 'How much fits on the counter?', tr: 'Tezgâha ne kadar kâğıt sığar?' }, episode: contextWindow },
+      { slug: 'prompt-engineering', title: 'Prompt engineering', question: { en: 'Why did it make the wrong pizza?', tr: 'Neden yanlış pizza yaptı?' }, episode: promptEngineering },
+      { slug: 'hallucination', title: 'Hallucination', question: { en: 'Why is it so sure and so wrong?', tr: 'Neden bu kadar emin ama yanlış?' }, episode: hallucination },
+      { slug: 'embedding', title: 'Embedding', question: { en: 'Which pizza tastes like this one?', tr: 'Hangi pizza buna benziyor?' }, episode: embedding },
+      { slug: 'rag', title: 'RAG', question: { en: 'What if it looks it up first?', tr: 'Önce kitaba baksa ne olur?' }, episode: rag },
+      { slug: 'structured-output', title: 'Structured output', question: { en: 'Can the oven read a poem?', tr: 'Fırın şiir okuyabilir mi?' }, episode: structuredOutput },
+      { slug: 'tool-use', title: 'Tool use', question: { en: 'Can it only talk?', tr: 'Yalnızca konuşabiliyor mu?' }, episode: toolUse },
+      { slug: 'agent', title: 'Agent', question: { en: 'Can it plan the party alone?', tr: 'Partiyi tek başına planlayabilir mi?' }, episode: agent },
+      { slug: 'mcp', title: 'MCP', question: { en: 'Why does every tool need its own plug?', tr: 'Neden her aletin fişi farklı?' }, episode: mcp },
+      { slug: 'evals', title: 'Evals', question: { en: 'Is the new recipe really better?', tr: 'Yeni tarif gerçekten daha mı iyi?' }, episode: evals },
+      { slug: 'prompt-injection', title: 'Prompt injection', question: { en: 'What if the note gives the orders?', tr: 'Ya sipariş notu emir verirse?' }, episode: promptInjection },
+      { slug: 'fine-tuning', title: 'Fine-tuning', question: { en: 'Can we teach it our style?', tr: 'Ona kendi tarzımızı öğretebilir miyiz?' }, episode: fineTuning },
     ],
   },
 ]

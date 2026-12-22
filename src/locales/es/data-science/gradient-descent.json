@@ -1,0 +1,50 @@
+{
+  "question": "¿Cómo encuentras el mejor punto del horno?",
+  "code": [
+    "Diez pasitos hacia abajo"
+  ],
+  "chapters": [
+    "Un botón sin receta",
+    "Un paseo en la niebla",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "El horno nuevo tiene un gran botón que gira. ¿Cuál es el mejor punto? Nadie lo sabe.",
+    "score": "Así que después de cada pizza anotamos qué tan mala es. Esta, tan pálida, saca un 53.",
+    "fog": "Imagina un valle. Ir a los lados es girar el botón, y el punto más bajo es la mejor pizza.",
+    "feel": "Está lleno de niebla. Pero los pies notan hacia dónde se baja.",
+    "step": "Así que da un paso hacia abajo y vuelve a sentir el suelo. De 53 a 21, luego 9, luego 5.",
+    "big": "Si los pasos son demasiado grandes, saltas por encima del fondo, de un lado a otro.",
+    "small": "Si son demasiado pequeños, después de diez pasos casi no te has movido.",
+    "name": "Esto es gradient descent. Lo mala que es la pizza se llama loss. El learning rate dice lo grande que es el paso.",
+    "millions": "Un modelo de verdad tiene millones de botones. La computadora calcula la pendiente de cada uno y los gira todos un poquito.",
+    "try": "Con un botón, podrías hornear 12 pizzas y probarlo todo. Con 6 botones, necesitas casi 3 millones.",
+    "hollow": "Y en la niebla puedes quedarte en un hoyo pequeño. El valle más profundo está detrás de la colina.",
+    "recap": "Gradient descent en una frase: siente hacia dónde se baja, da un pasito y repite."
+  },
+  "words": {
+    "where": "¿Dónde?",
+    "knob": "Botón",
+    "bad": "¿Qué tan mala?",
+    "perfect": "genial",
+    "awful": "horrible",
+    "best": "mejor pizza",
+    "step": "Paso",
+    "start": "Inicio",
+    "down": "abajo",
+    "again": "¡Uy!",
+    "slow": "Sigo aquí…",
+    "good": "Buen paso",
+    "big": "Muy grande",
+    "small": "Muy pequeño",
+    "after": "Tras 10 pasos",
+    "knobs": "{n} botones",
+    "one": "1 botón",
+    "pizzas": "pizzas",
+    "here": "¿Es aquí?",
+    "lower": "aún más abajo",
+    "all": "todos a la vez",
+    "home": "¡Es aquí!"
+  }
+}

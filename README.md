@@ -1,10 +1,10 @@
 # Pizza Engineering
 
-Software engineering concepts, explained in a pizza shop. Pick a topic from Software Engineering, Frontend, Mobile, Backend or DevOps, press play, and watch a short episode that a 12-year-old can follow.
+Software engineering, data and AI concepts, explained in a pizza shop. Pick a topic from Software Engineering, Frontend, Mobile, Backend, DevOps, Data Science & ML or AI Engineering, press play, and watch a short episode that a 12-year-old can follow.
 
 There are no videos or image files here. Every drawing and every movement is code. Every episode can be watched in ten languages: English, Chinese, Hindi, Spanish, Arabic, French, Portuguese, German, Japanese and Turkish. The English ones also have a voice.
 
-**Türkçe:** Yazılım mühendisliği kavramlarını bir pizzacı üzerinden anlatan kısa bölümler. Software Engineering, Frontend, Mobile, Backend veya DevOps'tan bir konu seç, oynat ve izle. Bütün çizimler ve animasyonlar koddur. Bölümler Türkçe ve İngilizce dahil on dilde izlenebilir. Seslendirme yalnızca İngilizcede var.
+**Türkçe:** Yazılım mühendisliği, veri ve yapay zekâ kavramlarını bir pizzacı üzerinden anlatan kısa bölümler. Software Engineering, Frontend, Mobile, Backend, DevOps, Data Science & ML veya AI Engineering kategorisinden bir konu seç, oynat ve izle. Bütün çizimler ve animasyonlar koddur. Bölümler Türkçe ve İngilizce dahil on dilde izlenebilir. Seslendirme yalnızca İngilizcede var.
 
 ## Episodes
 
@@ -25,7 +25,24 @@ There are no videos or image files here. Every drawing and every movement is cod
 | Debugging | Virtual scrolling |  | WebSocket |  |
 | Technical debt |  |  | Microservices |  |
 
-Each one takes about a minute and a quarter.
+| Data Science & ML | AI Engineering |
+| --- | --- |
+| Data cleaning | LLM |
+| Mean & median | Token |
+| Correlation & causation | Context window |
+| A/B testing | Prompt engineering |
+| Regression | Hallucination |
+| Features & labels | Embedding |
+| Train & test split | RAG |
+| Overfitting | Structured output |
+| Decision tree | Tool use |
+| Clustering | Agent |
+| Precision & recall | MCP |
+| Gradient descent | Evals |
+| Neural network | Prompt injection |
+| Data drift | Fine-tuning |
+
+Each one takes about a minute and a half.
 
 The episodes are written in English and Turkish. The other eight languages are AI translations that still need a native reader. If something sounds wrong, [please fix it](CONTRIBUTING.md#translate).
 

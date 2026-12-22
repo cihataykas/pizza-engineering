@@ -1,0 +1,49 @@
+{
+  "question": "Perguntas podem decidir?",
+  "code": [
+    "Uma árvore feita de pedidos antigos"
+  ],
+  "chapters": [
+    "Qual pizza?",
+    "Qual é a melhor pergunta?",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Um cliente novo não consegue decidir. Que pizza o garçom deve sugerir?",
+    "meat": "O garçom faz uma pergunta: você come carne? Se não come, uma Margherita cai bem.",
+    "hot": "Este cliente diz que sim. Então mais uma pergunta: gosta de pimenta? Sim! Então leve a Diavola.",
+    "past": "Mas quem escolhe as perguntas? A gente olha 12 pedidos antigos e simplesmente conta.",
+    "compare": "Dê Margherita para todos, e 6 saem erradas. Pergunte do chapéu: ainda 6. Pergunte da carne: só 3.",
+    "name": "Isso se chama decision tree, uma árvore de decisão. Todos começam no topo, e cada resposta é um galho.",
+    "machine": "Um computador testa todas as perguntas e fica com a melhor. Depois faz o mesmo em cada grupo.",
+    "explain": "E dá para ler por que ela decidiu: come carne, gosta de pimenta, então é uma Diavola.",
+    "deep": "Mas uma árvore com perguntas demais só decora: um chapéu, sapatos azuis, uma terça-feira. Isso é overfitting.",
+    "forest": "Por isso muita gente planta várias árvores diferentes e deixa que elas votem. Isso é uma random forest.",
+    "recap": "Decision tree em uma frase: faça primeiro a melhor pergunta, depois pergunte de novo."
+  },
+  "words": {
+    "hmm": "Hmm…",
+    "askMeat": "Você come\ncarne?",
+    "askHot": "Gosta de\npimenta?",
+    "yes": "Sim",
+    "no": "Não",
+    "yesSay": "Sim!",
+    "meat": "Come carne?",
+    "hot": "Quer pimenta?",
+    "hat": "Usa chapéu?",
+    "shoes": "Sapatos azuis?",
+    "day": "É terça-feira?",
+    "before": "Sem pergunta",
+    "wrong": "Pizzas erradas",
+    "orders": "12 pedidos antigos",
+    "question": "Pergunta",
+    "answer": "Resposta",
+    "pizza": "Pizza",
+    "tries": "erradas: {n}",
+    "old": "Pedidos antigos",
+    "fresh": "Cliente novo",
+    "one": "só um cliente",
+    "all": "Todos"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "question": "¿De verdad es mejor la receta nueva?",
+  "code": [
+    "Los mismos pedidos para cada receta"
+  ],
+  "chapters": [
+    "Una pizza con suerte",
+    "Los mismos 20 pedidos",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "El robot chef recibe una receta nueva. La primera pizza sale genial, ¡y todos aplauden!",
+    "luck": "Pero ¿de verdad es mejor la receta? Una pizza buena puede ser suerte.",
+    "same": "Así que escribimos 20 pedidos de prueba. Cada receta tiene que hacer exactamente los mismos 20.",
+    "count": "La receta vieja acierta 14 de 20, y la nueva, 17. Ahora contamos en vez de adivinar.",
+    "worse": "Mira bien: 5 pedidos mejoraron, pero 2 empeoraron. Esos dos hay que revisarlos.",
+    "name": "Estas pruebas se llaman evals. Miden qué tan bien hace su trabajo un modelo.",
+    "graders": "¿Quién dice qué está bien? Una regla fija, una persona u otro modelo. Pero a ese también hay que revisarlo.",
+    "rate": "Un modelo puede responder distinto cada vez a la misma pregunta. Por eso preguntamos varias veces y contamos los aciertos.",
+    "real": "Los pedidos de prueba deben parecer reales. Y algunos deben ser difíciles: mitad salami, mitad verdura.",
+    "grow": "Cuando un cliente encuentra un error, se convierte en otro pedido de prueba. La lista crece.",
+    "few": "20 pedidos aún son pocos. Hasta 14 contra 17 puede ser suerte. Con más pedidos, sabes más.",
+    "recap": "Evals en una frase: hazle a cada versión las mismas preguntas y cuenta."
+  },
+  "words": {
+    "wow": "¡La mejor\ndel mundo!",
+    "sure": "¿O fue\nsuerte?",
+    "recipe": "Receta\nnueva",
+    "old": "Vieja",
+    "fresh": "Nueva",
+    "tasted": "Probadas",
+    "same": "los mismos 20",
+    "better": "mejores",
+    "worse": "peores",
+    "version": "Versión nueva",
+    "questions": "20 preguntas",
+    "of": "{n} de {all}",
+    "rule": "Regla fija",
+    "person": "Persona",
+    "model": "Otro modelo",
+    "checks": "revisa",
+    "normal": "Test normal",
+    "evals": "Evals",
+    "once": "una vez",
+    "half": "¡Mitad salami,\nmitad verdura!",
+    "real": "Pedidos reales",
+    "tests": "De prueba",
+    "easy": "fácil",
+    "hard": "reto",
+    "burnt": "¡Está\nquemada!",
+    "list": "Pedidos de prueba",
+    "maybe": "quizá suerte",
+    "clear": "más claro",
+    "count": "{n} pedidos",
+    "size": "30 cm"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "question": "Ist es fair, dieselben Fragen zu stellen?",
+  "code": [
+    "20 von 100 zur Seite legen"
+  ],
+  "chapters": [
+    "10 von 10!",
+    "Eine verschlossene Kiste",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Der Lehrling übt mit 10 Pizzen: fertig oder noch nicht? Wir testen ihn mit denselben 10. Alles richtig!",
+    "new": "Jetzt bringen wir 10 neue Pizzen. Diesmal sind nur 6 Antworten richtig.",
+    "why": "Der erste Test war zu leicht. Der Lehrling hatte sich die Antworten einfach gemerkt.",
+    "box": "Also mischen wir vorher 100 Fotos und schließen 20 davon in eine Kiste ein.",
+    "practice": "Der Lehrling übt mit den anderen 80. Die Kiste bleibt zu.",
+    "exam": "Erst ganz am Ende öffnen wir sie. 17 von 20 sind richtig. Dieser Zahl können wir trauen.",
+    "name": "Das heißt Train and Test Split. Die 80 sind das Training Set, die 20 sind das Test Set.",
+    "computer": "Ein Computer kann sich Millionen Beispiele merken. Erst neue zeigen, was er wirklich gelernt hat.",
+    "mix": "Vergiss das Mischen nicht. Sonst ist in der Kiste vielleicht nur eine Sorte Pizza.",
+    "peek": "Und schau nicht immer wieder hinein, sonst ist der Test nicht mehr ehrlich. Zum Ausprobieren nimm einen dritten Teil.",
+    "time": "Ändert sich etwas mit der Zeit, so wie das Wetter? Dann üb mit früheren Tagen und teste mit späteren.",
+    "recap": "Train and Test Split in einem Satz: Teste nie mit dem, womit du geübt hast."
+  },
+  "words": {
+    "same": "Alte 10",
+    "fresh": "Neue 10",
+    "all": "Alles richtig!",
+    "hm": "Hm…",
+    "no": "Nr. {n}",
+    "ready": "fertig",
+    "seen": "schon gesehen",
+    "never": "nie gesehen",
+    "photos": "100 Fotos",
+    "practise": "Zum Üben",
+    "box": "In der Kiste",
+    "closed": "Zu!",
+    "end": "Am Ende",
+    "remembered": "Gemerkt",
+    "old": "Alte Beispiele",
+    "news": "Neue Beispiele",
+    "little": "verraten wenig",
+    "learned": "zeigen, was er gelernt hat",
+    "unmixed": "Ungemischt",
+    "mixed": "Gemischt",
+    "peeks": "Blicke",
+    "honest": "Ehrlich?",
+    "third": "zum Ausprobieren",
+    "earlier": "frühere Tage",
+    "later": "spätere Tage",
+    "day": "Tag",
+    "train": "Üben",
+    "exam": "Testen"
+  }
+}

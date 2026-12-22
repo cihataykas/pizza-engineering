@@ -1,0 +1,56 @@
+{
+  "question": "Le four peut-il lire un poème ?",
+  "code": [
+    "Une fiche, et un contrôle des valeurs"
+  ],
+  "chapters": [
+    "Une belle lettre",
+    "Une fiche à cases",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Ada veut deux grandes pizzas. Le robot écrit au four une lettre magnifique.",
+    "poem": "Le four peut-il lire un poème ? Non ! Il lui faut trois choses : la pizza, la taille et le nombre.",
+    "differ": "Et chaque lettre est différente. Le four ne sait jamais où regarder.",
+    "form": "Alors on donne au robot une fiche à trois cases : remplis ça, et rien d’autre.",
+    "read": "Margherita, grande, 2. Le four lit les cases et commence à cuire.",
+    "name": "C’est le structured output : le modèle répond dans une forme qu’un programme sait lire.",
+    "schema": "La fiche vide s’appelle un schema. Elle nomme chaque case et dit ce qui y va : un mot, un nombre, un choix.",
+    "strict": "Beaucoup de services d’IA peuvent obliger le modèle à suivre la fiche pendant qu’il écrit sa réponse.",
+    "thousand": "Mais une fiche parfaite peut quand même être fausse. 1 000 pizzas, ça rentre dans la case. Personne n’a demandé ça !",
+    "check": "Alors le programme vérifie aussi les valeurs. Plus de 20 pizzas ? Stop, on redemande au client.",
+    "recap": "Structured output en une phrase : donne une fiche, puis vérifie ce qu’il y a dans les cases."
+  },
+  "words": {
+    "want": "Deux grandes,\nmerci !",
+    "letterA": "Cher four,\ndeux soleils dorés,\nsi grands, si doux,\nbrillez pour\nMargherita…",
+    "letterB": "Salut l’ami !\nMargherita rêve\nd’être grande.\nElle fait ce rêve\ndeux fois…",
+    "letterC": "Ô four ! Mon vœu\nest grand, et mon\nvœu a un jumeau.\nIl s’appelle\nMargherita…",
+    "form": "Commande",
+    "pizza": "Pizza",
+    "size": "Taille",
+    "number": "Nombre",
+    "margherita": "Margherita",
+    "large": "grande",
+    "small": "petite",
+    "huge": "géante",
+    "letter": "Lettre",
+    "model": "Modèle",
+    "program": "Programme",
+    "formWord": "Fiche",
+    "choice": "un choix du menu",
+    "sizes": "petite ou grande",
+    "whole": "un nombre entier",
+    "next": "Mot suivant ?",
+    "shape": "Forme",
+    "value": "Valeur",
+    "sure": "1 000 ?\nC’est sûr ?",
+    "two": "Oh non, 2 !",
+    "most": "maximum {n}",
+    "thousand": "1 000",
+    "check": "Contrôle",
+    "bake": "Cuire",
+    "help": "Pitié !"
+  }
+}

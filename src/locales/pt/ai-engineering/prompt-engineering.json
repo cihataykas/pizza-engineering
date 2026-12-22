@@ -1,0 +1,86 @@
+{
+  "question": "Por que ele fez a pizza errada?",
+  "code": [
+    "Um pedido claro, testado com vários clientes"
+  ],
+  "chapters": [
+    "Faça uma pizza legal",
+    "Um pedido claro",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Ada diz ao robô: faça uma pizza legal! O que poderia dar errado?",
+    "five": "A gente pede cinco vezes e recebe cinco pizzas diferentes. Uma é gigante. Outra vem com peixe.",
+    "why": "“Legal” pode querer dizer cem coisas. O robô não sabe o que é legal para você, então ele chuta.",
+    "who": "Então a gente escreve mais. É para o Efe, que tem seis anos. Uma pizza pequena. Nada picante, sem peixe.",
+    "example": "A gente dá um exemplo: como a pizza da semana passada. E diz como ela deve vir: em seis fatias.",
+    "better": "A gente pede cinco vezes de novo. Agora quatro das cinco são o que a gente queria.",
+    "name": "Isso se chama prompt engineering. Prompt é o texto que você dá ao modelo antes de ele responder.",
+    "parts": "Um bom prompt diz para quem é, o que fazer, os limites, um exemplo e o formato da resposta.",
+    "test": "Depois, teste em vários pedidos, não em um só. Uma única resposta boa pode ser sorte.",
+    "ask": "Um chef humano ia perguntar de volta: de que tamanho? Já o modelo, muitas vezes, só chuta.",
+    "magic": "E não existe palavra mágica. Um texto claro ajuda, mas não garante uma boa resposta.",
+    "recap": "Prompt engineering em uma frase: diga com clareza o que você quer e depois teste."
+  },
+  "words": {
+    "nice": "Faça uma\npizza legal!",
+    "niceLine": "Faça uma pizza legal",
+    "title": "Pedido",
+    "order": [
+      "Para o Efe, de seis anos",
+      "Uma pizza pequena",
+      "Nada picante, sem peixe",
+      "Como a da semana passada",
+      "Cortada em 6 fatias"
+    ],
+    "parts": [
+      "Para quem",
+      "O quê",
+      "Limites",
+      "Exemplo",
+      "Formato"
+    ],
+    "vague": [
+      "gigante",
+      "com peixe",
+      "picante",
+      "4 fatias",
+      "sem queijo"
+    ],
+    "wrong": "8 fatias",
+    "word": "legal",
+    "means": [
+      "grande?",
+      "picante?",
+      "barata?",
+      "bonita?",
+      "de criança?"
+    ],
+    "model": "Modelo",
+    "answer": "Resposta",
+    "letter": [
+      "Para pais ocupados",
+      "Encurte esta carta",
+      "No máximo 3 frases",
+      "Exemplo: “Passeio sexta, às 9h…”",
+      "Em lista"
+    ],
+    "one": "1 pedido",
+    "five": "5 pedidos",
+    "luck": "sorte?",
+    "please": "Uma pizza,\npor favor!",
+    "big": "De que\ntamanho?",
+    "done": "Pronto!",
+    "cook": "Chef",
+    "robot": "Robô",
+    "asks": "pergunta de volta",
+    "guesses": "chuta",
+    "magic": "Palavra mágica",
+    "words": "Texto claro",
+    "say": "Diga com clareza",
+    "test": "Teste",
+    "fix": "Melhore",
+    "yum": "Delícia!"
+  }
+}

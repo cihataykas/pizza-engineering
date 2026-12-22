@@ -1,0 +1,52 @@
+{
+  "question": "C’est quoi, une commande normale ?",
+  "code": [
+    "Partager, ou prendre le milieu"
+  ],
+  "chapters": [
+    "Une grande fête",
+    "Celle du milieu",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Sept commandes aujourd’hui. Six sont petites, et une fête veut 50 pizzas.",
+    "question": "Le patron demande : une commande normale, c’est combien de pizzas ?",
+    "mean": "Première idée : tout partager également. 63 pizzas, 7 commandes. Ça fait 9 pour chacune.",
+    "nobody": "Mais regarde : personne n’en a commandé 9 ! Une seule grande fête a fait monter le nombre.",
+    "line": "Deuxième idée : ranger les commandes, de la plus petite à la plus grande.",
+    "middle": "Maintenant, prends celle du milieu. Il y en a trois avant et trois après. C’est 2.",
+    "name": "Le premier nombre, 9, s’appelle la mean, la moyenne. Celui du milieu, 2, est la median, la médiane.",
+    "both": "Aucune n’a tort. La mean dit combien de pâte il nous faut : 9 fois 7 font 63. La median dit ce que veut un client typique.",
+    "computer": "Un site web peut mesurer ça aussi. Une page très lente fait monter la mean, mais pas la median.",
+    "shape": "Voici deux jours différents. Ils ont la même mean et la même median !",
+    "picture": "Un seul nombre cache toujours quelque chose. Regarde donc aussi le dessin de toutes les commandes.",
+    "recap": "Mean et median en une phrase : la mean partage tout, la median se tient au milieu."
+  },
+  "words": {
+    "party": "C’est la\nfête !",
+    "normal": "Et la\nnormale ?",
+    "pizzas": "pizzas",
+    "orders": "commandes",
+    "each": "chacune",
+    "nobody": "9 ? Mais\npersonne !",
+    "small": "petites",
+    "big": "grandes",
+    "middle": "au milieu",
+    "dough": "de la pâte pour tous",
+    "typical": "un client typique",
+    "two": "2 pizzas,\nmerci !",
+    "page": "Page",
+    "sec": "s",
+    "slow": "trop lent !",
+    "day": "Jour {n}",
+    "same": "Exactement\npareil ?",
+    "different": "Regarde, si\ndifférents !",
+    "left": "3 avant",
+    "right": "3 après",
+    "perOrder": "Pizzas par commande",
+    "seconds": "Secondes par page",
+    "share": "tout partager",
+    "stand": "se tenir au milieu"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "question": "Quantas pizzas amanhã?",
+  "code": [
+    "A linha com os menores erros"
+  ],
+  "chapters": [
+    "Quanta massa?",
+    "Trace uma linha",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Temos 22 reservas para amanhã. Quantas pizzas a gente vai vender?",
+    "dough": "Se faltar massa, os clientes ficam com fome. Se sobrar, vai para o lixo.",
+    "dots": "Então a gente olha para trás. Cada ponto é uma noite: as reservas e as pizzas vendidas.",
+    "line": "Mais reservas, mais pizzas. A gente traça uma linha reta, o mais perto possível de todos os pontos.",
+    "misses": "Nenhuma linha acerta todos os pontos. Os tracinhos vermelhos mostram o quanto ela erra em cada um.",
+    "best": "A gente multiplica cada erro por ele mesmo, assim os grandes pesam mais. Depois soma tudo. O menor total ganha.",
+    "read": "Agora ache o 22 embaixo, suba até a linha e leia: mais ou menos 54 pizzas.",
+    "name": "Isso se chama regression: os dias antigos dão uma linha, e a linha dá um palpite.",
+    "computer": "Um computador faz isso com milhões de pontos e muitas pistas: reservas, clima, dia da semana.",
+    "far": "Mas a linha não sabe nada longe dos pontos. 100 reservas? A gente só tem 40 lugares!",
+    "curve": "E nem tudo é uma linha reta. Quando a pizzaria lota, as vendas quase não crescem mais.",
+    "recap": "Regression em uma frase: trace a linha mais perto de todos os pontos e leia nela o seu palpite."
+  },
+  "words": {
+    "tomorrow": "Amanhã",
+    "bookings": "reservas",
+    "pizzas": "pizzas",
+    "howMany": "Quantas\npizzas?",
+    "little": "De menos",
+    "much": "De mais",
+    "hungry": "gente com fome",
+    "waste": "no lixo",
+    "noPizza": "Acabou a\npizza?",
+    "xName": "Reservas",
+    "yName": "Pizzas vendidas",
+    "miss": "Erro",
+    "total": "Total",
+    "line": "Linha {n}",
+    "wins": "ganhou!",
+    "roughly": "cerca de {n}",
+    "old": "Dias antigos",
+    "drawn": "Linha",
+    "guess": "Palpite",
+    "weather": "Clima",
+    "weekday": "Dia",
+    "silly": "210 pizzas?",
+    "seats": "{n} lugares",
+    "full": "casa cheia",
+    "straight": "Linha reta",
+    "curve": "Curva",
+    "dough": "Vou fazer\na massa!"
+  }
+}

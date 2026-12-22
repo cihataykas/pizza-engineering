@@ -1,0 +1,62 @@
+{
+  "question": "¿Cuánto cabe en el mostrador?",
+  "code": [
+    "¿Qué ponemos en el mostrador?"
+  ],
+  "chapters": [
+    "Una noche larga",
+    "Guarda lo importante",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Ada le dice al robot: ¡sin nueces, por favor! El robot pone una nota en el mostrador.",
+    "fill": "La noche avanza. Cada pedido nuevo es un papel más en el mostrador.",
+    "fall": "Solo caben seis papeles. Cuando llega uno nuevo, se cae el más viejo.",
+    "oops": "Ada pide otra vez, ¡y el robot le pone nueces! Solo sabe lo que hay en el mostrador.",
+    "short": "Una solución: juntar los papeles viejos en un resumen corto. Ahí sigue lo de sin nueces.",
+    "fetch": "Otra solución: guardar los papeles viejos en un cajón y traer solo el que haga falta.",
+    "name": "El mostrador es la context window: todo el texto que un modelo ve a la vez, incluida su propia respuesta.",
+    "memory": "Entre una visita y otra no recuerda nada. La app tiene que volver a poner las notas en el mostrador.",
+    "tokens": "Una de verdad se mide en tokens, no en papeles. Si llegan demasiados, la app debe quitar algunos, o da error.",
+    "bigger": "Un mostrador más grande ayuda, pero cuesta más. Y al robot se le puede escapar un papel del medio.",
+    "recap": "Context window en una frase: lo que no está en el mostrador, el modelo no lo sabe."
+  },
+  "words": {
+    "notes": [
+      "Ada:\nsin nueces",
+      "Leo:\naceitunas",
+      "Mia:\n2 pizzas",
+      "Efe:\ncola",
+      "Ben:\nalbahaca",
+      "Zoe:\n1 grande",
+      "Can:\nqueso",
+      "Ali:\nen caja"
+    ],
+    "ask": "¡Porfa,\nsin nueces!",
+    "said": "¡Dije\nsin nueces!",
+    "again": "¡Una pizza,\npor favor!",
+    "who": "¿Quién\neres?",
+    "counter": "En el mostrador",
+    "floor": "En el suelo",
+    "summary": "Resumen:\nsin nueces",
+    "short": "Resumen",
+    "drawer": "En el cajón",
+    "rules": "Reglas",
+    "notesWord": "Notas",
+    "question": "Pregunta",
+    "answer": "Responde",
+    "visit": "Visita",
+    "app": "App",
+    "nothing": "nada",
+    "window": "Ventana",
+    "drop": "La app quita los viejos",
+    "error": "Error: muy largo",
+    "cost": "Costo",
+    "seen": "Visto",
+    "knows": "el modelo lo sabe",
+    "unknown": "el modelo no lo sabe",
+    "on": "En el mostrador",
+    "off": "Fuera de él"
+  }
+}

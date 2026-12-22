@@ -1,0 +1,56 @@
+{
+  "question": "¿Solo sabe hablar?",
+  "code": [
+    "El modelo pide, el programa decide"
+  ],
+  "chapters": [
+    "Solo sabe hablar",
+    "Una nota de papel",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Mia pregunta: ¿quedan champiñones? Al robot se le da muy bien hablar.",
+    "blind": "Pero no puede mirar en la despensa, ni siquiera el reloj. Solo puede adivinar.",
+    "list": "Así que le damos una lista de tools, o herramientas: ver la despensa, ver la hora, pedir un reparto.",
+    "slip": "El robot elige una y escribe una nota: ver la despensa, champiñones.",
+    "run": "Un ayudante de la pizzería toma la nota, va a la despensa y cuenta: 3 cajas.",
+    "answer": "El resultado vuelve al robot. Ahora sí puede decir: ¡sí, 3 cajas!",
+    "name": "Esto es tool use. El modelo pide, y tu programa hace el trabajo y le devuelve el resultado.",
+    "loop": "Puede dar muchas vueltas: una nota, un resultado, otra nota, hasta tener la respuesta.",
+    "decide": "El modelo nunca abre una puerta él mismo, y puede pedir algo que no debe. Tu programa puede decir que no.",
+    "risky": "Algunas tools son peligrosas, porque cuestan dinero o borran cosas. Antes, una persona debe decir que sí.",
+    "recap": "Tool use en una frase: el modelo pide, y tu programa decide y lo hace."
+  },
+  "words": {
+    "ask": "¿Quedan\nchampiñones?",
+    "hello": "¡Hola! ¿En qué\nte ayudo?",
+    "guess": "¿Quizá… 7?",
+    "yes": "¡Sí, 3 cajas!",
+    "store": "Despensa",
+    "talk": "Hablar",
+    "stock": "Ver despensa",
+    "clock": "Ver la hora",
+    "courier": "Pedir reparto",
+    "tools": "Tools",
+    "mushrooms": "champiñones",
+    "result": "Datos",
+    "boxes": "3 cajas",
+    "model": "Modelo",
+    "program": "Tu programa",
+    "asks": "pide",
+    "does": "lo hace",
+    "slip": "Nota",
+    "answer": "Listo",
+    "safe": "Abrir caja",
+    "no": "¡No!",
+    "risky": "cuesta dinero",
+    "free": "solo mira",
+    "person": "Persona",
+    "may": "¿Puedo?",
+    "go": "¡Adelante!",
+    "both": "decide y lo hace",
+    "act": "Lo hace",
+    "time": "19:30"
+  }
+}

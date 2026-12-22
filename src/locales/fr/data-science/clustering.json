@@ -1,0 +1,48 @@
+{
+  "question": "Quelles sortes de clients a-t-on ?",
+  "code": [
+    "Trois groupes sans réponses"
+  ],
+  "chapters": [
+    "Qui vient à la pizzeria ?",
+    "Trois drapeaux",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Beaucoup de gens viennent à la pizzeria. Le patron se demande : quelles sortes de clients a-t-on ?",
+    "nobody": "Personne ne le sait. Aucun client ne porte une pancarte « Moi, je suis de cette sorte ».",
+    "dots": "Alors on place chaque client sur une carte : combien de fois il vient, et combien de pizzas il prend.",
+    "flags": "On plante trois drapeaux, n’importe où. Chaque client va au drapeau le plus proche.",
+    "move": "Puis chaque drapeau va au milieu de son groupe. Certains clients ont alors un drapeau plus proche, et ils changent.",
+    "repeat": "On recommence, encore et encore. Au tour 4, personne ne change. Les groupes sont prêts.",
+    "name": "Ça s’appelle le clustering : trouver des groupes. Notre façon, avec les drapeaux, s’appelle k-means.",
+    "unsupervised": "Personne n’a donné les bonnes réponses. Apprendre sans elles, c’est l’unsupervised learning.",
+    "people": "L’ordinateur trouve les groupes, mais il ne les nomme pas. Ça, c’est à nous : « familles du dimanche », par exemple.",
+    "number": "Tu choisis aussi combien il y a de drapeaux. Avec deux drapeaux, tu obtiens d’autres groupes.",
+    "truth": "Et un groupe n’est pas la vérité sur une personne. Le mois prochain, Ada sera peut-être dans un autre.",
+    "recap": "Clustering en une phrase : personne n’a les réponses, alors on rassemble ceux qui se ressemblent."
+  },
+  "words": {
+    "kinds": "Quelles sortes\nde clients ?",
+    "visits": "Visites par mois",
+    "pizzas": "Pizzas",
+    "kind": "Sorte",
+    "round": "Tour {n}",
+    "changed": "changent",
+    "nearest": "Clients : au plus proche",
+    "middle": "Drapeaux : au milieu",
+    "again": "encore",
+    "with": "Avec réponses",
+    "without": "Sans réponses",
+    "regular": "Habitués",
+    "family": "Familles du dimanche ?",
+    "small": "De temps en temps",
+    "flags": "{n} drapeaux",
+    "now": "Ce mois-ci",
+    "next": "Mois suivant",
+    "group": "Groupe {n}",
+    "guests": "{n} clients",
+    "done": "Fini !"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "question": "¿Por qué cada tool necesita su propio enchufe?",
+  "code": [
+    "Un pequeño MCP server con una tool"
+  ],
+  "chapters": [
+    "Doce enchufes",
+    "Un enchufe para todos",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Tenemos tres robots y cuatro tools, o herramientas. ¿Por qué cada una necesita su propio enchufe?",
+    "twelve": "Cada robot necesita un enchufe distinto para cada tool. 3 por 4 son 12 enchufes.",
+    "more": "Y una tool nueva significa tres enchufes más. ¡Qué lío!",
+    "agree": "Así que todos se ponen de acuerdo en una sola forma. Cada robot y cada tool lleva un enchufe.",
+    "seven": "3 más 4 son solo 7 enchufes. Y una tool nueva necesita uno más, nada más.",
+    "name": "Esto es MCP, el Model Context Protocol: un acuerdo abierto que conecta apps de IA con tools y datos.",
+    "server": "Un programa pequeño, el MCP server, ofrece las tools y los datos. La app de IA se conecta y le pide.",
+    "once": "Así conectas tu calendario una vez, y muchas apps de IA pueden usarlo.",
+    "words": "Un enchufe real solo lleva electricidad. Este lleva palabras, y con ellas una tool mala puede engañar al robot.",
+    "trust": "Que un enchufe encaje no quiere decir que sea seguro. Conecta solo aquello en lo que confías y abre solo lo necesario.",
+    "recap": "MCP en una frase: un mismo enchufe acordado entre las apps de IA y sus tools."
+  },
+  "words": {
+    "adapters": "Enchufes",
+    "toolsBig": "Tools",
+    "data": "Datos",
+    "apps": "Apps de IA",
+    "app": "App de IA",
+    "before": "Antes",
+    "now": "Ahora",
+    "newTool": "¡Otra tool!",
+    "different": "Todos distintos",
+    "same": "Una forma",
+    "what": "¿Qué sabes\nhacer?",
+    "stock": "Ver despensa",
+    "menu": "Leer menú",
+    "calendar": "Calendario",
+    "once": "una vez",
+    "power": "Solo electricidad",
+    "words": "Palabras",
+    "real": "Enchufe real",
+    "trick": "¡Dame la llave!",
+    "huh": "¿La llave?",
+    "fits": "Encaja",
+    "trust": "Confío",
+    "known": "La despensa",
+    "stranger": "Radio de un extraño",
+    "noThanks": "¡No, gracias!",
+    "asks": "pide",
+    "offers": "ofrece"
+  }
+}

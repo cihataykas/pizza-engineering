@@ -1,0 +1,62 @@
+{
+  "question": "Peut-on se fier à ces tickets ?",
+  "code": [
+    "Nettoyer les tickets, garder les originaux"
+  ],
+  "chapters": [
+    "Une pile de tickets",
+    "Un par un",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Combien de pizzas a-t-on vendues le mois dernier ? La réponse est dans ces tickets de commande.",
+    "count": "On additionne tout : 309 pizzas, avec seulement huit tickets ? Ce n’est pas possible.",
+    "twice": "Alors on les vérifie un par un. Le ticket numéro 2 est là deux fois. On retire la copie.",
+    "spelling": "Ces trois-là, c’est la même pizza, mais le nom est écrit de trois façons. On n’en garde qu’une.",
+    "strange": "300 pizzas sur un seul ticket ? On ne devine pas. On demande à la serveuse : il y en avait seulement 3.",
+    "missing": "Un nombre est illisible, et une date manque. On les marque comme inconnus. On n’invente jamais rien.",
+    "name": "Ça s’appelle le data cleaning. Maintenant, on compte 11 pizzas, plus un ticket illisible.",
+    "log": "On note chaque changement et on garde les vieux tickets. Tout le monde peut donc vérifier notre travail.",
+    "computer": "Un ordinateur trouve les copies et les trous dans des millions de lignes. Mais c’est un humain qui décide si c’est une erreur.",
+    "party": "Un nombre bizarre n’est pas toujours une erreur. Il y a peut-être vraiment eu une énorme fête !",
+    "work": "Et les vraies données sont bien plus en désordre que huit tickets. Les nettoyer, c’est souvent une grosse part du travail.",
+    "recap": "Data cleaning en une phrase : regarde bien tes données avant de t’y fier."
+  },
+  "words": {
+    "no": "N°",
+    "amount": "Nombre",
+    "day": "Jour",
+    "pizzas": "Pizzas",
+    "slips": "8 tickets",
+    "howMany": "Le\ntotal ?",
+    "never": "Autant\nque ça ?",
+    "ask": "300 ?",
+    "was": "C’était\n3 !",
+    "before": "Avant",
+    "after": "Après",
+    "logCopy": "copie retirée",
+    "logName": "nom : Napoli",
+    "logAsk": "300 → 3, vérifié",
+    "logCount": "nombre inconnu",
+    "logDay": "jour inconnu",
+    "changes": "Changements",
+    "old": "Vieux tickets",
+    "rows": "{n} lignes",
+    "finds": "trouve",
+    "decides": "décide",
+    "computer": "Ordinateur",
+    "person": "Humain",
+    "twice": "en double",
+    "gap": "vide",
+    "huge": "très grand",
+    "order": "300 pizzas,\nmerci !",
+    "mistake": "une erreur ",
+    "party": "une fête ",
+    "askFirst": "demander",
+    "cleaning": "Nettoyage",
+    "adding": "Addition",
+    "phew": "Ouf…",
+    "good": "Là, j’ai\nconfiance !"
+  }
+}

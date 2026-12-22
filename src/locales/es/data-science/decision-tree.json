@@ -1,0 +1,49 @@
+{
+  "question": "¿Pueden decidir las preguntas?",
+  "code": [
+    "Haz crecer un árbol con pedidos viejos"
+  ],
+  "chapters": [
+    "¿Qué pizza?",
+    "¿Cuál es la mejor pregunta?",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Un cliente nuevo no se decide. ¿Qué pizza debería recomendarle la camarera?",
+    "meat": "La camarera hace una pregunta: ¿comes carne? Si no, le va bien una Margherita.",
+    "hot": "Este cliente dice que sí. Entonces, otra pregunta: ¿te gusta el picante? ¡Sí! Pues una Diavola.",
+    "past": "Pero ¿quién elige las preguntas? Miramos 12 pedidos viejos y simplemente contamos.",
+    "compare": "Dales a todos una Margherita, y 6 están mal. Pregunta por el gorro: siguen siendo 6. Pregunta por la carne: solo 3.",
+    "name": "Esto se llama decision tree, o árbol de decisión. Todos empiezan arriba, y cada respuesta es una rama.",
+    "machine": "Una computadora prueba todas las preguntas y se queda con la mejor. Luego hace lo mismo en cada grupo.",
+    "explain": "Y puedes leer por qué decidió eso: come carne, le gusta el picante, así que una Diavola.",
+    "deep": "Pero un árbol con demasiadas preguntas solo memoriza: un gorro, zapatos azules, un martes. Eso es overfitting.",
+    "forest": "Por eso se suelen plantar muchos árboles distintos y dejar que voten. Eso es un random forest.",
+    "recap": "Decision tree en una frase: haz primero la mejor pregunta y luego pregunta otra vez."
+  },
+  "words": {
+    "hmm": "Mmm…",
+    "askMeat": "¿Comes\ncarne?",
+    "askHot": "¿Te gusta\nel picante?",
+    "yes": "Sí",
+    "no": "No",
+    "yesSay": "¡Sí!",
+    "meat": "¿Come carne?",
+    "hot": "¿Con picante?",
+    "hat": "¿Lleva gorro?",
+    "shoes": "¿Zapatos azules?",
+    "day": "¿Es martes?",
+    "before": "Sin preguntar",
+    "wrong": "Errores",
+    "orders": "12 pedidos viejos",
+    "question": "Pregunta",
+    "answer": "Responde",
+    "pizza": "Pizza",
+    "tries": "errores: {n}",
+    "old": "Pedidos viejos",
+    "fresh": "Cliente nuevo",
+    "one": "un solo cliente",
+    "all": "A todos"
+  }
+}

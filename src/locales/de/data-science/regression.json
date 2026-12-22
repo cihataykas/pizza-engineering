@@ -1,0 +1,55 @@
+{
+  "question": "Wie viele Pizzen verkaufen wir morgen?",
+  "code": [
+    "Die Linie mit den kleinsten Fehlern"
+  ],
+  "chapters": [
+    "Wie viel Teig?",
+    "Zieh eine Linie",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Für morgen haben wir 22 Reservierungen. Wie viele Pizzen werden wir verkaufen?",
+    "dough": "Zu wenig Teig, und die Gäste bleiben hungrig. Zu viel, und wir werfen ihn weg.",
+    "dots": "Also schauen wir zurück. Jeder Punkt ist ein Abend: die Reservierungen und die verkauften Pizzen.",
+    "line": "Mehr Reservierungen, mehr Pizzen. Wir ziehen eine gerade Linie, so nah an allen Punkten, wie es geht.",
+    "misses": "Keine Linie trifft jeden Punkt. Die kurzen roten Striche zeigen, wie weit sie jedes Mal danebenliegt.",
+    "best": "Wir nehmen jeden Fehler mal sich selbst, so zählen große Fehler mehr. Dann zählen wir alle zusammen. Die kleinste Summe gewinnt.",
+    "read": "Jetzt suchen wir unten die 22, gehen hoch bis zur Linie und lesen ab: ungefähr 54 Pizzen.",
+    "name": "Das heißt Regression: Alte Tage geben uns eine Linie, und die Linie gibt uns einen Tipp.",
+    "computer": "Ein Computer macht das mit Millionen Punkten und vielen Hinweisen: Reservierungen, Wetter, Wochentag.",
+    "far": "Aber weit weg von den Punkten weiß die Linie nichts. 100 Reservierungen? Wir haben nur 40 Plätze!",
+    "curve": "Und nicht alles ist eine gerade Linie. Ist der Laden voll, verkaufen wir kaum noch mehr.",
+    "recap": "Regression in einem Satz: Zieh die Linie, die allen Punkten am nächsten ist, und lies deinen Tipp daran ab."
+  },
+  "words": {
+    "tomorrow": "Morgen",
+    "bookings": "reserviert",
+    "pizzas": "Pizzen",
+    "howMany": "Wie viele\nPizzen?",
+    "little": "Zu wenig",
+    "much": "Zu viel",
+    "hungry": "hungrige Gäste",
+    "waste": "in den Müll",
+    "noPizza": "Keine Pizza\nmehr?",
+    "xName": "Reserviert",
+    "yName": "Pizzen verkauft",
+    "miss": "Fehler",
+    "total": "Summe",
+    "line": "Linie {n}",
+    "wins": "gewinnt!",
+    "roughly": "ungefähr {n}",
+    "old": "Alte Tage",
+    "drawn": "Linie",
+    "guess": "Tipp",
+    "weather": "Wetter",
+    "weekday": "Wochentag",
+    "silly": "210 Pizzen?",
+    "seats": "{n} Plätze",
+    "full": "Laden ist voll",
+    "straight": "Gerade Linie",
+    "curve": "Kurve",
+    "dough": "Ich mach\nden Teig!"
+  }
+}

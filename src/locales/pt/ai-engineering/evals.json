@@ -1,0 +1,58 @@
+{
+  "question": "A receita nova é mesmo melhor?",
+  "code": [
+    "Os mesmos pedidos para cada receita"
+  ],
+  "chapters": [
+    "Uma pizza de sorte",
+    "Os mesmos 20 pedidos",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "O chef robô ganha uma receita nova. A primeira pizza fica ótima, e todo mundo comemora!",
+    "luck": "Mas a receita é mesmo melhor? Uma pizza boa pode ser só sorte.",
+    "same": "Então a gente escreve 20 pedidos de teste. Cada receita tem que fazer exatamente os mesmos 20.",
+    "count": "A receita antiga acerta 14 de 20, e a nova acerta 17. Agora a gente conta, em vez de chutar.",
+    "worse": "Olhe bem: 5 pedidos ficaram melhores, mas 2 ficaram piores. A gente precisa olhar esses dois.",
+    "name": "Esses testes se chamam evals. Eles medem se um modelo faz bem o seu trabalho.",
+    "graders": "Quem diz o que está certo? Uma regra fixa, uma pessoa ou outro modelo. Mas esse modelo também precisa ser conferido.",
+    "rate": "Um modelo pode responder diferente a cada vez. Então a gente pergunta várias vezes e mede quantas ele acerta.",
+    "real": "Os pedidos de teste têm que parecer reais. E alguns têm que ser difíceis, tipo metade salame, metade legumes.",
+    "grow": "Um cliente achou um erro? Esse erro vira mais um pedido de teste. A lista cresce.",
+    "few": "20 pedidos ainda são poucos. Até 14 contra 17 pode ser sorte. Mais pedidos dizem mais.",
+    "recap": "Evals em uma frase: faça as mesmas perguntas a cada versão e conte os acertos."
+  },
+  "words": {
+    "wow": "A melhor\nde todas!",
+    "sure": "Ou foi só\nsorte?",
+    "recipe": "Receita\nnova",
+    "old": "Antiga",
+    "fresh": "Nova",
+    "tasted": "Provadas",
+    "same": "os mesmos 20",
+    "better": "melhores",
+    "worse": "piores",
+    "version": "Versão nova",
+    "questions": "20 perguntas",
+    "of": "{n} de {all}",
+    "rule": "Regra fixa",
+    "person": "Pessoa",
+    "model": "Outro modelo",
+    "checks": "confere",
+    "normal": "Teste comum",
+    "evals": "Evals",
+    "once": "1 resposta",
+    "half": "Metade salame,\nmetade legumes!",
+    "real": "Pedidos reais",
+    "tests": "De teste",
+    "easy": "fácil",
+    "hard": "puxado",
+    "burnt": "Queimou!",
+    "list": "Pedidos de teste",
+    "maybe": "talvez sorte",
+    "clear": "mais claro",
+    "count": "{n} pedidos",
+    "size": "30 cm"
+  }
+}

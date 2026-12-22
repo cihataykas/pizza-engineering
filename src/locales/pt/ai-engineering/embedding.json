@@ -1,0 +1,60 @@
+{
+  "question": "Qual pizza tem um gosto parecido?",
+  "code": [
+    "Ache o sentido mais próximo"
+  ],
+  "chapters": [
+    "Outra parecida com esta",
+    "Um mapa de sabores",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Ada adora a pizza Vulcão, mas ela acabou. Qual pizza tem um gosto parecido?",
+    "names": "Os nomes não ajudam. Vulcão e dragão são coisas bem diferentes, mas as duas pizzas ardem.",
+    "taste": "Então a gente prova cada pizza e anota dois números: o quanto é picante e o quanto tem de queijo.",
+    "place": "A Vulcão ganha 8 e 3. Esses dois números também são um lugar num mapa.",
+    "near": "Pizzas parecidas ficam perto uma da outra. A gente mede, e a Dragão é a mais próxima. Ada gosta!",
+    "name": "Isso se chama embedding: uma lista de números que é um lugar num mapa.",
+    "meaning": "Funciona com o sentido das frases também. “Que fome!” fica perto de “Vamos comer”, sem nenhuma palavra igual.",
+    "model": "Um modelo treinado cria esses números. Não são dois, mas centenas ou milhares para cada texto.",
+    "nameless": "Nossos números têm nome, como “picante”. Num embedding de verdade, um número sozinho não tem um nome simples.",
+    "similar": "E perto só quer dizer parecido, não verdadeiro. “Forno ligado” fica pertinho de “Forno desligado”.",
+    "recap": "Embedding em uma frase: transforme o sentido num lugar e veja quem mora perto."
+  },
+  "words": {
+    "volcano": "Vulcão",
+    "dragon": "Dragão",
+    "sunny": "Sol",
+    "garden": "Jardim",
+    "cloud": "Nuvem",
+    "more": "Mais uma\ncomo esta!",
+    "soldOut": "acabou",
+    "name": "Nome",
+    "taste": "Sabor",
+    "hot": "arde",
+    "spicy": "picante",
+    "cheesy": "queijo",
+    "yum": "Gostei!",
+    "away": "Distância",
+    "hungry": "Que fome!",
+    "eat": "Vamos comer",
+    "rain": "Está chovendo",
+    "bike": "Minha bike é vermelha",
+    "shared": "Palavras iguais: 0",
+    "near": "Perto",
+    "text": "Texto",
+    "model": "Modelo",
+    "ours": "Nosso mapa",
+    "real": "Modelo real",
+    "example": "por exemplo",
+    "numbers": "números",
+    "on": "Forno ligado",
+    "off": "Forno desligado",
+    "similar": "Parecido",
+    "same": "Igual",
+    "meaning": "Sentido",
+    "place": "Lugar",
+    "neighbors": "Vizinhos"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "question": "Pourquoi a-t-il fait la mauvaise pizza ?",
+  "code": [
+    "Une commande claire, testée sur plusieurs clients"
+  ],
+  "chapters": [
+    "Fais une pizza sympa",
+    "Une commande claire",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Ada dit au robot : fais une pizza sympa ! Qu’est-ce qui pourrait mal tourner ?",
+    "five": "On demande cinq fois, et on reçoit cinq pizzas différentes. Une est énorme. Une autre a du poisson.",
+    "why": "« Sympa » peut vouloir dire cent choses. Le robot ne sait pas ce que toi, tu veux. Alors il devine.",
+    "who": "Cette fois, on en dit plus. C’est pour Efe, six ans. Une petite pizza. Rien d’épicé, pas de poisson.",
+    "example": "On ajoute un exemple : comme la pizza de la semaine dernière. Et la forme : coupée en six parts.",
+    "better": "On redemande cinq fois. Maintenant, quatre pizzas sur cinq sont comme on voulait.",
+    "name": "C’est le prompt engineering. Un prompt, c’est le texte que tu donnes au modèle avant sa réponse.",
+    "parts": "Un bon prompt dit pour qui, quoi faire, les limites, un exemple, et la forme de la réponse.",
+    "test": "Ensuite, essaie-le sur plusieurs commandes, pas sur une seule. Une bonne réponse, ça peut être de la chance.",
+    "ask": "Un chef humain te demanderait : quelle taille ? Un modèle, souvent, se contente de deviner.",
+    "magic": "Et il n’y a pas de mot magique. Des mots clairs aident, mais ne garantissent pas une bonne réponse.",
+    "recap": "Prompt engineering en une phrase : dis clairement ce que tu veux, puis teste-le."
+  },
+  "words": {
+    "nice": "Fais une\npizza sympa !",
+    "niceLine": "Fais une pizza sympa",
+    "title": "Commande",
+    "order": [
+      "Pour Efe, six ans",
+      "Une petite pizza",
+      "Ni épicé, ni poisson",
+      "Comme la semaine dernière",
+      "Coupée en 6 parts"
+    ],
+    "parts": [
+      "Pour qui",
+      "Quoi",
+      "Limites",
+      "Exemple",
+      "Forme"
+    ],
+    "vague": [
+      "énorme",
+      "au poisson",
+      "épicée",
+      "4 parts",
+      "sans mozza"
+    ],
+    "wrong": "8 parts",
+    "word": "sympa",
+    "means": [
+      "grande ?",
+      "épicée ?",
+      "simple ?",
+      "jolie ?",
+      "pour enfant ?"
+    ],
+    "model": "Modèle",
+    "answer": "Réponse",
+    "letter": [
+      "Pour des parents pressés",
+      "Abrège cette lettre",
+      "3 phrases au maximum",
+      "Exemple : « Sortie vendredi, 9 h… »",
+      "En liste"
+    ],
+    "one": "1 commande",
+    "five": "5 commandes",
+    "luck": "chance ?",
+    "please": "Une pizza,\nmerci !",
+    "big": "Quelle\ntaille ?",
+    "done": "Voilà !",
+    "cook": "Chef",
+    "robot": "Robot",
+    "asks": "te demande",
+    "guesses": "devine",
+    "magic": "Mot magique",
+    "words": "Mots clairs",
+    "say": "Sois clair",
+    "test": "Teste-le",
+    "fix": "Améliore-le",
+    "yum": "Miam !"
+  }
+}

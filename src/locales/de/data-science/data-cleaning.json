@@ -1,0 +1,62 @@
+{
+  "question": "Können wir diesen Bestellzetteln trauen?",
+  "code": [
+    "Zettel aufräumen, Originale behalten"
+  ],
+  "chapters": [
+    "Ein Haufen Zettel",
+    "Einer nach dem anderen",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Wie viele Pizzen haben wir letzten Monat verkauft? Die Antwort steht auf diesen Bestellzetteln.",
+    "count": "Wir zählen alles zusammen: 309 Pizzen, auf nur acht Zetteln? Das kann nicht stimmen.",
+    "twice": "Also prüfen wir jeden einzeln. Zettel Nummer 2 ist doppelt. Die Kopie nehmen wir raus.",
+    "spelling": "Diese drei sind dieselbe Pizza, aber der Name steht dreimal anders da. Wir schreiben ihn überall gleich.",
+    "strange": "300 Pizzen auf einem Zettel? Wir raten nicht. Wir fragen den Kellner, und es waren nur 3.",
+    "missing": "Eine Zahl kann keiner lesen, und ein Tag fehlt. Wir schreiben „unbekannt“ dazu. Wir denken uns nie etwas aus.",
+    "name": "Das heißt Data Cleaning. Jetzt zählen wir 11 Pizzen, und einen Zettel können wir nicht lesen.",
+    "log": "Wir schreiben jede Änderung auf und behalten die alten Zettel. So kann jeder unsere Arbeit prüfen.",
+    "computer": "Ein Computer findet Kopien und Lücken in Millionen Zeilen. Aber was ein Fehler ist, entscheiden Menschen.",
+    "party": "Eine seltsame Zahl ist nicht immer ein Fehler. Vielleicht gab es wirklich eine riesige Party!",
+    "work": "Und echte Daten sind viel chaotischer als acht Zettel. Das Aufräumen ist oft ein großer Teil der Arbeit.",
+    "recap": "Data Cleaning in einem Satz: Schau dir deine Daten genau an, bevor du ihnen traust."
+  },
+  "words": {
+    "no": "Nr.",
+    "amount": "Menge",
+    "day": "Tag",
+    "pizzas": "Pizzen",
+    "slips": "8 Zettel",
+    "howMany": "Wie\nviele?",
+    "never": "So viele?",
+    "ask": "300?",
+    "was": "Es waren\n3!",
+    "before": "Vorher",
+    "after": "Nachher",
+    "logCopy": "Kopie raus",
+    "logName": "Name: Napoli",
+    "logAsk": "300 → 3, gefragt",
+    "logCount": "Menge unbekannt",
+    "logDay": "Tag unbekannt",
+    "changes": "Änderungen",
+    "old": "Alte Zettel",
+    "rows": "{n} Zeilen",
+    "finds": "findet",
+    "decides": "entscheidet",
+    "computer": "Computer",
+    "person": "Mensch",
+    "twice": "doppelt",
+    "gap": "leer",
+    "huge": "sehr groß",
+    "order": "300 Pizzen,\nbitte!",
+    "mistake": "Fehler",
+    "party": "Party",
+    "askFirst": "erst fragen",
+    "cleaning": "Aufräumen",
+    "adding": "Addieren",
+    "phew": "Puh…",
+    "good": "Jetzt trau\nich dem!"
+  }
+}

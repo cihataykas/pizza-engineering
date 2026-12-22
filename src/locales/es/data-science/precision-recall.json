@@ -1,0 +1,56 @@
+{
+  "question": "¿Cuándo es buena una alarma?",
+  "code": [
+    "Dos números para una alarma"
+  ],
+  "chapters": [
+    "Una cámara en el horno",
+    "Cuenta las alarmas",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Una cámara vigila el horno. Cuando cree que una pizza se quema, suena una campana.",
+    "hundred": "Hoy horneamos 100 pizzas, y 10 de ellas se queman de verdad.",
+    "first": "La alarma 1 suena 20 veces y encuentra 9 de las 10 pizzas quemadas. ¡Genial!",
+    "ignore": "Pero 11 veces no se quemaba nada. Al cabo de un rato, el chef deja de hacerle caso.",
+    "second": "La alarma 2 es más prudente. Suena 5 veces y siempre acierta, pero no ve 5 pizzas quemadas.",
+    "never": "¿Y una alarma que nunca suena? Acierta con 90 de 100 pizzas, ¡y aun así no sirve de nada!",
+    "recall": "¿Cuántas de las pizzas quemadas encontró? Eso es recall. En la alarma 1, el 90 por ciento.",
+    "precision": "¿Cuántas alarmas eran de verdad? Eso es precision. En la alarma 1, solo el 45 por ciento.",
+    "level": "Las dos son la misma cámara, con distinto nivel de alarma. Si lo mueves, casi siempre una sube y la otra baja.",
+    "cost": "Una pizza quemada es poca cosa. Un incendio que nadie ve, no. Así que una alarma de incendios puede sonar de más.",
+    "spam": "Un filtro de spam no debe tirar una carta de verdad. Así que tiene que estar muy seguro.",
+    "recap": "Precision y recall en una frase: ¿eran de verdad las alarmas, y lo encontramos todo?"
+  },
+  "words": {
+    "pizzas": "Pizzas",
+    "burnt": "Negras",
+    "rings": "Suena",
+    "found": "Vio",
+    "nothing": "Por nada",
+    "missed": "No vio",
+    "right": "Acierta",
+    "of": "{a} de {b}",
+    "again": "¿Otra vez?",
+    "caught": "¡La vi!",
+    "silent": "¿Y la campana?",
+    "zzz": "Zzz…",
+    "alarm": "Alarma {n}",
+    "all": "¿Las encontró todas?",
+    "real": "¿Eran alarmas de verdad?",
+    "fine": "se ve bien",
+    "dark": "se ve quemada",
+    "level": "Nivel de alarma",
+    "toast": "¡Solo es pan!",
+    "safe": "¡Mejor que avise!",
+    "inbox": "Recibidos",
+    "phew": "¡Uf!",
+    "fireNothing": "Suena por nada",
+    "fireMissed": "No ve un incendio",
+    "spamIn": "Se cuela spam",
+    "spamLost": "Se pierde una carta",
+    "small": "molesto",
+    "big": "muy grave"
+  }
+}

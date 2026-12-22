@@ -1,0 +1,52 @@
+{
+  "question": "¿De cuántas pizzas es un pedido normal?",
+  "code": [
+    "Repartir, o tomar el del medio"
+  ],
+  "chapters": [
+    "Una gran fiesta",
+    "El que está en el medio",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Hoy hay siete pedidos. Seis son pequeños, y una fiesta quiere 50 pizzas.",
+    "question": "El dueño pregunta: ¿cuántas pizzas lleva un pedido normal?",
+    "mean": "Primera idea: repartir todas las pizzas por igual. 63 pizzas, 7 pedidos. Salen 9 para cada uno.",
+    "nobody": "Pero mira: ¡nadie pidió 9! Una sola fiesta grande hizo subir el número.",
+    "line": "Segunda idea: poner los pedidos en fila, del más pequeño al más grande.",
+    "middle": "Ahora toma el del medio. Hay tres antes y tres después. Es el 2.",
+    "name": "El primer número, 9, se llama mean, o promedio. El del medio, 2, es la median, o mediana.",
+    "both": "Los dos valen. La mean nos dice cuánta masa hace falta: 9 por 7 son 63. La median nos dice qué quiere un cliente normal.",
+    "computer": "Una web también puede medir esto. Una sola página lentísima hace subir la mean, pero no la median.",
+    "shape": "Aquí hay dos días distintos. ¡Tienen la misma mean y la misma median!",
+    "picture": "Un solo número siempre esconde algo. Así que mira también el dibujo de todos los pedidos.",
+    "recap": "Mean y median en una frase: la mean lo reparte todo por igual, la median está justo en el medio."
+  },
+  "words": {
+    "party": "¡Hay\nfiesta!",
+    "normal": "¿Qué es\nnormal?",
+    "pizzas": "pizzas",
+    "orders": "pedidos",
+    "each": "por pedido",
+    "nobody": "¡Nadie\nquiere 9!",
+    "small": "pequeño",
+    "big": "grande",
+    "middle": "en el medio",
+    "dough": "masa para todos",
+    "typical": "un cliente normal",
+    "two": "¡2 pizzas,\nporfa!",
+    "page": "Página",
+    "sec": "s",
+    "slow": "¡Qué lenta!",
+    "day": "Día {n}",
+    "same": "¿Justo\nlo mismo?",
+    "different": "¡Mira, qué\ndistintos!",
+    "left": "3 antes",
+    "right": "3 después",
+    "perOrder": "Pizzas por pedido",
+    "seconds": "Segundos por página",
+    "share": "repartir igual",
+    "stand": "estar en el medio"
+  }
+}

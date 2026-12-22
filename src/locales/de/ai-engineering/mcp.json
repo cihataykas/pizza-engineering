@@ -1,0 +1,54 @@
+{
+  "question": "Warum braucht jedes Werkzeug seinen eigenen Stecker?",
+  "code": [
+    "Ein kleiner MCP Server mit einem Werkzeug"
+  ],
+  "chapters": [
+    "Zwölf Adapter",
+    "Eine Steckdose für alle",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Wir haben drei Roboter und vier Werkzeuge. Aber warum braucht jedes Werkzeug seinen eigenen Stecker?",
+    "twelve": "Jeder Roboter braucht für jedes Werkzeug einen Adapter. 3 mal 4 macht 12 Adapter.",
+    "more": "Und ein neues Werkzeug bedeutet drei Adapter mehr. So ein Durcheinander!",
+    "agree": "Also einigen sich alle auf eine Form. Jeder Roboter und jedes Werkzeug bekommt einen Stecker.",
+    "seven": "3 plus 4 macht nur noch 7 Stecker. Und ein neues Werkzeug braucht nur einen mehr.",
+    "name": "Das ist MCP, das Model Context Protocol: eine offene Abmachung, die KI-Apps mit Werkzeugen und Daten verbindet.",
+    "server": "Ein kleines Programm, der MCP Server, stellt Werkzeuge und Daten bereit. Die KI-App verbindet sich und fragt.",
+    "once": "Du verbindest deinen Kalender also einmal, und viele KI-Apps können ihn benutzen.",
+    "words": "Durch einen echten Stecker fließt nur Strom. Hier kommen Worte durch, und damit kann ein böses Werkzeug den Roboter austricksen.",
+    "trust": "Passt ein Stecker, ist er noch lange nicht sicher. Vertraust du ihm? Dann schließ ihn an, aber erlaub nur, was nötig ist.",
+    "recap": "MCP in einem Satz: ein gemeinsamer Stecker für KI-Apps und ihre Werkzeuge."
+  },
+  "words": {
+    "adapters": "Adapter",
+    "toolsBig": "Werkzeuge",
+    "data": "Daten",
+    "apps": "KI-Apps",
+    "app": "KI-App",
+    "before": "Vorher",
+    "now": "Jetzt",
+    "newTool": "Neu dabei!",
+    "different": "Alle anders",
+    "same": "Eine Form",
+    "what": "Was kannst\ndu?",
+    "stock": "Vorrat prüfen",
+    "menu": "Karte lesen",
+    "calendar": "Kalender",
+    "once": "einmal",
+    "power": "Nur Strom",
+    "words": "Worte",
+    "real": "Netzstecker",
+    "trick": "Schlüssel her!",
+    "huh": "Schlüssel?",
+    "fits": "Passt",
+    "trust": "Vertraue ich",
+    "known": "Unser Lager",
+    "stranger": "Ein fremdes Radio",
+    "noThanks": "Nein, danke!",
+    "asks": "fragt",
+    "offers": "liefert"
+  }
+}

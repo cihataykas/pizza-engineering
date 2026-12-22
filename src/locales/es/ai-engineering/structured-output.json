@@ -1,0 +1,56 @@
+{
+  "question": "¿Puede el horno leer un poema?",
+  "code": [
+    "Una ficha, y una revisión de los valores"
+  ],
+  "chapters": [
+    "Una carta preciosa",
+    "Una ficha con casillas",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Ada quiere dos pizzas grandes. El robot le escribe al horno una carta preciosa.",
+    "poem": "¿Puede el horno leer un poema? ¡No! Necesita tres cosas: pizza, tamaño y cantidad.",
+    "differ": "Y cada carta es distinta, así que el horno nunca sabe dónde mirar.",
+    "form": "Entonces le damos al robot una ficha con tres casillas: rellena esto y nada más.",
+    "read": "Margherita, grande, 2. El horno lee las casillas y empieza a hornear.",
+    "name": "Esto es structured output: el modelo responde con una forma fija que un programa puede leer.",
+    "schema": "La ficha vacía es un schema. Da nombre a cada casilla y dice qué va dentro: una palabra, un número, una opción.",
+    "strict": "Muchos servicios de IA pueden obligar al modelo a seguir la ficha mientras escribe.",
+    "thousand": "Pero una ficha perfecta también puede estar mal. En la casilla caben 1.000 pizzas. ¡Nadie pidió eso!",
+    "check": "Por eso el programa también revisa los valores. ¿Más de 20 pizzas? Alto: pregúntale otra vez al cliente.",
+    "recap": "Structured output en una frase: dale una ficha y luego revisa qué hay en las casillas."
+  },
+  "words": {
+    "want": "¡Dos grandes,\npor favor!",
+    "letterA": "Querido horno:\ndos soles enormes,\ntan dorados y tibios,\nbrilla, por favor,\npara Margherita…",
+    "letterB": "¡Hola, amigo mío!\nMargherita sueña\ncon ser grande.\nY lo sueña\ndos veces…",
+    "letterC": "¡Oh, horno! Grande\nes mi deseo, y mi\ndeseo tiene gemelo.\nSu nombre es\nMargherita…",
+    "form": "Pedido",
+    "pizza": "Pizza",
+    "size": "Tamaño",
+    "number": "Cantidad",
+    "margherita": "Margherita",
+    "large": "grande",
+    "small": "pequeña",
+    "huge": "gigante",
+    "letter": "Carta",
+    "model": "Modelo",
+    "program": "Programa",
+    "formWord": "Ficha",
+    "choice": "una del menú",
+    "sizes": "pequeña o grande",
+    "whole": "número entero",
+    "next": "¿Siguiente palabra?",
+    "shape": "Forma",
+    "value": "Valor",
+    "sure": "¿1.000?\n¿En serio?",
+    "two": "¡Ay, no, 2!",
+    "most": "máximo {n}",
+    "thousand": "1.000",
+    "check": "Revisar",
+    "bake": "Hornear",
+    "help": "¡Ayuda!"
+  }
+}

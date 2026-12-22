@@ -1,0 +1,56 @@
+{
+  "question": "Est-ce juste de reposer les mêmes questions ?",
+  "code": [
+    "En mettre 20 sur 100 de côté"
+  ],
+  "chapters": [
+    "10 sur 10 !",
+    "Une boîte fermée",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "L’apprenti s’entraîne avec 10 pizzas : prêtes ou pas prêtes ? On le teste avec les 10 mêmes. Tout est bon !",
+    "new": "Maintenant, on apporte 10 nouvelles pizzas. Cette fois, seulement 6 réponses sont bonnes.",
+    "why": "Le premier test était trop facile. L’apprenti connaissait juste les réponses par cœur.",
+    "box": "Alors, avant de commencer, on mélange 100 photos, et on en enferme 20 dans une boîte.",
+    "practice": "L’apprenti s’entraîne avec les 80 autres. La boîte reste fermée.",
+    "exam": "On l’ouvre seulement à la fin. 17 réponses sur 20 sont bonnes. On peut se fier à ce nombre.",
+    "name": "C’est le train and test split. Les 80 sont le training set, les 20 sont le test set.",
+    "computer": "Un ordinateur peut retenir des millions d’exemples. Seuls des nouveaux montrent ce qu’il a vraiment appris.",
+    "mix": "N’oublie pas de mélanger. Sinon, la boîte ne contient peut-être qu’une seule sorte de pizza.",
+    "peek": "Et ne regarde pas dedans sans arrêt, sinon le test n’est plus honnête. Pour faire des essais, garde une troisième partie.",
+    "time": "Ça change avec le temps, comme la météo ? Alors entraîne-toi sur les jours anciens, et teste sur les plus récents.",
+    "recap": "Train and test split en une phrase : ne teste jamais avec ce qui a servi à t’entraîner."
+  },
+  "words": {
+    "same": "Les mêmes",
+    "fresh": "Nouvelles",
+    "all": "Tout est bon !",
+    "hm": "Hum…",
+    "no": "N° {n}",
+    "ready": "prête",
+    "seen": "déjà vue",
+    "never": "jamais vue",
+    "photos": "100 photos",
+    "practise": "Pour l’exercice",
+    "box": "Enfermées",
+    "closed": "Fermée !",
+    "end": "À la fin",
+    "remembered": "Par cœur",
+    "old": "Exemples connus",
+    "news": "Exemples neufs",
+    "little": "ne dit pas grand-chose",
+    "learned": "montre ce qu’il a appris",
+    "unmixed": "Non mélangé",
+    "mixed": "Mélangé",
+    "peeks": "Regards",
+    "honest": "Honnête ?",
+    "third": "pour les essais",
+    "earlier": "jours anciens",
+    "later": "jours récents",
+    "day": "Jour",
+    "train": "Exercice",
+    "exam": "Test"
+  }
+}
