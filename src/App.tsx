@@ -67,11 +67,12 @@ export function App({ startLang, start }: { startLang: Lang; start: string }) {
   const onNext = useCallback(() => next && go(next.path), [next, go])
 
   if (!entry) {
-    const onStart = () => {
+    const onStart = (to = playlist[0]!.path) => {
       localStorage.setItem('intro', 'seen')
       count('videos', lang)
-      go(playlist[0]!.path)
-      setMoved(false)
+      go(to)
+      // Someone who clicked on a moment wants to see it. The first episode waits for its play button.
+      if (to === playlist[0]!.path) setMoved(false)
       scrollTo(0, 0)
     }
     return <Intro lang={lang} onLang={onLang} onStart={onStart} />

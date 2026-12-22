@@ -8,7 +8,6 @@ interface Letter {
   start: string
   follow: string
   source: string
-  license: string
 }
 
 /** A letter from the author. A new visitor reads it once. */
@@ -21,8 +20,8 @@ export const letter: Record<Lang, Letter> = {
       'Then I thought it could also be a practical and pleasant step for other people who are looking for a job, like me. So I’m sharing it with everyone.',
       'All of the source code is open. You can use it for free to learn and to teach, but not commercially.',
     ],
-    support: 'If you’d like to support me, following me on X would make me very happy.',
-    start: 'Watch the videos', follow: 'Follow me on X', source: 'Source code', license: 'License',
+    support: 'If you’d like to support me, you can follow me on X. I’d be very grateful 🙏',
+    start: 'Watch the videos', follow: 'Follow me on X', source: 'Source code',
   },
   tr: {
     hello: 'Merhaba, ben Cihat.',
@@ -32,8 +31,8 @@ export const letter: Record<Lang, Letter> = {
       'Sonra bunun, benim gibi iş arayanlar için de pratik ve güzel bir adım olabileceğini düşündüm. O yüzden herkesle paylaşıyorum.',
       'Kaynak kodunun tamamı açık. Öğrenmek ve öğretmek için ücretsiz kullanabilirsiniz, ticari kullanıma ise kapalı.',
     ],
-    support: 'Bana destek olmak isterseniz, X’te takip etmeniz beni çok mutlu eder.',
-    start: 'Videolara geç', follow: 'X’te takip et', source: 'Kaynak kodu', license: 'Lisans',
+    support: 'Bana destek olmak isterseniz X’te takip edebilirsiniz, çok minnettar olurum 🙏',
+    start: 'Videolara geç', follow: 'X’te takip et', source: 'Kaynak kodu',
   },
   zh: {
     hello: '你好，我是 Cihat。',
@@ -43,8 +42,8 @@ export const letter: Record<Lang, Letter> = {
       '后来我想，对和我一样正在找工作的人来说，这也许是实用又愉快的一步。所以我把它分享给大家。',
       '全部源代码都是公开的。你可以免费用它来学习和教学，但不能用于商业用途。',
     ],
-    support: '如果你愿意支持我，在 X 上关注我，我会非常开心。',
-    start: '去看视频', follow: '在 X 上关注我', source: '源代码', license: '许可证',
+    support: '如果你愿意支持我，可以在 X 上关注我，我会非常感激 🙏',
+    start: '去看视频', follow: '在 X 上关注我', source: '源代码',
   },
   hi: {
     hello: 'नमस्ते, मैं Cihat हूँ।',
@@ -54,8 +53,8 @@ export const letter: Record<Lang, Letter> = {
       'फिर लगा कि मेरी तरह नौकरी ढूँढ रहे लोगों के लिए भी यह एक काम का और अच्छा कदम हो सकता है। इसलिए यह अब सबके लिए है।',
       'पूरा सोर्स कोड खुला है। सीखने और सिखाने के लिए इसे मुफ़्त इस्तेमाल करें, लेकिन व्यावसायिक इस्तेमाल की अनुमति नहीं है।',
     ],
-    support: 'अगर आप मेरा साथ देना चाहें, तो X पर फ़ॉलो करने से मुझे बहुत खुशी होगी।',
-    start: 'वीडियो देखें', follow: 'X पर फ़ॉलो करें', source: 'सोर्स कोड', license: 'लाइसेंस',
+    support: 'अगर आप मेरा साथ देना चाहें, तो X पर फ़ॉलो कर सकते हैं। दिल से शुक्रिया 🙏',
+    start: 'वीडियो देखें', follow: 'X पर फ़ॉलो करें', source: 'सोर्स कोड',
   },
   es: {
     hello: 'Hola, soy Cihat.',
@@ -65,8 +64,8 @@ export const letter: Record<Lang, Letter> = {
       'Luego pensé que también podía ser un paso práctico y agradable para quienes buscan trabajo, como yo. Por eso lo comparto con todo el mundo.',
       'Todo el código fuente es abierto. Puedes usarlo gratis para aprender y enseñar, pero no con fines comerciales.',
     ],
-    support: 'Si quieres apoyarme, me haría muy feliz que me siguieras en X.',
-    start: 'Ver los vídeos', follow: 'Sígueme en X', source: 'Código fuente', license: 'Licencia',
+    support: 'Si quieres apoyarme, puedes seguirme en X. Te lo agradecería muchísimo 🙏',
+    start: 'Ver los vídeos', follow: 'Sígueme en X', source: 'Código fuente',
   },
   ar: {
     hello: 'مرحبًا، أنا Cihat.',
@@ -76,8 +75,8 @@ export const letter: Record<Lang, Letter> = {
       'ثم فكرت أنه قد يكون خطوة عملية وجميلة لمن يبحثون عن عمل مثلي، لذلك أشاركه مع الجميع.',
       'الكود المصدري كله مفتوح. يمكنكم استخدامه مجانًا للتعلم والتعليم، لكن ليس لأغراض تجارية.',
     ],
-    support: 'إن أردتم دعمي، فمتابعتكم لي على X ستسعدني كثيرًا.',
-    start: 'إلى الفيديوهات', follow: 'تابعوني على X', source: 'الكود المصدري', license: 'الرخصة',
+    support: 'إن أردتم دعمي، يمكنكم متابعتي على X، وسأقدّر ذلك كثيرًا 🙏',
+    start: 'إلى الفيديوهات', follow: 'تابعوني على X', source: 'الكود المصدري',
   },
   fr: {
     hello: 'Bonjour, moi c’est Cihat.',
@@ -87,8 +86,8 @@ export const letter: Record<Lang, Letter> = {
       'Puis je me suis dit que ce serait aussi un pas utile et agréable pour les personnes qui cherchent un emploi, comme moi. Alors je le partage avec tout le monde.',
       'Tout le code source est ouvert. Vous pouvez l’utiliser gratuitement pour apprendre et enseigner, mais pas à des fins commerciales.',
     ],
-    support: 'Si vous voulez me soutenir, me suivre sur X me ferait très plaisir.',
-    start: 'Voir les vidéos', follow: 'Me suivre sur X', source: 'Code source', license: 'Licence',
+    support: 'Si vous voulez me soutenir, vous pouvez me suivre sur X. Vous auriez toute ma gratitude 🙏',
+    start: 'Voir les vidéos', follow: 'Me suivre sur X', source: 'Code source',
   },
   pt: {
     hello: 'Oi, eu sou Cihat.',
@@ -98,8 +97,8 @@ export const letter: Record<Lang, Letter> = {
       'Depois pensei que também poderia ser um passo prático e agradável para quem procura emprego, como eu. Por isso compartilho com todo mundo.',
       'Todo o código-fonte é aberto. Você pode usar de graça para aprender e ensinar, mas não para fins comerciais.',
     ],
-    support: 'Se quiser me apoiar, me seguir no X me deixaria muito feliz.',
-    start: 'Ver os vídeos', follow: 'Me siga no X', source: 'Código-fonte', license: 'Licença',
+    support: 'Se quiser me apoiar, você pode me seguir no X. Você teria toda a minha gratidão 🙏',
+    start: 'Ver os vídeos', follow: 'Me siga no X', source: 'Código-fonte',
   },
   de: {
     hello: 'Hallo, ich bin Cihat.',
@@ -109,8 +108,8 @@ export const letter: Record<Lang, Letter> = {
       'Dann dachte ich: Das könnte auch für andere, die wie ich eine Stelle suchen, ein praktischer und schöner Schritt sein. Darum teile ich es mit allen.',
       'Der gesamte Quellcode ist offen. Zum Lernen und Lehren ist er kostenlos, kommerziell darf er nicht genutzt werden.',
     ],
-    support: 'Wenn ihr mich unterstützen möchtet: Über ein Follow auf X freue ich mich sehr.',
-    start: 'Zu den Videos', follow: 'Auf X folgen', source: 'Quellcode', license: 'Lizenz',
+    support: 'Wenn ihr mich unterstützen möchtet, folgt mir gern auf X. Ich wäre euch sehr dankbar 🙏',
+    start: 'Zu den Videos', follow: 'Auf X folgen', source: 'Quellcode',
   },
   ja: {
     hello: 'こんにちは、Cihat です。',
@@ -120,7 +119,7 @@ export const letter: Record<Lang, Letter> = {
       'そのうち、私と同じように仕事を探している人にも、役に立つ楽しい一歩になるかもしれないと思いました。だから、みなさんに公開します。',
       'ソースコードはすべて公開しています。学ぶため、教えるためなら無料で使えますが、商用利用はできません。',
     ],
-    support: '応援していただけるなら、X でフォローしてもらえるととてもうれしいです。',
-    start: '動画を見る', follow: 'X でフォロー', source: 'ソースコード', license: 'ライセンス',
+    support: '応援していただけるなら、X でフォローしていただけると、とてもありがたいです 🙏',
+    start: '動画を見る', follow: 'X でフォロー', source: 'ソースコード',
   },
 }
