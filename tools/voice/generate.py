@@ -17,18 +17,16 @@ computer. Kokoro is fragile about versions, so they are fixed above: with Python
 
 import hashlib
 import json
-import subprocess
 import sys
 import warnings
-from pathlib import Path
 
 import numpy as np
 import soundfile as sf
 
+from tracks import root, trim, write_tracks
+
 VOICE = "af_heart"
 RATE = 24_000
-LEAD = 0.25  # silence before each line, so that the picture arrives first
-TAIL = 0.35  # the least silence after it
 
 # How to say words that the model gets wrong. The part in brackets is IPA.
 SAY = {
@@ -51,9 +49,7 @@ SAY = {
     "429": "four twenty-nine",
 }
 
-root = Path(__file__).parents[2]
 cache = root / "node_modules/.cache/voice"
-tracks = root / "public/voice"
 cache.mkdir(parents=True, exist_ok=True)
 _pipeline = None
 
@@ -69,54 +65,17 @@ def pipeline():
     return _pipeline
 
 
-def trim(audio: np.ndarray) -> np.ndarray:
-    loud = np.flatnonzero(np.abs(audio) > 0.01)
-    pad = int(0.04 * RATE)
-    return audio[max(0, loud[0] - pad) : loud[-1] + 2 * pad]
-
-
 def speak(text: str) -> np.ndarray:
     for word, spoken in SAY.items():
         text = text.replace(word, spoken)
     file = cache / f"{hashlib.sha256(f'{VOICE}|{text}'.encode()).hexdigest()[:20]}.wav"
     if not file.exists():
         parts = [result.audio.numpy() for result in pipeline()(text, voice=VOICE)]
-        sf.write(file, trim(np.concatenate(parts)), RATE)
+        sf.write(file, trim(np.concatenate(parts), RATE), RATE)
     return sf.read(file, dtype="float32")[0]
 
 
-episodes: dict[str, list[dict]] = {}
-for line in json.load(sys.stdin):
+lines = json.load(sys.stdin)
+for line in lines:
     line["audio"] = speak(line["text"])
-    episodes.setdefault(line["path"], []).append(line)
-
-too_long = [
-    f"  {path}  {line['id']}: {line['seconds']}s, needs {np.ceil((need) * 2) / 2:g}s"
-    for path, lines in episodes.items()
-    for line in lines
-    if (need := LEAD + len(line["audio"]) / RATE + TAIL) > line["seconds"]
-]
-if too_long:
-    sys.exit("These lines need more time in their script.ts:\n" + "\n".join(too_long))
-
-manifest = {}
-for path, lines in episodes.items():
-    track = np.zeros(int(sum(line["seconds"] for line in lines) * RATE), dtype="float32")
-    start = 0.0
-    manifest[path] = []
-    for line in lines:
-        at = int((start + LEAD) * RATE)
-        track[at : at + len(line["audio"])] = line["audio"]
-        manifest[path].append({"id": line["id"], "start": start, "text": line["text"]})
-        start += line["seconds"]
-    track *= 0.89 / np.abs(track).max()
-    file = tracks / f"{path}.mp3"
-    file.parent.mkdir(parents=True, exist_ok=True)
-    subprocess.run(
-        ["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(RATE), "-ac", "1", "-i", "-", "-b:a", "48k", "-map_metadata", "-1", file],
-        input=track.tobytes(),
-        check=True,
-    )
-    print(f"{path}  {start:g}s")
-
-(root / "src/player/voice.json").write_text(json.dumps(manifest, indent=1, ensure_ascii=False) + "\n")
+write_tracks(lines, RATE, root / "public/voice", root / "src/player/voice.json")

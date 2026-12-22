@@ -34,8 +34,8 @@ export function Player({ entry, lang, autoplay, next, onPrevious, onNext }: Prop
   const { script, Scene, code } = entry.episode
   const t = ui[lang]
   const [sound, setSound] = useState(() => localStorage.getItem('sound') !== 'off')
-  // The voice is English in every language. The captions are in the chosen one.
-  const voice = sound ? `${import.meta.env.BASE_URL}voice/${entry.path}.mp3` : undefined
+  // Turkish has its own voice. In the other languages the voice is English, and only the captions are in the chosen one.
+  const voice = sound ? `${import.meta.env.BASE_URL}voice/${lang === 'tr' ? 'tr/' : ''}${entry.path}.mp3` : undefined
   const clock = useClock(script.duration, { autoplay, voice, lead: CARD })
   const { playing, ended, toggle, skip, seek } = clock
   const time = Math.max(0, clock.time)
