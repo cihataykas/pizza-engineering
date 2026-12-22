@@ -18,6 +18,7 @@ interface Ui {
   code: string
   language: string
   episodes: string
+  watching: string
   topics: (n: number) => string
 }
 
@@ -28,6 +29,7 @@ export const ui: Record<Lang, Ui> = {
     seek: 'Position in the episode', speed: 'Speed', fullscreen: 'Full screen', exitFullscreen: 'Exit full screen',
     mute: 'Turn the voice off', unmute: 'Turn the voice on',
     soon: 'soon', transcript: 'What the episode says', code: 'In real code', language: 'Language', episodes: 'Episodes',
+    watching: 'Now watching',
     topics: (n) => `${n} topics`,
   },
   tr: {
@@ -36,6 +38,7 @@ export const ui: Record<Lang, Ui> = {
     seek: 'Bölümdeki konum', speed: 'Hız', fullscreen: 'Tam ekran', exitFullscreen: 'Tam ekrandan çık',
     mute: 'İngilizce sesi kapat', unmute: 'İngilizce sesi aç',
     soon: 'yakında', transcript: 'Bölümde anlatılanlar', code: 'Gerçek kodda', language: 'Dil', episodes: 'Bölümler',
+    watching: 'Şu an izlenen',
     topics: (n) => `${n} konu`,
   },
   zh: {
@@ -44,6 +47,7 @@ export const ui: Record<Lang, Ui> = {
     seek: '播放位置', speed: '速度', fullscreen: '全屏', exitFullscreen: '退出全屏',
     mute: '关闭英语配音', unmute: '打开英语配音',
     soon: '即将推出', transcript: '本集内容', code: '真实代码', language: '语言', episodes: '剧集',
+    watching: '正在观看',
     topics: (n) => `${n} 个主题`,
   },
   hi: {
@@ -52,6 +56,7 @@ export const ui: Record<Lang, Ui> = {
     seek: 'एपिसोड में जगह', speed: 'गति', fullscreen: 'पूरी स्क्रीन', exitFullscreen: 'पूरी स्क्रीन से बाहर',
     mute: 'अंग्रेज़ी आवाज़ बंद करें', unmute: 'अंग्रेज़ी आवाज़ चालू करें',
     soon: 'जल्द', transcript: 'एपिसोड में क्या कहा गया', code: 'असली कोड में', language: 'भाषा', episodes: 'एपिसोड',
+    watching: 'अभी देख रहे हैं',
     topics: (n) => `${n} विषय`,
   },
   es: {
@@ -60,6 +65,7 @@ export const ui: Record<Lang, Ui> = {
     seek: 'Posición en el episodio', speed: 'Velocidad', fullscreen: 'Pantalla completa', exitFullscreen: 'Salir de pantalla completa',
     mute: 'Desactivar la voz en inglés', unmute: 'Activar la voz en inglés',
     soon: 'pronto', transcript: 'Lo que dice el episodio', code: 'En código real', language: 'Idioma', episodes: 'Episodios',
+    watching: 'Viendo ahora',
     topics: (n) => `${n} temas`,
   },
   ar: {
@@ -68,6 +74,7 @@ export const ui: Record<Lang, Ui> = {
     seek: 'الموضع في الحلقة', speed: 'السرعة', fullscreen: 'ملء الشاشة', exitFullscreen: 'الخروج من ملء الشاشة',
     mute: 'إيقاف الصوت الإنجليزي', unmute: 'تشغيل الصوت الإنجليزي',
     soon: 'قريبًا', transcript: 'ما يقال في الحلقة', code: 'في الكود الحقيقي', language: 'اللغة', episodes: 'الحلقات',
+    watching: 'تشاهد الآن',
     topics: (n) => (n > 2 && n < 11 ? `${n} مواضيع` : `${n} موضوعًا`),
   },
   fr: {
@@ -76,6 +83,7 @@ export const ui: Record<Lang, Ui> = {
     seek: 'Position dans l’épisode', speed: 'Vitesse', fullscreen: 'Plein écran', exitFullscreen: 'Quitter le plein écran',
     mute: 'Couper la voix anglaise', unmute: 'Activer la voix anglaise',
     soon: 'bientôt', transcript: 'Ce que dit l’épisode', code: 'Dans du vrai code', language: 'Langue', episodes: 'Épisodes',
+    watching: 'En cours',
     topics: (n) => `${n} sujets`,
   },
   pt: {
@@ -84,6 +92,7 @@ export const ui: Record<Lang, Ui> = {
     seek: 'Posição no episódio', speed: 'Velocidade', fullscreen: 'Tela cheia', exitFullscreen: 'Sair da tela cheia',
     mute: 'Desligar a voz em inglês', unmute: 'Ligar a voz em inglês',
     soon: 'em breve', transcript: 'O que o episódio diz', code: 'Em código real', language: 'Idioma', episodes: 'Episódios',
+    watching: 'Assistindo agora',
     topics: (n) => `${n} temas`,
   },
   de: {
@@ -92,6 +101,7 @@ export const ui: Record<Lang, Ui> = {
     seek: 'Stelle in der Folge', speed: 'Tempo', fullscreen: 'Vollbild', exitFullscreen: 'Vollbild beenden',
     mute: 'Englische Stimme ausschalten', unmute: 'Englische Stimme einschalten',
     soon: 'bald', transcript: 'Was in der Folge gesagt wird', code: 'In echtem Code', language: 'Sprache', episodes: 'Folgen',
+    watching: 'Läuft gerade',
     topics: (n) => `${n} Themen`,
   },
   ja: {
@@ -100,6 +110,7 @@ export const ui: Record<Lang, Ui> = {
     seek: '再生位置', speed: '速度', fullscreen: '全画面', exitFullscreen: '全画面を終了',
     mute: '英語の音声をオフ', unmute: '英語の音声をオン',
     soon: '近日公開', transcript: 'エピソードの内容', code: '実際のコード', language: '言語', episodes: 'エピソード',
+    watching: '視聴中',
     topics: (n) => `${n} テーマ`,
   },
 }

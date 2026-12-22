@@ -35,7 +35,11 @@ jobs:
           site=https://pizzaengineering.cihataykas.com
           for i in $(seq 1 18); do
             if curl -fsS "$site/" | grep -q '<title>Pizza Engineering</title>'; then
-              test "$(curl -s -o /dev/null -w '%{http_code}' -H 'Range: bytes=0-99' "$site/voice/backend/api.mp3")" = 206
+              # Every voice file, all at once: each must send a part of itself.
+              find public/voice -name '*.mp3' | sed "s#public/\(.*\)#url = $site/\1\noutput = /dev/null#" > voices
+              curl -sS --parallel --parallel-max 100 --range 0-99 --config voices --write-out '%{http_code} %{url}\n' > answers
+              grep -v '^206 ' answers && exit 1
+              test "$(grep -c '^206 ' answers)" = "$(find public/voice -name '*.mp3' | wc -l)"
               exit
             fi
             sleep 10
