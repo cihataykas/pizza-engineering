@@ -1,0 +1,45 @@
+# Pizza Engineering
+
+Software engineering concepts, explained in a pizza shop. Pick a topic from Frontend, Backend or DevOps, press play, and watch a short episode that a 12-year-old can follow.
+
+There are no videos or image files here. Every drawing and every movement is code.
+
+**Türkçe:** Yazılım mühendisliği kavramlarını bir pizzacı üzerinden anlatan kısa bölümler. Frontend, Backend veya DevOps'tan bir konu seç, oynat ve izle. Bütün çizimler ve animasyonlar koddur. Bölümler Türkçe ve İngilizce izlenebilir.
+
+## Episodes
+
+| Category | Ready | Planned |
+| --- | --- | --- |
+| Frontend | | Component, State, Rendering, Async data |
+| Backend | **Concurrency** | API, Database, Cache, Race condition, Queue |
+| DevOps | | Container, CI/CD, Load balancer, Monitoring |
+
+## Run it
+
+You need Node.js 22 or newer.
+
+```bash
+npm install
+npm run dev
+```
+
+`npm run check` runs the linter, the tests and a production build.
+
+## How it works
+
+The whole picture is a function of one number: the time in seconds. `<Scene time={42} />` always draws the same frame. That is why you can pause, rewind, change the speed, or test any moment of an episode.
+
+```
+src/engine/     the timeline: cues, chapters, easing
+src/shop/       the pizza shop: cook, customers, oven, pizza, chart
+src/episodes/   one folder per concept, plus the catalog
+src/player/     play, pause, seek, captions
+```
+
+## Add an episode
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md). You need one folder and one line in the catalog.
+
+## License
+
+Code is under the [MIT License](LICENSE). Scripts and drawings are under [CC BY 4.0](LICENSE-CONTENT.md).

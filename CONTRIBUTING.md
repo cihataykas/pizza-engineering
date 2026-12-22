@@ -1,0 +1,29 @@
+# Contributing
+
+New episodes, better explanations, translations and drawings are all welcome. For a new episode, open an issue first and describe the pizza shop story in a few sentences. It is much easier to fix a story than an animation.
+
+## What makes a good episode
+
+1. **Start with a problem people can see.** The real name of the concept comes after the idea is clear.
+2. **Stay in the shop.** The kitchen is the backend and the oven is something slow that you wait for. Keep these roles the same across episodes.
+3. **Be correct.** Simple is good. Wrong is not. If a number is in the narration, take it from the same code that moves the drawing, and test it.
+4. **Say where the pizza stops helping.** Every comparison breaks somewhere. Show where.
+5. **Keep it to about two minutes,** with short sentences.
+
+## Build one
+
+1. Copy `src/episodes/backend/concurrency` to a new folder for your concept.
+2. Write `script.ts` first. Each line has an id, a length in seconds, and text in English and Turkish.
+3. Draw `Scene.tsx`. It receives `time` and must not keep any state of its own. Use `script.at('cue-id')` instead of typing seconds, so the timing still works when the script changes.
+4. Reuse the parts in `src/shop`. If you need a new prop, add it there so that others can use it too.
+5. Add your episode to its concept in `src/episodes/catalog.ts`.
+
+The tests in `catalog.test.tsx` pick up your episode automatically. They check that every line stays on screen long enough to read, and that every half second can be drawn.
+
+## Details that matter
+
+- Never use color alone to tell things apart. Orders have a color and a number.
+- Text inside the picture should be at least 20 units tall, so that it can be read on a phone.
+- No image, video or animation files. Draw with SVG.
+
+Run `npm run check` before you open a pull request.

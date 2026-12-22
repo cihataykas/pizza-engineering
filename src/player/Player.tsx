@@ -1,0 +1,164 @@
+import { useEffect, useRef, useState } from 'react'
+import { activeAt, type Lang } from '../engine/timeline'
+import type { Entry } from '../episodes/catalog'
+import { ui } from '../i18n'
+import { STAGE } from '../shop/Kitchen'
+import { Icon } from './Icon'
+import { useClock } from './useClock'
+
+const SPEEDS = [0.75, 1, 1.25, 1.5]
+const clockText = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`
+
+interface Props {
+  entry: Entry
+  lang: Lang
+  autoplay: boolean
+  onPrevious?: () => void
+  onNext?: () => void
+}
+
+export function Player({ entry, lang, autoplay, onPrevious, onNext }: Props) {
+  const { script, Scene, code } = entry.episode
+  const t = ui[lang]
+  const clock = useClock(script.duration, autoplay)
+  const { time, playing, ended, toggle, skip, seek } = clock
+  const frame = useRef<HTMLDivElement>(null)
+  const [full, setFull] = useState(false)
+  // On a phone the full text would push the episode list far down the page.
+  const [wide] = useState(() => matchMedia('(min-width: 901px)').matches)
+  const cue = activeAt(script.cues, time)
+  const chapter = activeAt(script.chapters, time)
+  const action = ended ? t.replay : playing ? t.pause : t.play
+
+  useEffect(() => {
+    if (ended && onNext) onNext()
+  }, [ended, onNext])
+
+  useEffect(() => {
+    const onChange = () => setFull(document.fullscreenElement === frame.current)
+    document.addEventListener('fullscreenchange', onChange)
+    return () => document.removeEventListener('fullscreenchange', onChange)
+  }, [])
+
+  useEffect(() => {
+    const onKey = (event: KeyboardEvent) => {
+      if (event.metaKey || event.ctrlKey || event.altKey) return
+      // Focused controls keep their own keys.
+      if (event.target instanceof Element && event.target.closest('button, input, select, a')) return
+      if (event.key === ' ') toggle()
+      else if (event.key === 'ArrowRight') skip(5)
+      else if (event.key === 'ArrowLeft') skip(-5)
+      else return
+      event.preventDefault()
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [toggle, skip])
+
+  const toggleFull = () => {
+    if (document.fullscreenElement) void document.exitFullscreen()
+    else void frame.current?.requestFullscreen()
+  }
+
+  return (
+    <>
+      <div className="player" ref={frame}>
+        <div className="stage" onClick={toggle}>
+          <svg viewBox={`0 0 ${STAGE.width} ${STAGE.height}`} role="img" aria-label={cue.text[lang]}>
+            <Scene time={time} lang={lang} />
+          </svg>
+          {!playing && time === 0 && (
+            <button className="big-play" aria-label={t.play}>
+              <Icon name="play" />
+            </button>
+          )}
+        </div>
+
+        <p className="caption">{cue.text[lang]}</p>
+
+        <div className="scrubber">
+          <input
+            type="range"
+            min={0}
+            max={script.duration}
+            step={0.1}
+            value={time}
+            aria-label={t.seek}
+            aria-valuetext={`${clockText(time)}, ${chapter.title[lang]}`}
+            onChange={(e) => seek(Number(e.target.value))}
+            style={{ '--done': `${(time / script.duration) * 100}%` } as React.CSSProperties}
+          />
+          {script.chapters.slice(1).map((c) => (
+            <i key={c.start} style={{ left: `${(c.start / script.duration) * 100}%` }} />
+          ))}
+        </div>
+
+        <div className="controls">
+          <button onClick={onPrevious} disabled={!onPrevious} aria-label={t.previous} title={t.previous}>
+            <Icon name="previous" />
+          </button>
+          <button onClick={toggle} aria-label={action} title={action}>
+            <Icon name={ended ? 'replay' : playing ? 'pause' : 'play'} />
+          </button>
+          <button onClick={onNext} disabled={!onNext} aria-label={t.next} title={t.next}>
+            <Icon name="next" />
+          </button>
+          <span className="time">
+            {clockText(time)} / {clockText(script.duration)}
+          </span>
+          <span className="chapter">{chapter.title[lang]}</span>
+          <select
+            value={clock.speed}
+            aria-label={t.speed}
+            title={t.speed}
+            onChange={(e) => clock.setSpeed(Number(e.target.value))}
+          >
+            {SPEEDS.map((s) => (
+              <option key={s} value={s}>
+                {s}×
+              </option>
+            ))}
+          </select>
+          <button
+            onClick={toggleFull}
+            aria-label={full ? t.exitFullscreen : t.fullscreen}
+            title={full ? t.exitFullscreen : t.fullscreen}
+          >
+            <Icon name="full" />
+          </button>
+        </div>
+      </div>
+
+      <header className="about">
+        <h1>{entry.concept.title}</h1>
+        <p>{entry.concept.question[lang]}</p>
+      </header>
+
+      <div className="notes">
+        <details open={wide}>
+          <summary>{t.transcript}</summary>
+          {script.chapters.map((c) => (
+            <div key={c.start} className="transcript">
+              <h3>{c.title[lang]}</h3>
+              {c.cues.map((line) => (
+                <button key={line.id} aria-current={line === cue} onClick={() => seek(line.start)}>
+                  <span>{clockText(line.start)}</span>
+                  {line.text[lang]}
+                </button>
+              ))}
+            </div>
+          ))}
+        </details>
+        <section>
+          <h2>{t.code}</h2>
+          {code.map((block) => (
+            <figure key={block.source}>
+              <figcaption>{block.title[lang]}</figcaption>
+              <pre>{block.source}</pre>
+            </figure>
+          ))}
+        </section>
+      </div>
+    </>
+  )
+}
