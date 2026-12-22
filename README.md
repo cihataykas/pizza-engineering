@@ -1,3 +1,5 @@
+<img src="public/logo.svg" alt="" width="120" />
+
 # Pizza Engineering
 
 Software engineering, data and AI concepts, explained in a pizza shop. Pick a topic from Software Engineering, Frontend, Mobile, Backend, DevOps, Data Science & ML or AI Engineering, press play, and watch a short episode that a 12-year-old can follow.

@@ -44,5 +44,18 @@ describe('the voice files', () => {
     expect([answer.status, answer.headers.get('Content-Range')]).toEqual([416, 'bytes */10'])
   })
 
+  it('asks again when the store of files fails for a moment', async () => {
+    let asked = 0
+    const shaky = { ASSETS: { fetch: async () => new Response('0123456789', { status: ++asked < 3 ? 503 : 200 }) } }
+    const answer = await worker.fetch(new Request('https://pizza.test/voice/a.mp3'), shaky)
+    expect([asked, answer.status, await answer.text()]).toEqual([3, 200, '0123456789'])
+  })
+
+  it('sends everything from the start without reading it first', async () => {
+    const known = { ASSETS: { fetch: async () => new Response('0123456789', { headers: { 'Content-Length': '10' } }) } }
+    const answer = await worker.fetch(new Request('https://pizza.test/voice/a.mp3', { headers: { Range: 'bytes=0-' } }), known)
+    expect([answer.status, answer.headers.get('Content-Range'), await answer.text()]).toEqual([206, 'bytes 0-9/10', '0123456789'])
+  })
+
   it('passes a missing file on', async () => expect((await get({ Range: 'bytes=0-' }, 404)).status).toBe(404))
 })

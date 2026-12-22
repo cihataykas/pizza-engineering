@@ -20,9 +20,20 @@ export function parseRange(header: string | null, size: number): [first: number,
   return first >= size ? 'outside' : [first, last]
 }
 
+/** The store of files can fail for a moment, mostly right after a deploy. Then ask again. */
+async function getFile(request: Request, env: Env): Promise<Response> {
+  for (const pause of [100, 400]) {
+    const answer = await env.ASSETS.fetch(request).catch(() => undefined)
+    if (answer && answer.status < 500) return answer
+    await answer?.body?.cancel()
+    await new Promise((resolve) => setTimeout(resolve, pause))
+  }
+  return env.ASSETS.fetch(request)
+}
+
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
-    const whole = await env.ASSETS.fetch(request)
+    const whole = await getFile(request, env)
     if (whole.status !== 200) return whole
 
     const headers = new Headers(whole.headers)
@@ -31,6 +42,13 @@ export default {
     // If-Range: the browser has a part already, and wants more of it only if the file is still the same.
     const known = request.headers.get('If-Range')
     if (!wanted || (known && known !== headers.get('ETag'))) return new Response(whole.body, { headers })
+
+    // Players first ask for "everything from the start". That needs no copy in memory.
+    const size = Number(headers.get('Content-Length'))
+    if (wanted === 'bytes=0-' && size > 0) {
+      headers.set('Content-Range', `bytes 0-${size - 1}/${size}`)
+      return new Response(whole.body, { status: 206, headers })
+    }
 
     const bytes = await whole.arrayBuffer()
     const range = parseRange(wanted, bytes.byteLength)
