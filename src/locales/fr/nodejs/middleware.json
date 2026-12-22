@@ -1,0 +1,40 @@
+{
+  "question": "Par quelles mains passe une commande avant la cuisine ?",
+  "code": [
+    "Deux aides, puis la cuisine"
+  ],
+  "chapters": [
+    "Directement au chef",
+    "De main en main",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Chaque commande va directement au chef. L’heure n’y est pas notée, et elle est difficile à lire.",
+    "check": "Alors le chef doit demander : tu as payé ? Tu es arrivé quand ? Et là, il y a écrit quoi ?",
+    "burn": "Et pendant que le chef pose ses questions, la pizza brûle.",
+    "chain": "Mettons trois aides entre les deux. L’une note l’heure, une autre vérifie qui a payé, la dernière écrit au propre.",
+    "stop": "Pas payé ? Alors la commande retourne au client. Le chef ne la voit jamais.",
+    "order": "Leur ordre compte. Si on vérifie le paiement en dernier, on a écrit au propre pour rien.",
+    "name": "Dans les frameworks web comme Express, ces aides s’appellent des middleware : des fonctions à la suite.",
+    "next": "Chacune peut ajouter quelque chose à la requête, la faire suivre avec next, ou répondre et s’arrêter.",
+    "forget": "Si l’une ne fait ni l’un ni l’autre, pas de next et pas de réponse, le client attend pour rien.",
+    "same": "Nos aides sont trois personnes. Dans Node.js, le même et unique thread fait les trois tâches.",
+    "recap": "Middleware en une phrase : une suite de petites étapes entre la requête et la réponse."
+  },
+  "words": {
+    "guest": "Client",
+    "time": "Heure",
+    "paid": "Paiement",
+    "write": "Écriture",
+    "cook": "Chef",
+    "request": "Requête",
+    "answer": "Réponse",
+    "add": "ajouter",
+    "pass": "passer",
+    "stop": "répondre",
+    "free": "pour rien",
+    "forever": "attend…",
+    "thread": "Un seul thread"
+  }
+}

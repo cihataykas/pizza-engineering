@@ -1,0 +1,50 @@
+{
+  "question": "Comment tenir la promesse « Je t’appellerai » ?",
+  "code": [
+    "Le même dîner, trois fois"
+  ],
+  "chapters": [
+    "Une note sur une note sur une note",
+    "Un bipeur qui s’allume",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "La serveuse laisse une note en cuisine : « Quand la pizza est prête, appelle-moi. »",
+    "nested": "Après la pizza vient le café, puis l’addition. Alors on épingle une note sur une note sur une note.",
+    "burnt": "Et si quelque chose brûle ? Alors chaque note a besoin d’une note de plus.",
+    "buzzer": "Changeons ça. La cuisine nous donne tout de suite un bipeur : « Je t’appellerai. »",
+    "lights": "D’abord, il attend. Plus tard, il montre une coche si c’est prêt, ou une croix si c’est brûlé.",
+    "list": "Maintenant, toutes les étapes tiennent sur une liste. À « attendre », elle seule fait une pause.",
+    "callback": "La note en cuisine est un callback : une fonction que tu confies, pour qu’on l’appelle plus tard.",
+    "promise": "Le bipeur est une Promise. D’abord elle est pending, puis fulfilled ou rejected.",
+    "await": "Dans une fonction async, await veut dire : fais une pause ici jusqu’à ce que le bipeur s’allume.",
+    "others": "Seule cette fonction fait une pause. Le thread continue avec autre chose.",
+    "once": "Notre bipeur resert chaque soir. Une Promise est réglée une seule fois, et elle reste comme ça.",
+    "recap": "Les trois en une phrase : dis ce qui vient ensuite, sans rester planté là."
+  },
+  "words": {
+    "ready": "Prête ?",
+    "call": "Appelle-moi !",
+    "then": "puis",
+    "burnt": "Brûlée ?",
+    "waits": "attend",
+    "done": "prête",
+    "bad": "brûlée",
+    "order": "Commander la pizza",
+    "wait": "Attendre le bipeur",
+    "serve": "Apporter la pizza",
+    "bill": "Apporter l’addition",
+    "list": "Cette liste",
+    "pauses": "en pause",
+    "waiter": "Serveuse",
+    "on": "continue",
+    "fn": "Fonction",
+    "kitchen": "Cuisine",
+    "later": "appelée plus tard",
+    "buzzer": "Bipeur",
+    "evening": "Soir {n}",
+    "thread": "Thread",
+    "stays": "reste"
+  }
+}

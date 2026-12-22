@@ -1,0 +1,40 @@
+{
+  "question": "Et si la serveuse se met à pétrir de la pâte ?",
+  "code": [
+    "Un long travail, avec de la place pour les autres"
+  ],
+  "chapters": [
+    "Une montagne de pâte",
+    "Des petits bouts, ou d’autres mains",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "La pizzeria est pleine, et la serveuse est rapide. Personne n’attend plus d’un instant.",
+    "knead": "Puis elle se met à pétrir de la pâte pour cent pizzas, sans aucune pause.",
+    "frozen": "Personne ne peut commander ni payer. Un seul long travail a bloqué tout le monde.",
+    "pieces": "Coupons la pâte en petits morceaux. Après chaque morceau, la serveuse regarde les tables.",
+    "give": "Ou bien on donne toute la pâte à un boulanger, à l’arrière. Alors la serveuse est libre.",
+    "name": "Dans Node.js, ça s’appelle blocking the event loop. Un long calcul occupe le seul thread.",
+    "examples": "Trier une liste énorme ou réduire une image, c’est calculer, pas attendre.",
+    "async": "Le mot async n’y change rien. Le calcul tourne toujours sur le même thread.",
+    "ways": "Alors découpe le travail en petites parties, ou donne-le à un worker thread.",
+    "cost": "Découper ne rend pas le travail plus court. Ça laisse juste passer les autres entre deux morceaux.",
+    "recap": "Blocking the event loop en une phrase : un seul long travail, et tout le monde attend."
+  },
+  "words": {
+    "waiter": "Serveuse",
+    "waiting": "Attente",
+    "baker": "Boulanger",
+    "dough": "pâte",
+    "computes": "Calculer",
+    "waits": "Attendre",
+    "list": "Trier une liste",
+    "picture": "Réduire une image",
+    "ask": "Appeler un serveur",
+    "read": "Lire un fichier",
+    "whole": "D’un coup",
+    "pieces": "En morceaux",
+    "others": "les autres"
+  }
+}

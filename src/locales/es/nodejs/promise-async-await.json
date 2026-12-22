@@ -1,0 +1,50 @@
+{
+  "question": "¿Cómo cumplimos la promesa “yo te aviso”?",
+  "code": [
+    "La misma cena, tres veces"
+  ],
+  "chapters": [
+    "Una nota en una nota en una nota",
+    "Un avisador que se enciende",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "La camarera deja una nota en la cocina: “Cuando la pizza esté lista, llámame”.",
+    "nested": "Después de la pizza viene el café, y luego la cuenta. Así que pegamos una nota a una nota a una nota.",
+    "burnt": "¿Y si algo se quema? Entonces cada nota necesita otra nota más.",
+    "buzzer": "Cambiemos eso. La cocina nos da enseguida un avisador: “Yo te aviso”.",
+    "lights": "Primero solo espera. Después muestra una marca si está lista, o una cruz si se quemó.",
+    "list": "Ahora todos los pasos caben en una lista. En “espera”, solo esta lista hace una pausa.",
+    "callback": "La nota en la cocina es un callback: una función que entregas para que la llamen después.",
+    "promise": "El avisador es una Promise. Primero está pending, y luego fulfilled o rejected.",
+    "await": "En una función async, await significa: haz una pausa aquí hasta que se encienda el avisador.",
+    "others": "Solo esa función hace una pausa. El thread sigue con otro trabajo.",
+    "once": "Nuestro avisador se usa otra vez cada noche. Una Promise se decide una sola vez, y así se queda.",
+    "recap": "Los tres en una frase: di qué viene después, sin quedarte parado."
+  },
+  "words": {
+    "ready": "¿Lista?",
+    "call": "¡Llámame!",
+    "then": "luego",
+    "burnt": "¿Quemada?",
+    "waits": "espera",
+    "done": "lista",
+    "bad": "quemada",
+    "order": "Pide la pizza",
+    "wait": "Espera el avisador",
+    "serve": "Lleva la pizza",
+    "bill": "Lleva la cuenta",
+    "list": "Esta lista",
+    "pauses": "en pausa",
+    "waiter": "Camarera",
+    "on": "sigue",
+    "fn": "Función",
+    "kitchen": "Cocina",
+    "later": "se llama después",
+    "buzzer": "Avisador",
+    "evening": "Noche {n}",
+    "thread": "Thread",
+    "stays": "queda así"
+  }
+}

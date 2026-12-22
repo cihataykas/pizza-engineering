@@ -1,0 +1,44 @@
+{
+  "question": "¿Cómo mandamos el trabajo pesado al cuarto de atrás?",
+  "code": [
+    "La suma se hace en el cuarto de atrás"
+  ],
+  "chapters": [
+    "Un año de recibos",
+    "Un escritorio en el cuarto de atrás",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "El dueño quiere el total de todos los recibos del año. Es una montaña de papel.",
+    "alone": "Si los suma la camarera, las mesas se quedan sin nada.",
+    "between": "Y un recibo a la vez, entre mesa y mesa, tardaría hasta la próxima semana.",
+    "desk": "Pongamos un ayudante en el cuarto de atrás, con un escritorio y una calculadora.",
+    "copy": "La camarera pasa una copia de los recibos por la ventanilla y vuelve a las mesas.",
+    "both": "Los dos trabajan al mismo tiempo. Luego vuelve una nota con el total.",
+    "name": "Esto es un worker thread: un segundo thread en el mismo programa, de verdad al mismo tiempo.",
+    "message": "Los dos se mandan mensajes. Normalmente los datos se copian, así que cada uno tiene los suyos.",
+    "waiting": "Para esperar no necesitas uno. La red y los archivos ya esperan fuera.",
+    "cost": "Un thread nuevo necesita tiempo y memoria para arrancar. Una suma chiquita, hazla tú.",
+    "recap": "Worker threads en una frase: calcula atrás, para que adelante quede libre."
+  },
+  "words": {
+    "receipts": "Recibos",
+    "total": "Total",
+    "waiter": "Camarera",
+    "helper": "Ayudante",
+    "adding": "sumando",
+    "waiting": "Esperan",
+    "done": "Hechos",
+    "week": "próxima semana",
+    "copy": "copia",
+    "main": "Principal",
+    "worker": "Worker",
+    "network": "Red",
+    "files": "Archivos",
+    "sums": "Cálculos",
+    "outside": "fuera",
+    "start": "arranca",
+    "self": "Tú"
+  }
+}

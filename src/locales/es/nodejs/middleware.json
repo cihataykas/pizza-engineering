@@ -1,0 +1,40 @@
+{
+  "question": "¿Por qué manos pasa un pedido antes de la cocina?",
+  "code": [
+    "Dos ayudantes, y luego la cocina"
+  ],
+  "chapters": [
+    "Directo al chef",
+    "De mano en mano",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Cada pedido va directo al chef. No lleva la hora, y cuesta leerlo.",
+    "check": "Así que el chef tiene que preguntar: ¿ya pagaste? ¿Cuándo llegaste? ¿Qué dice aquí?",
+    "burn": "Y mientras el chef pregunta, la pizza se quema.",
+    "chain": "Pongamos tres ayudantes en medio. Uno sella la hora, otro revisa quién pagó y otro escribe con buena letra.",
+    "stop": "¿No está pagado? Entonces el pedido vuelve al cliente. El chef nunca lo ve.",
+    "order": "El orden importa. Si el pago se revisa al final, la buena letra no sirvió de nada.",
+    "name": "En web frameworks como Express, estos ayudantes se llaman middleware: funciones en fila.",
+    "next": "Cada una puede añadir algo al request, pasarlo con next, o responder y parar.",
+    "forget": "Si una no hace nada de eso, ni next ni respuesta, el cliente espera en vano.",
+    "same": "Nuestros ayudantes son tres personas. En Node.js, el mismo thread hace las tres tareas.",
+    "recap": "Middleware en una frase: una fila de pasos pequeños entre el request y la respuesta."
+  },
+  "words": {
+    "guest": "Cliente",
+    "time": "Hora",
+    "paid": "Pago",
+    "write": "Letra",
+    "cook": "Chef",
+    "request": "Request",
+    "answer": "Respuesta",
+    "add": "añade",
+    "pass": "pasa",
+    "stop": "responde",
+    "free": "para nada",
+    "forever": "espera…",
+    "thread": "Un solo thread"
+  }
+}

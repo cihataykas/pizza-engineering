@@ -4052,6 +4052,586 @@
    "text": "Microservices in one line: small and separate, but they must talk."
   }
  ],
+ "nodejs/event-loop": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Three tables, one waiter. Everybody wants something at the same moment."
+  },
+  {
+   "id": "stay",
+   "start": 6.0,
+   "text": "The waiter stays at table 1 until that meal is over. The others only wait."
+  },
+  {
+   "id": "leave",
+   "start": 12.5,
+   "text": "Table 3 has waited so long that the guest goes home."
+  },
+  {
+   "id": "small",
+   "start": 17.5,
+   "text": "Let us cut the work into small jobs: take an order, bring a pizza, bring the bill."
+  },
+  {
+   "id": "shelf",
+   "start": 24.5,
+   "text": "The kitchen does the slow part. When something is ready, it puts a note on the shelf."
+  },
+  {
+   "id": "next",
+   "start": 31.5,
+   "text": "The waiter takes the next note, does that one job, and comes back for another."
+  },
+  {
+   "id": "name",
+   "start": 38.0,
+   "text": "In Node.js, your JavaScript normally runs on one thread: one waiter, one job at a time."
+  },
+  {
+   "id": "callback",
+   "start": 45.5,
+   "text": "The job on a note is a callback: a function that runs when something is ready."
+  },
+  {
+   "id": "loop",
+   "start": 52.0,
+   "text": "Take the next callback, run it to the end, look again. This round is the event loop."
+  },
+  {
+   "id": "shelves",
+   "start": 59.0,
+   "text": "We have one shelf. Node.js has several, like timers and network, and visits them in turn."
+  },
+  {
+   "id": "recap",
+   "start": 66.5,
+   "text": "Event loop in one line: one waiter, always taking the next small job that is ready."
+  }
+ ],
+ "nodejs/non-blocking-io": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The waiter puts a pizza in the oven. It needs eight minutes."
+  },
+  {
+   "id": "stand",
+   "start": 5.5,
+   "text": "The waiter stands there and watches. The phone rings, and nobody picks it up."
+  },
+  {
+   "id": "idle",
+   "start": 12.0,
+   "text": "Eight minutes later there is one pizza, and nothing else got done."
+  },
+  {
+   "id": "start",
+   "start": 18.0,
+   "text": "Let us start the oven, set its bell, and walk away."
+  },
+  {
+   "id": "go",
+   "start": 23.0,
+   "text": "While it bakes, the waiter answers the phone and takes an order."
+  },
+  {
+   "id": "ring",
+   "start": 29.0,
+   "text": "The bell rings. Only now does the waiter come back and take the pizza out."
+  },
+  {
+   "id": "name",
+   "start": 35.5,
+   "text": "This is called non-blocking I/O. I/O is input and output: reading a file, asking a server."
+  },
+  {
+   "id": "os",
+   "start": 43.0,
+   "text": "For the network, the operating system does the waiting. It can watch thousands of connections."
+  },
+  {
+   "id": "pool",
+   "start": 51.0,
+   "text": "File work goes to a small team in the back, the thread pool. It has four threads by default."
+  },
+  {
+   "id": "sync",
+   "start": 58.5,
+   "text": "But not every call walks away. Those that end in Sync, like readFileSync, stand and wait."
+  },
+  {
+   "id": "recap",
+   "start": 66.0,
+   "text": "Non-blocking I/O in one line: start it, go on, and get called when it is done."
+  }
+ ],
+ "nodejs/promise-async-await": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The waiter leaves a note in the kitchen: “When the pizza is ready, call me.”"
+  },
+  {
+   "id": "nested",
+   "start": 6.5,
+   "text": "After the pizza comes coffee, then the bill. So we pin a note to a note to a note."
+  },
+  {
+   "id": "burnt",
+   "start": 13.5,
+   "text": "And if something burns? Then every note needs one more note."
+  },
+  {
+   "id": "buzzer",
+   "start": 19.0,
+   "text": "Let us change that. The kitchen gives us a buzzer at once: “I will call you.”"
+  },
+  {
+   "id": "lights",
+   "start": 25.5,
+   "text": "First it only waits. Later it shows a tick for ready, or a cross for burnt."
+  },
+  {
+   "id": "list",
+   "start": 32.0,
+   "text": "Now all the steps fit on one list. At “wait”, only this list pauses."
+  },
+  {
+   "id": "callback",
+   "start": 38.5,
+   "text": "The note in the kitchen is a callback: a function you give away, to be called later."
+  },
+  {
+   "id": "promise",
+   "start": 45.5,
+   "text": "The buzzer is a Promise. First it is pending, then fulfilled or rejected."
+  },
+  {
+   "id": "await",
+   "start": 52.0,
+   "text": "In an async function, await means: pause here until the buzzer lights up."
+  },
+  {
+   "id": "others",
+   "start": 58.5,
+   "text": "Only that function pauses. The thread goes on with other work."
+  },
+  {
+   "id": "once",
+   "start": 64.0,
+   "text": "Our buzzer is used again every evening. A Promise is settled once, and stays that way."
+  },
+  {
+   "id": "recap",
+   "start": 71.5,
+   "text": "All three in one line: say what happens next, without standing still."
+  }
+ ],
+ "nodejs/blocking-event-loop": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The shop is full, and the waiter is quick. Nobody waits longer than a moment."
+  },
+  {
+   "id": "knead",
+   "start": 6.5,
+   "text": "Then the waiter starts to knead dough for a hundred pizzas, without a break."
+  },
+  {
+   "id": "frozen",
+   "start": 13.0,
+   "text": "Nobody can order, nobody can pay. One long job has stopped them all."
+  },
+  {
+   "id": "pieces",
+   "start": 19.0,
+   "text": "Let us cut the dough into small pieces. After every piece, the waiter looks at the tables."
+  },
+  {
+   "id": "give",
+   "start": 26.5,
+   "text": "Or we give all the dough to a baker in the back. Then the waiter is free."
+  },
+  {
+   "id": "name",
+   "start": 33.0,
+   "text": "In Node.js this is called blocking the event loop. A long calculation holds the only thread."
+  },
+  {
+   "id": "examples",
+   "start": 40.5,
+   "text": "Sorting a huge list, or resizing a picture: that is computing, not waiting."
+  },
+  {
+   "id": "async",
+   "start": 47.0,
+   "text": "The word async does not help here. The calculation still runs on the same thread."
+  },
+  {
+   "id": "ways",
+   "start": 54.0,
+   "text": "So split the work into small parts, or give it to a worker thread."
+  },
+  {
+   "id": "cost",
+   "start": 60.0,
+   "text": "Splitting does not make the work any shorter. It only gives the others a turn in between."
+  },
+  {
+   "id": "recap",
+   "start": 67.5,
+   "text": "Blocking the event loop in one line: one long job, and everybody waits."
+  }
+ ],
+ "nodejs/modules-npm": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The owner wants to make every sauce alone: tomato, pesto, mayonnaise."
+  },
+  {
+   "id": "slow",
+   "start": 6.0,
+   "text": "It is evening. The pesto is not finished, and nobody has made a pizza."
+  },
+  {
+   "id": "market",
+   "start": 12.0,
+   "text": "But there is a market, and a good pesto that many kitchens already use."
+  },
+  {
+   "id": "jars",
+   "start": 18.0,
+   "text": "Let us keep each sauce of our own in its own jar, with a name on it."
+  },
+  {
+   "id": "parcel",
+   "start": 24.0,
+   "text": "We order one pesto. Three parcels come, because pesto needs oil and nuts."
+  },
+  {
+   "id": "list",
+   "start": 30.5,
+   "text": "We write down exactly what came. So the next order brings the same again."
+  },
+  {
+   "id": "module",
+   "start": 37.0,
+   "text": "A jar is a module: a file that shares only what it wants to share."
+  },
+  {
+   "id": "package",
+   "start": 43.0,
+   "text": "A parcel is a package. npm brings it, together with its dependencies: the packages it needs."
+  },
+  {
+   "id": "range",
+   "start": 50.5,
+   "text": "You may ask for a range, like any version 2. The lock file keeps the exact one."
+  },
+  {
+   "id": "trust",
+   "start": 58.0,
+   "text": "A jar of pesto cannot open your till. A package can do whatever your own code can do."
+  },
+  {
+   "id": "recap",
+   "start": 65.0,
+   "text": "Modules and npm in one line: small parts with names, your own or carefully chosen."
+  }
+ ],
+ "nodejs/middleware": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Every order goes straight to the cook. It has no time on it, and it is hard to read."
+  },
+  {
+   "id": "check",
+   "start": 7.0,
+   "text": "So the cook has to ask: did you pay? When did you come? What does this say?"
+  },
+  {
+   "id": "burn",
+   "start": 13.5,
+   "text": "And while the cook asks, the pizza burns."
+  },
+  {
+   "id": "chain",
+   "start": 18.5,
+   "text": "Let us put three helpers in between. One stamps the time, one checks who paid, one writes neatly."
+  },
+  {
+   "id": "stop",
+   "start": 26.5,
+   "text": "Not paid? Then the order goes back to the guest. The cook never sees it."
+  },
+  {
+   "id": "order",
+   "start": 33.0,
+   "text": "Their order matters. If the payment is checked last, the neat writing was for nothing."
+  },
+  {
+   "id": "name",
+   "start": 40.5,
+   "text": "In web frameworks like Express, these helpers are called middleware: functions in a row."
+  },
+  {
+   "id": "next",
+   "start": 48.0,
+   "text": "Each one can add something to the request, pass it on with next, or answer and stop."
+  },
+  {
+   "id": "forget",
+   "start": 55.0,
+   "text": "If one does neither, no next and no answer, the guest waits for nothing."
+  },
+  {
+   "id": "same",
+   "start": 61.5,
+   "text": "Our helpers are three people. In Node.js, the same single thread does all three jobs."
+  },
+  {
+   "id": "recap",
+   "start": 68.5,
+   "text": "Middleware in one line: a row of small steps between the request and the answer."
+  }
+ ],
+ "nodejs/streams": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "A hundred guests want soup. The cook makes it all in one giant pot."
+  },
+  {
+   "id": "wait",
+   "start": 6.0,
+   "text": "Nobody gets a bowl until the pot is full to the top. The guests are hungry."
+  },
+  {
+   "id": "heavy",
+   "start": 12.5,
+   "text": "And now it is so big and heavy that the waiter cannot lift it."
+  },
+  {
+   "id": "pipe",
+   "start": 18.0,
+   "text": "Let us use a small pot and a pipe. The soup flows to the table while it is being made."
+  },
+  {
+   "id": "first",
+   "start": 25.5,
+   "text": "The first guest is already eating while the cook still cooks for the last one."
+  },
+  {
+   "id": "parsley",
+   "start": 32.0,
+   "text": "On the way we can even add parsley. The soup does not have to stop for it."
+  },
+  {
+   "id": "name",
+   "start": 38.5,
+   "text": "This is a stream. The data comes in small pieces, called chunks, one after another."
+  },
+  {
+   "id": "memory",
+   "start": 45.5,
+   "text": "So a program can read a 10 gigabyte file and hold only a small part of it in memory."
+  },
+  {
+   "id": "pipeline",
+   "start": 52.5,
+   "text": "You can join streams with pipeline: read, compress, save. That is our pipe with parsley."
+  },
+  {
+   "id": "cut",
+   "start": 60.0,
+   "text": "Soup has no words, but a text does. A chunk can end in the middle of a word."
+  },
+  {
+   "id": "recap",
+   "start": 66.5,
+   "text": "Streams in one line: use the first piece before the last one is there."
+  }
+ ],
+ "nodejs/backpressure": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The waiter brings dirty plates, fast. The dishwasher washes them well, but slowly."
+  },
+  {
+   "id": "pile",
+   "start": 7.0,
+   "text": "The plates wait on a small table between them. It gets fuller and fuller."
+  },
+  {
+   "id": "fall",
+   "start": 13.5,
+   "text": "There is no room left. The next plates fall on the floor."
+  },
+  {
+   "id": "stop",
+   "start": 19.0,
+   "text": "Let us agree on a sign. When the table is full, the dishwasher shows: wait."
+  },
+  {
+   "id": "drain",
+   "start": 25.5,
+   "text": "The waiter stops. The dishwasher washes on, until the table is empty."
+  },
+  {
+   "id": "go",
+   "start": 31.5,
+   "text": "Then the sign says: go. The plates come again, and nothing breaks."
+  },
+  {
+   "id": "name",
+   "start": 37.5,
+   "text": "This is called backpressure: the slow side tells the fast side to wait."
+  },
+  {
+   "id": "buffer",
+   "start": 43.5,
+   "text": "The small table is the buffer: a bit of memory between a fast and a slow stream."
+  },
+  {
+   "id": "signs",
+   "start": 50.5,
+   "text": "In Node.js, write returns false when the buffer is full. Later, drain says: go on."
+  },
+  {
+   "id": "pipeline",
+   "start": 57.5,
+   "text": "If you join streams with pipeline, it does this for you."
+  },
+  {
+   "id": "ignore",
+   "start": 62.5,
+   "text": "Our table has an edge. If you ignore the sign, Node.js keeps piling up in memory."
+  },
+  {
+   "id": "recap",
+   "start": 69.5,
+   "text": "Backpressure in one line: the slow side decides when the fast side goes on."
+  }
+ ],
+ "nodejs/worker-threads": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The owner wants the total of all receipts of the year. It is a mountain of paper."
+  },
+  {
+   "id": "alone",
+   "start": 7.0,
+   "text": "If the waiter adds them up, the tables get nothing."
+  },
+  {
+   "id": "between",
+   "start": 12.0,
+   "text": "And one receipt at a time, between two tables, would take until next week."
+  },
+  {
+   "id": "desk",
+   "start": 18.5,
+   "text": "Let us put a helper in the back room, with a desk and a calculator."
+  },
+  {
+   "id": "copy",
+   "start": 24.5,
+   "text": "The waiter passes a copy of the receipts through the hatch, and goes back to the tables."
+  },
+  {
+   "id": "both",
+   "start": 32.0,
+   "text": "Both work at the same moment. Then a note with the total comes back."
+  },
+  {
+   "id": "name",
+   "start": 38.0,
+   "text": "This is a worker thread: a second thread in the same program, truly at the same time."
+  },
+  {
+   "id": "message",
+   "start": 45.0,
+   "text": "The two send each other messages. Normally the data is copied, so each has their own."
+  },
+  {
+   "id": "waiting",
+   "start": 52.0,
+   "text": "For waiting, you do not need one. The network and files already wait outside."
+  },
+  {
+   "id": "cost",
+   "start": 58.5,
+   "text": "A new thread takes time and memory to start. For a tiny sum, do it yourself."
+  },
+  {
+   "id": "recap",
+   "start": 65.0,
+   "text": "Worker threads in one line: calculate in the back, so the front stays free."
+  }
+ ],
+ "nodejs/cluster": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The shop has grown to four rooms. But there is still only one waiter."
+  },
+  {
+   "id": "dark",
+   "start": 6.0,
+   "text": "One room is full. In the other three, the light is off."
+  },
+  {
+   "id": "line",
+   "start": 11.0,
+   "text": "Outside, the line gets longer and longer."
+  },
+  {
+   "id": "four",
+   "start": 16.0,
+   "text": "Let us give every room its own waiter, with their own notepad."
+  },
+  {
+   "id": "door",
+   "start": 21.5,
+   "text": "There is still one door. The owner sends each new guest to the next room."
+  },
+  {
+   "id": "replace",
+   "start": 28.0,
+   "text": "If one waiter falls ill, only that room stops. The owner calls a new one."
+  },
+  {
+   "id": "name",
+   "start": 34.5,
+   "text": "In Node.js this is a cluster: the same program runs several times, as separate processes."
+  },
+  {
+   "id": "own",
+   "start": 42.0,
+   "text": "Each process has its own event loop and memory. They share the port, the door of a server."
+  },
+  {
+   "id": "threads",
+   "start": 49.5,
+   "text": "Worker threads are helpers inside one program. A cluster is several whole programs."
+  },
+  {
+   "id": "memory",
+   "start": 56.5,
+   "text": "Waiters can look at each other’s notepads. Processes cannot, so shared notes go in a database."
+  },
+  {
+   "id": "recap",
+   "start": 64.5,
+   "text": "Cluster in one line: the same program several times, behind one door."
+  }
+ ],
  "devops/container": [
   {
    "id": "open",

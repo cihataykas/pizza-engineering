@@ -1,0 +1,40 @@
+{
+  "question": "Por quais mãos um pedido passa antes da cozinha?",
+  "code": [
+    "Dois ajudantes, depois a cozinha"
+  ],
+  "chapters": [
+    "Direto para o chef",
+    "De mão em mão",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Todo pedido vai direto para o chef. Não tem horário, e é difícil de ler.",
+    "check": "Então o chef tem que perguntar: você pagou? Quando chegou? O que está escrito aqui?",
+    "burn": "E, enquanto o chef pergunta, a pizza queima.",
+    "chain": "Vamos pôr três ajudantes no meio. Um carimba a hora, um confere quem pagou, um escreve com letra bonita.",
+    "stop": "Não pagou? Então o pedido volta para o cliente. O chef nem chega a ver.",
+    "order": "A ordem importa. Se o pagamento é conferido por último, a letra bonita foi à toa.",
+    "name": "Em web frameworks como o Express, esses ajudantes se chamam middleware: funções em fila.",
+    "next": "Cada uma pode pôr algo no request, passar adiante com next, ou responder e parar.",
+    "forget": "Se uma delas não faz nada disso, nem next nem resposta, o cliente espera à toa.",
+    "same": "Nossos ajudantes são três pessoas. No Node.js, a mesma thread faz as três tarefas.",
+    "recap": "Middleware em uma frase: uma fila de passos pequenos entre o request e a resposta."
+  },
+  "words": {
+    "guest": "Cliente",
+    "time": "Hora",
+    "paid": "Pago?",
+    "write": "Letra",
+    "cook": "Chef",
+    "request": "Request",
+    "answer": "Resposta",
+    "add": "põe algo",
+    "pass": "passa",
+    "stop": "responde",
+    "free": "à toa",
+    "forever": "espera…",
+    "thread": "Uma thread só"
+  }
+}

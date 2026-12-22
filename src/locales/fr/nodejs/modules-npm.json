@@ -1,0 +1,53 @@
+{
+  "question": "On fait chaque sauce, ou on en prend une toute prête ?",
+  "code": [
+    "La nôtre, l’intégrée, et celle de npm"
+  ],
+  "chapters": [
+    "Chaque sauce à la main",
+    "Des bocaux et des colis",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Le patron veut faire toutes les sauces tout seul : tomate, pesto, mayonnaise.",
+    "slow": "C’est le soir. Le pesto n’est pas fini, et personne n’a fait de pizza.",
+    "market": "Pourtant, il y a un marché, et un bon pesto que beaucoup de cuisines utilisent déjà.",
+    "jars": "Gardons chacune de nos sauces dans son propre bocal, avec un nom dessus.",
+    "parcel": "On commande un pesto. Trois colis arrivent, car il faut de l’huile et des noix pour le pesto.",
+    "list": "On note exactement ce qui est arrivé. Comme ça, la prochaine commande apporte la même chose.",
+    "module": "Un bocal, c’est un module : un fichier qui ne partage que ce qu’il veut partager.",
+    "package": "Un colis, c’est un package. npm l’apporte avec ses dependencies : les packages dont il a besoin.",
+    "range": "Tu peux demander une plage, comme n’importe quelle version 2. Le lock file garde la version exacte.",
+    "trust": "Un bocal de pesto ne peut pas ouvrir ta caisse. Un package peut faire tout ce que ton propre code peut faire.",
+    "recap": "Modules et npm en une phrase : des petites pièces avec un nom, à toi ou bien choisies."
+  },
+  "words": {
+    "tomato": "Tomate",
+    "pesto": "Pesto",
+    "mayo": "Mayo",
+    "garlic": "Ail",
+    "oil": "Huile",
+    "nuts": "Noix",
+    "pizzas": "Pizzas",
+    "market": "Marché",
+    "shop": "Chez nous",
+    "ordered": "Commandé",
+    "came": "Arrivé",
+    "list": "Liste",
+    "again": "Prochaine fois",
+    "recipe": "recette",
+    "sauce": "sauce",
+    "stays": "reste dedans",
+    "shared": "partagé",
+    "any": "une version 2",
+    "lock": "Lock file",
+    "own": "Ton code",
+    "pack": "Un package",
+    "files": "Fichiers",
+    "network": "Réseau",
+    "keys": "Clés",
+    "ours": "à nous",
+    "chosen": "choisi"
+  }
+}

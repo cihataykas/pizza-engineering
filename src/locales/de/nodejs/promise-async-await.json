@@ -1,0 +1,50 @@
+{
+  "question": "Wie halten wir das Versprechen „Ich rufe dich“?",
+  "code": [
+    "Dasselbe Abendessen, dreimal"
+  ],
+  "chapters": [
+    "Zettel an Zettel an Zettel",
+    "Ein Pieper, der leuchtet",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Der Kellner lässt einen Zettel in der Küche: „Wenn die Pizza fertig ist, ruf mich.“",
+    "nested": "Nach der Pizza kommt der Kaffee, dann die Rechnung. Also hängt ein Zettel am Zettel am Zettel.",
+    "burnt": "Und wenn etwas anbrennt? Dann braucht jeder Zettel noch einen Zettel.",
+    "buzzer": "Machen wir es anders. Die Küche gibt uns sofort einen Pieper: „Ich rufe dich.“",
+    "lights": "Erst wartet er nur. Später zeigt er einen Haken für fertig oder ein Kreuz für verbrannt.",
+    "list": "Jetzt passen alle Schritte auf eine Liste. Bei „warten“ macht nur diese Liste Pause.",
+    "callback": "Der Zettel in der Küche ist ein Callback: eine Funktion, die du abgibst und die später gerufen wird.",
+    "promise": "Der Pieper ist eine Promise. Erst ist sie pending, dann fulfilled oder rejected.",
+    "await": "In einer async Funktion heißt await: Mach hier Pause, bis der Pieper leuchtet.",
+    "others": "Nur diese Funktion macht Pause. Der Thread macht mit anderer Arbeit weiter.",
+    "once": "Unser Pieper wird jeden Abend neu benutzt. Eine Promise entscheidet sich einmal, und dabei bleibt es.",
+    "recap": "Alle drei in einem Satz: sagen, was als Nächstes passiert, ohne herumzustehen."
+  },
+  "words": {
+    "ready": "Fertig?",
+    "call": "Ruf mich!",
+    "then": "dann",
+    "burnt": "Verbrannt?",
+    "waits": "wartet",
+    "done": "fertig",
+    "bad": "verbrannt",
+    "order": "Pizza bestellen",
+    "wait": "Auf den Pieper warten",
+    "serve": "Pizza bringen",
+    "bill": "Rechnung bringen",
+    "list": "Diese Liste",
+    "pauses": "macht Pause",
+    "waiter": "Kellner",
+    "on": "macht weiter",
+    "fn": "Funktion",
+    "kitchen": "Küche",
+    "later": "später gerufen",
+    "buzzer": "Pieper",
+    "evening": "Abend {n}",
+    "thread": "Thread",
+    "stays": "bleibt"
+  }
+}

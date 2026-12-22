@@ -1,0 +1,40 @@
+{
+  "question": "Durch wessen Hände geht eine Bestellung vor der Küche?",
+  "code": [
+    "Zwei Helfer, dann die Küche"
+  ],
+  "chapters": [
+    "Direkt zum Koch",
+    "Von Hand zu Hand",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Jede Bestellung geht direkt zum Koch. Es steht keine Uhrzeit darauf, und man kann sie schlecht lesen.",
+    "check": "Also muss der Koch fragen: Hast du bezahlt? Wann bist du gekommen? Was steht hier?",
+    "burn": "Und während der Koch fragt, verbrennt die Pizza.",
+    "chain": "Stellen wir drei Helfer dazwischen. Einer stempelt die Uhrzeit, einer prüft die Bezahlung, einer schreibt es ordentlich ab.",
+    "stop": "Nicht bezahlt? Dann geht die Bestellung zurück zum Gast. Der Koch bekommt sie nie zu sehen.",
+    "order": "Die Reihenfolge ist wichtig. Wird die Bezahlung zuletzt geprüft, war das ordentliche Abschreiben umsonst.",
+    "name": "In Web-Frameworks wie Express heißen diese Helfer Middleware: Funktionen in einer Reihe.",
+    "next": "Jede kann den Request ergänzen, ihn mit next weitergeben oder antworten und Schluss machen.",
+    "forget": "Macht eine keins von beiden, kein next und keine Antwort, wartet der Gast vergeblich.",
+    "same": "Unsere Helfer sind drei Leute. In Node.js macht ein und derselbe Thread alle drei Aufgaben.",
+    "recap": "Middleware in einem Satz: eine Reihe kleiner Schritte zwischen Request und Antwort."
+  },
+  "words": {
+    "guest": "Gast",
+    "time": "Uhrzeit",
+    "paid": "Bezahlung",
+    "write": "Schrift",
+    "cook": "Koch",
+    "request": "Request",
+    "answer": "Antwort",
+    "add": "ergänzen",
+    "pass": "weitergeben",
+    "stop": "antworten",
+    "free": "umsonst",
+    "forever": "wartet…",
+    "thread": "Ein Thread"
+  }
+}

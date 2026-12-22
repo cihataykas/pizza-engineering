@@ -1,0 +1,43 @@
+{
+  "question": "Was, wenn Teller schneller kommen, als wir spülen können?",
+  "code": [
+    "Halt an, wenn der Tisch voll ist"
+  ],
+  "chapters": [
+    "Zu viele Teller",
+    "Bitte warten",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Der Kellner bringt schmutzige Teller, und zwar schnell. Der Spüler wäscht sie gut, aber langsam.",
+    "pile": "Die Teller warten auf einem kleinen Tisch dazwischen. Er wird immer voller.",
+    "fall": "Jetzt ist kein Platz mehr. Die nächsten Teller fallen auf den Boden.",
+    "stop": "Machen wir ein Zeichen aus. Ist der Tisch voll, zeigt der Spüler: Warte.",
+    "drain": "Der Kellner bleibt stehen. Der Spüler wäscht weiter, bis der Tisch leer ist.",
+    "go": "Dann sagt das Zeichen: Los. Die Teller kommen wieder, und nichts geht kaputt.",
+    "name": "Das heißt Backpressure: Die langsame Seite sagt der schnellen, dass sie warten soll.",
+    "buffer": "Der kleine Tisch ist der Buffer: ein bisschen Speicher zwischen einem schnellen und einem langsamen Stream.",
+    "signs": "In Node.js gibt write false zurück, wenn der Buffer voll ist. Später sagt drain: Mach weiter.",
+    "pipeline": "Verbindest du Streams mit pipeline, passiert das alles von selbst.",
+    "ignore": "Unser Tisch hat einen Rand. Ignorierst du das Zeichen, stapelt Node.js im Speicher immer weiter.",
+    "recap": "Backpressure in einem Satz: Die langsame Seite bestimmt, wann die schnelle weitermacht."
+  },
+  "words": {
+    "table": "Auf dem Tisch",
+    "broken": "Kaputt",
+    "sign": "Zeichen",
+    "wait": "Warte",
+    "go": "Los",
+    "waiter": "Kellner",
+    "washer": "Spüler",
+    "fast": "Schnell",
+    "slow": "Langsam",
+    "full": "voll",
+    "empty": "leer",
+    "read": "Lesen",
+    "write": "Schreiben",
+    "memory": "Speicher",
+    "self": "von selbst"
+  }
+}

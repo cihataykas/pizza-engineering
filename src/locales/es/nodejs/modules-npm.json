@@ -1,0 +1,53 @@
+{
+  "question": "¿Hacemos todas las salsas o traemos una lista?",
+  "code": [
+    "Nuestro, incluido y de npm"
+  ],
+  "chapters": [
+    "Todas las salsas a mano",
+    "Frascos y paquetes",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "El dueño quiere hacer solo todas las salsas: tomate, pesto, mayonesa.",
+    "slow": "Ya es de noche. El pesto no está terminado, y nadie ha hecho una pizza.",
+    "market": "Pero hay un mercado, y un buen pesto que ya usan muchas cocinas.",
+    "jars": "Guardemos cada salsa nuestra en su propio frasco, con su nombre.",
+    "parcel": "Pedimos un pesto. Llegan tres paquetes, porque el pesto necesita aceite y nueces.",
+    "list": "Anotamos exactamente lo que llegó. Así el próximo pedido trae lo mismo otra vez.",
+    "module": "Un frasco es un module: un archivo que comparte solo lo que quiere compartir.",
+    "package": "Un paquete es un package. npm lo trae con sus dependencies: los packages que necesita.",
+    "range": "Puedes pedir un rango, como cualquier versión 2. El lock file guarda la exacta.",
+    "trust": "Un frasco de pesto no puede abrir tu caja. Un package puede hacer todo lo que puede tu propio código.",
+    "recap": "Modules y npm en una frase: piezas pequeñas con nombre, tuyas o elegidas con cuidado."
+  },
+  "words": {
+    "tomato": "Tomate",
+    "pesto": "Pesto",
+    "mayo": "Mayonesa",
+    "garlic": "Ajo",
+    "oil": "Aceite",
+    "nuts": "Nueces",
+    "pizzas": "Pizzas",
+    "market": "Mercado",
+    "shop": "Nuestro local",
+    "ordered": "Pedido",
+    "came": "Llegó",
+    "list": "Lista",
+    "again": "La próxima",
+    "recipe": "receta",
+    "sauce": "salsa",
+    "stays": "se queda dentro",
+    "shared": "se comparte",
+    "any": "cualquier versión 2",
+    "lock": "Lock file",
+    "own": "Tu código",
+    "pack": "Un package",
+    "files": "Archivos",
+    "network": "Red",
+    "keys": "Llaves",
+    "ours": "nuestro",
+    "chosen": "elegido"
+  }
+}

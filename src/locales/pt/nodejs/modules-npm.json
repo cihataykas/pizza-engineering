@@ -1,0 +1,53 @@
+{
+  "question": "A gente faz todos os molhos ou pega um pronto?",
+  "code": [
+    "Nosso, embutido e do npm"
+  ],
+  "chapters": [
+    "Todos os molhos à mão",
+    "Potes e pacotes",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "O dono quer fazer todos os molhos sozinho: tomate, pesto, maionese.",
+    "slow": "Já é de noite. O pesto não está pronto, e ninguém fez uma pizza.",
+    "market": "Mas existe um mercado, e um bom pesto que muitas cozinhas já usam.",
+    "jars": "Vamos guardar cada molho nosso no seu próprio pote, com o nome escrito.",
+    "parcel": "A gente pede um pesto. Chegam três pacotes, porque o pesto precisa de azeite e nozes.",
+    "list": "A gente anota exatamente o que chegou. Assim, o próximo pedido traz tudo igual.",
+    "module": "Um pote é um module: um arquivo que só compartilha o que quer compartilhar.",
+    "package": "Um pacote é um package. O npm traz ele com as suas dependencies: os packages de que ele precisa.",
+    "range": "Você pode pedir uma faixa, como qualquer versão 2. O lock file guarda a exata.",
+    "trust": "Um pote de pesto não abre o seu caixa. Um package pode fazer tudo o que o seu próprio código pode.",
+    "recap": "Modules e npm em uma frase: peças pequenas com nome, suas ou escolhidas com cuidado."
+  },
+  "words": {
+    "tomato": "Tomate",
+    "pesto": "Pesto",
+    "mayo": "Maionese",
+    "garlic": "Alho",
+    "oil": "Azeite",
+    "nuts": "Nozes",
+    "pizzas": "Pizzas",
+    "market": "Mercado",
+    "shop": "Nossa loja",
+    "ordered": "Pedido",
+    "came": "Chegou",
+    "list": "Lista",
+    "again": "Na próxima",
+    "recipe": "receita",
+    "sauce": "molho",
+    "stays": "fica dentro",
+    "shared": "compartilhado",
+    "any": "qualquer versão 2",
+    "lock": "Lock file",
+    "own": "Seu código",
+    "pack": "Um package",
+    "files": "Arquivos",
+    "network": "Rede",
+    "keys": "Chaves",
+    "ours": "nosso",
+    "chosen": "escolhido"
+  }
+}

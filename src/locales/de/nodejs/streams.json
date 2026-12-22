@@ -1,0 +1,37 @@
+{
+  "question": "Die Suppe im Topf tragen oder fließen lassen?",
+  "code": [
+    "Drei verbundene Streams"
+  ],
+  "chapters": [
+    "Ein riesiger Topf",
+    "Lass sie fließen",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Hundert Gäste wollen Suppe. Der Koch macht alles in einem riesigen Topf.",
+    "wait": "Niemand bekommt einen Teller, bis der Topf randvoll ist. Die Gäste haben Hunger.",
+    "heavy": "Und jetzt ist er so groß und schwer, dass der Kellner ihn nicht heben kann.",
+    "pipe": "Nehmen wir einen kleinen Topf und ein Rohr. Die Suppe fließt zum Tisch, während sie noch gekocht wird.",
+    "first": "Der erste Gast isst schon, während der Koch noch für den letzten kocht.",
+    "parsley": "Unterwegs können wir sogar Petersilie dazugeben. Dafür muss die Suppe nicht anhalten.",
+    "name": "Das ist ein Stream. Die Daten kommen in kleinen Stücken, den Chunks, eins nach dem anderen.",
+    "memory": "So kann ein Programm eine Datei mit 10 Gigabyte lesen und hat nur einen kleinen Teil davon im Speicher.",
+    "pipeline": "Mit pipeline kannst du Streams verbinden: lesen, komprimieren, speichern. Das ist unser Rohr mit Petersilie.",
+    "cut": "Suppe hat keine Wörter, ein Text schon. Ein Chunk kann mitten in einem Wort aufhören.",
+    "recap": "Streams in einem Satz: das erste Stück benutzen, bevor das letzte da ist."
+  },
+  "words": {
+    "cooked": "Gekocht",
+    "eaten": "Serviert",
+    "memory": "Im Speicher",
+    "file": "Datei",
+    "read": "Lesen",
+    "press": "Packen",
+    "save": "Speichern",
+    "half": "zwei Piz",
+    "rest": "zen, bitte",
+    "heavy": "Zu schwer!"
+  }
+}

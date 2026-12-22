@@ -1,0 +1,44 @@
+{
+  "question": "Comment envoyer un gros travail dans l’arrière-salle ?",
+  "code": [
+    "Le calcul se fait dans l’arrière-salle"
+  ],
+  "chapters": [
+    "Un an de tickets",
+    "Un bureau dans l’arrière-salle",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Le patron veut le total de tous les tickets de l’année. C’est une montagne de papier.",
+    "alone": "Si la serveuse les additionne, les tables ne reçoivent plus rien.",
+    "between": "Et un ticket à la fois, entre deux tables, ça durerait jusqu’à la semaine prochaine.",
+    "desk": "Installons une aide dans l’arrière-salle, avec un bureau et une calculatrice.",
+    "copy": "La serveuse passe une copie des tickets par le guichet, et retourne aux tables.",
+    "both": "Les deux travaillent au même moment. Puis une note avec le total revient.",
+    "name": "C’est un worker thread : un deuxième thread dans le même programme, vraiment en même temps.",
+    "message": "Les deux s’envoient des messages. Normalement, les données sont copiées, et chacun a les siennes.",
+    "waiting": "Pour attendre, tu n’en as pas besoin. Le réseau et les fichiers attendent déjà dehors.",
+    "cost": "Démarrer un nouveau thread prend du temps et de la mémoire. Pour un tout petit calcul, fais-le toi-même.",
+    "recap": "Les worker threads en une phrase : calcule à l’arrière, pour que l’avant reste libre."
+  },
+  "words": {
+    "receipts": "Tickets",
+    "total": "Total",
+    "waiter": "Serveuse",
+    "helper": "Aide",
+    "adding": "additionne",
+    "waiting": "Attente",
+    "done": "Fait",
+    "week": "semaine prochaine",
+    "copy": "copie",
+    "main": "Main thread",
+    "worker": "Worker",
+    "network": "Réseau",
+    "files": "Fichiers",
+    "sums": "Calcul",
+    "outside": "dehors",
+    "start": "départ",
+    "self": "Toi-même"
+  }
+}

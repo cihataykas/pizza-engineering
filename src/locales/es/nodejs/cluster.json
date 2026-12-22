@@ -1,0 +1,40 @@
+{
+  "question": "¿Y si una camarera no alcanza?",
+  "code": [
+    "Un proceso principal, muchas camareras"
+  ],
+  "chapters": [
+    "Cuatro salas, una camarera",
+    "Cuatro camareras, una puerta",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "La pizzería creció y ahora tiene cuatro salas. Pero sigue habiendo una sola camarera.",
+    "dark": "Una sala está llena. En las otras tres, la luz está apagada.",
+    "line": "Afuera, la fila se hace cada vez más larga.",
+    "four": "Démosle a cada sala su propia camarera, con su propia libreta.",
+    "door": "Sigue habiendo una sola puerta. El dueño manda a cada cliente nuevo a la sala siguiente.",
+    "replace": "Si una camarera se enferma, solo para esa sala. El dueño llama a otra.",
+    "name": "En Node.js esto es un cluster: el mismo programa corre varias veces, en procesos separados.",
+    "own": "Cada proceso tiene su propio event loop y su memoria. Comparten el port, la puerta de un servidor.",
+    "threads": "Los worker threads son ayudantes dentro de un programa. Un cluster son varios programas enteros.",
+    "memory": "Las camareras pueden mirar la libreta de otra. Los procesos no, así que lo compartido va en una database.",
+    "recap": "Cluster en una frase: el mismo programa varias veces, detrás de una sola puerta."
+  },
+  "words": {
+    "room": "Sala",
+    "full": "llena",
+    "dark": "oscura",
+    "outside": "Afuera",
+    "guest": "Cliente",
+    "ill": "enferma",
+    "fresh": "nueva",
+    "door": "puerta",
+    "helper": "ayudante",
+    "memory": "memoria",
+    "data": "Database",
+    "one": "Un programa",
+    "many": "Varios programas"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "question": "Como um garçom só atende todas as mesas?",
+  "code": [
+    "O que vem primeiro?"
+  ],
+  "chapters": [
+    "Três mesas, um garçom",
+    "Uma tarefa pequena por vez",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Três mesas, um garçom. Todo mundo quer alguma coisa no mesmo instante.",
+    "stay": "O garçom fica na mesa 1 até a refeição acabar. Os outros só esperam.",
+    "leave": "A mesa 3 esperou tanto que o cliente vai embora para casa.",
+    "small": "Vamos cortar o trabalho em tarefas pequenas: anotar um pedido, levar uma pizza, levar a conta.",
+    "shelf": "A cozinha faz a parte lenta. Quando algo fica pronto, ela põe um recado na prateleira.",
+    "next": "O garçom pega o próximo recado, faz aquela tarefa e volta para buscar outro.",
+    "name": "No Node.js, o seu JavaScript normalmente roda numa thread só: um garçom, uma tarefa por vez.",
+    "callback": "A tarefa do recado é um callback: uma função que roda quando algo fica pronto.",
+    "loop": "Pegue o próximo callback, rode até o fim, olhe de novo. Essa ronda é o event loop.",
+    "shelves": "A gente tem uma prateleira. O Node.js tem várias, como timers e rede, e visita uma por vez.",
+    "recap": "Event loop em uma frase: um garçom só, que sempre pega a próxima tarefa pequena que está pronta."
+  },
+  "words": {
+    "table": "Mesa",
+    "waits": "espera",
+    "gone": "foi embora",
+    "served": "come",
+    "order": "Anotar um pedido",
+    "pizza": "Levar uma pizza",
+    "bill": "Levar a conta",
+    "ready": "Pronto",
+    "now": "Agora",
+    "take": "Pegue o próximo",
+    "run": "Rode até o fim",
+    "look": "Olhe de novo",
+    "timers": "Timers",
+    "network": "Rede, arquivos",
+    "one": "Uma thread só"
+  }
+}

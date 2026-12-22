@@ -1,0 +1,40 @@
+{
+  "question": "Was, wenn der Kellner anfängt, Teig zu kneten?",
+  "code": [
+    "Lange Arbeit, mit Platz für andere"
+  ],
+  "chapters": [
+    "Ein Berg aus Teig",
+    "Kleine Stücke oder andere Hände",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Der Laden ist voll, und der Kellner ist flink. Niemand wartet länger als einen Moment.",
+    "knead": "Dann fängt er an, Teig für hundert Pizzen zu kneten, ohne Pause.",
+    "frozen": "Niemand kann bestellen, niemand kann bezahlen. Eine lange Aufgabe hat alle angehalten.",
+    "pieces": "Schneiden wir den Teig in kleine Stücke. Nach jedem Stück schaut der Kellner nach den Tischen.",
+    "give": "Oder wir geben den ganzen Teig einem Bäcker hinten im Laden. Dann ist der Kellner frei.",
+    "name": "In Node.js heißt das Blocking the Event Loop. Eine lange Rechnung hält den einzigen Thread fest.",
+    "examples": "Eine riesige Liste sortieren oder ein Bild verkleinern: Das ist Rechnen, nicht Warten.",
+    "async": "Das Wort async hilft hier nicht. Die Rechnung läuft trotzdem auf demselben Thread.",
+    "ways": "Also teil die Arbeit in kleine Stücke, oder gib sie einem Worker Thread.",
+    "cost": "Durchs Aufteilen wird die Arbeit nicht kürzer. Aber die anderen kommen zwischendurch dran.",
+    "recap": "Blocking the Event Loop in einem Satz: eine lange Aufgabe, und alle warten."
+  },
+  "words": {
+    "waiter": "Kellner",
+    "waiting": "Warten",
+    "baker": "Bäcker",
+    "dough": "Teig",
+    "computes": "Rechnen",
+    "waits": "Warten",
+    "list": "Liste sortieren",
+    "picture": "Bild verkleinern",
+    "ask": "Server fragen",
+    "read": "Datei lesen",
+    "whole": "Am Stück",
+    "pieces": "In Stücken",
+    "others": "andere"
+  }
+}
