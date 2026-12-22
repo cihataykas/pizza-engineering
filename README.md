@@ -91,6 +91,24 @@ The version comes from the title of the pull request: `feat: …` raises the mid
 
 The workflow needs two repository secrets: `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`.
 
+## Search engines and shared links
+
+`npm run build` writes a page for every topic in every language (`src/pages.ts`), with its own title, description and text, plus a sitemap. The picture for shared links is `public/social.png`, drawn by `/social.html`.
+
+## Numbers
+
+[Cloudflare Web Analytics](https://dash.cloudflare.com/?to=/:account/web-analytics) shows visits: from where, on which device, and which pages. Cloudflare adds it to the site by itself.
+
+The site also counts what people do: `videos` (went on from the welcome page), `play`, `finish`, `github` and `x`. Each count holds the episode, the language and the country, and nothing about the person. They are in the Analytics Engine dataset `pizza_engineering`, and a chart of them can be added on the Metrics tab of the Worker:
+
+```sql
+SELECT blob2 AS episode, blob1 AS what, SUM(_sample_interval) AS times
+FROM pizza_engineering
+WHERE timestamp > NOW() - INTERVAL '30' DAY AND blob1 IN ('play', 'finish')
+GROUP BY episode, what
+ORDER BY times DESC
+```
+
 To put your own copy online, change the name and the address in `wrangler.jsonc` and in the last step of `.github/workflows/release.yml`.
 
 ## Add an episode

@@ -59,3 +59,32 @@ describe('the voice files', () => {
 
   it('passes a missing file on', async () => expect((await get({ Range: 'bytes=0-' }, 404)).status).toBe(404))
 })
+
+describe('the counter', () => {
+  const send = async (body: string, origin = 'https://pizza.test', method = 'POST') => {
+    const points: unknown[] = []
+    const request = new Request('https://pizza.test/count', { method, headers: { Origin: origin }, ...(method === 'POST' && { body }) })
+    const { status } = await worker.fetch(request, { ...file(), COUNTS: { writeDataPoint: (point) => points.push(point) } })
+    return { status, points }
+  }
+  const play = JSON.stringify({ what: 'play', lang: 'tr', path: 'backend/cache' })
+
+  it('writes down what happened, and nothing about who', async () => {
+    expect(await send(play)).toEqual({
+      status: 204,
+      points: [{ indexes: ['backend/cache'], blobs: ['play', 'backend/cache', 'tr', ''], doubles: [1] }],
+    })
+  })
+
+  it.each([
+    ['another site', play, 'https://other.test', 'POST', 403],
+    ['a plain visit', play, undefined, 'GET', 405],
+    ['something unknown', '{"what":"dance","lang":"tr","path":""}', undefined, 'POST', 400],
+    ['a strange path', '{"what":"play","lang":"tr","path":"<b>"}', undefined, 'POST', 400],
+    ['missing parts', '{"what":"play"}', undefined, 'POST', 400],
+    ['not JSON', 'hello', undefined, 'POST', 400],
+    ['null', 'null', undefined, 'POST', 400],
+    ['a long text', play + ' '.repeat(300), undefined, 'POST', 400],
+  ])('does not count %s', async (_, body, origin, method, status) =>
+    expect(await send(body, origin, method)).toEqual({ status, points: [] }))
+})

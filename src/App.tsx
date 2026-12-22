@@ -1,39 +1,52 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
+import { address, readAddress } from './address'
+import { count } from './count'
 import { direction, type Lang } from './engine/language'
 import { playlist } from './episodes/catalog'
+import { pageTitle } from './head'
 import { Intro } from './intro/Intro'
 import { loadLanguage } from './locales/load'
 import { Sidebar } from './nav/Sidebar'
 import { Player } from './player/Player'
 
-const readPath = () => location.hash.replace(/^#\/?/, '')
+const seenLetter = () => localStorage.getItem('intro') === 'seen'
 
-export const seenIntro = () => localStorage.getItem('intro') === 'seen'
+/**
+ * Where a visit starts. '' is the letter from the author. Someone who knows it goes straight to the
+ * episodes, and so does a link to an episode.
+ */
+export function startPath(path: string) {
+  if (playlist.some((entry) => entry.path === path)) return path
+  return seenLetter() ? playlist[0]!.path : ''
+}
 
-export function App({ startLang }: { startLang: Lang }) {
+export function App({ startLang, start }: { startLang: Lang; start: string }) {
   const [lang, setLang] = useState(startLang)
-  const [path, setPath] = useState(readPath)
+  const [path, setPath] = useState(start)
   const [moved, setMoved] = useState(false)
-  /** A new visitor reads the letter first. A click on the logo shows it again. */
-  const [intro, setIntro] = useState(() => !seenIntro())
-  const index = Math.max(0, playlist.findIndex((entry) => entry.path === path))
-  const entry = playlist[index]!
+  const index = playlist.findIndex((entry) => entry.path === path)
+  const entry = playlist[index]
 
   useEffect(() => {
-    const onHash = () => {
-      setPath(readPath())
+    const onBack = () => {
+      const { path } = readAddress(location)
+      setPath(playlist.some((entry) => entry.path === path) ? path : '')
       setMoved(true)
     }
-    window.addEventListener('hashchange', onHash)
-    return () => window.removeEventListener('hashchange', onHash)
+    window.addEventListener('popstate', onBack)
+    return () => window.removeEventListener('popstate', onBack)
   }, [])
 
   useEffect(() => {
+    const here = address(lang, path)
+    if (location.pathname !== here || location.hash) history.replaceState(null, '', here + location.search)
     document.documentElement.lang = lang
     document.documentElement.dir = direction(lang)
-    if (!intro) document.title = `${entry.concept.title} · Pizza Engineering`
+    document.title = pageTitle(lang, entry)
+    // Phones share this address instead of the one in the address bar.
+    document.querySelector('link[rel=canonical]')?.setAttribute('href', location.origin + here)
     localStorage.setItem('lang', lang)
-  }, [lang, entry, intro])
+  }, [lang, path, entry])
 
   /** The page keeps its language until the new one has arrived. */
   const wanted = useRef(lang)
@@ -44,18 +57,21 @@ export function App({ startLang }: { startLang: Lang }) {
   }, [])
 
   const go = useCallback((to: string) => {
-    location.hash = `/${to}`
-  }, [])
+    history.pushState(null, '', address(lang, to))
+    setPath(to)
+    setMoved(true)
+  }, [lang])
   const previous = playlist[index - 1]
   const next = playlist[index + 1]
   const onPrevious = useCallback(() => previous && go(previous.path), [previous, go])
   const onNext = useCallback(() => next && go(next.path), [next, go])
 
-  if (intro) {
+  if (!entry) {
     const onStart = () => {
       localStorage.setItem('intro', 'seen')
+      count('videos', lang)
+      go(playlist[0]!.path)
       setMoved(false)
-      setIntro(false)
       scrollTo(0, 0)
     }
     return <Intro lang={lang} onLang={onLang} onStart={onStart} />
@@ -63,7 +79,7 @@ export function App({ startLang }: { startLang: Lang }) {
 
   return (
     <div className="app">
-      <Sidebar entry={entry} lang={lang} onLang={onLang} onIntro={() => setIntro(true)} />
+      <Sidebar entry={entry} lang={lang} onLang={onLang} onGo={go} />
 
       <main>
         <Player

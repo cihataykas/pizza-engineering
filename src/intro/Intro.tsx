@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { AUTHOR_X, REPO } from '../about'
+import { count } from '../count'
 import type { Lang } from '../engine/language'
 import { LanguageSelect } from '../nav/LanguageSelect'
 import { Mark } from '../nav/Links'
@@ -19,10 +20,6 @@ interface Props {
 export function Intro({ lang, onLang, onStart }: Props) {
   const t = letter[lang]
 
-  useEffect(() => {
-    document.title = 'Pizza Engineering'
-  }, [])
-
   return (
     <div className="intro">
       <header>
@@ -40,8 +37,8 @@ export function Intro({ lang, onLang, onStart }: Props) {
           <p><b>{t.support}</b></p>
           <div className="actions">
             <button onClick={onStart}>{t.start}</button>
-            <a href={AUTHOR_X} target="_blank" rel="noreferrer"><Mark name="x" />{t.follow}</a>
-            <a href={REPO} target="_blank" rel="noreferrer"><Mark name="github" />{t.source}</a>
+            <a href={AUTHOR_X} onClick={() => count('x', lang)} target="_blank" rel="noreferrer"><Mark name="x" />{t.follow}</a>
+            <a href={REPO} onClick={() => count('github', lang)} target="_blank" rel="noreferrer"><Mark name="github" />{t.source}</a>
           </div>
           <small>
             {t.license}: <a href={`${REPO}/blob/main/LICENSE`} target="_blank" rel="noreferrer">PolyForm Noncommercial 1.0.0</a>

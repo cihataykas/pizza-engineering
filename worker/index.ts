@@ -1,11 +1,12 @@
 /**
- * Serves the voice files. Everything else is a plain file and never comes here.
+ * Serves the voice files and counts what is watched. Everything else is a plain file and never comes here.
  *
  * Cloudflare answers every request for a file with the whole file. A browser that wants to jump inside a
  * sound asks for a part of it (a Range), and without that part it cannot move, or in Safari not even play.
  */
 interface Env {
   ASSETS: { fetch: (request: Request) => Promise<Response> }
+  COUNTS?: { writeDataPoint: (point: { indexes: string[]; blobs: string[]; doubles: number[] }) => void }
 }
 
 /** The first and last byte of "bytes=0-99", "bytes=100-" or "bytes=-100". */
@@ -31,8 +32,27 @@ async function getFile(request: Request, env: Env): Promise<Response> {
   return env.ASSETS.fetch(request)
 }
 
+const happenings = ['videos', 'play', 'finish', 'github', 'x']
+
+/**
+ * Adds one line to the counts: what happened, in which episode, in which language and country. No address,
+ * no cookie, nothing about the person. How to read the counts is in README.md.
+ */
+async function countOne(request: Request, env: Env): Promise<Response> {
+  if (request.method !== 'POST') return new Response(null, { status: 405, headers: { Allow: 'POST' } })
+  if (request.headers.get('Origin') !== new URL(request.url).origin) return new Response(null, { status: 403 })
+  const text = await request.text()
+  const { what, lang, path } = await Promise.resolve(text.length < 200 ? text : '').then(JSON.parse).catch(() => ({})) ?? {}
+  const known = happenings.includes(what) && /^[a-z]{2}$/.test(lang) && /^([a-z-]+\/[a-z-]+)?$/.test(path)
+  if (!known) return new Response(null, { status: 400 })
+  const country = (request as { cf?: { country?: string } }).cf?.country ?? ''
+  env.COUNTS?.writeDataPoint({ indexes: [path || what], blobs: [what, path, lang, country], doubles: [1] })
+  return new Response(null, { status: 204 })
+}
+
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
+    if (new URL(request.url).pathname === '/count') return countOne(request, env)
     const whole = await getFile(request, env)
     if (whole.status !== 200) return whole
 
