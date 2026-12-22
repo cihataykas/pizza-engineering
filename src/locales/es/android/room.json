@@ -1,0 +1,62 @@
+{
+  "question": "¿Qué cuaderno guarda los pedidos en el teléfono?",
+  "code": [
+    "Una tabla y sus preguntas"
+  ],
+  "chapters": [
+    "Una letra equivocada",
+    "Un ayudante para el cuaderno",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Todos nuestros pedidos están en un cuaderno grande. Sigue ahí aunque la pizzería cierre.",
+    "ask": "El cuaderno solo contesta preguntas exactas. La camarera escribe mal una letra y no recibe nada.",
+    "late": "Y nos damos cuenta justo ahora, con un cliente esperando.",
+    "check": "Así que el cuaderno tiene un ayudante, que lee todas nuestras preguntas antes de abrir.",
+    "rows": "La pregunta ya está bien, y el ayudante trae la respuesta en tarjetas ya hechas.",
+    "live": "Cuando se anota un pedido nuevo, el ayudante trae otra tarjeta sin que nadie se la pida.",
+    "name": "En Android este ayudante se llama Room. Es solo su nombre: room es “sala” en inglés, pero no tiene que ver con salas.",
+    "sqlite": "Debajo está SQLite, la database de tu teléfono. Room revisa las preguntas mientras se construye la app.",
+    "flow": "Puede responder con un flow. Entonces la pantalla cambia sola cuando cambian los datos.",
+    "main": "Leer lleva tiempo. Por eso Room normalmente se niega a trabajar en el thread que dibuja la pantalla.",
+    "migrate": "Nosotros tenemos un cuaderno, pero cada teléfono tiene el suyo. Una columna nueva necesita pasos escritos: una migration.",
+    "recap": "Room en una frase: un ayudante que cuida el cuaderno de tu teléfono."
+  },
+  "words": {
+    "head": [
+      "N.º",
+      "Pizza",
+      "Mesa",
+      "Hora"
+    ],
+    "right": "¿Mesa 4?",
+    "wrong": "¿Misa 4?",
+    "word": "Mesa",
+    "typo": "Misa",
+    "evening": "Noche",
+    "closed": "Cerrado",
+    "morning": "Mañana",
+    "orders": "pedidos",
+    "nothing": "nada",
+    "question": "Pregunta",
+    "book": "Cuaderno",
+    "wrote": "Escrito",
+    "seen": "Descubierto",
+    "guest": "un cliente espera",
+    "others": [
+      "¿Pedido 3?",
+      "¿Napoli?"
+    ],
+    "app": "App",
+    "building": "Al construir",
+    "phone": "En el teléfono",
+    "data": "Datos",
+    "screen": "Pantalla",
+    "here": "¡Aquí no!",
+    "frozen": "congelado",
+    "reads": "lee",
+    "own": "Thread de pantalla",
+    "other": "Otro thread"
+  }
+}

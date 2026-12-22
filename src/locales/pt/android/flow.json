@@ -1,0 +1,52 @@
+{
+  "question": "Como as notícias viajam numa esteira?",
+  "code": [
+    "Três valores, um depois do outro"
+  ],
+  "chapters": [
+    "Uma resposta não basta",
+    "Uma esteira até a mesa",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "O cliente pergunta pela pizza. O chef responde uma vez: ainda é massa.",
+    "old": "Um pouco depois ela está no forno. Mas o cliente continua com a resposta antiga.",
+    "ask": "Para saber mais, o cliente tem que perguntar de novo e de novo.",
+    "belt": "Vamos montar uma esteira. Sempre que algo acontece, o chef põe um cartão nela.",
+    "empty": "Ninguém na ponta? Então a esteira fica parada. Ela liga quando chega um cliente.",
+    "board": "Um quadro mostra o tempo todo o último cartão. Até um cliente atrasado vê na hora.",
+    "name": "Em Kotlin, essa esteira se chama flow. Ela traz muitos valores com o tempo, não só um.",
+    "collect": "Pegar os valores se chama collect. Um flow comum é cold: só começa quando você faz collect.",
+    "state": "O quadro é um StateFlow. Ele sempre tem o último valor, e é disso que uma tela precisa.",
+    "slow": "Uma esteira real continua mesmo se você é lento. Um flow espera você, e um StateFlow pula para o último.",
+    "recap": "Flow em uma frase: valores que continuam chegando enquanto alguém pega."
+  },
+  "words": {
+    "news": [
+      "Massa",
+      "Forno",
+      "Pronta"
+    ],
+    "how": "Como está\nminha pizza?",
+    "now": "E agora?",
+    "pizza": "Pizza",
+    "knows": "Cliente sabe",
+    "guest": "Cliente",
+    "belt": "Esteira",
+    "nobody": "ninguém",
+    "here": "aqui",
+    "stands": "parada",
+    "runs": "rodando",
+    "last": "O último",
+    "late": "Atrasado",
+    "one": "Um valor",
+    "many": "Flow",
+    "first": "Cliente 1",
+    "second": "Cliente 2",
+    "real": "Esteira real",
+    "piles": "vão se empilhando",
+    "waits": "espera você",
+    "skips": "só o último"
+  }
+}

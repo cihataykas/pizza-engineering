@@ -1,0 +1,46 @@
+{
+  "question": "¿Cómo le pedimos ayuda a otro local?",
+  "code": [
+    "Uno con nombre, uno sin nombre"
+  ],
+  "chapters": [
+    "Una foto de la pizza",
+    "Una nota para la calle",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Un cliente quiere una foto de la pizza. Pero somos una pizzería. No tenemos cámara.",
+    "buy": "¿Compramos una cámara y aprendemos a usarla? Y el siguiente cliente pide un mapa.",
+    "street": "Pero en nuestra calle hay locales que hacen justo eso, todo el día.",
+    "note": "Así que escribimos una nota: “Toma una foto”. Se la damos al dueño, que conoce toda la calle.",
+    "choose": "Dos locales pueden tomar fotos. El cliente elige uno.",
+    "back": "Ese local hace el trabajo, y la foto vuelve a nosotros.",
+    "name": "En Android, una nota así se llama intent. Dice qué hay que hacer, no cómo.",
+    "explicit": "Si lleva un nombre, es explicit. Así abre una app sus propias activities.",
+    "implicit": "Sin nombre, es implicit. Android busca apps que puedan hacerlo, y quizá te deje elegir.",
+    "nobody": "En nuestra calle siempre hay alguien que ayuda. Un teléfono quizá no tenga una app para eso, así que prepárate.",
+    "recap": "Intent en una frase: di lo que necesitas, y Android busca quién puede hacerlo."
+  },
+  "words": {
+    "photo": "¡Una foto, porfa!",
+    "map": "¿Y un mapa?",
+    "can": "Podemos",
+    "take": "Toma una foto",
+    "what": "Qué",
+    "thing": "De qué",
+    "pizza": "de la pizza",
+    "how": "Cómo",
+    "yours": "tú decides",
+    "which": "¿Cuál?",
+    "back": "Resultado",
+    "order": "Pantalla de pedido",
+    "pay": "Pantalla de pago",
+    "app": "Nuestra app",
+    "none": "No hay app",
+    "tell": "Avisa al usuario",
+    "need": "Necesito…",
+    "found": "App",
+    "nameless": "sin nombre"
+  }
+}

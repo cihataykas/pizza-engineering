@@ -1,0 +1,38 @@
+{
+  "question": "On change une assiette, ou on remet toute la table ?",
+  "code": [
+    "Une nouvelle commande, et une seule assiette est refaite"
+  ],
+  "chapters": [
+    "Et l’addition ?",
+    "Une carte par élément",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Quatre clients, quatre assiettes, et une addition au milieu de la table.",
+    "hand": "Le client 2 veut une autre pizza. La serveuse change l’assiette, mais oublie l’addition.",
+    "all": "Pour être sûre, la serveuse remet toute la table. Cinq tâches pour un seul petit changement.",
+    "cards": "Maintenant, chaque élément a une carte. Elle dit à quoi il ressemble, et quelles commandes il lit.",
+    "change": "Le client 2 change encore sa commande. Qui lit la commande 2 ? Juste l’assiette 2 et l’addition.",
+    "two": "Alors on ne refait que ces deux-là. Les trois autres restent comme elles sont.",
+    "name": "Sur Android, c’est Jetpack Compose. Tu décris chaque partie de l’écran avec une fonction.",
+    "state": "Ce qui peut changer s’appelle le state. Compose retient quelle fonction l’a lu.",
+    "again": "Le state change, et seules ces fonctions s’exécutent à nouveau : la recomposition. Les autres sont sautées.",
+    "often": "Une assiette change de temps en temps. Une fonction peut tourner plein de fois par seconde, alors garde-la légère.",
+    "recap": "Jetpack Compose en une phrase : décris la table, et on ne remet que ce qui a changé."
+  },
+  "words": {
+    "bill": "Addition",
+    "plate": "Assiette",
+    "changed": "Changé",
+    "work": "Travail",
+    "reads": "lit",
+    "order": "Commande",
+    "again": "refait",
+    "skipped": "sauté",
+    "second": "1 seconde",
+    "waiter": "Assiette",
+    "fn": "Fonction"
+  }
+}

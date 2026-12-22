@@ -1,0 +1,52 @@
+{
+  "question": "Comment des nouvelles voyagent-elles sur un tapis roulant ?",
+  "code": [
+    "Trois valeurs, l’une après l’autre"
+  ],
+  "chapters": [
+    "Une réponse ne suffit pas",
+    "Un tapis jusqu’à la table",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Le client demande où en est sa pizza. Le chef répond une fois : c’est encore de la pâte.",
+    "old": "Un peu plus tard, elle est au four. Mais le client en est toujours à l’ancienne réponse.",
+    "ask": "Pour en savoir plus, il doit demander encore et encore.",
+    "belt": "Construisons un tapis roulant. Dès qu’il se passe quelque chose, le chef pose une carte dessus.",
+    "empty": "Personne au bout ? Alors le tapis ne bouge pas. Il démarre quand un client arrive.",
+    "board": "Un tableau montre tout le temps la dernière carte. Même un client en retard la voit tout de suite.",
+    "name": "En Kotlin, ce tapis s’appelle un flow. Il apporte plusieurs valeurs au fil du temps, pas une seule.",
+    "collect": "Prendre les valeurs, ça s’appelle collect. Un flow simple est cold : il ne démarre que quand tu fais collect.",
+    "state": "Le tableau, c’est un StateFlow. Il a toujours la dernière valeur, et c’est ce qu’il faut à un écran.",
+    "slow": "Un vrai tapis continue même si tu es lent. Un flow t’attend, et un StateFlow saute à la dernière valeur.",
+    "recap": "Flow en une phrase : des valeurs qui continuent d’arriver tant que quelqu’un les prend."
+  },
+  "words": {
+    "news": [
+      "Pâte",
+      "Four",
+      "Prête"
+    ],
+    "how": "Où en est\nma pizza ?",
+    "now": "Et là ?",
+    "pizza": "Pizza",
+    "knows": "Client sait",
+    "guest": "Client",
+    "belt": "Tapis",
+    "nobody": "personne",
+    "here": "là",
+    "stands": "à l’arrêt",
+    "runs": "tourne",
+    "last": "Dernière",
+    "late": "Client tardif",
+    "one": "Une valeur",
+    "many": "Flow",
+    "first": "Client 1",
+    "second": "Client 2",
+    "real": "Vrai tapis",
+    "piles": "les cartes s’empilent",
+    "waits": "t’attend",
+    "skips": "juste la dernière"
+  }
+}

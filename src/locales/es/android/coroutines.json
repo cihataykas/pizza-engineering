@@ -1,0 +1,46 @@
+{
+  "question": "¿Cómo deja un chef una tarea a medias y luego vuelve?",
+  "code": [
+    "Dos tareas que esperan sin ocupar un thread"
+  ],
+  "chapters": [
+    "Mirando el horno",
+    "Un marcapáginas",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "La primera pizza está en el horno. El chef se queda delante, esperando.",
+    "stuck": "Llegan dos pedidos más. El chef tiene las manos libres, pero no se mueve.",
+    "many": "¿Un chef para cada pedido? La cocina pronto estaría llena de chefs que esperan.",
+    "mark": "Pongamos un marcapáginas en la tarea: sigue desde aquí cuando esté horneada. Ahora el chef está libre.",
+    "next": "El chef empieza el segundo pedido, y luego el tercero.",
+    "resume": "¡Ding! La primera pizza está lista. El chef abre la tarea 1 por el marcapáginas y la termina.",
+    "name": "En Kotlin, el lenguaje de Android, una tarea así se llama coroutine.",
+    "suspend": "Se detiene en el marcapáginas: eso es suspend. Más tarde sigue: eso es resume.",
+    "thread": "El chef es un thread. Una coroutine que espera no ocupa ninguno, así que pueden esperar miles.",
+    "scope": "Cada coroutine vive en un scope, por ejemplo una pantalla. Si se cierra, sus tareas se cancelan.",
+    "heavy": "Un marcapáginas solo ayuda mientras esperas. Una tarea pesada sigue ocupando un thread.",
+    "recap": "Coroutines en una frase: tareas que pueden hacer una pausa sin retrasar a nadie."
+  },
+  "words": {
+    "steps": [
+      "Masa",
+      "Horno",
+      "Final"
+    ],
+    "cook": "Chef",
+    "stuck": "parado",
+    "works": "trabaja",
+    "free": "libre",
+    "cooks": "chefs esperan",
+    "work": "trabajo",
+    "wait": "espera",
+    "waiting": "Esperar",
+    "screen": "Pantalla",
+    "cancelled": "cancelada",
+    "heavy": "Tarea pesada",
+    "busy": "thread ocupado",
+    "idle": "thread libre"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "question": "In welchem Raum ist der Gast?",
+  "code": [
+    "Was tun, wenn der Bildschirm kommt und geht"
+  ],
+  "chapters": [
+    "Alle Lampen sind an",
+    "Jemand sagt dem Raum Bescheid",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Unser Laden hat drei Räume: einen zum Bestellen, einen zum Essen, einen zum Bezahlen.",
+    "all": "Jeder Raum ist immer bereit, mit Licht an. Aber der Gast kann nur in einem sein.",
+    "waste": "Also arbeiten zwei Räume für niemanden, und die Stromrechnung wächst.",
+    "enter": "Jetzt sagt die Chefin jedem Raum, was los ist. Ein Gast kommt? Tisch decken, Lampe an!",
+    "leave": "Der Gast geht weiter zum Bezahlen. Auch das erfährt der Raum: Lampe aus, aber der Tisch bleibt gedeckt.",
+    "clear": "Braucht die Chefin den Platz, wird ein Raum ohne Gäste ausgeräumt.",
+    "name": "Bei Android heißt so ein Raum Activity: ein Bildschirm der App oder ein Eingang in die App.",
+    "states": "Android sagt ihr bei jedem Schritt Bescheid: erstellt, sichtbar, pausiert, gestoppt, zerstört.",
+    "system": "Wird der Speicher knapp, darf das System eine App schließen, die du nicht siehst. Also speichere früh.",
+    "one": "Unser Laden hat für jeden Schritt einen Raum. Viele moderne Apps haben nur eine Activity für alle Bildschirme.",
+    "recap": "Activity in einem Satz: ein Raum der App, und Android sagt, wann er auf- und zumacht."
+  },
+  "words": {
+    "rooms": [
+      "Bestellen",
+      "Essen",
+      "Bezahlen"
+    ],
+    "lamp": "Lampe",
+    "guest": "Gast",
+    "table": "Tisch",
+    "on": "an",
+    "off": "aus",
+    "set": "gedeckt",
+    "empty": "leer",
+    "here": "hier",
+    "coming": "Ein Gast\nkommt!",
+    "leaving": "Der Gast\nist weg!",
+    "space": "Ich brauche\nPlatz!",
+    "states": [
+      "Erstellt",
+      "Sichtbar",
+      "Pausiert",
+      "Gestoppt",
+      "Zerstört"
+    ],
+    "memory": "Speicher",
+    "shop": "Unsere App",
+    "other": [
+      "Kamera",
+      "Karte",
+      "Spiel"
+    ],
+    "saved": "Gespeichert",
+    "screens": "Eine Activity, drei Bildschirme"
+  }
+}

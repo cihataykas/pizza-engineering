@@ -1,0 +1,62 @@
+{
+  "question": "Quel cahier garde les commandes dans le téléphone ?",
+  "code": [
+    "Une table et ses questions"
+  ],
+  "chapters": [
+    "Une lettre de travers",
+    "Une aide pour le cahier",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Toutes nos commandes sont dans un grand cahier. Il reste, même quand la pizzeria ferme.",
+    "ask": "Le cahier ne répond qu’aux questions exactes. La serveuse se trompe d’une lettre et n’obtient rien.",
+    "late": "Et on ne le remarque que maintenant, pendant qu’un client attend.",
+    "check": "Alors le cahier reçoit une aide, qui lit toutes nos questions avant l’ouverture.",
+    "rows": "Maintenant, la question est juste, et l’aide apporte la réponse sur des cartes toutes prêtes.",
+    "live": "Quand on note une nouvelle commande, l’aide apporte une nouvelle carte sans qu’on demande.",
+    "name": "Sur Android, cette aide s’appelle Room. C’est juste son nom. Ça n’a rien à voir avec une salle.",
+    "sqlite": "En dessous, il y a SQLite, la database de ton téléphone. Room vérifie les questions quand on construit l’appli.",
+    "flow": "Elle peut répondre avec un flow. Alors l’écran change tout seul quand les données changent.",
+    "main": "Lire prend du temps. Alors, normalement, Room refuse de travailler sur le thread qui dessine l’écran.",
+    "migrate": "Nous, on a un cahier, mais chaque téléphone a le sien. Une nouvelle colonne demande des étapes écrites : une migration.",
+    "recap": "Room en une phrase : une aide qui s’occupe du cahier dans ton téléphone."
+  },
+  "words": {
+    "head": [
+      "N°",
+      "Pizza",
+      "Table",
+      "Heure"
+    ],
+    "right": "Table 4 ?",
+    "wrong": "Tible 4 ?",
+    "word": "Table",
+    "typo": "Tible",
+    "evening": "Soir",
+    "closed": "Fermé",
+    "morning": "Matin",
+    "orders": "commandes",
+    "nothing": "rien",
+    "question": "Question",
+    "book": "Cahier",
+    "wrote": "Écrit",
+    "seen": "Remarqué",
+    "guest": "un client attend",
+    "others": [
+      "Commande 3 ?",
+      "Napoli ?"
+    ],
+    "app": "Appli",
+    "building": "À la construction",
+    "phone": "Sur le téléphone",
+    "data": "Données",
+    "screen": "Écran",
+    "here": "Pas ici !",
+    "frozen": "figé",
+    "reads": "lit",
+    "own": "Thread écran",
+    "other": "Autre thread"
+  }
+}

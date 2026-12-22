@@ -1,0 +1,56 @@
+{
+  "question": "Wie wird eine Aufgabe fertig, wenn das Handy ausgeht?",
+  "code": [
+    "Eine Aufgabe, die auf Wi-Fi und Ladekabel wartet"
+  ],
+  "chapters": [
+    "Das Licht geht aus",
+    "Eine Karte an der Tafel",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Am Abend beginnt der Koch eine lange Aufgabe: zehn Fotos ans Hauptbüro schicken.",
+    "off": "Dann geht das Licht aus. Die Aufgabe bleibt mittendrin stehen, und der Koch geht nach Hause.",
+    "lost": "Am Morgen weiß niemand mehr davon. Die Aufgabe war nur im Kopf vom Koch.",
+    "card": "Diesmal schreiben wir eine Karte und hängen sie an die Tafel: was zu tun ist und was es dafür braucht.",
+    "wait": "Noch gibt es kein Internet, also wartet die Karte. Sie bleibt da, auch im Dunkeln.",
+    "done": "Jetzt gibt es Internet und Strom auch. Die Chefin sieht es und ruft den Koch.",
+    "name": "Bei Android heißt diese Tafel WorkManager. Er speichert die Aufgaben, darum überstehen sie einen Neustart.",
+    "needs": "Was eine Aufgabe braucht, heißt Constraint: Wi-Fi, ein Ladekabel oder genug Akku.",
+    "retry": "Es hat nicht geklappt? Die Aufgabe kann um einen neuen Versuch bitten, und jedes Mal wird die Wartezeit länger.",
+    "time": "Unsere Chefin kann sagen: Punkt acht Uhr. Der WorkManager nicht. Android wählt den Moment, um Akku zu sparen.",
+    "recap": "WorkManager in einem Satz: Schreib die Aufgabe auf, und sie wird erledigt, wenn der Moment passt."
+  },
+  "words": {
+    "photos": "Fotos",
+    "job": [
+      "10 Fotos",
+      "schicken"
+    ],
+    "what": "Welche Aufgabe?",
+    "written": "Notiert",
+    "none": "nichts",
+    "task": "Aufgabe",
+    "needs": "Braucht",
+    "send": "Fotos schicken",
+    "internet": "Internet",
+    "power": "Strom",
+    "waits": "wartet",
+    "go": "Koch, bitte!",
+    "saved": "Gespeichert",
+    "restart": "Neustart",
+    "there": "Noch da",
+    "wifi": "Wi-Fi",
+    "charging": "Lädt",
+    "battery": "Akku ok",
+    "wait": "warten",
+    "longer": "länger warten",
+    "eight": "Um 8:00!",
+    "owner": "Chefin",
+    "some": "irgendwann hier",
+    "write": "Notieren",
+    "moment": "Guter Moment",
+    "done": "Erledigt"
+  }
+}

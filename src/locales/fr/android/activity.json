@@ -1,0 +1,59 @@
+{
+  "question": "Dans quelle salle est le client ?",
+  "code": [
+    "Que faire quand l’écran s’ouvre et s’en va"
+  ],
+  "chapters": [
+    "Toutes les lampes allumées",
+    "Quelqu’un prévient la salle",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Notre pizzeria a trois salles : une pour commander, une pour manger, une pour payer.",
+    "all": "Chaque salle est toujours prête, lampe allumée. Mais le client ne peut être que dans une seule.",
+    "waste": "Alors deux salles travaillent pour personne, et la facture d’électricité grimpe.",
+    "enter": "Maintenant, le patron dit à chaque salle ce qui se passe. Un client arrive ? On met la table, on allume la lampe !",
+    "leave": "Le client va payer. La salle l’apprend aussi : lampe éteinte, mais la table reste mise.",
+    "clear": "Si le patron a besoin de place, une salle sans client est débarrassée.",
+    "name": "Sur Android, une salle comme ça s’appelle une activity : un écran de l’appli, ou une façon d’y entrer.",
+    "states": "Android la prévient à chaque étape : créée, visible, en pause, arrêtée, détruite.",
+    "system": "Quand la mémoire manque, le système peut fermer une appli que tu ne vois pas. Alors sauvegarde tôt.",
+    "one": "Notre pizzeria a une salle par étape. Beaucoup d’applis modernes n’ont qu’une activity pour tous leurs écrans.",
+    "recap": "Activity en une phrase : une salle de l’appli, et Android dit quand elle ouvre et quand elle ferme."
+  },
+  "words": {
+    "rooms": [
+      "Commander",
+      "Manger",
+      "Payer"
+    ],
+    "lamp": "Lampe",
+    "guest": "Client",
+    "table": "Table",
+    "on": "allumée",
+    "off": "éteinte",
+    "set": "mise",
+    "empty": "vide",
+    "here": "ici",
+    "coming": "Un client\narrive !",
+    "leaving": "Le client\nest parti !",
+    "space": "J’ai besoin\nde place !",
+    "states": [
+      "Créée",
+      "Visible",
+      "En pause",
+      "Arrêtée",
+      "Détruite"
+    ],
+    "memory": "Mémoire",
+    "shop": "Notre appli",
+    "other": [
+      "Photo",
+      "Carte",
+      "Jeu"
+    ],
+    "saved": "Sauvegardé",
+    "screens": "Une activity, trois écrans"
+  }
+}

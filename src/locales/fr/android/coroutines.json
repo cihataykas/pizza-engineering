@@ -1,0 +1,46 @@
+{
+  "question": "Comment un chef laisse-t-il une tâche à moitié finie pour y revenir ?",
+  "code": [
+    "Deux tâches qui attendent sans occuper de thread"
+  ],
+  "chapters": [
+    "Surveiller le four",
+    "Un marque-page",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "La première pizza est au four. Le chef reste devant et attend.",
+    "stuck": "Deux autres commandes arrivent. Le chef a les mains libres, mais il ne bouge pas.",
+    "many": "Un chef par commande ? La cuisine serait vite pleine de chefs qui attendent.",
+    "mark": "Mettons un marque-page dans la tâche : reprendre ici quand c’est cuit. Maintenant, le chef est libre.",
+    "next": "Le chef commence la deuxième commande, puis la troisième.",
+    "resume": "Ding ! La première pizza est cuite. Le chef rouvre la tâche 1 au marque-page et la termine.",
+    "name": "En Kotlin, le langage d’Android, une tâche comme ça s’appelle une coroutine.",
+    "suspend": "Elle s’arrête au marque-page : c’est suspend. Plus tard, elle reprend : c’est resume.",
+    "thread": "Le chef est un thread. Une coroutine qui attend n’en occupe aucun, alors des milliers peuvent attendre.",
+    "scope": "Chaque coroutine vit dans un scope, par exemple un écran. S’il se ferme, ses tâches sont annulées.",
+    "heavy": "Un marque-page n’aide que pendant l’attente. Un gros travail occupe quand même un thread.",
+    "recap": "Les coroutines en une phrase : des tâches qui font une pause sans bloquer personne."
+  },
+  "words": {
+    "steps": [
+      "Pâte",
+      "Four",
+      "Finir"
+    ],
+    "cook": "Chef",
+    "stuck": "bloqué",
+    "works": "travaille",
+    "free": "libre",
+    "cooks": "chefs attendent",
+    "work": "travail",
+    "wait": "attente",
+    "waiting": "Attente",
+    "screen": "Écran",
+    "cancelled": "annulée",
+    "heavy": "Gros travail",
+    "busy": "thread occupé",
+    "idle": "thread libre"
+  }
+}

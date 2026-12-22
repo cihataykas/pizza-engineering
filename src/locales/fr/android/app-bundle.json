@@ -1,0 +1,48 @@
+{
+  "question": "Envoie-t-on la même boîte à tous les téléphones ?",
+  "code": [
+    "La version la plus ancienne, et un fichier pour le store"
+  ],
+  "chapters": [
+    "Une boîte pour tous",
+    "Une caisse, plein de boîtes",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "On envoie notre kit à pizza par la poste. Mais aucune cuisine n’est comme une autre.",
+    "all": "Alors chaque boîte contient tout : chaque taille d’assiette, chaque langue, chaque prise.",
+    "heavy": "La boîte est lourde, et chaque client n’en utilise qu’une petite partie.",
+    "crate": "Maintenant, on envoie une seule grande caisse à l’entrepôt. Dedans, tout est trié.",
+    "pick": "Petite assiette, turc, prise ronde ? L’entrepôt emballe exactement ces trois choses.",
+    "other": "La cuisine suivante est différente. Elle reçoit une autre boîte, tirée de la même caisse.",
+    "many": "Il existe des milliers d’appareils Android différents. Ça s’appelle la device fragmentation.",
+    "name": "La grande caisse, c’est un Android App Bundle. Le store en tire un petit paquet pour chaque téléphone.",
+    "parts": "Il choisit les images pour ton écran, ta langue, et le code pour ton processeur.",
+    "min": "Les versions d’Android changent aussi. Tu choisis la plus ancienne où ton appli marche encore.",
+    "test": "Une assiette qui rentre, c’est bon. Une appli qui rentre peut quand même planter, alors teste sur plusieurs téléphones.",
+    "recap": "App Bundle en une phrase : envoie tout une fois, et chaque téléphone ne reçoit que sa part."
+  },
+  "words": {
+    "kitchen": "Cuisine",
+    "used": "Utilisé",
+    "plate": "Assiette",
+    "language": "Langue",
+    "plug": "Prise",
+    "all": "les 9",
+    "box": "Boîte",
+    "bundle": "App Bundle",
+    "store": "Store",
+    "pictures": "Images",
+    "code": "Code processeur",
+    "phones": "Téléphones",
+    "screens": "Écran",
+    "work": "Travail",
+    "minimum": "Version la plus ancienne",
+    "fits": "Rentre",
+    "works": "Marche",
+    "once": "une fois",
+    "order": "Commander",
+    "phone": "Téléphone"
+  }
+}

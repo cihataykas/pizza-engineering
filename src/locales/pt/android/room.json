@@ -1,0 +1,62 @@
+{
+  "question": "Que caderno guarda os pedidos no celular?",
+  "code": [
+    "Uma tabela e suas perguntas"
+  ],
+  "chapters": [
+    "Uma letra errada",
+    "Um ajudante para o caderno",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Todos os nossos pedidos estão num caderno grande. Ele continua ali mesmo quando a pizzaria fecha.",
+    "ask": "O caderno só responde a perguntas exatas. O garçom erra uma letra e não recebe nada.",
+    "late": "E a gente só percebe agora, com um cliente esperando.",
+    "check": "Então o caderno ganha um ajudante, que lê todas as nossas perguntas antes de a pizzaria abrir.",
+    "rows": "Agora a pergunta está certa, e o ajudante traz a resposta em cartões prontos.",
+    "live": "Quando um pedido novo é anotado, o ajudante traz mais um cartão sem ninguém pedir.",
+    "name": "No Android, esse ajudante se chama Room. É só o nome dele: room é “sala” em inglês, mas não tem nada a ver com salas.",
+    "sqlite": "Embaixo dele está o SQLite, o database do seu celular. O Room confere as perguntas enquanto o app é construído.",
+    "flow": "Ele pode responder com um flow. Aí a tela muda sozinha quando os dados mudam.",
+    "main": "Ler leva tempo. Por isso o Room normalmente se recusa a trabalhar na thread que desenha a tela.",
+    "migrate": "A gente tem um caderno só, mas cada celular tem o seu. Uma coluna nova precisa de passos escritos: uma migration.",
+    "recap": "Room em uma frase: um ajudante que cuida do caderno no seu celular."
+  },
+  "words": {
+    "head": [
+      "Nº",
+      "Pizza",
+      "Mesa",
+      "Hora"
+    ],
+    "right": "Mesa 4?",
+    "wrong": "Misa 4?",
+    "word": "Mesa",
+    "typo": "Misa",
+    "evening": "Noite",
+    "closed": "Fechado",
+    "morning": "Manhã",
+    "orders": "pedidos",
+    "nothing": "nada",
+    "question": "Pergunta",
+    "book": "Caderno",
+    "wrote": "Escrito",
+    "seen": "Percebido",
+    "guest": "um cliente espera",
+    "others": [
+      "Pedido 3?",
+      "Napoli?"
+    ],
+    "app": "App",
+    "building": "Ao construir",
+    "phone": "No celular",
+    "data": "Dados",
+    "screen": "Tela",
+    "here": "Aqui não!",
+    "frozen": "congelada",
+    "reads": "lê",
+    "own": "Thread da tela",
+    "other": "Outra thread"
+  }
+}

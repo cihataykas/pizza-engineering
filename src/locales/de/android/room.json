@@ -1,0 +1,62 @@
+{
+  "question": "Welches Notizbuch merkt sich die Bestellungen im Handy?",
+  "code": [
+    "Eine Tabelle und ihre Fragen"
+  ],
+  "chapters": [
+    "Ein falscher Buchstabe",
+    "Ein Helfer für das Notizbuch",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Alle unsere Bestellungen stehen in einem großen Notizbuch. Es bleibt, auch wenn der Laden zumacht.",
+    "ask": "Das Notizbuch beantwortet nur genaue Fragen. Der Kellner schreibt einen Buchstaben falsch und bekommt nichts.",
+    "late": "Und wir merken es erst jetzt, während ein Gast wartet.",
+    "check": "Also bekommt das Notizbuch einen Helfer. Er liest alle unsere Fragen, bevor der Laden öffnet.",
+    "rows": "Jetzt stimmt die Frage, und der Helfer bringt die Antwort als fertige Karten.",
+    "live": "Wird eine neue Bestellung eingetragen, bringt der Helfer von selbst eine neue Karte.",
+    "name": "Bei Android heißt dieser Helfer Room. Das ist nur sein Name. Mit Räumen hat er nichts zu tun.",
+    "sqlite": "Darunter liegt SQLite, die Datenbank in deinem Handy. Room prüft die Fragen, während die App gebaut wird.",
+    "flow": "Room kann mit einem Flow antworten. Dann ändert sich der Bildschirm von selbst, wenn sich die Daten ändern.",
+    "main": "Lesen braucht Zeit. Darum weigert sich Room normalerweise, auf dem Thread zu arbeiten, der den Bildschirm zeichnet.",
+    "migrate": "Wir haben ein Notizbuch, aber jedes Handy hat sein eigenes. Eine neue Spalte braucht aufgeschriebene Schritte: eine Migration.",
+    "recap": "Room in einem Satz: ein Helfer, der sich um das Notizbuch in deinem Handy kümmert."
+  },
+  "words": {
+    "head": [
+      "Nr.",
+      "Pizza",
+      "Tisch",
+      "Zeit"
+    ],
+    "right": "Tisch 4?",
+    "wrong": "Tosch 4?",
+    "word": "Tisch",
+    "typo": "Tosch",
+    "evening": "Abend",
+    "closed": "Zu",
+    "morning": "Morgen",
+    "orders": "Einträge",
+    "nothing": "nichts",
+    "question": "Frage",
+    "book": "Notizbuch",
+    "wrote": "Geschrieben",
+    "seen": "Bemerkt",
+    "guest": "ein Gast wartet",
+    "others": [
+      "Bestellung 3?",
+      "Napoli?"
+    ],
+    "app": "App",
+    "building": "App wird gebaut",
+    "phone": "Auf dem Handy",
+    "data": "Daten",
+    "screen": "Bildschirm",
+    "here": "Nicht hier!",
+    "frozen": "erstarrt",
+    "reads": "liest",
+    "own": "Bild-Thread",
+    "other": "Anderer Thread"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "question": "¿Cómo se termina una tarea si el teléfono se apaga?",
+  "code": [
+    "Una tarea que espera el Wi-Fi y el cargador"
+  ],
+  "chapters": [
+    "Se va la luz",
+    "Una tarjeta en el tablero",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "De noche, el chef empieza una tarea larga: enviar diez fotos a la oficina central.",
+    "off": "Entonces se va la luz. La tarea se para a la mitad, y el chef se va a casa.",
+    "lost": "Por la mañana nadie se acuerda. La tarea solo estaba en la cabeza del chef.",
+    "card": "Esta vez escribimos una tarjeta y la clavamos en el tablero: qué hacer y qué necesita.",
+    "wait": "Todavía no hay internet, así que la tarjeta espera. Sigue ahí incluso a oscuras.",
+    "done": "Ahora hay internet, y también luz. El dueño lo ve y llama al chef.",
+    "name": "En Android este tablero se llama WorkManager. Guarda las tareas, así que sobreviven a un reinicio.",
+    "needs": "Lo que necesita una tarea se llama constraint: Wi-Fi, estar cargando o batería suficiente.",
+    "retry": "¿No funcionó? La tarea puede pedir otro intento, y cada vez la espera es más larga.",
+    "time": "Nuestro dueño puede decir: a las ocho en punto. WorkManager no. Android elige el momento para ahorrar batería.",
+    "recap": "WorkManager en una frase: anota la tarea, y se hace cuando llega el buen momento."
+  },
+  "words": {
+    "photos": "Fotos",
+    "job": [
+      "Enviar",
+      "10 fotos"
+    ],
+    "what": "¿Qué tarea?",
+    "written": "Escrito",
+    "none": "nada",
+    "task": "Tarea",
+    "needs": "Necesita",
+    "send": "Enviar fotos",
+    "internet": "Internet",
+    "power": "Luz",
+    "waits": "espera",
+    "go": "¡Chef, ven!",
+    "saved": "Guardada",
+    "restart": "Reinicio",
+    "there": "Sigue ahí",
+    "wifi": "Wi-Fi",
+    "charging": "Cargando",
+    "battery": "Batería bien",
+    "wait": "espera",
+    "longer": "espera más",
+    "eight": "¡A las 8:00!",
+    "owner": "Dueño",
+    "some": "en algún momento",
+    "write": "Escribe",
+    "moment": "Buen momento",
+    "done": "Hecho"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "question": "A gente manda a mesma caixa para todo celular?",
+  "code": [
+    "A versão mais antiga e um arquivo para a loja"
+  ],
+  "chapters": [
+    "Uma caixa para todos",
+    "Um caixote, muitas caixas",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "A gente manda o nosso kit de pizza pelo correio. Mas não existem duas cozinhas iguais.",
+    "all": "Então cada caixa leva tudo: todos os tamanhos de prato, todos os idiomas, todos os plugues.",
+    "heavy": "A caixa é pesada, e cada cliente usa só uma pequena parte dela.",
+    "crate": "Agora a gente manda um caixote só para o depósito. Dentro dele, tudo está separadinho.",
+    "pick": "Prato pequeno, turco, plugue redondo? O depósito embala exatamente essas três coisas.",
+    "other": "A próxima cozinha é diferente. Ela recebe outra caixa, tirada do mesmo caixote.",
+    "many": "Existem milhares de aparelhos Android diferentes. Isso se chama device fragmentation.",
+    "name": "O caixote é um Android App Bundle. Com ele, a loja faz um pacote pequeno para cada celular.",
+    "parts": "Ela escolhe as imagens para a sua tela, o seu idioma e o código para o seu processador, o chip.",
+    "min": "As versões do Android também mudam. Você escolhe a mais antiga em que o seu app ainda funciona.",
+    "test": "Se o prato cabe, tudo certo. Um app que cabe ainda pode dar erro, então teste em vários celulares.",
+    "recap": "App Bundle em uma frase: mande tudo uma vez, e cada celular recebe só a sua parte."
+  },
+  "words": {
+    "kitchen": "Cozinha",
+    "used": "Usado",
+    "plate": "Prato",
+    "language": "Idioma",
+    "plug": "Plugue",
+    "all": "todos os 9",
+    "box": "Caixa",
+    "bundle": "App Bundle",
+    "store": "Loja",
+    "pictures": "Imagens",
+    "code": "Código do chip",
+    "phones": "Celulares",
+    "screens": "Tela",
+    "work": "Trabalho",
+    "minimum": "Versão mais antiga",
+    "fits": "Cabe",
+    "works": "Funciona",
+    "once": "uma vez",
+    "order": "Pedir",
+    "phone": "Celular"
+  }
+}

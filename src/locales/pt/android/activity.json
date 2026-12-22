@@ -1,0 +1,59 @@
+{
+  "question": "Em que sala está o cliente?",
+  "code": [
+    "O que fazer quando a tela abre e sai"
+  ],
+  "chapters": [
+    "Todas as luzes acesas",
+    "Alguém avisa a sala",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Nossa pizzaria tem três salas: uma para pedir, uma para comer, uma para pagar.",
+    "all": "Todas estão sempre prontas, com a luz acesa. Mas o cliente só pode estar em uma.",
+    "waste": "Então duas salas trabalham para ninguém, e a conta de luz aumenta.",
+    "enter": "Agora o dono conta a cada sala o que está acontecendo. Vem um cliente? Ponha a mesa, acenda a luz!",
+    "leave": "O cliente vai pagar. A sala também fica sabendo: luz apagada, mas a mesa continua posta.",
+    "clear": "Se o dono precisa do espaço, uma sala sem clientes é esvaziada.",
+    "name": "No Android, uma sala assim se chama activity: uma tela do app, ou um jeito de entrar nele.",
+    "states": "O Android avisa cada passo: criada, visível, em pausa, parada, destruída.",
+    "system": "Quando falta memória, o sistema pode fechar um app que você não está vendo. Então salve cedo.",
+    "one": "Nossa pizzaria tem uma sala para cada passo. Muitos apps modernos usam uma activity só para todas as telas.",
+    "recap": "Activity em uma frase: uma sala do app, e o Android diz quando ela abre e fecha."
+  },
+  "words": {
+    "rooms": [
+      "Pedir",
+      "Comer",
+      "Pagar"
+    ],
+    "lamp": "Luz",
+    "guest": "Cliente",
+    "table": "Mesa",
+    "on": "acesa",
+    "off": "apagada",
+    "set": "posta",
+    "empty": "vazia",
+    "here": "aqui",
+    "coming": "Vem vindo\num cliente!",
+    "leaving": "O cliente\nfoi embora!",
+    "space": "Preciso\ndo espaço!",
+    "states": [
+      "Criada",
+      "Visível",
+      "Em pausa",
+      "Parada",
+      "Destruída"
+    ],
+    "memory": "Memória",
+    "shop": "Nosso app",
+    "other": [
+      "Câmera",
+      "Mapa",
+      "Jogo"
+    ],
+    "saved": "Salvo",
+    "screens": "Uma activity, três telas"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "Por que tudo some quando a sala gira?",
+  "code": [
+    "Um valor se perde, outro fica salvo"
+  ],
+  "chapters": [
+    "A sala que gira",
+    "Uma caixinha",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Esta salinha consegue girar. Um cliente está escrevendo um pedido na parede.",
+    "turn": "Agora ela vira de lado. A sala antiga é desmontada, e uma larga é construída.",
+    "lost": "A mesa e a luz voltaram. Mas o pedido está vazio, e o cliente tem que começar de novo.",
+    "why": "A mesa e a luz estão na planta da sala. As palavras do cliente, não.",
+    "box": "Então, antes de a sala girar, a gente põe o pedido numa caixinha e deixa do lado de fora.",
+    "unpack": "A sala nova abre a caixa, e o pedido está na parede outra vez.",
+    "name": "Isso é um configuration change. Você vira o celular, troca o idioma ou passa para o modo escuro.",
+    "destroy": "Normalmente, o Android então destrói a activity e cria uma nova que serve.",
+    "saved": "O que só estava dentro da antiga se perde. A caixinha se chama saved state.",
+    "fast": "Pedreiros precisam de dias. O Android, de um piscar de olhos, e você pode nem notar. Então vire o celular quando testar.",
+    "recap": "Configuration change em uma frase: a tela é feita de novo, então não guarde nada só ali."
+  },
+  "words": {
+    "order": "Pedido",
+    "table": "Mesa",
+    "lamp": "Luz",
+    "before": "Antes",
+    "after": "Depois",
+    "plan": "Planta",
+    "my": "Meu pedido?!",
+    "turn": "Virado",
+    "language": "Idioma",
+    "dark": "Modo escuro",
+    "old": "Activity antiga",
+    "fresh": "Activity nova",
+    "inside": "Só dentro",
+    "box": "Na caixa",
+    "lost": "perdido",
+    "kept": "guardado",
+    "builders": "Pedreiros",
+    "days": "dias",
+    "blink": "um piscar",
+    "built": "Feita de novo"
+  }
+}

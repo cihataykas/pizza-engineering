@@ -1,0 +1,38 @@
+{
+  "question": "¿Cambiamos un plato o ponemos toda la mesa otra vez?",
+  "code": [
+    "Un pedido nuevo, y solo un plato se repite"
+  ],
+  "chapters": [
+    "¿Y la cuenta?",
+    "Una tarjeta para cada parte",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Cuatro clientes, cuatro platos y una cuenta en medio de la mesa.",
+    "hand": "El cliente 2 quiere otra pizza. La camarera cambia el plato, pero olvida la cuenta.",
+    "all": "Para no fallar, la camarera pone toda la mesa otra vez. Cinco tareas por un cambio pequeño.",
+    "cards": "Ahora cada parte tiene una tarjeta. Dice cómo se ve la parte y qué pedidos lee.",
+    "change": "El cliente 2 cambia otra vez el pedido. ¿Quién lee el pedido 2? Solo el plato 2 y la cuenta.",
+    "two": "Así que solo esos dos se hacen otra vez. Los otros tres se quedan como están.",
+    "name": "En Android esto es Jetpack Compose. Describes cada parte de la pantalla con una función.",
+    "state": "Lo que puede cambiar se llama state. Compose recuerda qué función lo ha leído.",
+    "again": "Cambia el state, y solo esas funciones se ejecutan otra vez: recomposition. Las demás se saltan.",
+    "often": "Un plato cambia de vez en cuando. Una función puede correr muchas veces por segundo, así que hazla ligera.",
+    "recap": "Jetpack Compose en una frase: describe la mesa, y solo se pone otra vez lo que cambió."
+  },
+  "words": {
+    "bill": "Cuenta",
+    "plate": "Plato",
+    "changed": "Cambió",
+    "work": "Trabajo",
+    "reads": "lee",
+    "order": "Pedido",
+    "again": "otra vez",
+    "skipped": "se salta",
+    "second": "1 segundo",
+    "waiter": "Plato",
+    "fn": "Función"
+  }
+}

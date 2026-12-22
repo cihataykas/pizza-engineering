@@ -1,0 +1,52 @@
+{
+  "question": "¿Cómo viajan las noticias en una cinta?",
+  "code": [
+    "Tres valores, uno tras otro"
+  ],
+  "chapters": [
+    "Una respuesta no basta",
+    "Una cinta hasta la mesa",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "El cliente pregunta por la pizza. El chef responde una vez: todavía es masa.",
+    "old": "Un poco después está en el horno. Pero el cliente sigue con la respuesta vieja.",
+    "ask": "Para saber más, el cliente tiene que preguntar una y otra vez.",
+    "belt": "Construyamos una cinta. Cada vez que pasa algo, el chef pone una tarjeta en ella.",
+    "empty": "¿No hay nadie al final? Entonces la cinta está parada. Arranca cuando llega un cliente.",
+    "board": "Un tablero muestra siempre la última tarjeta. Hasta un cliente que llega tarde la ve enseguida.",
+    "name": "En Kotlin esta cinta se llama flow. Trae muchos valores con el tiempo, no solo uno.",
+    "collect": "Tomar los valores se llama collect. Un flow normal es cold: solo arranca cuando haces collect.",
+    "state": "El tablero es un StateFlow. Siempre tiene el último valor, y eso es lo que necesita una pantalla.",
+    "slow": "Una cinta real sigue aunque seas lento. Un flow te espera, y un StateFlow salta a lo último.",
+    "recap": "Flow en una frase: valores que siguen llegando mientras alguien los toma."
+  },
+  "words": {
+    "news": [
+      "Masa",
+      "Horno",
+      "Lista"
+    ],
+    "how": "¿Cómo va\nmi pizza?",
+    "now": "¿Y ahora?",
+    "pizza": "Pizza",
+    "knows": "Cliente sabe",
+    "guest": "Cliente",
+    "belt": "Cinta",
+    "nobody": "nadie",
+    "here": "aquí",
+    "stands": "parada",
+    "runs": "en marcha",
+    "last": "Lo último",
+    "late": "Llega tarde",
+    "one": "Un valor",
+    "many": "Flow",
+    "first": "Cliente 1",
+    "second": "Cliente 2",
+    "real": "Cinta real",
+    "piles": "se amontonan",
+    "waits": "te espera",
+    "skips": "solo lo último"
+  }
+}
