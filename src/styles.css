@@ -92,15 +92,26 @@ aside footer small { margin-inline-start: auto; color: var(--soft); font-size: 0
 aside footer small a { color: inherit; }
 
 /* The letter for a new visitor */
-.intro { max-width: 76rem; min-height: 100dvh; margin: 0 auto; padding: 1.5rem clamp(1rem, 4vw, 3rem) 3rem; display: flex; flex-direction: column; }
+.intro { max-width: 100rem; min-height: 100dvh; margin: 0 auto; padding: 1.5rem clamp(1rem, 4vw, 3.5rem) 3rem; display: flex; flex-direction: column; }
+.intro > * { position: relative; }
+.intro > .floating { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 .intro header { display: flex; align-items: center; gap: 0.85rem; }
 .intro header img { width: 4.5rem; height: 4.5rem; }
 .intro header strong { font-size: 1.45rem; font-weight: 800; line-height: 1.05; letter-spacing: -0.015em; }
-.intro .langs { margin: 0; margin-inline-start: auto; width: 11rem; }
-.intro main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center; margin-block: auto; padding: 2rem 0 0; }
-.intro main > svg { display: block; width: 100%; height: auto; border-radius: 14px; }
-.intro h1 { font-size: clamp(2rem, 4vw, 2.75rem); font-weight: 800; line-height: 1.1; letter-spacing: -0.02em; margin-bottom: 1rem; }
-.intro p { font-size: 1.15rem; line-height: 1.55; margin-bottom: 0.85rem; text-wrap: pretty; }
+.intro .langs { margin: 0; margin-inline-start: auto; }
+.intro .langs select { appearance: none; width: auto; field-sizing: content; padding-inline: 2.4rem 0.8rem; }
+.intro main { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 4.5rem); align-items: center; margin-block: auto; padding: 2rem 0 0; }
+.moments { position: relative; display: block; overflow: hidden; border-radius: 16px; color: #fff; text-decoration: none; box-shadow: 0 1.25rem 3.5rem rgb(0 0 0 / 0.28); }
+.moments > svg { display: block; width: 100%; height: auto; }
+.moments span {
+  display: grid; grid-template-columns: auto 1fr; column-gap: 0.75rem; align-items: center; padding: 0.7rem 1rem 0.75rem;
+  background: #17302b; line-height: 1.25; transition: background 0.2s;
+}
+.moments span svg { grid-row: span 2; width: 2rem; height: 2rem; fill: currentColor; }
+.moments small { font-size: 0.85rem; color: #b9d4cb; }
+.moments:hover span { background: #1d5a4a; }
+.intro h1 { font-size: clamp(2.25rem, 4.4vw, 3.6rem); font-weight: 800; line-height: 1.08; letter-spacing: -0.02em; margin-bottom: 1.1rem; }
+.intro p { font-size: clamp(1.15rem, 1.45vw, 1.4rem); line-height: 1.55; margin-bottom: 0.9rem; text-wrap: pretty; }
 .actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1.5rem 0 1.25rem; }
 .actions > * {
   display: inline-flex; align-items: center; gap: 0.55rem; min-height: 3rem; padding: 0.5rem 1.1rem; border: 2px solid var(--line); border-radius: 8px;
@@ -110,8 +121,6 @@ aside footer small a { color: inherit; }
 .actions button { background: var(--accent); border-color: var(--accent); color: var(--page); font-weight: 750; }
 .actions button:hover { filter: brightness(1.12); }
 .actions svg { width: 1.2rem; height: 1.2rem; }
-.intro small { color: var(--soft); font-size: 0.95rem; }
-.intro small a { color: inherit; }
 
 /* Player */
 .app main { padding: 1.5rem clamp(1rem, 3vw, 2.5rem) 4rem; }
@@ -196,7 +205,6 @@ pre .keyword { color: light-dark(#b0301f, #ff9b85); }
 @media (max-width: 480px) {
   .intro header img { width: 3.25rem; height: 3.25rem; }
   .intro header strong { font-size: 1.15rem; }
-  .intro .langs { width: 9.5rem; }
   .actions > * { flex: 1 1 100%; justify-content: center; }
   .controls { gap: 0; padding-inline: 0.25rem; }
   .controls button { flex: 0 0 2.6rem; width: auto; }

@@ -6,7 +6,7 @@ New episodes, better explanations, translations and drawings are all welcome. Fo
 
 1. **Start with a problem people can see.** The real name of the concept comes after the idea is clear.
 2. **Stay in the shop.** The kitchen is the backend and the oven is something slow that you wait for. Keep these roles the same across episodes.
-3. **Be correct.** Simple is good. Wrong is not. If a number is in the narration, take it from the same code that moves the drawing, and test it.
+3. **Be correct.** Simple is good. Wrong is not. If a number is in the narration, take it from the same code that moves the drawing.
 4. **Say where the pizza stops helping.** Every comparison breaks somewhere. Show where.
 5. **Explain the idea, not the syntax.** Do not show code in the episode. A short example goes in `index.ts` and appears below the player.
 6. **Keep it to about a minute and a half,** with short sentences.
@@ -22,7 +22,7 @@ New episodes, better explanations, translations and drawings are all welcome. Fo
 7. Look at every line at once on the contact sheet. Run `npm run dev` and open `/sheet.html?ep=backend/cache&lang=en`. Add `&at=0.3` to see an earlier moment of each line.
 8. Run `npm run voice` to make the English voice. Do this again whenever you change an English line. If the model says a word wrong, add it to `SAY` in `tools/voice/generate.py`. If you cannot run it, say so in your pull request.
 
-The tests in `catalog.test.tsx` pick up your episode automatically. They check that every line stays on screen long enough to read, that every half second can be drawn, and that the voice matches the script.
+The smoke tests in `src/smoke.test.tsx` pick up your episode automatically. They only check that it is in its place, can be opened and drawn, and that the voice belongs to the script. Watch the whole episode yourself: is there time to read every line?
 
 ## Translate
 
@@ -35,7 +35,7 @@ The translations were made by AI and have not been read by native speakers yet, 
 - Keep the numbers, and keep `{n}`: a number goes there.
 - Words in the picture are in small boxes, so keep them short. Look at them with `/sheet.html?ep=backend/cache&lang=es`.
 
-`npx vitest run src/locales` checks that nothing is missing and that there is time to read every line. For a new language, add it to `src/engine/language.ts` and copy the folder of another language.
+`npm test` checks that every topic has a file in every language. Lines that are missing in a file are shown in English. For a new language, add it to `src/engine/language.ts` and copy the folder of another language.
 
 A new episode does not have to come with eight translations. Say in your pull request which languages are missing.
 
