@@ -1,0 +1,940 @@
+{
+ "frontend/component": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The owner is making menu cards for the shop window."
+  },
+  {
+   "id": "first",
+   "start": 5.0,
+   "text": "Every card needs a frame, a picture, a name and a price."
+  },
+  {
+   "id": "rest",
+   "start": 11.0,
+   "text": "With five cards, that is 20 things to draw by hand."
+  },
+  {
+   "id": "round",
+   "start": 18.0,
+   "text": "Now the owner wants round price tags. Every card must be fixed."
+  },
+  {
+   "id": "missed",
+   "start": 24.0,
+   "text": "And one is easy to miss. Now the window does not match."
+  },
+  {
+   "id": "stencil",
+   "start": 30.0,
+   "text": "So the owner makes one stencil and leaves the changing parts blank."
+  },
+  {
+   "id": "stamp",
+   "start": 36.0,
+   "text": "Fill in a name and a price, and the card is ready. Then the next one."
+  },
+  {
+   "id": "change",
+   "start": 43.0,
+   "text": "To make the tags round, change the stencil once. Every card follows."
+  },
+  {
+   "id": "name",
+   "start": 50.0,
+   "text": "In frontend, this stencil is called a component. You write it once and use it often."
+  },
+  {
+   "id": "props",
+   "start": 57.0,
+   "text": "The values that fill the blanks are called props."
+  },
+  {
+   "id": "nesting",
+   "start": 63.0,
+   "text": "Components can hold other components: a menu holds cards, a card holds a price tag."
+  },
+  {
+   "id": "code",
+   "start": 70.0,
+   "text": "In React, a component is a function. Its props come in, and a piece of the page comes out."
+  },
+  {
+   "id": "alive",
+   "start": 79.0,
+   "text": "A printed card never changes. A component stays alive and updates when its props change."
+  },
+  {
+   "id": "recap",
+   "start": 87.0,
+   "text": "Component in one line: build a piece once, then reuse it."
+  }
+ ],
+ "frontend/state": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "There are 3 jars of olives left. Three signs in the shop say so."
+  },
+  {
+   "id": "use-one",
+   "start": 6.0,
+   "text": "One jar is used. The owner changes the sign in the window, and forgets the rest."
+  },
+  {
+   "id": "use-all",
+   "start": 13.0,
+   "text": "Soon the olives are gone, but two signs still say 3."
+  },
+  {
+   "id": "sad-guest",
+   "start": 19.0,
+   "text": "A guest believes the menu and orders olives. There are none."
+  },
+  {
+   "id": "notebook",
+   "start": 25.0,
+   "text": "Let us keep the number in one place only: a notebook."
+  },
+  {
+   "id": "follow",
+   "start": 31.0,
+   "text": "Every sign shows what the notebook says. Change it once, and they all change."
+  },
+  {
+   "id": "sold-out",
+   "start": 38.0,
+   "text": "When it reaches 0, every sign says “sold out” together."
+  },
+  {
+   "id": "name",
+   "start": 44.0,
+   "text": "This is called state: what the app remembers right now, and what can change."
+  },
+  {
+   "id": "rule",
+   "start": 51.0,
+   "text": "The rule is simple. Never repaint a sign by hand. Change the state, and the screen follows."
+  },
+  {
+   "id": "derived",
+   "start": 58.0,
+   "text": "“Sold out” is not another state. You can work it out from the number."
+  },
+  {
+   "id": "code",
+   "start": 65.0,
+   "text": "In React, useState gives you the number and a function that changes it."
+  },
+  {
+   "id": "forget",
+   "start": 74.0,
+   "text": "A notebook is still there tomorrow. State is lost when the page closes, unless you save it."
+  },
+  {
+   "id": "recap",
+   "start": 82.0,
+   "text": "State in one line: keep one true value, and let the screen follow it."
+  }
+ ],
+ "frontend/rendering": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Twelve prices are painted on the shop window."
+  },
+  {
+   "id": "change",
+   "start": 5.0,
+   "text": "Today just one of them changes: 90 becomes 100."
+  },
+  {
+   "id": "wipe",
+   "start": 10.0,
+   "text": "The owner wipes the whole window clean and starts over."
+  },
+  {
+   "id": "repaint",
+   "start": 15.0,
+   "text": "Twelve prices are painted again. Eleven of them had not changed at all."
+  },
+  {
+   "id": "sketch",
+   "start": 22.0,
+   "text": "There is a smarter way. First, sketch the new window on paper."
+  },
+  {
+   "id": "compare",
+   "start": 28.0,
+   "text": "Then compare it with the old sketch and look for the difference."
+  },
+  {
+   "id": "patch",
+   "start": 35.0,
+   "text": "Only one price is different, so only one price gets painted."
+  },
+  {
+   "id": "name",
+   "start": 41.0,
+   "text": "Turning your data into what people see on the screen is called rendering."
+  },
+  {
+   "id": "react",
+   "start": 48.0,
+   "text": "React works like our owner. It makes a new sketch, compares, and changes only what differs."
+  },
+  {
+   "id": "keys",
+   "start": 56.0,
+   "text": "Each pizza has its own key, so React can still find it when the order changes."
+  },
+  {
+   "id": "code",
+   "start": 63.0,
+   "text": "In code, you describe the whole list. React works out which part to repaint."
+  },
+  {
+   "id": "cost",
+   "start": 72.0,
+   "text": "Sketching is quick, but not free. With thousands of items, even comparing takes time."
+  },
+  {
+   "id": "recap",
+   "start": 80.0,
+   "text": "Good rendering in one line: change only what is different."
+  }
+ ],
+ "frontend/async-data": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "A guest wants to see the menu. The list is still in the kitchen."
+  },
+  {
+   "id": "empty",
+   "start": 6.0,
+   "text": "Bringing it takes a while, and the window stays empty."
+  },
+  {
+   "id": "leaves",
+   "start": 12.0,
+   "text": "The guest thinks the shop is closed, and walks away."
+  },
+  {
+   "id": "loading",
+   "start": 18.0,
+   "text": "Let us show empty cards while we wait. Now the guest knows the menu is coming."
+  },
+  {
+   "id": "ready",
+   "start": 25.0,
+   "text": "When the list arrives, the real cards take their place."
+  },
+  {
+   "id": "error",
+   "start": 31.0,
+   "text": "Sometimes the list gets lost on the way. Then we say so and offer to try again."
+  },
+  {
+   "id": "name",
+   "start": 38.0,
+   "text": "Data that arrives later is called async data. The page keeps working while it waits."
+  },
+  {
+   "id": "states",
+   "start": 45.0,
+   "text": "So every screen like this has at least three faces: loading, ready, and error."
+  },
+  {
+   "id": "code",
+   "start": 53.0,
+   "text": "In code, you check them one by one before you show the menu."
+  },
+  {
+   "id": "order",
+   "start": 62.0,
+   "text": "On the internet, answers can arrive in the wrong order. An old one can come last."
+  },
+  {
+   "id": "ignore",
+   "start": 70.0,
+   "text": "So check which question an answer belongs to, and ignore the old ones."
+  },
+  {
+   "id": "recap",
+   "start": 77.0,
+   "text": "Async data in one line: always show people what is happening."
+  }
+ ],
+ "backend/api": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Hungry guests want pizza, so they walk straight into the kitchen."
+  },
+  {
+   "id": "chaos",
+   "start": 6.0,
+   "text": "Everyone asks in their own way and touches everything. The cook cannot work."
+  },
+  {
+   "id": "waiter",
+   "start": 13.0,
+   "text": "Now a waiter stands in between, with a menu in hand."
+  },
+  {
+   "id": "ask",
+   "start": 19.0,
+   "text": "The guest picks something from the menu. The waiter takes the order to the kitchen."
+  },
+  {
+   "id": "answer",
+   "start": 26.0,
+   "text": "When the pizza is ready, the waiter brings it. The guest never sees the kitchen."
+  },
+  {
+   "id": "unknown",
+   "start": 33.0,
+   "text": "If you ask for something that is not on the menu, you get a clear “no”."
+  },
+  {
+   "id": "name",
+   "start": 39.0,
+   "text": "The waiter and the menu together are an API: the agreed way for programs to talk."
+  },
+  {
+   "id": "messages",
+   "start": 46.0,
+   "text": "What you ask for is a request. What comes back is a response."
+  },
+  {
+   "id": "inside",
+   "start": 53.0,
+   "text": "The kitchen can change completely. If the menu stays the same, guests do not notice."
+  },
+  {
+   "id": "code",
+   "start": 60.0,
+   "text": "In code, you send a request to an address and wait for the response."
+  },
+  {
+   "id": "exact",
+   "start": 69.0,
+   "text": "A waiter understands “the usual, please”. An API needs exactly the format it asked for."
+  },
+  {
+   "id": "recap",
+   "start": 77.0,
+   "text": "API in one line: a clear menu of what you can ask another program."
+  }
+ ],
+ "backend/database": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The cook keeps every order in mind: who wants what."
+  },
+  {
+   "id": "leave",
+   "start": 6.0,
+   "text": "At the end of the day the cook goes home, and the orders go too."
+  },
+  {
+   "id": "blank",
+   "start": 12.0,
+   "text": "The next cook knows nothing. Everything was in one head."
+  },
+  {
+   "id": "book",
+   "start": 18.0,
+   "text": "So we write orders in a book. Each row is one order."
+  },
+  {
+   "id": "columns",
+   "start": 25.0,
+   "text": "Each column holds one kind of fact: number, guest, pizza, paid."
+  },
+  {
+   "id": "ask",
+   "start": 31.0,
+   "text": "Now anyone can ask: what did Ada order? The answer is in the third row."
+  },
+  {
+   "id": "name",
+   "start": 38.0,
+   "text": "This is called a database. The orders live in a table, with rows and columns."
+  },
+  {
+   "id": "scan",
+   "start": 45.0,
+   "text": "With a million rows, reading them one by one takes far too long."
+  },
+  {
+   "id": "index",
+   "start": 52.0,
+   "text": "An index is like the one at the back of a book. It takes you straight to the row."
+  },
+  {
+   "id": "code",
+   "start": 59.0,
+   "text": "In SQL you say what you want, not how to find it."
+  },
+  {
+   "id": "many",
+   "start": 68.0,
+   "text": "Only one person can write in a paper book. A database serves thousands at the same time."
+  },
+  {
+   "id": "cost",
+   "start": 76.0,
+   "text": "An index is not free either. Every new order has to update it too."
+  },
+  {
+   "id": "recap",
+   "start": 83.0,
+   "text": "Database in one line: keep facts in order, so you can find them later."
+  }
+ ],
+ "backend/cache": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Today everyone wants the same thing: a slice of Napoli."
+  },
+  {
+   "id": "slow",
+   "start": 6.0,
+   "text": "The cook makes a new pizza for each guest. Every guest waits 8 minutes."
+  },
+  {
+   "id": "case",
+   "start": 14.0,
+   "text": "But one pizza has many slices. Let us keep the rest warm on the counter."
+  },
+  {
+   "id": "miss",
+   "start": 20.0,
+   "text": "The counter is empty at first, so the first guest still waits 8 minutes."
+  },
+  {
+   "id": "hit",
+   "start": 27.0,
+   "text": "For the next guests a slice is ready. They take it and go."
+  },
+  {
+   "id": "name",
+   "start": 34.0,
+   "text": "This is called a cache: a copy of something popular, kept close by."
+  },
+  {
+   "id": "words",
+   "start": 41.0,
+   "text": "If a slice is ready, that is a cache hit. If not, it is a cache miss."
+  },
+  {
+   "id": "stale",
+   "start": 48.0,
+   "text": "But slices get old. So each copy has a time limit, and then we make a new one."
+  },
+  {
+   "id": "code",
+   "start": 56.0,
+   "text": "In code: look in the cache first. If it is empty, do the slow work and keep a copy."
+  },
+  {
+   "id": "copies",
+   "start": 65.0,
+   "text": "A slice is gone once you eat it. One cached copy can serve a million people."
+  },
+  {
+   "id": "hard",
+   "start": 72.0,
+   "text": "The hard part is knowing when to refresh. If the price changes, the copy is wrong."
+  },
+  {
+   "id": "recap",
+   "start": 80.0,
+   "text": "Cache in one line: do the slow work once, then reuse the result for a while."
+  }
+ ],
+ "backend/concurrency": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "It is dinner time. There are three orders and one cook."
+  },
+  {
+   "id": "first-prep",
+   "start": 5.0,
+   "text": "Making a pizza takes 2 minutes. Baking it takes 6."
+  },
+  {
+   "id": "first-bake",
+   "start": 11.0,
+   "text": "The first pizza goes in the oven. The cook stands there and waits."
+  },
+  {
+   "id": "the-rest",
+   "start": 18.0,
+   "text": "The second pizza goes the same way. So does the third."
+  },
+  {
+   "id": "slow-total",
+   "start": 25.0,
+   "text": "Three pizzas took 24 minutes. For 18 of them, the cook only waited."
+  },
+  {
+   "id": "again",
+   "start": 31.0,
+   "text": "Let us try again with the same cook and the same oven."
+  },
+  {
+   "id": "overlap",
+   "start": 37.0,
+   "text": "While the first pizza bakes, the cook makes the second one."
+  },
+  {
+   "id": "overlap-more",
+   "start": 44.0,
+   "text": "While those two bake, the cook makes the third."
+  },
+  {
+   "id": "come-out",
+   "start": 49.0,
+   "text": "Then the pizzas come out, one after another."
+  },
+  {
+   "id": "fast-total",
+   "start": 55.0,
+   "text": "This time it took 12 minutes. That is half the time, with no extra cook."
+  },
+  {
+   "id": "name",
+   "start": 61.0,
+   "text": "This is called concurrency: keeping several jobs moving by switching between them."
+  },
+  {
+   "id": "one-pair-of-hands",
+   "start": 68.0,
+   "text": "The cook still makes only one pizza at a time. The others are in the oven."
+  },
+  {
+   "id": "parallel",
+   "start": 75.0,
+   "text": "Two cooks making two pizzas at the same moment is something else: parallelism."
+  },
+  {
+   "id": "mapping",
+   "start": 83.0,
+   "text": "In a backend, orders are requests, the cook is a thread, and the oven is the database."
+  },
+  {
+   "id": "no-idle",
+   "start": 91.0,
+   "text": "While the database prepares one answer, the thread can start another request."
+  },
+  {
+   "id": "code",
+   "start": 98.0,
+   "text": "In JavaScript, the first way waits every time. The second starts them all, then waits once."
+  },
+  {
+   "id": "speed",
+   "start": 107.0,
+   "text": "A cook has to walk to switch jobs. A computer can switch thousands of times a second."
+  },
+  {
+   "id": "limit",
+   "start": 114.0,
+   "text": "And ovens fill up. Too many requests at once can slow the database down for everyone."
+  },
+  {
+   "id": "recap",
+   "start": 121.0,
+   "text": "Concurrency in one line: while one job waits, move another one forward."
+  }
+ ],
+ "backend/race-condition": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Two cooks, two orders, and just one mozzarella left."
+  },
+  {
+   "id": "look",
+   "start": 6.0,
+   "text": "Both cooks look at the same moment. Both see one mozzarella."
+  },
+  {
+   "id": "promise",
+   "start": 12.0,
+   "text": "So both of them tell their guest: “Yes, we have it!”"
+  },
+  {
+   "id": "clash",
+   "start": 18.0,
+   "text": "They both reach for it. Only one can have it, and one guest is let down."
+  },
+  {
+   "id": "key",
+   "start": 25.0,
+   "text": "So we add a rule. Only the cook with the key may look and take."
+  },
+  {
+   "id": "first",
+   "start": 32.0,
+   "text": "The first cook takes the key, looks, takes the mozzarella, and gives the key back."
+  },
+  {
+   "id": "second",
+   "start": 39.0,
+   "text": "Now the second cook looks and sees the truth: none left. No false promise."
+  },
+  {
+   "id": "name",
+   "start": 46.0,
+   "text": "This mix-up is called a race condition: the result depends on who comes first."
+  },
+  {
+   "id": "gap",
+   "start": 53.0,
+   "text": "The trouble hides in the gap between looking and taking. Close the gap."
+  },
+  {
+   "id": "code",
+   "start": 60.0,
+   "text": "A database can check and take in one step, so nobody can slip in between."
+  },
+  {
+   "id": "blind",
+   "start": 70.0,
+   "text": "Cooks can see each other and talk. Programs cannot, unless you make them."
+  },
+  {
+   "id": "rare",
+   "start": 77.0,
+   "text": "It may go right a thousand times and then fail once. That makes it hard to find."
+  },
+  {
+   "id": "recap",
+   "start": 84.0,
+   "text": "Race condition in one line: look and take must be one step."
+  }
+ ],
+ "backend/queue": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The match is over, and fifty hungry people run in."
+  },
+  {
+   "id": "shout",
+   "start": 6.0,
+   "text": "They all shout their orders at the cook at the same time."
+  },
+  {
+   "id": "lost",
+   "start": 12.0,
+   "text": "The cook catches a few of them. The rest are simply lost."
+  },
+  {
+   "id": "ticket",
+   "start": 19.0,
+   "text": "Now every order becomes a ticket on the rail. Writing one takes a second."
+  },
+  {
+   "id": "pace",
+   "start": 26.0,
+   "text": "The cook takes them one by one, at a steady pace. Nothing gets lost."
+  },
+  {
+   "id": "workers",
+   "start": 33.0,
+   "text": "In a hurry? Add more cooks. They all take tickets from the same rail."
+  },
+  {
+   "id": "name",
+   "start": 40.0,
+   "text": "This is a queue. Work waits in line until someone is free to do it."
+  },
+  {
+   "id": "worker",
+   "start": 47.0,
+   "text": "The program that takes the tickets is called a worker."
+  },
+  {
+   "id": "code",
+   "start": 54.0,
+   "text": "One part adds the work and moves on. Another part does it when it can."
+  },
+  {
+   "id": "twice",
+   "start": 63.0,
+   "text": "A ticket can be handed out twice by mistake. Doing it twice must not cause harm."
+  },
+  {
+   "id": "endless",
+   "start": 71.0,
+   "text": "And a queue is not magic. If orders always come faster than you bake, it never ends."
+  },
+  {
+   "id": "recap",
+   "start": 79.0,
+   "text": "Queue in one line: accept the work now, do it in turn."
+  }
+ ],
+ "devops/container": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "In our kitchen, this recipe always comes out perfect."
+  },
+  {
+   "id": "send",
+   "start": 6.0,
+   "text": "We send the recipe to our second shop. They follow every line."
+  },
+  {
+   "id": "burnt",
+   "start": 12.0,
+   "text": "It burns! Their oven is hotter, and their flour is different."
+  },
+  {
+   "id": "excuse",
+   "start": 18.0,
+   "text": "Our cook says: “But it works in my kitchen!”"
+  },
+  {
+   "id": "box",
+   "start": 24.0,
+   "text": "So we pack more than the recipe. The flour, the pan and the oven go in too."
+  },
+  {
+   "id": "ship",
+   "start": 31.0,
+   "text": "The box travels to the other shop and opens there. Same pizza!"
+  },
+  {
+   "id": "many",
+   "start": 38.0,
+   "text": "Do we need ten shops? Then we send ten copies of the box."
+  },
+  {
+   "id": "name",
+   "start": 44.0,
+   "text": "This box is called a container: an app packed with everything it needs."
+  },
+  {
+   "id": "image",
+   "start": 51.0,
+   "text": "The packed copy on the shelf is an image. When you open and run it, it is a container."
+  },
+  {
+   "id": "code",
+   "start": 58.0,
+   "text": "This list tells Docker what to pack and how to start."
+  },
+  {
+   "id": "shared",
+   "start": 67.0,
+   "text": "There is no real oven inside. Containers share the kernel of the computer they run on."
+  },
+  {
+   "id": "light",
+   "start": 75.0,
+   "text": "That is why they are small and start in seconds."
+  },
+  {
+   "id": "recap",
+   "start": 82.0,
+   "text": "Container in one line: pack it once, run it the same way anywhere."
+  }
+ ],
+ "devops/ci-cd": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The cook has a new recipe and serves it to everyone at once."
+  },
+  {
+   "id": "salty",
+   "start": 6.0,
+   "text": "Nobody tasted it first. It is far too salty, and everyone has it."
+  },
+  {
+   "id": "belt",
+   "start": 13.0,
+   "text": "So we build a belt. Every new recipe goes through the same steps."
+  },
+  {
+   "id": "steps",
+   "start": 19.0,
+   "text": "Check it, taste it, box it, serve it. Always in this order."
+  },
+  {
+   "id": "fail",
+   "start": 26.0,
+   "text": "Too salty! The belt stops here. Guests keep eating yesterday’s good pizza."
+  },
+  {
+   "id": "pass",
+   "start": 34.0,
+   "text": "The cook uses less salt and tries again. This time it goes all the way."
+  },
+  {
+   "id": "name",
+   "start": 42.0,
+   "text": "This belt is called CI/CD. It has two halves."
+  },
+  {
+   "id": "ci",
+   "start": 48.0,
+   "text": "CI checks every change automatically, as soon as you write it."
+  },
+  {
+   "id": "cd",
+   "start": 55.0,
+   "text": "CD takes the changes that pass and delivers them to people."
+  },
+  {
+   "id": "code",
+   "start": 62.0,
+   "text": "These steps run on every push. If one fails, the ones after it do not run."
+  },
+  {
+   "id": "blind",
+   "start": 72.0,
+   "text": "A taster notices anything odd. A test only checks what you told it to check."
+  },
+  {
+   "id": "recap",
+   "start": 80.0,
+   "text": "CI/CD in one line: check every change, then deliver it the same way."
+  }
+ ],
+ "devops/load-balancer": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The shop has three counters now. But everyone goes to the first one."
+  },
+  {
+   "id": "line",
+   "start": 6.0,
+   "text": "One cook cannot keep up, while two others have nothing to do."
+  },
+  {
+   "id": "host",
+   "start": 12.0,
+   "text": "So we put a host at the door, who sends each guest to the next counter in turn."
+  },
+  {
+   "id": "spread",
+   "start": 19.0,
+   "text": "One, two, three, and again from one. Now no line is long."
+  },
+  {
+   "id": "broken",
+   "start": 25.0,
+   "text": "Oh no, counter 2 breaks down! The host notices and skips it."
+  },
+  {
+   "id": "back",
+   "start": 32.0,
+   "text": "When it is fixed, it gets guests again. Nobody had to leave."
+  },
+  {
+   "id": "name",
+   "start": 38.0,
+   "text": "The host is a load balancer. It shares requests between several servers."
+  },
+  {
+   "id": "health",
+   "start": 45.0,
+   "text": "It keeps asking each server: “Are you okay?” That is a health check."
+  },
+  {
+   "id": "code",
+   "start": 52.0,
+   "text": "Here nginx is the host. It knows three servers and shares the work between them."
+  },
+  {
+   "id": "memory",
+   "start": 62.0,
+   "text": "If your order is only at counter 1, counter 3 knows nothing. Servers must share notes."
+  },
+  {
+   "id": "single",
+   "start": 70.0,
+   "text": "And what if the host gets sick? Big sites have a second one ready."
+  },
+  {
+   "id": "recap",
+   "start": 78.0,
+   "text": "Load balancer in one line: share the work, and skip what is broken."
+  }
+ ],
+ "devops/monitoring": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The oven has been on all day. Nobody checks how hot it is."
+  },
+  {
+   "id": "hotter",
+   "start": 6.0,
+   "text": "Slowly it gets hotter and hotter. From outside, all looks fine."
+  },
+  {
+   "id": "burnt",
+   "start": 12.0,
+   "text": "Smoke! We find out only when the pizza is already burnt."
+  },
+  {
+   "id": "gauge",
+   "start": 18.0,
+   "text": "So we hang up a thermometer and write down the number every minute."
+  },
+  {
+   "id": "graph",
+   "start": 24.0,
+   "text": "The numbers become a line. Now you can see trouble coming."
+  },
+  {
+   "id": "alarm",
+   "start": 31.0,
+   "text": "We also draw a limit. If the line crosses it, a bell rings before anything burns."
+  },
+  {
+   "id": "name",
+   "start": 39.0,
+   "text": "This is called monitoring: watching your system while it runs."
+  },
+  {
+   "id": "words",
+   "start": 46.0,
+   "text": "Each number you follow is a metric. The bell is an alert."
+  },
+  {
+   "id": "code",
+   "start": 53.0,
+   "text": "This rule says: over 450 for two minutes? Then call someone."
+  },
+  {
+   "id": "why",
+   "start": 62.0,
+   "text": "The bell says that something is wrong, not why. For that, you read the logs."
+  },
+  {
+   "id": "noise",
+   "start": 70.0,
+   "text": "And if the bell rings all day for nothing, people stop listening."
+  },
+  {
+   "id": "recap",
+   "start": 77.0,
+   "text": "Monitoring in one line: find out before your guests do."
+  }
+ ]
+}
