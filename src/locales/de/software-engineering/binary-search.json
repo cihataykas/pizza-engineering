@@ -1,0 +1,45 @@
+{
+  "question": "Wie findest du einen Namen mit zehn Blicken?",
+  "code": [
+    "In die Mitte schauen, Hälfte weg"
+  ],
+  "chapters": [
+    "Tausend Namen",
+    "Schlag die Mitte auf",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Heute ist Party! Im Gästebuch stehen 1.000 Namen, von A bis Z. Ist Mia B. dabei?",
+    "slow": "Wenn du beim ersten Namen anfängst, brauchst du vielleicht tausend Blicke.",
+    "middle": "Also schlagen wir das Buch in der Mitte auf. Da steht Leo. Mia kommt nach Leo.",
+    "half": "Also kann Mia nicht in der vorderen Hälfte stehen. Ein Blick, und 500 Namen sind weg.",
+    "again": "Vom Rest schlagen wir wieder die Mitte auf. Und noch mal. Jeder Blick halbiert die Namen.",
+    "found": "Höchstens zehn Blicke, dann ist nur noch ein Name übrig. Da ist sie: Mia B.",
+    "name": "Das heißt Binary Search: in die Mitte schauen, Hälfte weg, noch mal.",
+    "million": "Lange Listen sind kein Problem. Bei einer Million Namen reichen 20 Blicke.",
+    "index": "Eine Datenbank macht etwas Ähnliches. Sie hat einen sortierten Index und kann so fast alles überspringen.",
+    "sorted": "Das klappt nur, wenn die Namen sortiert sind. Sind sie gemischt, verrät dir die Mitte gar nichts.",
+    "guess": "Du würdest das Buch gleich bei M aufschlagen. Der Computer rät nicht. Er nimmt genau die Mitte.",
+    "recap": "Binary Search in einem Satz: Frag die Mitte und wirf die Hälfte weg."
+  },
+  "words": {
+    "ask": "Ich bin Mia B.\nSteh ich drin?",
+    "look": "Blick",
+    "left": "Namen übrig",
+    "one": "Name übrig",
+    "after": "Nach Leo!",
+    "yes": "Willkommen,\nMia!",
+    "wow": "Nur 20?",
+    "names": "Namen",
+    "looks": "Blicke",
+    "sorted": "sortiert",
+    "mixed": "gemischt",
+    "name": "Name",
+    "index": "Index A bis Z",
+    "row": "Gästekarte",
+    "you": "du",
+    "computer": "Computer",
+    "of": "von"
+  }
+}

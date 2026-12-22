@@ -1,0 +1,40 @@
+{
+  "question": "Comment trouver la pizzeria avec son nom ?",
+  "code": [
+    "Ce qui se cache derrière le nom"
+  ],
+  "chapters": [
+    "Un nom n’est pas un lieu",
+    "Demande à l’accueil",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Tu veux manger chez Pizza Napoli. Tu ne connais que son nom.",
+    "need": "Un taxi ne peut pas rouler vers un nom. Il lui faut une adresse.",
+    "ask": "Alors tu demandes à l’accueil. La réponse est dans son annuaire : 12 rue du Four.",
+    "go": "Tu la notes sur un papier, et le taxi t’y emmène.",
+    "again": "La prochaine fois, pas besoin de demander. Tu regardes ton papier.",
+    "name": "Sur Internet, cet accueil s’appelle le DNS. Il transforme un nom en adresse IP.",
+    "chain": "Un accueil ne connaît pas tous les noms. Il en interroge d’autres, un par un, jusqu’à trouver.",
+    "move": "Quand la pizzeria déménage, ceux qui ont un vieux papier vont encore à l’ancienne rue.",
+    "ttl": "Alors les papiers ont une durée limite, le TTL. Raccourcis-la avant de déménager.",
+    "many": "Une pizzeria a une seule adresse. Sur Internet, un nom peut mener à plusieurs serveurs.",
+    "recap": "DNS en une phrase : l’annuaire d’Internet."
+  },
+  "words": {
+    "where": "Pizza Napoli ?",
+    "to": "L’adresse ?",
+    "answer": "12 rue du Four",
+    "note": "12 rue du Four",
+    "gone": "Y a personne !",
+    "name": "Nom",
+    "book": "Annuaire",
+    "address": "Adresse",
+    "noteTitle": "Papier",
+    "street": "12 rue du Four",
+    "old": "vieux papier",
+    "fresh": "bonne adresse",
+    "left": "sec. restantes"
+  }
+}

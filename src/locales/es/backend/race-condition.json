@@ -1,0 +1,37 @@
+{
+  "question": "¿Quién se queda la última mozzarella?",
+  "code": [
+    "Dos pasos, luego uno"
+  ],
+  "chapters": [
+    "La última mozzarella",
+    "Una sola llave",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Dos chefs, dos pedidos, y solo queda una mozzarella.",
+    "look": "Los dos chefs miran en el mismo momento. Los dos ven una mozzarella.",
+    "promise": "Así que los dos le dicen a su cliente: “¡Sí, tenemos!”",
+    "clash": "Los dos van a tomarla. Pero solo hay para uno, y un cliente se queda con las ganas.",
+    "key": "Entonces ponemos una regla: solo el chef que tiene la llave puede mirar y tomar.",
+    "first": "El primer chef toma la llave, mira, toma la mozzarella y devuelve la llave.",
+    "second": "Ahora mira el segundo chef y ve la verdad: no queda. Nadie promete en falso.",
+    "name": "Este lío se llama race condition: el resultado depende de quién llega primero.",
+    "gap": "El problema se esconde en el hueco entre mirar y tomar. Cierra ese hueco.",
+    "blind": "Los chefs se ven y se hablan. Los programas no, a menos que tú se lo enseñes.",
+    "rare": "Puede salir bien mil veces y fallar una. Por eso cuesta tanto encontrar el fallo.",
+    "recap": "Race condition en una frase: mirar y tomar deben ser un solo paso."
+  },
+  "words": {
+    "cook": "Chef",
+    "see": "ve",
+    "take": "toma",
+    "yes": "¡Sí!",
+    "none": "No queda",
+    "had": "Había",
+    "promised": "Prometidas",
+    "wait": "espera",
+    "gap": "el hueco"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "Wie macht eine Schablone alle Karten?",
+  "code": [
+    "Die Werte kommen von außen"
+  ],
+  "chapters": [
+    "Immer dieselbe Karte",
+    "Lass Platz frei",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Die Chefin hat eine Schablone für Pizzakarten. Einmal drücken, und eine Karte kommt heraus.",
+    "same": "Aber Napoli und 90 sind fest eingeritzt. Also steht auf jeder Karte dasselbe.",
+    "guest": "Ein Gast will Funghi. Aber das Schaufenster kennt nur eine Pizza.",
+    "blank": "Also schneidet die Chefin zwei Lücken hinein: eine für den Namen, eine für den Preis.",
+    "slips": "Jetzt kommt zu jeder Karte ein kleiner Zettel. Dieselbe Schablone, aber jedes Mal eine neue Karte.",
+    "name": "Im Frontend heißen die Werte, die du einer Component gibst, Props.",
+    "oneway": "Props gehen nur in eine Richtung: vom Parent hinunter zur Karte.",
+    "readonly": "Die Karte darf sie nicht ändern. Diese hier hat ihren Preis selbst geschrieben, und jetzt ist er falsch.",
+    "ask": "Soll der Preis anders sein? Ändere ihn in der Liste der Chefin. Dann wird die Karte neu gezeichnet.",
+    "more": "Auf einem Zettel stehen nur Wörter. Props können auch eine Liste sein oder sogar eine Funktion.",
+    "recap": "Props in einem Satz: dieselbe Component, andere Werte von außen."
+  },
+  "words": {
+    "want": "Funghi,\nbitte!",
+    "stencil": "Schablone",
+    "list": "Liste der Chefin",
+    "card": "Karte",
+    "text": "Text",
+    "items": "Liste",
+    "fn": "Funktion"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "question": "E se um cliente pedir cem pizzas?",
+  "code": [
+    "Encha o pote, depois pegue uma ficha"
+  ],
+  "chapters": [
+    "Um cliente barulhento",
+    "Um pote de fichas",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Um cliente não para de gritar pedidos. Dez, cinquenta, cem.",
+    "others": "O chef só escuta esse cliente. A vez dos outros nunca chega.",
+    "bowl": "Então cada cliente ganha um pote com 5 fichas. Cada pedido custa uma ficha.",
+    "empty": "Cinco pedidos rapidinhos, e o pote fica vazio. O sexto vai ter que esperar.",
+    "refill": "A cada 2 segundos cai uma ficha nova. Aí você pode pedir de novo.",
+    "fair": "Agora os outros clientes também recebem a pizza deles.",
+    "name": "Isso se chama rate limiting: um limite de quantas vezes você pode pedir em um certo tempo.",
+    "status": "O servidor responde 429: requests demais. Ele também pode dizer quando voltar.",
+    "who": "A gente vê os clientes. O servidor só vê um endereço, e muita gente pode usar o mesmo.",
+    "many": "E com três servidores, todos precisam olhar para o mesmo pote. Senão, 5 vira 15.",
+    "recap": "Rate limiting em uma frase: ninguém pega tudo, então sobra para todo mundo."
+  },
+  "words": {
+    "more": "Mais uma!\nMais uma!",
+    "me": "E eu?",
+    "wait": "Espera!",
+    "guest": "Cliente {n}",
+    "orders": "Pedidos",
+    "tokens": "Fichas",
+    "sec": "s",
+    "people": "Mesmo endereço",
+    "bowl": "um pote só",
+    "own": "um pote cada",
+    "shared": "o mesmo pote",
+    "slow": "Requests demais",
+    "one": "Mais um pedido",
+    "later": "Tente de novo em 1 segundo"
+  }
+}

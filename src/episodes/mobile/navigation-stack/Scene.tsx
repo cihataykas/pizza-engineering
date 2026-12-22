@@ -1,6 +1,7 @@
-import { clamp, during, ease, mix, ramp, type Lang } from '../../../engine/timeline'
+import { clamp, during, ease, mix, ramp } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
-import { Arrow, Bubble, Cut, Mark, Node, Plate, textWidth } from '../../../shop/Labels'
+import { Arrow, Bubble, Cut, Mark, Node, Plate } from '../../../shop/Labels'
+import { textWidth } from '../../../shop/measure'
 import { color } from '../../../shop/palette'
 import { Cook, Person } from '../../../shop/People'
 import { AppBar, Phone } from '../../../shop/Phone'
@@ -8,19 +9,9 @@ import { Pizza } from '../../../shop/Pizza'
 import { Bench, PlainWall } from '../../../shop/Station'
 import type { SceneProps } from '../../types'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: {
-    cards: ['Menu', 'Napoli', 'Cheese', 'Cart', 'Pay', 'Done'], see: 'Napoli?', back: 'Back,\nplease', where: 'Hmm…', stack: 'Stack', card: 'Card',
-    lost: 'Menu = ?', top: 'top', twice: 'pay twice?',
-  },
-  tr: {
-    cards: ['Menü', 'Napoli', 'Peynir', 'Sepet', 'Ödeme', 'Tamam'], see: 'Napoli?', back: 'Geri\nlütfen', where: 'Hımm…', stack: 'Yığın', card: 'Kart',
-    lost: 'Menü = ?', top: 'üst', twice: 'iki kez mi?',
-  },
-} satisfies Record<Lang, { cards: string[] } & Record<string, string | string[]>>
-
 /** Every push and pop in the story: when, and by how many cards. */
 const moves: [number, number][] = [
   [at('push') + 1.4, 1], [at('push-more') + 1.6, 1], [at('pop') + 1.6, -1],

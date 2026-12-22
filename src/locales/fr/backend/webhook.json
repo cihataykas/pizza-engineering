@@ -1,0 +1,48 @@
+{
+  "question": "Pourquoi demander sans arrêt si c’est prêt ?",
+  "code": [
+    "L’adresse qu’on appelle"
+  ],
+  "chapters": [
+    "C’est déjà prêt ?",
+    "Appelez-moi plutôt",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Ada a commandé une grande pizza depuis la maison. Quand sera-t-elle prête ?",
+    "ask": "Ada appelle toutes les minutes. C’est prêt ? Non. C’est prêt ? Pas encore.",
+    "waste": "Neuf appels, et seul le dernier a servi à quelque chose. Le chef en a assez.",
+    "leave": "Alors Ada laisse un numéro de téléphone : appelez-moi quand c’est prêt.",
+    "wait": "Maintenant, Ada peut lire un livre, et le chef peut travailler tranquille.",
+    "ring": "La pizza est prête, et le téléphone sonne. Un seul appel, au bon moment.",
+    "name": "C’est un webhook. Tu donnes ton adresse à un programme, et c’est lui qui t’appelle.",
+    "sign": "Tu connais la voix du chef. Un serveur, lui, doit vérifier une signature, sinon n’importe qui pourrait mentir.",
+    "quick": "Réponds vite, et fais le gros du travail après. Si tu ne réponds pas, on te rappelle.",
+    "twice": "Le même appel peut donc arriver deux fois. Regarde son numéro et traite-le une seule fois.",
+    "recap": "Webhook en une phrase : ne demande pas sans arrêt, laisse-les te prévenir."
+  },
+  "words": {
+    "ready": "C’est\nprêt ?",
+    "no": "Non.",
+    "yes": "Prêt !",
+    "call": "Appelez-moi !",
+    "here": "C’est prêt !",
+    "asks": "Ada",
+    "calls": "La pizzeria",
+    "real": "Cuisine",
+    "fake": "Inconnu",
+    "stamp": "signature",
+    "none": "non signé",
+    "answer": "réponse",
+    "work": "tâche lente",
+    "again": "silence",
+    "id": "commande 12",
+    "news": "appel",
+    "message": "Commande 12 prête",
+    "shop": "Pizzeria",
+    "refuse": "Non",
+    "done": "traité",
+    "seen": "déjà reçu"
+  }
+}

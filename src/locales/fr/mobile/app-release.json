@@ -1,0 +1,37 @@
+{
+  "question": "Pourquoi les camions ont-ils des menus différents ?",
+  "code": [
+    "La cuisine sert les anciennes et les nouvelles applis"
+  ],
+  "chapters": [
+    "Un nouveau menu pour chaque camion",
+    "L’ancien et le nouveau ensemble",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "On a cinq camions sur la route. Aujourd’hui, on veut leur donner le menu 2.",
+    "review": "D’abord, un inspecteur doit vérifier le menu. Ça peut prendre des heures, parfois des jours.",
+    "broken": "La cuisine n’a pas attendu et est passée au menu 2. Les camions avec le menu 1 n’ont plus de réponse.",
+    "both": "Alors la cuisine apprend à servir les deux menus, l’ancien et le nouveau.",
+    "first": "L’inspecteur dit oui. Un camion reçoit d’abord le nouveau menu, et on l’observe.",
+    "rest": "Tout va bien, donc les autres suivent. Mais le dernier camion revient une semaine plus tard.",
+    "name": "C’est une app release. L’inspecteur, c’est la store review de l’App Store ou de Google Play.",
+    "staged": "Commencer par quelques personnes, c’est un staged rollout. Si quelque chose casse, tu peux faire pause.",
+    "stay": "Un camion finit par rentrer. Certaines personnes, elles, ne mettent jamais leur appli à jour.",
+    "back": "Et tu ne peux pas retirer une version d’un téléphone. Tu peux seulement en envoyer une plus récente.",
+    "recap": "App release en une phrase : avance étape par étape, et garde l’ancienne version en marche."
+  },
+  "words": {
+    "menu": "Menu",
+    "trucks": "Camions",
+    "kitchen": "Cuisine",
+    "day": "Jour",
+    "on": "au menu 2",
+    "inspector": "Voyons voir…",
+    "yes": "Approuvé",
+    "phones": "Mobiles",
+    "never": "jamais\nmis à jour",
+    "fix": "correction"
+  }
+}

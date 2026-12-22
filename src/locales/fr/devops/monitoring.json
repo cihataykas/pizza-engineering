@@ -1,0 +1,39 @@
+{
+  "question": "Comment savoir si le four est trop chaud ?",
+  "code": [
+    "Quand faire sonner la cloche"
+  ],
+  "chapters": [
+    "Personne ne regarde",
+    "Mesure-le",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Le four est allumé depuis ce matin. Personne ne vérifie s’il est trop chaud.",
+    "hotter": "Petit à petit, il chauffe de plus en plus. De l’extérieur, tout a l’air normal.",
+    "burnt": "De la fumée ! On s’en rend compte quand la pizza est déjà brûlée.",
+    "gauge": "Alors on accroche un thermomètre, et on note le chiffre toutes les minutes.",
+    "graph": "Les chiffres deviennent une courbe. Maintenant, tu vois les ennuis arriver.",
+    "alarm": "On trace aussi une limite. Si la courbe la dépasse, une cloche sonne avant que ça brûle.",
+    "name": "On appelle ça le monitoring : surveiller ton système pendant qu’il tourne.",
+    "words": "Chaque chiffre que tu suis est une metric. La cloche est une alert.",
+    "why": "La cloche dit que quelque chose ne va pas, mais pas pourquoi. Pour ça, tu lis les logs.",
+    "noise": "Et si la cloche sonne toute la journée pour rien, plus personne ne l’écoute.",
+    "recap": "Monitoring en une phrase : t’en apercevoir avant tes clients."
+  },
+  "words": {
+    "unknown": "Quelle chaleur ? Mystère.",
+    "limit": "limite",
+    "oven": "Four",
+    "fix": "J’arrive !",
+    "again": "Encore ?",
+    "lines": [
+      "18:02  porte ouverte",
+      "18:04  bois ajouté",
+      "18:05  bois ajouté",
+      "18:06  bois ajouté"
+    ],
+    "wood": "trop de bois"
+  }
+}

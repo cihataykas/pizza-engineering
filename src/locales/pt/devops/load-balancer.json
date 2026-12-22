@@ -1,0 +1,33 @@
+{
+  "question": "Em qual caixa você deve ir?",
+  "code": [
+    "Três servidores, uma porta"
+  ],
+  "chapters": [
+    "Uma fila enorme",
+    "Alguém na porta",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "A pizzaria agora tem três caixas. Mas todo mundo vai no primeiro.",
+    "line": "Um chef não dá conta, e os outros dois ficam sem fazer nada.",
+    "host": "Então a gente põe um recepcionista na porta. Ele manda cada cliente para o próximo caixa.",
+    "spread": "Um, dois, três, e volta para o um. Agora nenhuma fila é grande.",
+    "broken": "Ih, o caixa 2 quebrou! O recepcionista percebe e pula esse.",
+    "back": "Depois do conserto, ele volta a receber clientes. Ninguém precisou ir embora.",
+    "name": "O recepcionista é um load balancer. Ele divide os requests entre vários servidores (servers).",
+    "health": "Ele vive perguntando a cada servidor: “Tudo bem aí?” Isso é um health check.",
+    "memory": "Se o seu pedido só está no caixa 1, o caixa 3 não sabe de nada. Os servidores precisam dividir as anotações.",
+    "single": "E se o recepcionista ficar doente? Os sites grandes têm um reserva pronto.",
+    "recap": "Load balancer em uma frase: divida o trabalho e pule o que está quebrado."
+  },
+  "words": {
+    "counter": "Caixa",
+    "guests": "Clientes",
+    "ok": "Tudo bem aí?",
+    "yes": "Tudo!",
+    "where": "Seu pedido?\nNão sei de nada.",
+    "spare": "reserva"
+  }
+}

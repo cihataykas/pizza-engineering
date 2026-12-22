@@ -1,0 +1,52 @@
+{
+  "question": "¿Cómo pides si no puedes ver el menú?",
+  "code": [
+    "Usa el elemento correcto"
+  ],
+  "chapters": [
+    "Un menú de imágenes",
+    "Di lo que es",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Ela no puede ver y adora esta pizzería. Hoy quiere probar algo nuevo.",
+    "pictures": "El teléfono de Ela lee el menú en voz alta. Pero todo son imágenes: imagen, imagen, imagen.",
+    "sign": "Y el botón de pedir es solo un dibujo. El teléfono no sabe que se puede pulsar.",
+    "words": "Así que ponemos palabras detrás de cada imagen: Funghi, pizza con champiñones, 85.",
+    "button": "Y usamos un botón de verdad. Dice su nombre y que se puede pulsar.",
+    "order": "Ahora Ela recorre el menú, escucha cada pizza y pide una.",
+    "name": "Hacer cosas que todos puedan usar se llama accessibility. La app que lee es un screen reader.",
+    "many": "Nos ayuda a muchos: con un brazo enyesado, con mucho sol o en una sala con ruido.",
+    "keyboard": "Haz la prueba: deja el mouse y usa solo Tab y Enter. ¿Todavía puedes pedir?",
+    "alone": "En una pizzería siempre puedes preguntar a la camarera. Una web no tiene: pon tú la ayuda dentro.",
+    "recap": "Accessibility en una frase: haz que funcione para todos."
+  },
+  "words": {
+    "image": "imagen",
+    "nothing": "…",
+    "order": "Pedir",
+    "button": "Pedir, botón",
+    "what": [
+      "Pizza con salami",
+      "Pizza con pimientos",
+      "Pizza con champiñones"
+    ],
+    "ordered": "Funghi: pedido hecho",
+    "see": "En la pantalla",
+    "hear": "Lo que lee el teléfono",
+    "cast": "brazo con yeso",
+    "sun": "mucho sol",
+    "noise": "sala con ruido",
+    "keyboard": "teclado",
+    "contrast": "buen contraste",
+    "captions": "subtítulos",
+    "waiter": "Hay camarera",
+    "page": "Página web",
+    "built": "ayuda incluida",
+    "photo": "foto",
+    "told": "foto + texto",
+    "box": "dibujo",
+    "real": "botón"
+  }
+}

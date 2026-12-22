@@ -1,0 +1,39 @@
+{
+  "question": "Où garder toutes les commandes ?",
+  "code": [
+    "Retrouver une commande"
+  ],
+  "chapters": [
+    "Tout dans une seule tête",
+    "Note-le",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Le chef garde toutes les commandes en tête : qui veut quoi.",
+    "leave": "Le soir, le chef rentre à la maison, et les commandes partent avec lui.",
+    "blank": "Le chef suivant ne sait rien. Tout était dans une seule tête.",
+    "book": "Alors on note les commandes dans un cahier. Chaque ligne est une commande.",
+    "columns": "Chaque colonne contient une sorte d’information : numéro, client, pizza, payé.",
+    "ask": "Maintenant, tout le monde peut demander : Ada a pris quoi ? La réponse est à la troisième ligne.",
+    "name": "C’est une database, une base de données. Les commandes sont dans une table, en lignes et en colonnes.",
+    "scan": "Avec un million de lignes, les lire une par une prend beaucoup trop de temps.",
+    "index": "Un index, c’est comme à la fin d’un livre : il t’emmène droit à la bonne ligne.",
+    "many": "Dans un cahier, une seule personne écrit à la fois. Une database en sert des milliers en même temps.",
+    "cost": "Mais un index n’est pas gratuit. À chaque nouvelle commande, il faut aussi le mettre à jour.",
+    "recap": "Database en une phrase : bien ranger les informations pour les retrouver plus tard."
+  },
+  "words": {
+    "id": "n°",
+    "guest": "client",
+    "pizza": "pizza",
+    "paid": "payé",
+    "yes": "oui",
+    "no": "non",
+    "ada": "Ada a pris\nquoi ?",
+    "answer": "Verdura !",
+    "index": "index",
+    "rows": "Lignes lues",
+    "memory": "En tête"
+  }
+}

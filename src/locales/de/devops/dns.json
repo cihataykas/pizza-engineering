@@ -1,0 +1,40 @@
+{
+  "question": "Wie findest du den Laden, wenn du nur den Namen kennst?",
+  "code": [
+    "Der Eintrag hinter dem Namen"
+  ],
+  "chapters": [
+    "Ein Name ist kein Ort",
+    "Frag bei der Auskunft",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Du willst bei Pizza Napoli essen. Du kennst aber nur den Namen.",
+    "need": "Ein Taxi kann nicht zu einem Namen fahren. Es braucht eine Adresse.",
+    "ask": "Also fragst du bei der Auskunft. Die Antwort steht in ihrem Buch: Ofenstraße 12.",
+    "go": "Du schreibst sie auf einen Zettel, und das Taxi bringt dich hin.",
+    "again": "Beim nächsten Mal musst du nicht fragen. Du schaust einfach auf deinen Zettel.",
+    "name": "Im Internet heißt diese Auskunft DNS. Sie macht aus einem Namen eine IP-Adresse.",
+    "chain": "Keine Auskunft kennt alle Namen. Sie fragt andere, Schritt für Schritt, bis eine Bescheid weiß.",
+    "move": "Zieht der Laden um, fahren Leute mit einem alten Zettel noch in die alte Straße.",
+    "ttl": "Darum haben Zettel ein Zeitlimit, die TTL. Mach sie kurz, bevor du umziehst.",
+    "many": "Ein Laden hat eine Adresse. Ein Name im Internet kann zu vielen Servern führen.",
+    "recap": "DNS in einem Satz: das Adressbuch des Internets."
+  },
+  "words": {
+    "where": "Pizza Napoli?",
+    "to": "Welche Adresse?",
+    "answer": "Ofenstraße 12",
+    "note": "Ofenstr. 12",
+    "gone": "Keiner da!",
+    "name": "Name",
+    "book": "Buch",
+    "address": "Adresse",
+    "noteTitle": "Zettel",
+    "street": "Ofenstraße 12",
+    "old": "alter Zettel",
+    "fresh": "neue Adresse",
+    "left": "Sekunden übrig"
+  }
+}

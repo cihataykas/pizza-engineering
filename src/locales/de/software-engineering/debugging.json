@@ -1,0 +1,53 @@
+{
+  "question": "Warum ist die Pizza verbrannt?",
+  "code": [
+    "Git halbiert die Verdächtigen für dich"
+  ],
+  "chapters": [
+    "Alles auf einmal reparieren?",
+    "Spiel Detektiv",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Die Pizza ist schon wieder verbrannt! Der Koch will das schnell in Ordnung bringen.",
+    "all": "Neues Mehl, weniger Hitze, ein höheres Fach, alles auf einmal. Es klappt, aber keiner weiß, warum.",
+    "repeat": "Also alles zurück. Lass es erst noch mal passieren: gleiche Schritte, gleiche verbrannte Pizza.",
+    "clues": "Dann such nach Spuren. Sie ging gut hinein und kam schwarz heraus.",
+    "halve": "Wir haben 8 Verdächtige. Im anderen Ofen wird die Pizza gut, also bleiben nur 4.",
+    "again": "Die Hitze stimmt auch. Aber der Wecker sagt 5 Minuten, und meine Uhr sagt 9!",
+    "fix": "Ändere nur diese eine Sache und back dieselbe Pizza noch mal. Goldbraun!",
+    "name": "Ein Fehler in einem Programm ist ein Bug. Ihn zu finden und zu beheben heißt Debugging.",
+    "logs": "Auch Programme hinterlassen Spuren. Ein Log ist ein Tagebuch über alles, was sie gemacht haben.",
+    "thousand": "Und Halbieren bringt richtig viel: Bei 1.000 Verdächtigen reichen 10 Prüfungen.",
+    "rare": "Dieser Ofen verbrennt jede Pizza. Manche Bugs zeigen sich nur ab und zu und verstecken sich dann.",
+    "recap": "Debugging in einem Satz: Lass es noch mal passieren, halbiere die Verdächtigen, ändere eine Sache."
+  },
+  "words": {
+    "flour": "Mehl",
+    "dough": "Teig",
+    "sauce": "Soße",
+    "cheese": "Käse",
+    "heat": "Hitze",
+    "door": "Klappe",
+    "shelf": "Fach",
+    "timer": "Wecker",
+    "left": "Verdächtige",
+    "new": "neu",
+    "which": "Was hat geholfen?",
+    "try": "Versuch",
+    "same": "gleicher Weg, gleiches Ende",
+    "in": "Rein",
+    "out": "Raus",
+    "watch": "Meine Uhr",
+    "bug": "Bug",
+    "bugIs": "ein Fehler",
+    "fix": "finden und beheben",
+    "log1": "Bestellung da",
+    "log2": "Preis gefunden",
+    "log3": "Adresse ist leer",
+    "checks": "Prüfungen",
+    "oven": "Dieser Ofen",
+    "rare": "Seltener Bug"
+  }
+}

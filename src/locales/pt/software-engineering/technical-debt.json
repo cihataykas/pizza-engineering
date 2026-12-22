@@ -1,0 +1,50 @@
+{
+  "question": "A louça pode ficar para amanhã?",
+  "code": [
+    "Um atalho que diz quando vai ser pago"
+  ],
+  "chapters": [
+    "Deixe a louça para lá",
+    "A pilha cresce",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "A pizzaria está lotada hoje. Larguem a louça, todo mundo na cozinha!",
+    "win": "Funciona! A gente serve 24 pedidos por hora em vez de 20.",
+    "morning": "Na manhã seguinte, a pia está cheia. Agora todo pedido começa lavando um prato.",
+    "grow": "Não dá tempo de limpar, então fica para depois de novo. A pilha vai subindo.",
+    "slow": "Na terça, a gente serve 15 pedidos por hora. Na quinta, só 10, com os mesmos chefs.",
+    "name": "No software, isso é technical debt: um atalho hoje que custa caro depois.",
+    "interest": "Toda dívida tem juros. Aqui, os juros são o tempo a mais que cada pedido paga.",
+    "program": "Num programa, é código copiado, testes faltando ou aquela gambiarra que ficou para sempre.",
+    "fair": "Às vezes é uma escolha justa. Uma pizzaria lotada vale uma pia de louça.",
+    "pay": "Mas marque o dia de pagar a dívida. Lave tudo, e a velocidade volta.",
+    "hidden": "Louça suja, todo mundo vê. A dívida num programa fica escondida, então anote.",
+    "recap": "Technical debt em uma frase: um atalho não faz mal, se você pagar logo."
+  },
+  "words": {
+    "days": "Segunda,Terça,Quarta,Quinta",
+    "short": "Seg,Ter,Qua,Qui",
+    "rate": "pedidos / hora",
+    "with": "Com limpeza",
+    "without": "Sem limpeza",
+    "clean": "Limpo",
+    "cook": "cozinhar",
+    "interest": "juros",
+    "usual": "normal",
+    "tonight": "Hoje",
+    "after": "Dias seguintes",
+    "copied": "Copia e cola",
+    "tests": "Sem testes",
+    "quick": "Gambiarra",
+    "orders": "pedidos por hora",
+    "sink": "uma pia de louça",
+    "dishes": "Louça",
+    "speed": "Pedidos / hora",
+    "list": "A pagar",
+    "one": "Preço do menu",
+    "two": "Testes faltando",
+    "app": "pizza-app"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "question": "Je peux entrer dans le jardin ?",
+  "code": [
+    "Demander, et accepter un non"
+  ],
+  "chapters": [
+    "Droit dans le jardin",
+    "Demande au portail",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "La pizza est prête. Le livreur veut l’apporter à la table du jardin.",
+    "barge": "Le livreur ouvre le portail et entre sans rien demander. La personne qui habite là est furieuse.",
+    "early": "Demander toutes les clés dès le premier jour, ce n’est pas mieux. Qui dirait oui à ça ?",
+    "ask": "Alors le livreur attend au portail et dit pourquoi : je peux apporter votre pizza à la table ?",
+    "yes": "C’est oui, et le portail s’ouvre. Seulement ce portail, pas la maison.",
+    "no": "Parfois, c’est non. Alors le livreur passe la pizza par-dessus la clôture.",
+    "name": "Sur un téléphone, ce sont les permissions. Caméra, position, contacts : chacun a son portail.",
+    "system": "L’appli ne peut pas ouvrir le portail elle-même. Le téléphone te demande et retient ta réponse.",
+    "once": "Un voisin te laissera peut-être redemander. Un téléphone, après un non clair, ne demande souvent plus.",
+    "settings": "Ensuite, seule la personne peut changer ça dans les réglages. Elle peut aussi reprendre un oui.",
+    "recap": "Permissions en une phrase : demande au bon moment, dis pourquoi, et accepte un non."
+  },
+  "words": {
+    "garden": "Jardin",
+    "house": "Maison",
+    "garage": "Garage",
+    "cellar": "Cave",
+    "keys": "Toutes vos clés,\ns’il vous plaît !",
+    "may": "Je l’apporte\nà la table ?",
+    "yes": "Oui !",
+    "no": "Non, merci",
+    "angry": "Hé !",
+    "camera": "Caméra",
+    "place": "Position",
+    "people": "Contacts",
+    "app": "Appli",
+    "phone": "Téléphone",
+    "you": "Toi",
+    "ask": "demande",
+    "allow": "Autoriser",
+    "deny": "Refuser",
+    "again": "Redemander",
+    "settings": "Réglages",
+    "silent": "silence",
+    "why": [
+      "Trouver le camion",
+      "le plus proche ?"
+    ]
+  }
+}

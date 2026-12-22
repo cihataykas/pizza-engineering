@@ -1,0 +1,52 @@
+{
+  "question": "Como pedir sem enxergar o menu?",
+  "code": [
+    "Use o elemento certo"
+  ],
+  "chapters": [
+    "Um menu só de imagens",
+    "Diga o que é",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Esta é a Ela. Ela é cega e adora esta pizzaria. Hoje quer provar algo novo.",
+    "pictures": "O celular da Ela lê o menu em voz alta. Mas o menu só tem imagens: imagem, imagem, imagem.",
+    "sign": "E o botão de pedir é só um desenho. O celular não sabe que dá para apertar.",
+    "words": "Então a gente escreve palavras atrás de cada imagem: Funghi, pizza com cogumelos, 85.",
+    "button": "E usa um botão de verdade. Ele diz o nome dele e avisa que dá para apertar.",
+    "order": "Agora a Ela passeia pelo menu, ouve cada pizza e pede uma.",
+    "name": "Criar coisas que todo mundo consegue usar se chama accessibility. O app que lê é um screen reader, um leitor de tela.",
+    "many": "Isso ajuda muita gente: com o braço engessado, no sol forte ou num lugar barulhento.",
+    "keyboard": "Experimente: deixe o mouse de lado e use só Tab e Enter. Ainda dá para fazer o pedido?",
+    "alone": "Na pizzaria, você sempre pode perguntar ao garçom. A página da web não tem garçom, então a ajuda já vem nela.",
+    "recap": "Accessibility em uma frase: faça funcionar para todo mundo."
+  },
+  "words": {
+    "image": "imagem",
+    "nothing": "…",
+    "order": "Pedir",
+    "button": "Pedir, botão",
+    "what": [
+      "Pizza com salame",
+      "Pizza com pimentão",
+      "Pizza com cogumelos"
+    ],
+    "ordered": "Pedido feito: Funghi",
+    "see": "Na tela",
+    "hear": "O que o celular diz",
+    "cast": "braço engessado",
+    "sun": "sol forte",
+    "noise": "muito barulho",
+    "keyboard": "teclado",
+    "contrast": "contraste forte",
+    "captions": "legendas",
+    "waiter": "Chame o garçom",
+    "page": "Página da web",
+    "built": "a ajuda já vem junto",
+    "photo": "foto",
+    "told": "foto + texto",
+    "box": "caixa",
+    "real": "botão"
+  }
+}

@@ -1,4 +1,5 @@
-import { clamp, during, ease, mix, ramp, type Lang } from '../../../engine/timeline'
+import type { Lang } from '../../../engine/language'
+import { clamp, during, ease, mix, ramp } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
 import { COUNTER_Y, Smoke } from '../../../shop/Kitchen'
 import { Arrow, Bubble, Cut, Mark, Node, Plate } from '../../../shop/Labels'
@@ -9,13 +10,9 @@ import { Paper } from '../../../shop/Props'
 import { Bench, Crate, OvenAt, Station, SteelOven } from '../../../shop/Station'
 import type { SceneProps } from '../../types'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { ours: 'Our shop', theirs: 'Second shop', excuse: 'But it works\nin my kitchen!', recipe: 'recipe', flour: 'flour', oven: 'oven', pan: 'pan', kernel: 'the computer’s kernel', app: 'app' },
-  tr: { ours: 'Bizim dükkân', theirs: 'İkinci dükkân', excuse: 'Ama benim\nmutfağımda oluyor!', recipe: 'tarif', flour: 'un', oven: 'fırın', pan: 'tava', kernel: 'bilgisayarın kernel’i', app: 'uygulama' },
-} satisfies Record<Lang, Record<string, string>>
-
 const BOX = '#2f6f94'
 const HALF = 474
 const SECOND = 486

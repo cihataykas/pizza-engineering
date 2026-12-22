@@ -1,0 +1,40 @@
+{
+  "question": "Que voient les clients pendant qu’ils attendent ?",
+  "code": [
+    "Trois cas, trois écrans"
+  ],
+  "chapters": [
+    "Une vitrine vide",
+    "Dis ce qui se passe",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Un client veut voir le menu. La liste est encore en cuisine.",
+    "empty": "L’apporter prend un moment, et la vitrine reste vide.",
+    "leaves": "Le client croit que la pizzeria est fermée et s’en va.",
+    "loading": "Montrons des cartes vides pendant l’attente. Le client sait alors que le menu arrive.",
+    "ready": "Quand la liste arrive, les vraies cartes prennent leur place.",
+    "error": "Parfois, la liste se perd en chemin. Alors on le dit, et on propose de réessayer.",
+    "name": "Des données qui arrivent plus tard, ce sont des async data. La page continue de marcher en attendant.",
+    "states": "Un écran comme ça a donc au moins trois visages : l’attente, le menu prêt et l’erreur.",
+    "order": "Sur Internet, les réponses peuvent arriver dans le désordre. Une vieille peut arriver en dernier.",
+    "ignore": "Alors vérifie à quelle question chaque réponse correspond, et ignore les vieilles.",
+    "recap": "Async data en une phrase : montre toujours aux gens ce qui se passe."
+  },
+  "words": {
+    "ask": "Vous avez\nquoi ?",
+    "closed": "Fermé ?",
+    "window": "Vitrine",
+    "nothing": "vide",
+    "loading": "attente",
+    "ready": "prêt",
+    "error": "erreur",
+    "lost": "Le menu s’est perdu",
+    "retry": "Réessayer",
+    "road": "En route",
+    "q1": "Question 1",
+    "q2": "Question 2",
+    "late": "trop tard"
+  }
+}

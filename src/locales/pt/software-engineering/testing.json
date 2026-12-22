@@ -1,0 +1,49 @@
+{
+  "question": "Provar a massa ou a pizza inteira?",
+  "code": [
+    "Um unit test pequenininho"
+  ],
+  "chapters": [
+    "Uma mordida ruim",
+    "Prove o pequeno, depois o grande",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Um cliente dá uma mordida e faz careta. Tem algo errado nesta pizza.",
+    "which": "É a massa, o molho, o queijo? Ninguém provou nada antes.",
+    "small": "Então prove cada partezinha sozinha. Leva segundos. O molho está azedo!",
+    "swap": "Agora a gente sabe exatamente o que trocar. O resto pode ficar.",
+    "pair": "Partes boas ainda podem dar errado juntas. Este molho é gostoso, mas encharca a massa.",
+    "whole": "Por último, asse uma pizza inteira e coma como um cliente. É lento, mas é de verdade.",
+    "name": "Isso é testing. Os três tamanhos se chamam unit, integration e end-to-end.",
+    "many": "Tenha muitos pequenos: 12 levam 2 minutos. Tenha poucos grandes: 1 leva 15.",
+    "computer": "No computador, um teste roda um pedaço do app e compara a resposta.",
+    "repeat": "Uma pizza que você prova acaba. O computador pode rodar o mesmo teste depois de cada mudança.",
+    "proof": "E tudo verde não garante tudo. Ninguém testou se tinha caroço na azeitona, então ninguém sabia.",
+    "recap": "Testing em uma frase: confira as partes pequenas sempre, e o todo de vez em quando."
+  },
+  "words": {
+    "yuck": "Eca!",
+    "stone": "Ai!\nUm caroço!",
+    "dough": "Massa",
+    "sauce": "Molho",
+    "cheese": "Queijo",
+    "together": "Juntos",
+    "one": "Uma parte",
+    "two": "Duas partes",
+    "all": "Pizza inteira",
+    "min": "min",
+    "question": "Pergunta",
+    "expected": "Deveria ser",
+    "got": "O app diz",
+    "price1": "Preço de 1 pizza?",
+    "price2": "Preço de 2 pizzas?",
+    "pizza": "Pizza",
+    "computer": "Computador",
+    "eaten": "acabou",
+    "runs": "vezes",
+    "stones": "Caroço de azeitona?",
+    "none": "sem teste"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "question": "Comment revenir au menu ?",
+  "code": [
+    "Poser une carte dessus, puis l’enlever"
+  ],
+  "chapters": [
+    "Un tout petit comptoir",
+    "Pose-la dessus",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Le camion a un tout petit comptoir. Il n’y a de la place que pour une carte à la fois.",
+    "swap": "Le client veut voir la Napoli. Le chef enlève donc le menu et montre une nouvelle carte.",
+    "stuck": "Maintenant, le client veut revenir en arrière. Mais où est le menu ? Le chef doit le chercher.",
+    "push": "Posons plutôt la nouvelle carte sur le menu. Le menu reste juste en dessous.",
+    "push-more": "Un supplément fromage ? Une carte de plus par-dessus. Ça fait trois.",
+    "pop": "Pour revenir, enlève la carte du haut. Celle d’en dessous n’a pas bougé.",
+    "name": "C’est une navigation stack. Chaque nouvel écran se pose sur le précédent.",
+    "words": "Ajouter un écran s’appelle push. Revenir en arrière s’appelle pop.",
+    "memory": "Le papier ne coûte rien, mais chaque écran du dessous occupe de la mémoire. Une pile trop haute alourdit l’appli.",
+    "reset": "Après le paiement, vide la pile. Personne ne doit revenir et payer deux fois.",
+    "recap": "Navigation stack en une phrase : un nouvel écran va dessus, et retour enlève celui du haut."
+  },
+  "words": {
+    "cards": [
+      "Menu",
+      "Napoli",
+      "Fromage",
+      "Panier",
+      "Payer",
+      "Merci"
+    ],
+    "see": "Napoli ?",
+    "back": "Retour,\nmerci !",
+    "where": "Hum…",
+    "stack": "Pile",
+    "card": "Carte",
+    "lost": "Menu = ?",
+    "top": "haut",
+    "twice": "payer 2 fois"
+  }
+}

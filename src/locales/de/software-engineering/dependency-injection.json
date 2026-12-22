@@ -1,0 +1,49 @@
+{
+  "question": "Wer bringt dem Koch einen Ofen?",
+  "code": [
+    "Gib dem Koch einen Ofen"
+  ],
+  "chapters": [
+    "Der eingebaute Ofen",
+    "Bring ihn von außen",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Dieser Koch mauert zuerst einen Steinofen, direkt in die Theke. Immer den gleichen.",
+    "stuck": "Jetzt kaufen wir einen Elektro-Ofen. Aber dafür müssen wir die ganze Theke kaputt machen.",
+    "hand": "Also machen wir es andersherum. Der Koch sagt nur: Ich brauche einen Ofen. Jemand bringt ihm einen.",
+    "swap": "Heute Stein, morgen Strom. Der Koch arbeitet genau wie immer.",
+    "toy": "Und zum Üben bringen wir einen Spielzeug-Ofen. Der ist ungefährlich und sofort bereit.",
+    "name": "Das heißt Dependency Injection. Der Ofen ist die Dependency. Ihn hineinzugeben ist die Injection.",
+    "test": "Für Tests ist das super. Eine falsche Bank kommt hinein, und kein echtes Geld wird bewegt.",
+    "who": "Im Laden tragen Menschen den Ofen. Im Programm verteilt eine Stelle am Anfang alle Teile.",
+    "shape": "Jedes Teil muss passen: die gleiche Klappe, der gleiche Knopf. Im Code heißt diese Form Interface.",
+    "real": "Und ein Spielzeug-Ofen beweist nicht alles. Back eine echte Pizza, bevor du aufmachst.",
+    "recap": "Dependency Injection in einem Satz: Bau nicht selbst, was du brauchst, sondern lass es dir geben."
+  },
+  "words": {
+    "built": "Alles selbst\ngemauert!",
+    "stuck": "Der hängt\nan mir fest!",
+    "need": "Ofen,\nbitte!",
+    "ding": "Pling!\nFertig!",
+    "raw": "Noch\nroh…",
+    "yum": "Das ist mal\neine Pizza!",
+    "cook": "Koch",
+    "brick": "Steinofen",
+    "electric": "Elektro-Ofen",
+    "toy": "Spielzeug-Ofen",
+    "fire": "Lagerfeuer",
+    "any": "ein Ofen?",
+    "pay": "Bezahlen",
+    "bank": "echte Bank",
+    "fake": "falsche Bank",
+    "start": "Start",
+    "oven": "Ofen",
+    "bankShort": "Bank",
+    "mail": "Mail",
+    "news": "News",
+    "practice": "schnell und sicher",
+    "truth": "echter Geschmack"
+  }
+}

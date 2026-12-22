@@ -1,4 +1,5 @@
-import { clamp, during, follow, mix, ramp, type Lang } from '../../../engine/timeline'
+import { fill, type Lang } from '../../../engine/language'
+import { clamp, during, follow, mix, ramp } from '../../../engine/timeline'
 import { Coin, Slip } from '../../../shop/Backroom'
 import { Board, RowLabel } from '../../../shop/Board'
 import { COUNTER_Y, CUSTOMER_X } from '../../../shop/Kitchen'
@@ -11,13 +12,9 @@ import { Room } from '../../../shop/Room'
 import type { SceneProps } from '../../types'
 import { CAPACITY, spend, tokensAt } from './bucket'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { more: 'One more!\nOne more!', me: 'And me?', wait: 'Wait!', guest: 'Guest', orders: 'Orders', tokens: 'Tokens', sec: 's', people: 'Same address', bowl: 'one bowl', own: 'own bowls', shared: 'shared bowl', slow: 'Too many requests', one: 'One more order', later: 'Try again in 1 second' },
-  tr: { more: 'Bir tane daha!\nBir tane daha!', me: 'Peki ya ben?', wait: 'Bekle!', guest: 'Müşteri', orders: 'Sipariş', tokens: 'Jeton', sec: 'sn', people: 'Aynı adres', bowl: 'tek kâse', own: 'ayrı kâseler', shared: 'ortak kâse', slow: 'Çok fazla istek', one: 'Bir sipariş daha', later: '1 saniye sonra yeniden dene' },
-} satisfies Record<Lang, Record<string, string>>
-
 const LOUD = 2
 const [BOWL, COOK, PILE] = [392, 520, 430] as const
 const looks = [1, 5, 3]
@@ -125,7 +122,6 @@ function Pile({ count }: { count: number }) {
   )
 }
 
-const guestName = (lang: string, g: number) => (lang === 'Guest' ? `Guest ${g + 1}` : `${g + 1}. ${lang}`)
 
 function Shares({ count, w }: { count: number; w: (typeof words)[Lang] }) {
   return (
@@ -134,7 +130,7 @@ function Shares({ count, w }: { count: number; w: (typeof words)[Lang] }) {
         const y = 388 + g * 48
         return (
           <g key={g}>
-            <RowLabel y={y + 26}>{guestName(w.guest, g)}</RowLabel>
+            <RowLabel y={y + 26}>{fill(w.guest, { n: g + 1 })}</RowLabel>
             <rect x={190} y={y} width={650} height={36} rx={6} fill={color.track} />
             {g === LOUD && <rect x={190} y={y} width={count * 6.5} height={36} rx={6} fill={color.sauce} />}
             <text x={862} y={y + 27} fontSize={28} fontWeight={750} fill={color.ink}>{g === LOUD ? count : 0}</text>
@@ -153,7 +149,7 @@ function Bowls({ time, w, left, appear }: { time: number; w: (typeof words)[Lang
         const shown = appear ? clamp((time - appear - g * 0.7) / 1.2) : 1
         return (
           <g key={g}>
-            <RowLabel y={y + 26}>{guestName(w.guest, g)}</RowLabel>
+            <RowLabel y={y + 26}>{fill(w.guest, { n: g + 1 })}</RowLabel>
             <Tally x={190} y={y} total={CAPACITY} done={tokens * shown} size={36} gap={12} fill="#e0a326" />
             <text x={460} y={y + 27} fontSize={26} fontWeight={650} fill={color.ink} opacity={shown}>{Math.floor(tokens + 0.01)} {w.tokens.toLowerCase()}</text>
           </g>

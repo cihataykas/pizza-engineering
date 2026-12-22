@@ -1,4 +1,5 @@
-import { clamp, during, ease, follow, mix, ramp, type Lang } from '../../../engine/timeline'
+import type { Lang } from '../../../engine/language'
+import { clamp, during, ease, follow, mix, ramp } from '../../../engine/timeline'
 import { Board } from '../../../shop/Board'
 import { Arrow, Bubble, Cut, Mark, Node, Plate } from '../../../shop/Labels'
 import { color } from '../../../shop/palette'
@@ -8,20 +9,9 @@ import { Pizza } from '../../../shop/Pizza'
 import { Park } from '../../../shop/Truck'
 import type { SceneProps } from '../../types'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: {
-    garden: 'Garden', house: 'House', garage: 'Garage', cellar: 'Cellar', keys: 'All your keys,\nplease!', may: 'May I bring it\nto the table?', yes: 'Yes!', no: 'No, thanks', angry: 'Hey!',
-    camera: 'Camera', place: 'Location', people: 'Contacts', app: 'App', phone: 'Phone', you: 'You', ask: 'asks', allow: 'Allow', deny: 'Don’t allow', again: 'Ask again', settings: 'Settings', silent: 'no question',
-    why: ['Find the', 'nearest truck?'],
-  },
-  tr: {
-    garden: 'Bahçe', house: 'Ev', garage: 'Garaj', cellar: 'Kiler', keys: 'Bütün anahtarlar\nlütfen!', may: 'Masaya\nbırakayım mı?', yes: 'Evet!', no: 'Hayır, sağ ol', angry: 'Hey!',
-    camera: 'Kamera', place: 'Konum', people: 'Rehber', app: 'Uygulama', phone: 'Telefon', you: 'Sen', ask: 'sorar', allow: 'İzin ver', deny: 'İzin verme', again: 'Yeniden sor', settings: 'Ayarlar', silent: 'soru çıkmaz',
-    why: ['En yakın kamyonu', 'bulalım mı?'],
-  },
-} satisfies Record<Lang, Record<string, string | string[]>>
 type Words = (typeof words)[Lang]
 
 const [GATE, TABLE, HOME] = [372, 610, 838]
@@ -162,7 +152,7 @@ function Screen({ time, w, lang }: { time: number; w: Words; lang: Lang }) {
   const flip = ramp(time, at('settings') + 2.6)
   const back = ramp(time, at('settings') + 5.2)
   const on = flip * (1 - back)
-  const size = lang === 'tr' ? 20 : 22
+  const size = lang === 'en' ? 22 : 20
   return (
     <Phone x={96} y={26} width={232} height={318} fill="#e5efe9">
       <path d="M-10 90L90 40L150 130L260 70M40-10L70 150L20 330M150 130L190 330" stroke="#fff" strokeWidth={16} fill="none" />

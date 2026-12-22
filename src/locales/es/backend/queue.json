@@ -1,0 +1,35 @@
+{
+  "question": "¿Y si llegan cincuenta pedidos a la vez?",
+  "code": [
+    "Cuelga una nota, toma una nota"
+  ],
+  "chapters": [
+    "Cincuenta de golpe",
+    "Cuelga una nota",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Terminó el partido, y entran corriendo cincuenta personas con hambre.",
+    "shout": "Todas le gritan su pedido al chef al mismo tiempo.",
+    "lost": "El chef alcanza a oír unos pocos. Los demás se pierden, y ya.",
+    "ticket": "Ahora cada pedido es una nota colgada en el riel. Escribirla lleva un segundo.",
+    "pace": "El chef las toma una por una, a su ritmo. No se pierde nada.",
+    "workers": "¿Hay prisa? Pon más chefs. Todos toman notas del mismo riel.",
+    "name": "Esto es una queue. El trabajo espera en fila hasta que alguien queda libre.",
+    "worker": "El programa que toma las notas se llama worker.",
+    "twice": "Por error, una nota puede salir dos veces. Hacerla dos veces no debe causar daño.",
+    "endless": "Y una queue no hace magia. Si los pedidos llegan más rápido de lo que horneas, no acaba nunca.",
+    "recap": "Queue en una frase: acepta el trabajo ahora y hazlo cuando le toque."
+  },
+  "words": {
+    "orders": "Pedidos",
+    "done": "Hechos",
+    "left": "Esperan",
+    "lost": "Perdido",
+    "twice": "Nota 7, dos veces",
+    "arriving": "llegan 3",
+    "baking": "salen 2",
+    "minute": "cada minuto"
+  }
+}

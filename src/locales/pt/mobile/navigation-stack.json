@@ -1,0 +1,43 @@
+{
+  "question": "Como a gente volta para o menu?",
+  "code": [
+    "Ponha um cartão em cima, depois tire"
+  ],
+  "chapters": [
+    "Um balcão pequenininho",
+    "Ponha em cima",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "O food truck tem um balcão pequenininho. Só cabe um cartão por vez.",
+    "swap": "O cliente quer ver a Napoli, então o chef tira o menu e mostra outro cartão.",
+    "stuck": "Agora o cliente quer voltar. Mas cadê o menu? O chef tem que procurar.",
+    "push": "Vamos pôr o cartão novo em cima do menu. O menu fica logo embaixo.",
+    "push-more": "Mais queijo? Outro cartão vai em cima. Agora são três.",
+    "pop": "Para voltar, tire o cartão de cima. O de baixo está do jeitinho que você deixou.",
+    "name": "Isso é uma navigation stack, uma pilha. Cada tela nova vai em cima da última.",
+    "words": "Colocar uma tela se chama push. Voltar se chama pop.",
+    "memory": "Papel não pesa nada, mas cada tela embaixo ainda usa memória. Uma stack muito alta deixa o app pesado.",
+    "reset": "Depois de pagar, esvazie a stack. Ninguém deve voltar e pagar duas vezes.",
+    "recap": "Navigation stack em uma frase: tela nova vai em cima, e voltar tira a de cima."
+  },
+  "words": {
+    "cards": [
+      "Menu",
+      "Napoli",
+      "Queijo",
+      "Sacola",
+      "Pagar",
+      "Pronto"
+    ],
+    "see": "Napoli?",
+    "back": "Quero\nvoltar",
+    "where": "Hmm…",
+    "stack": "Stack",
+    "card": "Cartão",
+    "lost": "Menu = ?",
+    "top": "topo",
+    "twice": "paga 2 vezes?"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "question": "¿Caben mil pizzas en seis platos?",
+  "code": [
+    "Una lista que reutiliza sus platos"
+  ],
+  "chapters": [
+    "Mil platos",
+    "Usa otra vez los mismos platos",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "El camión quiere mostrar mil pizzas, una detrás de otra.",
+    "plates": "¿Un plato para cada pizza? Aquí dentro nunca cabrán mil platos.",
+    "waste": "Y fíjate: solo se ven cuatro platos a la vez.",
+    "six": "Así que usamos solo seis platos. Cuatro para mostrar y dos de repuesto.",
+    "loop": "Cuando el plato A sale por arriba, vuelve por abajo con otra pizza.",
+    "many": "El cliente baja y baja por la lista. Cambian las pizzas, pero son siempre los mismos seis platos.",
+    "name": "Esto se llama view recycling. Una view es una pieza de la pantalla, como nuestro plato.",
+    "why": "Crear una view nueva es lento. Cambiarle el texto y la foto es rápido.",
+    "dirty": "Un plato de verdad lo lavas. Una view reciclada guarda lo viejo hasta que tú lo cambias.",
+    "reset": "Así que ponlo todo de nuevo siempre, o la pizza 7 puede salir con el corazón de la 1.",
+    "recap": "View recycling en una frase: unos pocos platos bastan para un menú larguísimo."
+  },
+  "words": {
+    "plates": "Platos",
+    "seen": "Se ven",
+    "make": "View nueva",
+    "change": "Texto nuevo"
+  }
+}

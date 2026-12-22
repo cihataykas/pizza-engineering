@@ -1,0 +1,38 @@
+{
+  "question": "Un seul menu peut-il aller sur toutes les tables ?",
+  "code": [
+    "Plus de colonnes quand il y a de la place"
+  ],
+  "chapters": [
+    "Une taille pour tous",
+    "Laisse les cartes s’installer",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Le patron imprime un seul grand menu. Au mur, c’est magnifique.",
+    "hangs": "Mais sur les tables, il dépasse des deux côtés. La petite table disparaît dessous.",
+    "shrink": "On le rétrécit jusqu’à ce qu’il rentre ? Alors plus personne ne peut le lire.",
+    "cut": "Découpons plutôt le menu en cartes. Des cartes, ça remplit la place qu’il y a.",
+    "columns": "Une colonne sur la petite table, deux sur la grande, et quatre au mur.",
+    "same": "C’est toujours le même menu : mêmes cartes, même ordre. Seule la disposition change.",
+    "name": "Sur le web, on appelle ça le responsive design : une seule page pour tous les écrans.",
+    "breakpoint": "La largeur où la disposition change s’appelle un breakpoint. Ici, ce sont 600 et 900.",
+    "turn": "Une table ne change jamais de taille. Un écran, si : on tourne le téléphone, on agrandit la fenêtre.",
+    "finger": "Et la taille ne fait pas tout. Un doigt a besoin d’un plus gros bouton qu’une souris.",
+    "recap": "Responsive design en une phrase : laisse la page s’adapter à l’écran."
+  },
+  "words": {
+    "width": "Largeur",
+    "columns": "Colonnes",
+    "wall": "Mur",
+    "big": "Grande table",
+    "small": "Petite table",
+    "column": "colonnes",
+    "mouse": "Souris",
+    "finger": "Doigt",
+    "order": "Commander",
+    "fits": "ça rentre",
+    "readable": "lisible"
+  }
+}

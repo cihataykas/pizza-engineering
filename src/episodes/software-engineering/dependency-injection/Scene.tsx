@@ -1,4 +1,5 @@
-import { clamp, during, ease, mix, ramp, type Lang } from '../../../engine/timeline'
+import type { Lang } from '../../../engine/language'
+import { clamp, during, ease, mix, ramp } from '../../../engine/timeline'
 import { Board } from '../../../shop/Board'
 import { CartOven, type OvenKind } from '../../../shop/Drawers'
 import { Arrow, Bubble, Cut, Mark, Node, Plate } from '../../../shop/Labels'
@@ -8,12 +9,9 @@ import { Pizza } from '../../../shop/Pizza'
 import { Bench, PlainWall } from '../../../shop/Station'
 import type { SceneProps } from '../../types'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { built: 'I built it\nmyself!', stuck: 'It is stuck\nto me!', need: 'I need\nan oven.', ding: 'Ding!\nReady!', raw: 'Still\nraw…', yum: 'Now that is\na pizza!', cook: 'cook', brick: 'brick oven', electric: 'electric oven', toy: 'toy oven', fire: 'camp fire', any: 'an oven?', pay: 'payments', bank: 'real bank', fake: 'fake bank', start: 'start', oven: 'oven', bankShort: 'bank', mail: 'mail', news: 'news', practice: 'fast and safe', truth: 'the real taste' },
-  tr: { built: 'Kendim\nördüm!', stuck: 'Bu bana\nyapışık!', need: 'Fırın\nlazım.', ding: 'Çın!\nHazır!', raw: 'Hâlâ\nçiğ…', yum: 'İşte pizza\ndediğin bu!', cook: 'aşçı', brick: 'tuğla fırın', electric: 'elektrikli fırın', toy: 'oyuncak fırın', fire: 'kamp ateşi', any: 'fırın?', pay: 'ödeme', bank: 'gerçek banka', fake: 'sahte banka', start: 'başlangıç', oven: 'fırın', bankShort: 'banka', mail: 'posta', news: 'haber', practice: 'hızlı ve güvenli', truth: 'gerçek tat' },
-} satisfies Record<Lang, Record<string, string>>
 type Words = (typeof words)[Lang]
 
 const [COOK, SLOT, OUTSIDE, FLOOR] = [190, 500, 1120, 362] as const

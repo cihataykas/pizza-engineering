@@ -1,14 +1,14 @@
-import { useCallback, useEffect, useState } from 'react'
-import type { Lang } from './engine/timeline'
+import { useCallback, useEffect, useRef, useState } from 'react'
+import { direction, type Lang } from './engine/language'
 import { playlist } from './episodes/catalog'
-import { initialLang } from './i18n'
+import { loadLanguage } from './locales/load'
 import { Sidebar } from './nav/Sidebar'
 import { Player } from './player/Player'
 
 const readPath = () => location.hash.replace(/^#\/?/, '')
 
-export function App() {
-  const [lang, setLang] = useState<Lang>(initialLang)
+export function App({ startLang }: { startLang: Lang }) {
+  const [lang, setLang] = useState(startLang)
   const [path, setPath] = useState(readPath)
   const [moved, setMoved] = useState(false)
   const index = Math.max(0, playlist.findIndex((entry) => entry.path === path))
@@ -25,9 +25,18 @@ export function App() {
 
   useEffect(() => {
     document.documentElement.lang = lang
+    document.documentElement.dir = direction(lang)
     document.title = `${entry.concept.title} · Pizza Engineering`
     localStorage.setItem('lang', lang)
   }, [lang, entry])
+
+  /** The page keeps its language until the new one has arrived. */
+  const wanted = useRef(lang)
+  const onLang = useCallback(async (next: Lang) => {
+    wanted.current = next
+    await loadLanguage(next)
+    if (wanted.current === next) setLang(next)
+  }, [])
 
   const go = useCallback((to: string) => {
     location.hash = `/${to}`
@@ -39,7 +48,7 @@ export function App() {
 
   return (
     <div className="app">
-      <Sidebar entry={entry} lang={lang} onLang={setLang} />
+      <Sidebar entry={entry} lang={lang} onLang={onLang} />
 
       <main>
         <Player

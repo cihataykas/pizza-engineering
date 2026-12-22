@@ -1,0 +1,37 @@
+{
+  "question": "Quem fica com a última muçarela?",
+  "code": [
+    "Dois passos, depois um só"
+  ],
+  "chapters": [
+    "A última muçarela",
+    "Uma chave só",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Dois chefs, dois pedidos e só uma muçarela sobrando.",
+    "look": "Os dois chefs olham no mesmo instante. Os dois veem uma muçarela.",
+    "promise": "Então os dois dizem para o seu cliente: “Sim, tem!”",
+    "clash": "Os dois vão pegar. Só um consegue, e um cliente fica na mão.",
+    "key": "Então a gente cria uma regra. Só pode olhar e pegar quem está com a chave.",
+    "first": "O primeiro chef pega a chave, olha, pega a muçarela e devolve a chave.",
+    "second": "Agora o segundo chef olha e vê a verdade: acabou. Nada de promessa falsa.",
+    "name": "Essa confusão se chama race condition: o resultado depende de quem chega primeiro.",
+    "gap": "O problema mora na brecha entre olhar e pegar. Feche essa brecha.",
+    "blind": "Os chefs se veem e conversam. Os programas não, a não ser que você faça isso acontecer.",
+    "rare": "Pode dar certo mil vezes e falhar uma só. Por isso é tão difícil de achar.",
+    "recap": "Race condition em uma frase: olhar e pegar têm que ser um passo só."
+  },
+  "words": {
+    "cook": "Chef",
+    "see": "vê",
+    "take": "pega",
+    "yes": "Tem!",
+    "none": "Acabou",
+    "had": "No estoque",
+    "promised": "Prometido",
+    "wait": "espera",
+    "gap": "a brecha"
+  }
+}

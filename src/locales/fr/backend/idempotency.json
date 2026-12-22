@@ -1,0 +1,43 @@
+{
+  "question": "Et si tu commandes deux fois par erreur ?",
+  "code": [
+    "Ai-je déjà vu cette clé ?"
+  ],
+  "chapters": [
+    "Pas de réponse",
+    "Un numéro sur le ticket",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Ada envoie une commande à la cuisine le long d’une corde. Le chef fait une pizza.",
+    "lost": "Mais la réponse tombe en chemin. Ada n’a aucune nouvelle.",
+    "again": "Ada renvoie donc la même commande. Le chef fait une deuxième pizza.",
+    "two": "Ada voulait une seule pizza. Il y en a deux, et deux notes à payer.",
+    "number": "Mettons un numéro sur le ticket. La même commande garde le même numéro.",
+    "same": "Le numéro 7 arrive une deuxième fois. Le chef regarde dans son cahier : c’est déjà fait.",
+    "reply": "Il renvoie juste la même réponse. Une pizza, une note.",
+    "name": "C’est l’idempotency : le faire deux fois donne le même résultat que le faire une fois.",
+    "natural": "Certaines requêtes sont sûres sans numéro. Mets le prix à 90 deux fois : il reste à 90.",
+    "hard": "Et deux copies peuvent arriver au même moment. La database ne doit en accepter qu’une.",
+    "recap": "Idempotency en une phrase : pas de réponse ? Redemande, c’est sans danger."
+  },
+  "words": {
+    "hello": "Ohé… ?",
+    "one": "J’en voulais\nune seule !",
+    "yay": "Une pizza !",
+    "order": "Commande",
+    "pizzas": "Pizzas",
+    "bill": "Note",
+    "book": "Cahier",
+    "number": "Numéro",
+    "answer": "Réponse",
+    "ready": "pizza prête",
+    "set": "Prix : 90",
+    "add": "Prix : +10",
+    "first": "1re fois",
+    "second": "2e fois",
+    "copy": "Copie",
+    "seen": "déjà vu"
+  }
+}

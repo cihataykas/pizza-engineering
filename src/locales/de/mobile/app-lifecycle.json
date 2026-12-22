@@ -1,0 +1,34 @@
+{
+  "question": "Was passiert, wenn der Rollladen zugeht?",
+  "code": [
+    "Reagiere, wenn die App verschwindet"
+  ],
+  "chapters": [
+    "Der Rollladen geht zu",
+    "Zwei Dinge, bevor zu ist",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Der Wagen ist offen. Der Koch merkt sich drei Bestellungen.",
+    "drain": "Der Rollladen geht zu, aber der Ofen bleibt an. Die Batterie wird leer.",
+    "lost": "Dann geht der Wagen ganz aus. Die drei Bestellungen sind weg, denn keiner hat sie aufgeschrieben.",
+    "save": "Noch einmal von vorn. Geht der Rollladen zu, schreibt der Koch die Bestellungen zuerst in ein Buch.",
+    "rest": "Dann macht er den Ofen aus. Die Batterie bleibt voll.",
+    "return": "Der Wagen war ganz aus und macht wieder auf. Im Buch stehen noch alle drei Bestellungen.",
+    "name": "Das ist der App Lifecycle: So lebt eine App, während du dein Handy benutzt.",
+    "states": "Auf dem Bildschirm ist sie active. Hinter einer anderen App ist sie im background. Danach wird sie vielleicht gestoppt.",
+    "sudden": "Ein Rollladen macht Lärm. Ein Handy kann eine App im Hintergrund stoppen, ohne ihr etwas zu sagen.",
+    "early": "Also warte nie auf den letzten Moment. Speichere, wenn die App vom Bildschirm verschwindet.",
+    "recap": "App Lifecycle in einem Satz: Sei bereit aufzuhören und bereit zurückzukommen."
+  },
+  "words": {
+    "open": "offen",
+    "down": "Rollladen zu",
+    "off": "aus",
+    "mind": "Im Kopf",
+    "book": "Im Buch",
+    "memory": "Gemerkt",
+    "disk": "Gespeichert"
+  }
+}

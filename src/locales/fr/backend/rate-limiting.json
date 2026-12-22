@@ -1,0 +1,41 @@
+{
+  "question": "Et si un client commande cent pizzas ?",
+  "code": [
+    "Remplir le bol, puis prendre un jeton"
+  ],
+  "chapters": [
+    "Un client bruyant",
+    "Un bol de jetons",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Un client n’arrête pas de crier des commandes. Dix, cinquante, cent.",
+    "others": "Le chef n’entend que ce client. Les autres n’ont jamais leur tour.",
+    "bowl": "Alors chaque client reçoit un bol avec 5 jetons. Une commande coûte un jeton.",
+    "empty": "Cinq commandes à toute vitesse, et le bol est vide. La sixième doit attendre.",
+    "refill": "Toutes les 2 secondes, un nouveau jeton tombe dans le bol. Tu peux alors recommander.",
+    "fair": "Maintenant, les autres clients ont aussi leur pizza.",
+    "name": "C’est le rate limiting : une limite au nombre de fois où tu peux demander.",
+    "status": "Le serveur répond 429 : trop de requêtes. Il peut aussi dire quand revenir.",
+    "who": "Nous, on voit nos clients. Un serveur ne voit qu’une adresse, et plusieurs personnes peuvent la partager.",
+    "many": "Et avec trois serveurs, tous doivent regarder le même bol. Sinon, 5 devient 15.",
+    "recap": "Rate limiting en une phrase : personne ne prend tout, donc chacun a sa part."
+  },
+  "words": {
+    "more": "Encore une !\nEncore une !",
+    "me": "Et moi ?",
+    "wait": "Minute !",
+    "guest": "Client {n}",
+    "orders": "Commandes",
+    "tokens": "Jetons",
+    "sec": "s",
+    "people": "Même adresse",
+    "bowl": "un bol",
+    "own": "chacun son bol",
+    "shared": "bol partagé",
+    "slow": "Trop de requêtes",
+    "one": "Encore une commande",
+    "later": "Réessaie dans 1 seconde"
+  }
+}

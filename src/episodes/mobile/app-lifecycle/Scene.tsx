@@ -1,19 +1,16 @@
-import { clamp, during, ease, follow, mix, ramp, type Lang } from '../../../engine/timeline'
+import { clamp, during, ease, follow, mix, ramp } from '../../../engine/timeline'
 import { Board } from '../../../shop/Board'
 import { Smoke } from '../../../shop/Kitchen'
 import { Arrow, Cut, Node, Plate } from '../../../shop/Labels'
+import { fitSize } from '../../../shop/measure'
 import { color, orderColor } from '../../../shop/palette'
 import { Person } from '../../../shop/People'
 import { OrderBook, Park, Truck } from '../../../shop/Truck'
 import type { SceneProps } from '../../types'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { open: 'open', down: 'shutter down', off: 'off', mind: 'In mind', book: 'In the book', memory: 'Memory', disk: 'Storage' },
-  tr: { open: 'açık', down: 'kepenk inik', off: 'kapalı', mind: 'Akılda', book: 'Defterde', memory: 'Bellek', disk: 'Kalıcı kayıt' },
-} satisfies Record<Lang, Record<string, string>>
-
 const TRUCK = 590
 const orders = [0, 1, 2] as const
 
@@ -117,7 +114,7 @@ function Thought({ opacity }: { opacity: number }) {
 function Slots({ x, label, filled }: { x: number; label: string; filled: (i: number) => number }) {
   return (
     <g>
-      <text x={x} y={495} fontSize={25} fontWeight={650} fill={color.ink}>{label}</text>
+      <text x={x} y={495} fontSize={fitSize(label, 25, 140)} fontWeight={650} fill={color.ink}>{label}</text>
       {orders.map((i) => {
         const amount = clamp(filled(i))
         return (

@@ -1,0 +1,53 @@
+{
+  "question": "Por que a pizza queimou?",
+  "code": [
+    "Deixe o Git cortar os suspeitos pela metade"
+  ],
+  "chapters": [
+    "Consertar tudo de uma vez?",
+    "Vire detetive",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "A pizza queimou de novo! O chef quer consertar isso, e rápido.",
+    "all": "Farinha nova, menos calor, grade mais alta, tudo de uma vez. Funciona, mas ninguém sabe por quê.",
+    "repeat": "Então volte tudo como estava. Primeiro, faça acontecer de novo: mesmos passos, mesma pizza queimada.",
+    "clues": "Depois procure pistas. Ela entrou bonita e saiu preta.",
+    "halve": "Temos 8 suspeitos. No outro forno ela assa bem, então só sobram 4.",
+    "again": "O calor também está certo. Mas o timer diz 5 minutos, e o meu relógio diz 9!",
+    "fix": "Mude só isso e asse a mesma pizza de novo. Douradinha!",
+    "name": "Um erro num programa é um bug. Achar e consertar o bug é debugging.",
+    "logs": "Os programas também deixam pistas. Um log é um diário de tudo o que eles fizeram.",
+    "thousand": "E cortar pela metade é poderoso: 1.000 suspeitos só precisam de 10 testes.",
+    "rare": "Este forno queima todas as pizzas. Alguns bugs só aparecem de vez em quando e se escondem.",
+    "recap": "Debugging em uma frase: repita o erro, corte os suspeitos pela metade, mude uma coisa só."
+  },
+  "words": {
+    "flour": "Farinha",
+    "dough": "Massa",
+    "sauce": "Molho",
+    "cheese": "Queijo",
+    "heat": "Calor",
+    "door": "Porta",
+    "shelf": "Grade",
+    "timer": "Timer",
+    "left": "Suspeitos",
+    "new": "novo",
+    "which": "O que resolveu?",
+    "try": "Teste",
+    "same": "mesmos passos, mesmo fim",
+    "in": "Entrou",
+    "out": "Saiu",
+    "watch": "Relógio",
+    "bug": "bug",
+    "bugIs": "um erro",
+    "fix": "achar e consertar",
+    "log1": "Pedido recebido",
+    "log2": "Preço achado",
+    "log3": "Endereço vazio",
+    "checks": "testes",
+    "oven": "Este forno",
+    "rare": "Um bug raro"
+  }
+}

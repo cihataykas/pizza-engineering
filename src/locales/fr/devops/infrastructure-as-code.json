@@ -1,0 +1,34 @@
+{
+  "question": "Peut-on reconstruire la même pizzeria ?",
+  "code": [
+    "Terraform : dis ce que tu veux"
+  ],
+  "chapters": [
+    "Construite de mémoire",
+    "Écris le plan",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Notre première pizzeria, on l’a construite à la main, morceau par morceau.",
+    "second": "La deuxième, on la construit de mémoire. Il manque une table et une lampe.",
+    "which": "Laquelle est la bonne ? Personne ne le sait, car personne ne l’a noté.",
+    "plan": "Alors on écrit un plan : 1 four, 3 tables et 2 lampes.",
+    "build": "On construit en suivant le plan, et les deux pizzerias sont identiques.",
+    "change": "Maintenant, on veut une quatrième table. On change le plan, et chaque pizzeria en reçoit une.",
+    "name": "C’est l’infrastructure as code : des serveurs, des réseaux et des databases décrits dans un fichier.",
+    "drift": "Si quelqu’un enlève une table à la main, le plan et la pizzeria ne correspondent plus. On appelle ça le drift.",
+    "care": "Un maçon demande avant de casser un mur. Un outil le fait, point. Alors lis d’abord sa liste.",
+    "recap": "En une phrase : décris ta pizzeria dans un fichier, et construis-la à partir de ce fichier."
+  },
+  "words": {
+    "oven": "Four",
+    "tables": "Tables",
+    "lamps": "Lampes",
+    "plan": "Plan",
+    "shop": "Pizzeria",
+    "hm": "Hum…",
+    "list": "Quels changements ?",
+    "sure": "c’est sûr ?"
+  }
+}

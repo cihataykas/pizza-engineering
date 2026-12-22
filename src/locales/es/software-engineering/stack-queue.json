@@ -1,0 +1,47 @@
+{
+  "question": "¿Quién va antes, el primero o el último?",
+  "code": [
+    "Una lista, dos formas de salir"
+  ],
+  "chapters": [
+    "Una pila y una fila",
+    "Sus verdaderos nombres",
+    "Dentro de una computadora",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Los platos limpios van en una pila. Cada plato nuevo se pone encima.",
+    "pile": "El chef toma el plato de arriba. Así que el último en entrar es el primero en salir.",
+    "line": "Con los clientes es distinto. Hacen fila. El primero en entrar es el primero en salir.",
+    "unfair": "¿Y si atendiéramos a los clientes como a los platos? El primero esperaría toda la noche.",
+    "name": "La pila se llama stack. La fila se llama queue.",
+    "ends": "Las dos hacen dos cosas: uno entra, uno sale. La única pregunta es por qué lado.",
+    "undo": "Deshacer es un stack. Cada cambio va encima, y deshacer quita el último. El botón de atrás hace lo mismo.",
+    "print": "Una impresora tiene una queue. La página que mandas primero se imprime primero.",
+    "leave": "Un cliente puede cansarse y salir de la fila. En una queue simple, nadie sale por el medio.",
+    "full": "Y si entra más de lo que sale, las dos crecen y crecen hasta llenar la memoria.",
+    "recap": "En una frase: un stack devuelve primero lo más nuevo, y una queue, lo más viejo."
+  },
+  "words": {
+    "in": "Entra",
+    "out": "Sale",
+    "first": "¡Yo fui\nprimero!",
+    "tired": "¡Yo\nme voy!",
+    "undo": "Deshacer",
+    "base": "Poner salsa",
+    "cheese": "Poner queso",
+    "pine": "Poner piña",
+    "oops": "¡Uy!",
+    "back": "Botón atrás",
+    "same": "funciona igual",
+    "page": "Página",
+    "top": "cima",
+    "newest": "nuevo primero",
+    "oldest": "viejo primero",
+    "memory": "Memoria",
+    "full": "¡LLENA",
+    "printer": "Impresora",
+    "changes": "Cambios",
+    "middle": "por el medio, no"
+  }
+}

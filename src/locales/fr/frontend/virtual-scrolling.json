@@ -1,0 +1,40 @@
+{
+  "question": "Faut-il accrocher les 10 000 cartes ?",
+  "code": [
+    "Dessiner seulement ce qui se voit"
+  ],
+  "chapters": [
+    "Dix mille cartes",
+    "N’accroche que ce qui se voit",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Ce menu a 10 000 pizzas, et elles sont déjà toutes dans la pizzeria.",
+    "all": "Le patron accroche toutes les cartes. Maintenant, chaque petit mouvement est lent et lourd.",
+    "see": "Mais regarde la vitrine : on n’y voit que 4 cartes. Les autres pendent là où personne ne regarde.",
+    "only": "Alors n’accroche que les 4 cartes de la vitrine, plus une au-dessus et une en dessous. Ça fait 6.",
+    "move": "Quand le client fait défiler, une carte disparaît en haut et une nouvelle arrive en bas.",
+    "height": "L’espace vide reste aussi haut que toute la liste. La barre de défilement dit donc toujours vrai.",
+    "name": "C’est le virtual scrolling : une longue liste, mais on n’en dessine qu’un petit bout.",
+    "versus": "Ce n’est pas l’infinite loading, qui va chercher les cartes. Ici, il s’agit de les dessiner.",
+    "find": "À la pizzeria, tu peux fouiller le tiroir. La recherche du navigateur, elle, ne trouve pas une carte non dessinée.",
+    "recap": "Virtual scrolling en une phrase : ne dessine que ce que les gens peuvent voir."
+  },
+  "words": {
+    "heavy": "Si lourd !",
+    "hung": "Dessinées",
+    "seen": "Visibles",
+    "all": "Cartes en tout",
+    "above": "cartes au-dessus",
+    "fetch": "trajet",
+    "draw": "dessin",
+    "kitchen": "Cuisine",
+    "list": "Liste",
+    "screen": "Écran",
+    "search": "Cherche",
+    "none": "introuvable",
+    "exists": "dans la liste",
+    "drawn": "sur la page"
+  }
+}

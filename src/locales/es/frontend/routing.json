@@ -1,0 +1,41 @@
+{
+  "question": "¿Qué dirección abre qué página?",
+  "code": [
+    "Qué muestra cada dirección"
+  ],
+  "chapters": [
+    "Una dirección para todo",
+    "Cada página con su dirección",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "La ventana puede mostrar muchas páginas: el menú y una para cada pizza.",
+    "tell": "Una clienta encuentra la página de la Funghi y se lo cuenta a un amigo: ¡mira esta!",
+    "lost": "Pero solo hay una dirección, pizza.shop. El amigo cae en la primera página.",
+    "signs": "Así que cada página recibe su propia dirección. Una lista dice qué muestra cada una.",
+    "go": "La clienta elige el menú y luego la Funghi. La dirección cambia, y con ella, solo la ventana.",
+    "back": "El botón de atrás también funciona: un paso atrás, y aparece el menú.",
+    "share": "Y el amigo puede abrir la misma dirección y ver la Funghi al instante.",
+    "name": "Elegir qué mostrar según la dirección se llama routing. Cada línea es una route.",
+    "param": "Una route puede servir para muchas páginas. La última parte puede ser funghi, napoli u orto.",
+    "missing": "Y si ninguna route encaja, dilo claro: 404, esta página no existe.",
+    "server": "Una pizzería siempre está ahí. Una página web no: si abres la dirección directamente, el servidor debe conocerla.",
+    "recap": "Routing en una frase: la dirección decide lo que ves."
+  },
+  "words": {
+    "look": "¡Mira\nesta!",
+    "where": "¿Dónde\nestá?",
+    "found": "¡Ahí\nestá!",
+    "welcome": "¡Bienvenidos!",
+    "home": "inicio",
+    "menu": "menú",
+    "pizza": "una pizza",
+    "none": "no hay página",
+    "missing": "Esta página no existe",
+    "seen": "Visitas",
+    "browser": "Navegador",
+    "server": "Servidor",
+    "price": "champiñones y queso"
+  }
+}

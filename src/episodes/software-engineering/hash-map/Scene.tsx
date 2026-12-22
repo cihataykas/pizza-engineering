@@ -1,5 +1,6 @@
+import type { Lang } from '../../../engine/language'
 import { memo } from 'react'
-import { clamp, during, ease, mix, ramp, type Lang } from '../../../engine/timeline'
+import { clamp, during, ease, mix, ramp } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
 import { Arrow, Bubble, Cut, Mark, Node, Plate } from '../../../shop/Labels'
 import { color } from '../../../shop/palette'
@@ -9,18 +10,9 @@ import { PlainWall } from '../../../shop/Station'
 import type { SceneProps } from '../../types'
 import { fullest, hang, hookFor, HOOKS, letters, numberOf, sumOf } from './hooks'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: {
-    mine: 'My coat,\nplease!', checked: 'Coats checked', which: 'Which\nhook?', hook: 'hook', last: 'last digit', back: 'I’m back!', taken: 'It’s\ntaken!', thanks: 'Thanks!', key: 'key', value: 'value', rule: 'hash function', coat: 'coat', profile: 'profile', user: 'User name',
-    most: 'Most on one hook', hooks: 'hooks', order: 'Hook order', abc: 'A to Z', look: 'Look at 2 coats', name: 'name', never: 'no search', found: 'Found',
-  },
-  tr: {
-    mine: 'Paltomu\nverir misin?', checked: 'Bakılan palto', which: 'Hangi\naskı?', hook: 'askı', last: 'son rakam', back: 'Ben geldim!', taken: 'Burası\ndolu!', thanks: 'Teşekkürler!', key: 'key', value: 'value', rule: 'hash function', coat: 'palto', profile: 'profil', user: 'Kullanıcı adı',
-    most: 'Bir askıda en çok', hooks: 'askı', order: 'Askı sırası', abc: 'A’dan Z’ye', look: '2 paltoya bak', name: 'isim', never: 'arama yok', found: 'Bulundu',
-  },
-} satisfies Record<Lang, Record<string, string>>
 type Words = (typeof words)[Lang]
 interface Part { time: number; w: Words }
 

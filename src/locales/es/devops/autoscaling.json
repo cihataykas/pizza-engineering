@@ -1,0 +1,39 @@
+{
+  "question": "¿Cuándo abrimos otro mostrador?",
+  "code": [
+    "Entre 1 y 5 servidores"
+  ],
+  "chapters": [
+    "Muy pocos o demasiados",
+    "Sigue a la gente",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Por la mañana vienen pocos clientes. Con un mostrador basta.",
+    "lunch": "Al mediodía hay 20 clientes, un mostrador y una fila larguísima.",
+    "all": "Podríamos tener 5 mostradores abiertos todo el día. Pero casi siempre estarían vacíos, y cuestan.",
+    "rule": "Mejor una regla. Un mostrador atiende a 5 clientes, así que 20 clientes necesitan 4 mostradores.",
+    "day": "Mira un día entero. Los mostradores abren cuando llegan clientes y cierran cuando se van.",
+    "name": "Esto es autoscaling: el número de servers, o servidores, sigue al número de visitantes.",
+    "limits": "Tú pones un mínimo y un máximo, para que la cuenta no crezca sin fin.",
+    "slow": "Un servidor nuevo tarda en arrancar. Si la gente ya está aquí, puede llegar tarde.",
+    "oven": "Y abrir más mostradores no ayuda si todos esperan el mismo horno.",
+    "recap": "Autoscaling en una frase: más servidores cuando hay mucha gente, menos cuando hay poca."
+  },
+  "words": {
+    "guests": "Clientes",
+    "counters": "Abiertos",
+    "closed": "cerrado",
+    "perCounter": "por mostrador",
+    "busy": "lleno",
+    "empty": "vacío",
+    "max": "máx.",
+    "min": "mín.",
+    "needed": "hay que",
+    "open": "abre",
+    "late": "¡tarde",
+    "server": "server",
+    "wait": "todos esperan aquí"
+  }
+}

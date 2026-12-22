@@ -1,19 +1,16 @@
-import { during, ramp, type Lang } from '../../../engine/timeline'
+import { during, ramp } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
-import { Arrow, Bubble, Cut, Mark, Node, Plate, textWidth } from '../../../shop/Labels'
+import { Arrow, Bubble, Cut, Mark, Node, Plate } from '../../../shop/Labels'
+import { textWidth } from '../../../shop/measure'
 import { color } from '../../../shop/palette'
 import { OWNER, Person } from '../../../shop/People'
 import { Jar } from '../../../shop/Props'
 import { PAVEMENT, Storefront } from '../../../shop/Storefront'
 import type { SceneProps } from '../../types'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { olives: 'Olives', window: 'Window', menu: 'Menu', till: 'Till', gone: 'Sold out', order: 'Olives,\nplease!', none: 'Sorry…', jars: 'Jars', isZero: 'olives = 0?' },
-  tr: { olives: 'Zeytin', window: 'Vitrin', menu: 'Menü', till: 'Kasa', gone: 'Bitti', order: 'Zeytinli\nlütfen!', none: 'Kalmadı…', jars: 'Kavanoz', isZero: 'olives = 0?' },
-} satisfies Record<Lang, Record<string, string>>
-
 const SIGN_X = [440, 630, 820] as const
 
 export function Scene({ time, lang }: SceneProps) {

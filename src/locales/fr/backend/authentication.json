@@ -1,0 +1,45 @@
+{
+  "question": "Qui a le droit d’ouvrir le coffre ?",
+  "code": [
+    "Qui est-ce, et en a-t-il le droit ?"
+  ],
+  "chapters": [
+    "Une porte ouverte à tous",
+    "Deux questions",
+    "Leurs vrais noms",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "N’importe qui peut entrer dans cette cuisine. Même un inconnu.",
+    "recipe": "L’inconnu ouvre le coffre et lit la recette de notre sauce secrète.",
+    "badge": "Alors on met un gardien à la porte. Pas de badge, pas d’entrée.",
+    "enter": "La serveuse a un badge. Le gardien le vérifie et ouvre la porte.",
+    "safe": "Mais la serveuse n’a pas le droit d’ouvrir le coffre. Seul le chef peut le faire.",
+    "who": "Qui es-tu ? Vérifier ça, c’est l’authentication.",
+    "may": "Qu’as-tu le droit de faire ? Vérifier ça, c’est l’authorization.",
+    "codes": "Si tu rates le premier contrôle, tu reçois 401. Si tu rates le deuxième, tu reçois 403.",
+    "token": "Un gardien se souvient d’un visage. Un serveur informatique, non : chaque requête porte donc un token.",
+    "hide": "Cacher un bouton, c’est comme cacher le coffre derrière un tableau. La serrure doit quand même vérifier.",
+    "recap": "En une phrase : demande d’abord qui c’est, puis ce qu’il a le droit de faire."
+  },
+  "words": {
+    "ask": "Badge ?",
+    "none": "Euh…",
+    "again": "Montre encore\nton badge",
+    "stranger": "Inconnu",
+    "waiter": "Serveuse",
+    "chef": "Chef",
+    "kitchen": "Cuisine",
+    "recipe": "Recette",
+    "who": "Qui es-tu ?",
+    "may": "C’est permis ?",
+    "answer": "Réponse",
+    "r0": "Inconnu : entrer",
+    "r1": "Serveuse : coffre",
+    "r2": "Chef : coffre",
+    "request": "Requête",
+    "hidden": "bouton caché",
+    "still": "contrôle réel",
+    "secret": "Sauce\nsecrète"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "question": "Wie backen zwei Köche die gleiche Pizza?",
+  "code": [
+    "Die größte Zahl finden"
+  ],
+  "chapters": [
+    "Gleiche Bestellung, zwei Pizzen",
+    "Schreib die Schritte auf",
+    "Der richtige Name",
+    "Im Computer",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Zwei Gäste bestellen die gleiche Pizza. Zwei Köche fangen gleichzeitig an.",
+    "differ": "Aber jeder Koch arbeitet aus dem Kopf. Eine Pizza ist blass. Die andere ist verbrannt.",
+    "recipe": "Also schreiben wir ein Rezept: kleine Schritte, einer nach dem anderen.",
+    "same": "Jetzt machen beide Köche dieselben fünf Schritte. Und beide Pizzen werden gleich.",
+    "name": "So ein Rezept heißt Algorithm, auf Deutsch Algorithmus: klare Schritte bis zum Ergebnis.",
+    "exact": "Jeder Schritt muss genau sein. „Ein bisschen backen“ ist geraten. „8 Minuten backen“ ist ein Schritt.",
+    "order": "Auch die Reihenfolge zählt. Kommt der Käse erst nach dem Backen drauf, schmilzt er nie.",
+    "biggest": "Ein Computer arbeitet auch so. Welche von diesen Zahlen ist die größte?",
+    "compare": "Er nimmt die erste und schaut dann auf die nächste. Die größere behält er. So geht es weiter bis zum Schluss.",
+    "guess": "Fehlt ein Schritt, kann ein Koch raten. Ein Computer kann das nicht. Er macht nur, was in den Schritten steht.",
+    "choice": "Und eine Aufgabe kann viele Algorithmen haben. Alle kommen zum selben Ergebnis, aber manche mit weniger Schritten.",
+    "recap": "Algorithm in einem Satz: klare Schritte der Reihe nach, und am Ende steht ein Ergebnis."
+  },
+  "words": {
+    "cook": "Koch",
+    "dough": "Teig",
+    "sauce": "Soße",
+    "cheese": "Käse",
+    "bake": "Backen",
+    "slice": "Schneiden",
+    "recipe": "REZEPT",
+    "min": "min",
+    "little": "Bisschen backen",
+    "exact": "8 min backen",
+    "howLong": "Wie lang ist\nein bisschen?",
+    "clear": "8 Minuten.\nAlles klar!",
+    "cold": "Der Käse ist\nnoch kalt!",
+    "right": "Richtig",
+    "wrong": "Falsch",
+    "best": "Bisher die größte",
+    "numbers": "Zahlen",
+    "which": "Welche ist\ndie größte?",
+    "found": "Gefunden!",
+    "salt": "Etwas Salz dazu",
+    "pinch": "Eine Prise\nreicht.",
+    "howMuch": "Wie viel\nist „etwas“?",
+    "stop": "STOPP",
+    "trips": "Wege zum Kühlschrank",
+    "trip": "Weg zum Kühlschrank",
+    "one": "Einzeln",
+    "all": "Alle zusammen",
+    "person": "Ein Koch rät",
+    "computer": "Ein Computer stoppt"
+  }
+}

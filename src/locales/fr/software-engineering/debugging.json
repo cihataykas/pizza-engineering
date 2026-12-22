@@ -1,0 +1,53 @@
+{
+  "question": "Pourquoi la pizza est-elle brûlée ?",
+  "code": [
+    "Laisser Git éliminer la moitié des suspects"
+  ],
+  "chapters": [
+    "Tout réparer d’un coup ?",
+    "Joue au détective",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "La pizza est encore brûlée ! Le chef veut régler ça, et vite.",
+    "all": "Autre farine, moins de chaleur, grille plus haute, tout d’un coup. Ça marche, mais personne ne sait pourquoi.",
+    "repeat": "Alors on remet tout comme avant. D’abord, refais le problème : mêmes étapes, même pizza brûlée.",
+    "clues": "Ensuite, cherche des indices. Elle est entrée belle et ressortie noire.",
+    "halve": "On a 8 suspects. Dans l’autre four, elle cuit bien : il n’en reste que 4.",
+    "again": "La température est bonne aussi. Mais le chrono dit 5 minutes, et ma montre dit 9 !",
+    "fix": "Change seulement cette chose-là, puis refais cuire la même pizza. Bien dorée !",
+    "name": "Une erreur dans un programme est un bug. La trouver et la corriger, c’est le debugging.",
+    "logs": "Les programmes laissent aussi des indices. Un log est le journal de tout ce qu’ils ont fait.",
+    "thousand": "Et diviser par deux, c’est puissant : pour 1 000 suspects, 10 contrôles suffisent.",
+    "rare": "Ce four brûle toutes les pizzas. Certains bugs n’arrivent que de temps en temps, et se cachent.",
+    "recap": "Debugging en une phrase : refais le problème, divise les suspects par deux, change une seule chose."
+  },
+  "words": {
+    "flour": "Farine",
+    "dough": "Pâte",
+    "sauce": "Sauce",
+    "cheese": "Fromage",
+    "heat": "Degrés",
+    "door": "Porte",
+    "shelf": "Grille",
+    "timer": "Chrono",
+    "left": "Suspects",
+    "new": "changé",
+    "which": "Qu’est-ce qui a aidé ?",
+    "try": "Essai",
+    "same": "mêmes étapes, même résultat",
+    "in": "Entrée",
+    "out": "Sortie",
+    "watch": "Ma montre",
+    "bug": "bug",
+    "bugIs": "une erreur",
+    "fix": "trouve et corrige",
+    "log1": "Commande reçue",
+    "log2": "Prix trouvé",
+    "log3": "Adresse vide",
+    "checks": "contrôles",
+    "oven": "Ce four",
+    "rare": "Un bug rare"
+  }
+}

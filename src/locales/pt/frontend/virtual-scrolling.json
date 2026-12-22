@@ -1,0 +1,40 @@
+{
+  "question": "Precisa pendurar todos os 10.000 cartões?",
+  "code": [
+    "Desenhe só o que aparece"
+  ],
+  "chapters": [
+    "Dez mil cartões",
+    "Pendure só o que aparece",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Este menu tem 10.000 pizzas, e todas já estão aqui na pizzaria.",
+    "all": "O dono pendura todos os cartões. Agora qualquer movimento é lento e pesado.",
+    "see": "Mas olhe a vitrine: ela só mostra 4 cartões. Os outros estão onde ninguém vê.",
+    "only": "Então pendure só os 4 cartões da vitrine, mais um em cima e um embaixo. São 6.",
+    "move": "Quando o cliente rola a lista, um cartão sai por cima e um novo entra por baixo.",
+    "height": "O espaço vazio continua da altura da lista inteira. Assim a barra de rolagem não mente.",
+    "name": "Isso se chama virtual scrolling: a lista é longa, mas só um pedacinho é desenhado.",
+    "versus": "Não é infinite loading. Aquele cuida de buscar os cartões. Este cuida de mostrar na tela.",
+    "find": "Na pizzaria, você pode olhar na gaveta. Já a busca do navegador não acha um cartão que não foi desenhado.",
+    "recap": "Virtual scrolling em uma frase: desenhe só o que as pessoas podem ver."
+  },
+  "words": {
+    "heavy": "Que pesado!",
+    "hung": "Desenhado",
+    "seen": "Visível",
+    "all": "Cartões",
+    "above": "cartões acima",
+    "fetch": "busca",
+    "draw": "mostra",
+    "kitchen": "Cozinha",
+    "list": "Lista",
+    "screen": "Tela",
+    "search": "Busca",
+    "none": "não achou",
+    "exists": "na lista",
+    "drawn": "na página"
+  }
+}

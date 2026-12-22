@@ -1,0 +1,49 @@
+{
+  "question": "Wie schafft ein Koch drei Bestellungen?",
+  "code": [
+    "Eins nach dem anderen",
+    "Concurrent"
+  ],
+  "chapters": [
+    "Eins nach dem anderen",
+    "Nutz die Wartezeit",
+    "Der richtige Name",
+    "Im Computer",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Es ist Abend. Drei Bestellungen sind da, aber nur ein Koch.",
+    "first-prep": "Eine Pizza zu machen dauert 2 Minuten. Sie zu backen dauert 6.",
+    "first-bake": "Die erste Pizza kommt in den Ofen. Der Koch steht davor und wartet.",
+    "the-rest": "Mit der zweiten Pizza geht es genauso. Und mit der dritten auch.",
+    "slow-total": "Drei Pizzen haben 24 Minuten gedauert. 18 davon hat der Koch nur gewartet.",
+    "again": "Noch einmal von vorn, mit demselben Koch und demselben Ofen.",
+    "overlap": "Während die erste Pizza backt, macht der Koch schon die zweite.",
+    "overlap-more": "Während diese beiden backen, macht er die dritte.",
+    "come-out": "Dann kommen die Pizzen heraus, eine nach der anderen.",
+    "fast-total": "Diesmal waren es 12 Minuten. Das ist nur halb so lang, ganz ohne zweiten Koch.",
+    "name": "Das heißt Concurrency: Mehrere Aufgaben kommen voran, weil man zwischen ihnen wechselt.",
+    "one-pair-of-hands": "Der Koch macht trotzdem immer nur eine Pizza. Die anderen sind im Ofen.",
+    "parallel": "Zwei Köche machen im selben Moment zwei Pizzen? Das ist etwas anderes: Parallelism.",
+    "mapping": "Im Backend sind die Bestellungen Requests, der Koch ist ein Thread und der Ofen ist die Datenbank.",
+    "no-idle": "Während die Datenbank eine Antwort vorbereitet, kann der Thread den nächsten Request anfangen.",
+    "speed": "Ein Koch muss zur nächsten Aufgabe laufen. Ein Computer wechselt Tausende Male pro Sekunde.",
+    "limit": "Und Öfen werden voll. Zu viele Requests auf einmal machen die Datenbank für alle langsam.",
+    "recap": "Concurrency in einem Satz: Während das eine wartet, mach mit dem anderen weiter."
+  },
+  "words": {
+    "cook": "Koch",
+    "oven": "Ofen",
+    "cook1": "Koch 1",
+    "cook2": "Koch 2",
+    "wait": "wartet",
+    "saved": "12 min gespart",
+    "request": "Request",
+    "thread": "Thread",
+    "database": "Datenbank",
+    "databaseRow": "Datenbank",
+    "oneByOne": "Nacheinander",
+    "usual": "normal",
+    "switches": "Wechsel"
+  }
+}

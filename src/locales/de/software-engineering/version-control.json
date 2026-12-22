@@ -1,0 +1,44 @@
+{
+  "question": "Und wenn zwei Köche dasselbe Rezept ändern?",
+  "code": [
+    "Ein Branch, ein Commit und ein Merge in Git"
+  ],
+  "chapters": [
+    "Eine Karte, zwei Köche",
+    "Arbeite mit Kopien",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Mia und Leo verbessern beide dasselbe Rezept. Beide schreiben eine neue Karte.",
+    "lost": "Mia hängt ihre an die Wand. Leo hängt seine darüber. Mias Änderung ist verloren.",
+    "copy": "Neue Regel: Die Hauptkarte bleibt. Mia und Leo arbeiten an ihren eigenen Kopien.",
+    "save": "Nach jedem guten Schritt speichern sie. Dazu kommt eine kurze Notiz, was sich geändert hat.",
+    "join": "Dann werden die Kopien zusammengefügt, Zeile für Zeile. Jetzt sind beide Änderungen da.",
+    "clash": "Und wenn beide dieselbe Zeile geändert haben? Dann muss ein Mensch entscheiden.",
+    "name": "Diese Idee heißt Version Control. Das bekannteste Werkzeug dafür ist Git.",
+    "words": "Eine Kopie ist ein Branch, ein gespeicherter Schritt ist ein Commit, das Zusammenfügen ein Merge. Ein Streit ist ein Conflict.",
+    "history": "Kein Commit wird weggeworfen. Ist das Rezept von heute schlecht, geh zurück zu dem von gestern.",
+    "files": "Git passt auf einen ganzen Ordner auf. Und jeder Computer hat alle alten Versionen.",
+    "taste": "Aber es vergleicht Zeilen, nicht Geschmack. Zwei gute Änderungen können zusammen schlecht sein.",
+    "recap": "Version Control in einem Satz: Arbeite an Kopien, speichere jeden Schritt und füg alles zusammen."
+  },
+  "words": {
+    "salt": "Salz",
+    "basil": "Basilikum",
+    "cheese": "Käse",
+    "main": "Hauptkarte",
+    "wall": "An der Wand",
+    "lost": "verloren!",
+    "choose": "ein Mensch wählt",
+    "salty": "Zu salzig!",
+    "mon": "Mo",
+    "tue": "Di",
+    "yesterday": "Gestern",
+    "today": "Heute",
+    "joined": "Vereint",
+    "taste": "Lecker",
+    "server": "Server",
+    "folder": "pizza-app"
+  }
+}

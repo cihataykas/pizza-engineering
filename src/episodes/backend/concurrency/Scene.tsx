@@ -1,5 +1,6 @@
+import { inLang, type Lang } from '../../../engine/language'
 import type { ReactNode } from 'react'
-import { between, clamp, during as visible, follow, mix, ramp, type Keyframe, type Lang } from '../../../engine/timeline'
+import { between, clamp, during as visible, follow, mix, ramp, type Keyframe } from '../../../engine/timeline'
 import { Axis, Bar, Board, BOARD, minuteX, Now, RowLabel, Track } from '../../../shop/Board'
 import {
   Clock, Counter, COUNTER_Y, CUSTOMER_X, Oven, OVEN_SLOTS, SPOT, Tickets, Wall,
@@ -13,21 +14,12 @@ import {
   cookPosition, isWaiting, oneAtATime, ORDERS, pizzaAt, switching, type Job, type Plan,
 } from './kitchen'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
 const slow = oneAtATime()
 const fast = switching()
 
-const words = {
-  en: {
-    cook: 'Cook', oven: 'Oven', cook1: 'Cook 1', cook2: 'Cook 2', wait: 'waiting', saved: '12 min saved',
-    request: 'request', thread: 'thread', database: 'database', databaseRow: 'Database', oneByOne: 'One by one', usual: 'usual', switches: 'Switches',
-  },
-  tr: {
-    cook: 'Aşçı', oven: 'Fırın', cook1: '1. aşçı', cook2: '2. aşçı', wait: 'bekliyor', saved: '12 dk kazandık',
-    request: 'istek', thread: 'thread', database: 'veritabanı', databaseRow: 'Veritabanı', oneByOne: 'Sırayla', usual: 'normal', switches: 'Geçişler',
-  },
-} satisfies Record<Lang, Record<string, string>>
 type Words = (typeof words)[Lang]
 
 /** Pizzas land with the customer a moment after they leave the oven. */
@@ -71,7 +63,7 @@ const cuts = ['again', 'one-pair-of-hands', 'parallel', 'mapping', 'speed', 'lim
 
 export function Scene({ time, lang }: SceneProps) {
   const w = words[lang]
-  const unit = minutes[lang]
+  const unit = inLang(minutes, lang)
   const during = (from: string, to?: string) => visible(script, time, from, to)
 
   const plan = time < at('again') ? slow : fast

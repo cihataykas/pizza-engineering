@@ -1,0 +1,43 @@
+{
+  "question": "Et si on ne raccrochait jamais le téléphone ?",
+  "code": [
+    "Ouvrir une ligne et la garder"
+  ],
+  "chapters": [
+    "Appeler, demander, raccrocher",
+    "Rester en ligne",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "La serveuse parle à la cuisine par téléphone. Pour chaque question, il faut rappeler.",
+    "dial": "Composer le numéro, demander, écouter, raccrocher. Et on recommence.",
+    "late": "Et la cuisine ne peut que répondre. Cette pizza est prête, mais personne n’appelle.",
+    "stay": "Alors la serveuse appelle une fois et ne raccroche pas. La ligne reste ouverte.",
+    "both": "Maintenant, les deux peuvent parler à tout moment. Plus besoin d’attendre une question.",
+    "name": "C’est un WebSocket : une connexion toujours ouverte, qui marche dans les deux sens.",
+    "upgrade": "Ça commence comme une requête HTTP normale. Puis les deux côtés décident de garder la ligne ouverte.",
+    "where": "Les messageries font ça. Le message d’un ami apparaît, sans jamais recharger la page.",
+    "drop": "Au téléphone, tu entends quand la ligne coupe. Un programme doit envoyer un ping pour le savoir.",
+    "cost": "Chaque ligne ouverte occupe aussi de la mémoire sur le serveur. Une page qui change peu n’en a pas besoin.",
+    "recap": "WebSocket en une phrase : appelle une fois, puis les deux côtés peuvent parler."
+  },
+  "words": {
+    "q": "Soupe prête ?",
+    "a": "Pas encore",
+    "tell": "C’est\nprêt…",
+    "olives": "Table 4 :\npas d’olives",
+    "napoli": "La Napoli\nest prête !",
+    "table": "Encore une\npour la table 2",
+    "oven": "Four\nlibre !",
+    "waiter": "Serveuse",
+    "kitchen": "Cuisine",
+    "off": "Allô ?",
+    "page": "À propos",
+    "once": "une requête",
+    "keep": "On garde la ligne ouverte ?",
+    "sure": "Oui, on la garde",
+    "hungry": "Pizza ce soir ?",
+    "yes": "Oui !"
+  }
+}

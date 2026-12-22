@@ -1,4 +1,5 @@
-import { clamp, during, mix, ramp, type Lang } from '../../../engine/timeline'
+import type { Lang } from '../../../engine/language'
+import { clamp, during, mix, ramp } from '../../../engine/timeline'
 import { Board } from '../../../shop/Board'
 import { Oven } from '../../../shop/Kitchen'
 import { Bubble, Cut, Mark, Node, Plate } from '../../../shop/Labels'
@@ -9,13 +10,9 @@ import { Paper } from '../../../shop/Props'
 import { Stripes, Street } from '../../../shop/Street'
 import type { SceneProps } from '../../types'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { oven: 'Oven', tables: 'Tables', lamps: 'Lamps', plan: 'Plan', shop: 'Shop', hm: 'Hmm…', list: 'What will change?', sure: 'really?' },
-  tr: { oven: 'Fırın', tables: 'Masa', lamps: 'Lamba', plan: 'Plan', shop: 'Dükkân', hm: 'Hımm…', list: 'Ne değişecek?', sure: 'emin misin?' },
-} satisfies Record<Lang, Record<string, string>>
-
 interface Parts { oven: number; tables: number; lamps: number }
 
 /** How much of each shop stands. A half number is a part on its way down. */

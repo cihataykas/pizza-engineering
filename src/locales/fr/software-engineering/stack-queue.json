@@ -1,0 +1,47 @@
+{
+  "question": "Qui passe en premier : le premier ou le dernier ?",
+  "code": [
+    "Une liste, deux façons de sortir"
+  ],
+  "chapters": [
+    "Une pile et une file",
+    "Leurs vrais noms",
+    "Dans un ordinateur",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Les assiettes propres vont sur une pile. Chaque nouvelle assiette se pose dessus.",
+    "pile": "Le chef prend l’assiette du haut. La dernière arrivée est donc la première sortie.",
+    "line": "Pour les clients, c’est différent. Ils font la queue. Le premier arrivé est le premier servi.",
+    "unfair": "Et si on servait les clients comme les assiettes ? Le premier attendrait toute la soirée.",
+    "name": "La pile s’appelle une stack. La file s’appelle une queue.",
+    "ends": "Les deux font deux choses : on entre, on sort. La seule question, c’est de quel côté.",
+    "undo": "Annuler, c’est une stack. Chaque changement va dessus, et annuler enlève le dernier. Le bouton retour fait pareil.",
+    "print": "Une imprimante a une queue. La page envoyée en premier est imprimée en premier.",
+    "leave": "Un client fatigué peut quitter la file. Dans une queue simple, personne ne part du milieu.",
+    "full": "Et s’il en entre plus qu’il n’en sort, les deux grandissent jusqu’à remplir la mémoire.",
+    "recap": "En une phrase : une stack rend d’abord le plus récent, une queue rend d’abord le plus ancien."
+  },
+  "words": {
+    "in": "Entre",
+    "out": "Sort",
+    "first": "Moi\nd’abord !",
+    "tired": "Moi,\nje m’en vais",
+    "undo": "Annuler",
+    "base": "+ sauce",
+    "cheese": "+ fromage",
+    "pine": "+ ananas",
+    "oops": "Oups !",
+    "back": "Bouton retour",
+    "same": "marche pareil",
+    "page": "Page",
+    "top": "haut",
+    "newest": "récent d’abord",
+    "oldest": "ancien d’abord",
+    "memory": "Mémoire",
+    "full": "PLEINE",
+    "printer": "Imprimer",
+    "changes": "Changements",
+    "middle": "pas depuis le milieu"
+  }
+}

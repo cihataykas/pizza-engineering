@@ -1,4 +1,5 @@
-import { clamp, during, mix, ramp, type Lang } from '../../../engine/timeline'
+import type { Lang } from '../../../engine/language'
+import { clamp, during, mix, ramp } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
 import { Bubble, Cut, Mark, Node, Plate } from '../../../shop/Labels'
 import { color } from '../../../shop/palette'
@@ -8,13 +9,9 @@ import { BehindGlass, pizzaAt } from '../../../shop/Window'
 import type { SceneProps } from '../../types'
 import { isLoading, loadedRows, MARGIN, pages, PER_ROW, ROW, scrollAt, VIEW } from './reading'
 import { PAGE, script, TOTAL } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { long: 'What do\nyou have?', wait: 'Still\nwaiting…', next: 'Next', cards: 'Cards', read: 'Read', asked: 'Asked', times: '×', coming: 'on the way', quiet: 'waiting', street: 'Pizza Street 5', all: 'That was all 60', window: 'window' },
-  tr: { long: 'Neler\nvar?', wait: 'Hâlâ\nbekliyorum…', next: 'Sonraki', cards: 'Kart', read: 'Okunan', asked: 'İstek', times: '×', coming: 'yolda', quiet: 'bekliyor', street: 'Pizza Sokağı 5', all: 'Hepsi bu, 60 pizza', window: 'vitrin' },
-} satisfies Record<Lang, Record<string, string>>
-
 const cardX = (i: number) => 354 + i * 112
 const ALL_ARRIVE = at('all') + 4.6
 const NEXT = [at('pages') + 1.6, at('pages') + 3.2, at('pages') + 4.8]
@@ -143,7 +140,7 @@ function Strip({ time, w, scroll, rows, loading }: { time: number; w: (typeof wo
       <text x={932} y={434} fontSize={30} fontWeight={750} textAnchor="end" fill={color.ink}>{rows * PER_ROW}</text>
       <RowLabel y={514}>{w.asked}</RowLabel>
       <Node x={226} y={506} width={92} height={38} size={24} text={`${asked} ${w.times}`} fill={color.track} />
-      <Node x={390} y={506} width={184} height={38} size={23} text={loading ? w.coming : done ? w.all.split(',')[0]! : w.quiet} fill={loading ? '#e9b949' : color.track} opacity={done ? 0 : 1} />
+      <Node x={390} y={506} width={184} height={38} size={23} text={loading ? w.coming : done ? w.end : w.quiet} fill={loading ? '#e9b949' : color.track} opacity={done ? 0 : 1} />
       <Node x={600} y={506} width={92} height={38} size={24} text={`+1 ${w.times}`} fill="#fff" stroke={color.sauce} dashed opacity={again ? ramp(time, at('once') + 4.6, 0.3) : 0} />
       <Mark x={672} y={506} ok={false} opacity={again ? ramp(time, at('once') + 5) : 0} />
     </g>

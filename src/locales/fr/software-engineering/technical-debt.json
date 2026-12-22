@@ -1,0 +1,50 @@
+{
+  "question": "La vaisselle peut-elle attendre demain ?",
+  "code": [
+    "Un raccourci qui dit quand on le remboursera"
+  ],
+  "chapters": [
+    "On laisse la vaisselle",
+    "La pile grandit",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "La pizzeria est pleine ce soir. Laissez la vaisselle, tout le monde cuisine !",
+    "win": "Ça marche ! On sert 24 commandes par heure au lieu de 20.",
+    "morning": "Le lendemain matin, l’évier déborde. Maintenant, chaque commande commence par laver une assiette.",
+    "grow": "Pas le temps de nettoyer, alors on saute encore la vaisselle. La pile monte.",
+    "slow": "Mardi, on sert 15 commandes par heure. Jeudi, seulement 10, avec les mêmes chefs.",
+    "name": "En informatique, c’est la technical debt : un raccourci aujourd’hui, qui te coûte plus tard.",
+    "interest": "Une dette a des intérêts. Ici, c’est le temps en plus que paie chaque commande.",
+    "program": "Dans un programme, c’est du code copié, des tests qui manquent, ou une rustine qui est restée.",
+    "fair": "Parfois, c’est un bon choix. Une pizzeria pleine vaut bien un évier de vaisselle.",
+    "pay": "Mais choisis le jour où tu rembourses. Fais la vaisselle, et la vitesse revient.",
+    "hidden": "La vaisselle sale, tout le monde la voit. La dette d’un programme est cachée, alors note-la.",
+    "recap": "Technical debt en une phrase : un raccourci, ça va, si tu le rembourses vite."
+  },
+  "words": {
+    "days": "Lundi,Mardi,Mercredi,Jeudi",
+    "short": "Lun,Mar,Mer,Jeu",
+    "rate": "commandes / h",
+    "with": "On la fait",
+    "without": "On la saute",
+    "clean": "Propre",
+    "cook": "cuisson",
+    "interest": "intérêts",
+    "usual": "normal",
+    "tonight": "Ce soir",
+    "after": "Jours suivants",
+    "copied": "Code copié",
+    "tests": "Sans tests",
+    "quick": "Rustine",
+    "orders": "commandes par heure",
+    "sink": "un évier de vaisselle",
+    "dishes": "Vaisselle",
+    "speed": "Commandes / h",
+    "list": "À rembourser",
+    "one": "Prix du menu",
+    "two": "Tests manquants",
+    "app": "pizza-app"
+  }
+}

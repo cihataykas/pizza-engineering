@@ -1,0 +1,37 @@
+{
+  "question": "Por que os food trucks têm menus diferentes?",
+  "code": [
+    "A cozinha atende apps antigos e novos"
+  ],
+  "chapters": [
+    "Um menu novo para cada truck",
+    "O antigo e o novo juntos",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Temos cinco food trucks na estrada. Hoje queremos dar a eles o menu 2.",
+    "review": "Primeiro, um inspetor precisa conferir o menu. Isso pode levar horas, às vezes dias.",
+    "broken": "A cozinha não esperou e trocou para o menu 2. Agora os trucks com o menu 1 ficam sem resposta.",
+    "both": "Então a cozinha aprende a atender os dois menus, o antigo e o novo.",
+    "first": "O inspetor diz sim. Um truck recebe o menu novo primeiro, e a gente fica de olho.",
+    "rest": "Deu tudo certo, e os outros vão atrás. Mas o último truck só volta uma semana depois.",
+    "name": "Isso é um app release. O inspetor é a revisão da loja: a App Store ou o Google Play.",
+    "staged": "Começar com pouca gente se chama staged rollout. Dá para pausar se algo quebrar.",
+    "stay": "Um truck volta para casa um dia. Mas tem gente que nunca atualiza o app.",
+    "back": "E não dá para tirar uma versão de um celular. Você só pode mandar uma mais nova.",
+    "recap": "App release em uma frase: lance aos poucos e mantenha a versão antiga funcionando."
+  },
+  "words": {
+    "menu": "Menu",
+    "trucks": "Trucks",
+    "kitchen": "Cozinha",
+    "day": "Dia",
+    "on": "no menu 2",
+    "inspector": "Deixa eu ver…",
+    "yes": "Aprovado",
+    "phones": "Celulares",
+    "never": "nunca\natualizados",
+    "fix": "correção nova"
+  }
+}

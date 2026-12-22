@@ -1,0 +1,39 @@
+{
+  "question": "Wo heben wir alle Bestellungen auf?",
+  "code": [
+    "Nach einer Bestellung fragen"
+  ],
+  "chapters": [
+    "Alles in einem Kopf",
+    "Schreib es auf",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Der Koch merkt sich alle Bestellungen im Kopf: wer was haben will.",
+    "leave": "Am Abend geht der Koch nach Hause. Und die Bestellungen gehen mit.",
+    "blank": "Der nächste Koch weiß gar nichts. Alles war in einem einzigen Kopf.",
+    "book": "Also schreiben wir die Bestellungen in ein Buch. Jede Zeile ist eine Bestellung.",
+    "columns": "In jeder Spalte steht eine Sache: Nummer, Gast, Pizza, bezahlt.",
+    "ask": "Jetzt kann jeder fragen: Was hat Ada bestellt? Die Antwort steht in der dritten Zeile.",
+    "name": "Das heißt Database, auf Deutsch Datenbank. Die Bestellungen stehen in einer Tabelle mit Zeilen und Spalten.",
+    "scan": "Bei einer Million Zeilen dauert es viel zu lange, eine nach der anderen zu lesen.",
+    "index": "Ein Index ist wie das Stichwortverzeichnis hinten im Buch. Er bringt dich direkt zur Zeile.",
+    "many": "In ein Buch aus Papier kann immer nur einer schreiben. Eine Database bedient Tausende gleichzeitig.",
+    "cost": "Auch ein Index macht Arbeit. Bei jeder neuen Bestellung muss er mitgeändert werden.",
+    "recap": "Database in einem Satz: Bewahre Dinge geordnet auf, damit du sie später wiederfindest."
+  },
+  "words": {
+    "id": "Nr.",
+    "guest": "Gast",
+    "pizza": "Pizza",
+    "paid": "bezahlt",
+    "yes": "ja",
+    "no": "nein",
+    "ada": "Was hat Ada\nbestellt?",
+    "answer": "Verdura!",
+    "index": "Index",
+    "rows": "Zeilen gelesen",
+    "memory": "Im Kopf"
+  }
+}

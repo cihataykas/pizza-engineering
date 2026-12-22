@@ -1,0 +1,35 @@
+{
+  "question": "Por que esperar uma fatia que vem de longe?",
+  "code": [
+    "Quanto tempo a cópia pode ficar?"
+  ],
+  "chapters": [
+    "Uma cozinha, muito longe",
+    "Uma estufa em cada cidade",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Nossa única cozinha fica em Nápoles, mas chegam pedidos do mundo todo.",
+    "far": "Uma fatia para Tóquio tem um caminho enorme pela frente. O cliente espera, espera…",
+    "case": "Então a gente põe uma pequena estufa de fatias em cada cidade grande.",
+    "first": "O primeiro cliente ainda espera. A fatia vem de Nápoles, e uma cópia fica aqui.",
+    "next": "Todo mundo que vem depois pega a fatia ali na esquina.",
+    "name": "Isso é uma CDN, ou content delivery network: cópias dos seus arquivos, perto das pessoas.",
+    "what": "Ela é ótima para coisas que são iguais para todo mundo, como fotos e vídeos.",
+    "own": "Mas o meu pedido não é o seu pedido. Esse ainda precisa vir da cozinha.",
+    "purge": "E uma foto errada fica errada em todas as cidades. Aí você apaga as cópias em todo lugar.",
+    "recap": "CDN em uma frase: deixe cópias perto de quem quer usar."
+  },
+  "words": {
+    "naples": "Nápoles",
+    "wait": "a caminho",
+    "copy": "cópia",
+    "photo": "foto da pizza",
+    "mine": "meu pedido",
+    "same": "igual para todos",
+    "own": "só para você",
+    "stale": "errada",
+    "clear": "apagada"
+  }
+}

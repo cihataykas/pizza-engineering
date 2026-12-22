@@ -1,0 +1,44 @@
+{
+  "question": "E se dois chefs mudarem a mesma receita?",
+  "code": [
+    "Uma branch, um commit e um merge no Git"
+  ],
+  "chapters": [
+    "Um cartão, dois chefs",
+    "Trabalhem em cópias",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Mia e Leo melhoram a mesma receita. Cada um escreve um cartão novo.",
+    "lost": "Mia prende o dela na parede. Leo prende o dele por cima. A mudança da Mia se perdeu.",
+    "copy": "Regra nova: o cartão principal fica onde está. Cada chef trabalha na sua própria cópia.",
+    "save": "Depois de cada passo que deu certo, eles salvam, com um bilhete curto dizendo o que mudou.",
+    "join": "Depois as cópias são juntadas, linha por linha. Agora as duas mudanças estão lá.",
+    "clash": "E se os dois mudaram a mesma linha? Aí uma pessoa tem que escolher.",
+    "name": "Essa ideia se chama version control. A ferramenta mais conhecida para isso é o Git.",
+    "words": "Uma cópia é uma branch, um passo salvo é um commit, juntar é um merge. Se as mudanças se chocam, é um conflict.",
+    "history": "Nenhum commit é jogado fora. Se a receita de hoje ficou ruim, volte para a de ontem.",
+    "files": "O Git cuida de uma pasta inteira, e cada computador guarda o histórico completo.",
+    "taste": "Mas ele compara linhas, não sabor. Duas mudanças boas ainda podem ficar ruins juntas.",
+    "recap": "Version control em uma frase: trabalhe em cópias, salve cada passo e depois junte tudo."
+  },
+  "words": {
+    "salt": "Sal",
+    "basil": "Manjericão",
+    "cheese": "Queijo",
+    "main": "Principal",
+    "wall": "Na parede",
+    "lost": "cadê?",
+    "choose": "alguém escolhe",
+    "salty": "Muito sal!",
+    "mon": "Seg",
+    "tue": "Ter",
+    "yesterday": "Ontem",
+    "today": "Hoje",
+    "joined": "Juntou",
+    "taste": "Sabor",
+    "server": "Servidor",
+    "folder": "pizza-app"
+  }
+}

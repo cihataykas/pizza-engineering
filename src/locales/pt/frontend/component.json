@@ -1,0 +1,36 @@
+{
+  "question": "Por que desenhar o cartão do menu uma vez só?",
+  "code": [
+    "Um cartão, usado duas vezes"
+  ],
+  "chapters": [
+    "Cartão por cartão",
+    "Faça um molde",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "O dono está fazendo cartões do menu para a vitrine da pizzaria.",
+    "first": "Cada cartão precisa de uma moldura, um desenho, um nome e um preço.",
+    "rest": "Com cinco cartões, são 20 coisas para desenhar à mão.",
+    "round": "Agora o dono quer etiquetas de preço redondas. Tem que consertar todos os cartões.",
+    "missed": "E é fácil esquecer um. Agora a vitrine não combina mais.",
+    "stencil": "Então o dono faz um molde só e deixa em branco as partes que mudam.",
+    "stamp": "É só preencher o nome e o preço, e o cartão está pronto. Depois vem o próximo.",
+    "change": "Quer etiquetas redondas? Mude o molde uma vez. Todos os cartões mudam junto.",
+    "name": "No frontend, esse molde se chama component. Você escreve uma vez e usa muitas.",
+    "props": "Os valores que preenchem os espaços em branco se chamam props.",
+    "nesting": "Um component pode ter outros dentro: o menu tem cartões, e o cartão tem uma etiqueta de preço.",
+    "alive": "Um cartão impresso nunca muda. Um component continua vivo e se atualiza quando as props mudam.",
+    "recap": "Component em uma frase: faça a peça uma vez e use de novo sempre que quiser."
+  },
+  "words": {
+    "hand": "À mão",
+    "fixes": "Consertos",
+    "round": "Quero\nredondo!",
+    "stencil": "Molde",
+    "name": "nome",
+    "price": "preço",
+    "props": "props"
+  }
+}

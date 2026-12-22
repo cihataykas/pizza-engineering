@@ -1,0 +1,41 @@
+{
+  "question": "¿Hay que traer todos los menús para abrir?",
+  "code": [
+    "Cárgalo cuando se muestre por primera vez"
+  ],
+  "chapters": [
+    "Todo de golpe",
+    "Tráelo cuando haga falta",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Es de mañana y el primer cliente ya espera. La ventana sigue cerrada.",
+    "heavy": "El dueño trae primero 6 cajas: menú, postres, bebidas y más. Tarda 6 segundos.",
+    "waste": "Pero el cliente solo quiere ver el menú. Cinco cajas ni se abren.",
+    "first": "Así que trae primero solo el menú. Ahora la ventana abre en 1 segundo.",
+    "ask": "Cuando un cliente pide postres, el dueño trae esa caja. Es 1 segundo más.",
+    "again": "El siguiente cliente no espera. Los postres ya están aquí.",
+    "name": "Esto se llama lazy loading: cargar una parte solo cuando alguien la necesita.",
+    "split": "Para eso, la app se corta en archivos más pequeños. Eso se llama code splitting.",
+    "early": "Pero cuidado con la pereza. Lo que todos ven primero debe llegar enseguida.",
+    "near": "El dueño no lee la mente. Una página puede empezar a cargar cuando el mouse se acerca al botón.",
+    "recap": "Lazy loading en una frase: no cargues con lo que nadie pidió."
+  },
+  "words": {
+    "closed": "Cerrado",
+    "wait": "¿Cuándo\nabren?",
+    "want": "¡Postres,\nporfa!",
+    "carries": "Carga",
+    "open": "Ventana",
+    "isOpen": "abre",
+    "sec": "s",
+    "desserts": "Postres",
+    "menu": "menú",
+    "now": "enseguida",
+    "later": "luego",
+    "click": "clic",
+    "loading": "cargando",
+    "ready": "listo"
+  }
+}

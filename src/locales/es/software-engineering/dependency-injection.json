@@ -1,0 +1,49 @@
+{
+  "question": "¿Quién le trae un horno al chef?",
+  "code": [
+    "Dale un horno al chef"
+  ],
+  "chapters": [
+    "El horno empotrado",
+    "Tráelo desde fuera",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Este chef primero construye un horno de leña dentro del mostrador. Siempre el mismo.",
+    "stuck": "Ahora compramos un horno eléctrico. Pero para usarlo hay que romper todo el mostrador.",
+    "hand": "Así que lo hacemos al revés. El chef solo dice: necesito un horno. Y alguien se lo trae.",
+    "swap": "Hoy de leña, mañana eléctrico. El chef trabaja exactamente igual.",
+    "toy": "Y para practicar, traemos un horno de juguete. Es seguro y está listo al instante.",
+    "name": "Esto se llama dependency injection. El horno es la dependency. Dárselo al chef es la injection.",
+    "test": "A quienes programan les encanta para los tests. Entra un banco falso, y no se mueve dinero real.",
+    "who": "En la pizzería, el horno lo llevan personas. En un programa, un solo lugar reparte las piezas al inicio.",
+    "shape": "Cada pieza debe encajar: la misma puerta, el mismo botón. En código, esa forma es una interface.",
+    "real": "Y un horno de juguete no lo demuestra todo. Hornea una pizza de verdad antes de abrir.",
+    "recap": "Dependency injection en una frase: no construyas lo que necesitas, deja que te lo den."
+  },
+  "words": {
+    "built": "¡Lo hice\nyo!",
+    "stuck": "¡Está pegado\na mí!",
+    "need": "Necesito\nun horno.",
+    "ding": "¡Ding!\n¡Listo!",
+    "raw": "Sigue\ncruda…",
+    "yum": "¡Esto sí es\nuna pizza!",
+    "cook": "chef",
+    "brick": "horno de leña",
+    "electric": "horno eléctrico",
+    "toy": "de juguete",
+    "fire": "fogata",
+    "any": "¿un horno?",
+    "pay": "pagos",
+    "bank": "banco real",
+    "fake": "banco falso",
+    "start": "inicio",
+    "oven": "horno",
+    "bankShort": "banco",
+    "mail": "correo",
+    "news": "avisos",
+    "practice": "rápido y seguro",
+    "truth": "el sabor real"
+  }
+}

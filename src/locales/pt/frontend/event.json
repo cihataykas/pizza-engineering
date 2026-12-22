@@ -1,0 +1,45 @@
+{
+  "question": "Como o garçom sabe que tem alguém na porta?",
+  "code": [
+    "Dê uma função ao botão"
+  ],
+  "chapters": [
+    "Olhar toda hora",
+    "Pendure um sino",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "O garçom quer receber cada cliente na porta.",
+    "check": "Então ele abre a porta para olhar. Ninguém. De novo, ninguém. E as mesas continuam vazias.",
+    "miss": "E quando um cliente chega mesmo, o garçom acabou de virar as costas.",
+    "bell": "Então a gente pendura um sino na porta. Agora o garçom pode arrumar as mesas.",
+    "ring": "Um cliente puxa a cordinha. O garçom ouve o sino e abre a porta.",
+    "name": "No frontend, esse toque se chama event: um clique, uma tecla, uma rolagem.",
+    "listener": "Quem espera por ele é um event listener. Ele só roda quando o event acontece.",
+    "info": "O event também traz detalhes: o que aconteceu, em qual botão e onde o mouse estava.",
+    "bubble": "O sino da porta, só o garçom escuta. Já o clique vai subindo: o botão ouve, depois o cartão, depois a página.",
+    "stop": "Se o cartão não deve ouvir também, você pode parar o event no meio da subida.",
+    "recap": "Event em uma frase: não fique olhando toda hora, espere o sino tocar."
+  },
+  "words": {
+    "hello": "Olá?",
+    "welcome": "Pode entrar!",
+    "looks": "Olhadas",
+    "tables": "Mesas",
+    "event": "Event",
+    "nobody": "ninguém",
+    "opens": "abre a porta",
+    "waits": "espera",
+    "works": "roda",
+    "what": "o quê",
+    "which": "qual",
+    "where": "onde",
+    "button": "botão",
+    "card": "cartão",
+    "page": "página",
+    "click": "clique",
+    "key": "tecla",
+    "scroll": "rolagem"
+  }
+}

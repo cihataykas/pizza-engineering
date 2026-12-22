@@ -1,0 +1,33 @@
+{
+  "question": "Um food truck só para qualquer estrada?",
+  "code": [
+    "Uma cozinha, dois jogos de pneus"
+  ],
+  "chapters": [
+    "Um truck para cada estrada",
+    "Um truck, dois jogos de pneus",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "A gente quer vender pizza em duas estradas. Uma se chama iOS, a outra Android.",
+    "roads": "Uma estrada é lisinha. A outra é cheia de pedras.",
+    "two": "Então a gente monta um food truck para cada estrada. Seis tarefas aqui, seis ali. Doze no total.",
+    "change": "Agora entra uma pizza nova. Temos que fazer tudo duas vezes, uma em cada truck.",
+    "one": "E se a gente montar um truck só e trocar apenas os pneus?",
+    "shared": "Cinco tarefas são em comum. Cada estrada tem mais uma só dela. Dá sete, não doze.",
+    "name": "Fazer um app separado para cada celular se chama native. Usar o mesmo app nos dois é cross-platform.",
+    "languages": "Apps native usam as ferramentas do próprio celular: Swift no iOS, Kotlin no Android.",
+    "more": "Trocar pneus é fácil. Mas os celulares também têm botões, gestos e permissões diferentes.",
+    "choose": "Então nenhum dos dois ganha sempre. Função só do celular combina com native. Tela comum, com cross-platform.",
+    "recap": "Em uma frase: faça dois sob medida, ou faça um só e ajuste os detalhes."
+  },
+  "words": {
+    "shared": "Em comum",
+    "buttons": "Botões",
+    "gestures": "Gesto de voltar",
+    "asks": "Permissões",
+    "special": "Widgets, relógio, AR",
+    "same": "Menu, sacola, conta"
+  }
+}

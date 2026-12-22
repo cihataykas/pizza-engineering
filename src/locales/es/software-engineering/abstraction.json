@@ -1,0 +1,51 @@
+{
+  "question": "¿Tienes que saber cómo funciona el horno?",
+  "code": [
+    "Un botón, dos tipos de horno"
+  ],
+  "chapters": [
+    "Demasiadas válvulas",
+    "Solo un botón",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Para calentar el horno, el chef abre el gas, deja entrar aire, enciende la llama y la vigila.",
+    "hard": "Si olvida un paso, se quema la pizza. Y es el mismo trabajo cada vez.",
+    "knob": "Así que lo escondemos todo detrás de un panel. Por fuera solo hay un botón que gira.",
+    "turn": "Ahora el chef solo dice 250 grados. Cómo se calienta es cosa del horno.",
+    "swap": "Un día cambiamos el gas por electricidad. Por dentro todo es nuevo. El botón sigue igual.",
+    "name": "Esto se llama abstraction: muestra qué hace y esconde cómo lo hace.",
+    "save": "Tu teléfono también lo hace. Pulsas Guardar y nunca piensas en cómo funciona un disco.",
+    "layers": "Un horno tiene un panel. Una computadora tiene muchas capas, y cada una esconde la de abajo.",
+    "leak": "A veces lo de dentro se nota. El horno eléctrico se calienta despacio, y el chef tiene que esperar.",
+    "much": "Y un botón puede esconder demasiado. Ahora nadie puede calentar solo la parte de arriba de la pizza.",
+    "recap": "Abstraction en una frase: fácil por fuera, aunque sea difícil por dentro."
+  },
+  "words": {
+    "cook": "el chef",
+    "oven": "el horno",
+    "gas": "gas",
+    "air": "aire",
+    "flame": "llama",
+    "watch": "vigilar",
+    "wires": "cables",
+    "coils": "espiral",
+    "fan": "aspas",
+    "forgot": "¡Ay, no!\n¡El aire!",
+    "easy": "¡Qué fácil!",
+    "same": "¡Mismo botón!",
+    "wait": "¿Sigue frío?",
+    "top": "¡Solo arriba,\nporfa!",
+    "save": "Guardar",
+    "app": "app",
+    "appDo": "guarda esta foto",
+    "system": "sistema",
+    "systemDo": "busca un sitio libre",
+    "disk": "disco",
+    "diskDo": "la escribe",
+    "electric": "eléctrico",
+    "hotTop": "techo",
+    "hotBottom": "base"
+  }
+}

@@ -1,4 +1,5 @@
 import { memo, type ReactNode } from 'react'
+import { fitSize } from './measure'
 import { color, orderColor } from './palette'
 
 /** The picture is 960 x 540. The shop fills the top, the chart the bottom. */
@@ -231,7 +232,7 @@ export function Clock({ minute, unit }: { minute: number; unit: string }) {
       <circle r={4.5} fill={color.ink} />
       <g transform="translate(86 0)">
         <rect x={-40} y={-20} width={80} height={40} rx={7} fill={color.ink} />
-        <text y={9} fontSize={25} fontWeight={700} textAnchor="middle" fill={color.paper}>
+        <text y={9} fontSize={fitSize(`${shown} ${unit}`, 25, 80)} fontWeight={700} textAnchor="middle" fill={color.paper}>
           {shown} {unit}
         </text>
       </g>

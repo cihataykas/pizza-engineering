@@ -1,10 +1,12 @@
 import { useEffect, useRef, useState } from 'react'
-import { activeAt, clamp, type Lang } from '../engine/timeline'
+import { inLang, type Lang } from '../engine/language'
+import { activeAt, clamp } from '../engine/timeline'
 import type { Entry } from '../episodes/catalog'
 import { ui } from '../i18n'
 import { highlight } from './highlight'
 import { Defs } from '../shop/Defs'
 import { STAGE } from '../shop/Kitchen'
+import { textUnits } from '../shop/measure'
 import { Icon } from './Icon'
 import { useClock } from './useClock'
 
@@ -76,9 +78,9 @@ export function Player({ entry, lang, autoplay, onPrevious, onNext }: Props) {
 
   return (
     <>
-      <div className="player" ref={frame}>
+      <div className="player" ref={frame} dir="ltr">
         <div className="stage" onClick={toggle}>
-          <svg viewBox={`0 0 ${STAGE.width} ${STAGE.height}`} role="img" aria-label={cue.text[lang]}>
+          <svg viewBox={`0 0 ${STAGE.width} ${STAGE.height}`} role="img" aria-label={inLang(cue.text, lang)}>
             <Defs />
             <Scene time={time} lang={lang} />
           </svg>
@@ -89,7 +91,7 @@ export function Player({ entry, lang, autoplay, onPrevious, onNext }: Props) {
           )}
         </div>
 
-        <p className="caption">{cue.text[lang]}</p>
+        <p className="caption" dir="auto">{inLang(cue.text, lang)}</p>
 
         <div className="scrubber">
           <input
@@ -99,7 +101,7 @@ export function Player({ entry, lang, autoplay, onPrevious, onNext }: Props) {
             step={0.1}
             value={time}
             aria-label={t.seek}
-            aria-valuetext={`${clockText(time)}, ${chapter.title[lang]}`}
+            aria-valuetext={`${clockText(time)}, ${inLang(chapter.title, lang)}`}
             onChange={(e) => seek(Number(e.target.value))}
             onPointerMove={(e) => {
               const box = e.currentTarget.getBoundingClientRect()
@@ -114,9 +116,9 @@ export function Player({ entry, lang, autoplay, onPrevious, onNext }: Props) {
               <u style={{ left: share(pointed.start), width: share(pointed.end - pointed.start) }} />
               <output
                 aria-hidden="true"
-                style={{ '--x': share(hover), '--chars': pointed.title[lang].length + 6 } as React.CSSProperties}
+                style={{ '--x': share(hover), '--chars': textUnits(inLang(pointed.title, lang)) * 2 + 6 } as React.CSSProperties}
               >
-                {pointed.title[lang]}
+                <bdi>{inLang(pointed.title, lang)}</bdi>
                 <small>{clockText(hover)}</small>
               </output>
             </>
@@ -139,7 +141,7 @@ export function Player({ entry, lang, autoplay, onPrevious, onNext }: Props) {
           <span className="time">
             {clockText(time)} / {clockText(script.duration)}
           </span>
-          <span className="chapter">{chapter.title[lang]}</span>
+          <span className="chapter" dir="auto">{inLang(chapter.title, lang)}</span>
           {lang === 'en' && (
             <button onClick={toggleSound} aria-label={sound ? t.mute : t.unmute} title={sound ? t.mute : t.unmute}>
               <Icon name={sound ? 'sound' : 'muted'} />
@@ -168,8 +170,8 @@ export function Player({ entry, lang, autoplay, onPrevious, onNext }: Props) {
       </div>
 
       <header className="about">
-        <h1>{entry.concept.title}</h1>
-        <p>{entry.concept.question[lang]}</p>
+        <h1><bdi>{entry.concept.title}</bdi></h1>
+        <p>{inLang(entry.concept.question, lang)}</p>
       </header>
 
       <div className="notes">
@@ -177,11 +179,11 @@ export function Player({ entry, lang, autoplay, onPrevious, onNext }: Props) {
           <summary>{t.transcript}</summary>
           {script.chapters.map((c) => (
             <div key={c.start} className="transcript">
-              <h3>{c.title[lang]}</h3>
+              <h3>{inLang(c.title, lang)}</h3>
               {c.cues.map((line) => (
                 <button key={line.id} aria-current={line === cue} onClick={() => seek(line.start)}>
                   <span>{clockText(line.start)}</span>
-                  {line.text[lang]}
+                  {inLang(line.text, lang)}
                 </button>
               ))}
             </div>
@@ -191,8 +193,8 @@ export function Player({ entry, lang, autoplay, onPrevious, onNext }: Props) {
           <h2>{t.code}</h2>
           {code.map((block) => (
             <figure key={block.source}>
-              <figcaption>{block.title[lang]}</figcaption>
-              <pre>
+              <figcaption>{inLang(block.title, lang)}</figcaption>
+              <pre dir="ltr">
                 {block.source.split('\n').map((line, i) => (
                   <span key={i} className="line">
                     {highlight(line).map((part, j) => (

@@ -1,0 +1,54 @@
+{
+  "question": "¿Estante con números o cadena de cajas?",
+  "code": [
+    "El mismo frasco, de dos formas"
+  ],
+  "chapters": [
+    "Seis frascos",
+    "Una cadena de cajas",
+    "Sus verdaderos nombres",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Tenemos seis frascos de ingredientes. ¿Cómo los guardamos para encontrarlos rápido?",
+    "shelf": "Forma uno: un estante con números, empezando por el 0. ¿El frasco número 4? Vamos directo a él.",
+    "push": "Pero un frasco nuevo tiene que ir en el lugar 2. Ahora cuatro frascos deben correrse para hacer sitio.",
+    "chain": "Forma dos: cajas en cualquier parte de la sala. En cada caja, una nota dice dónde está la siguiente.",
+    "insert": "Añadir una caja es fácil. Escribimos dos notas, y ninguna otra caja tiene que moverse.",
+    "walk": "Pero ¿dónde está la número 4? Empezamos en la 0 y seguimos las notas. Abrimos cinco cajas.",
+    "name": "El estante con números es un array. Las cajas con notas son una linked list.",
+    "memory": "En una computadora, un array está todo seguido en la memoria. Cualquier número queda a un salto.",
+    "pointer": "Una linked list está repartida. Cada elemento guarda la dirección del siguiente: un pointer.",
+    "limits": "Una computadora lee a los vecinos juntos, de una vez. Por eso, en la práctica, un array suele ser más rápido.",
+    "recap": "En una frase: un array encuentra por número al instante, una linked list añade sin mover el resto."
+  },
+  "words": {
+    "j0": "Oliva",
+    "j1": "Maíz",
+    "j2": "Orégano",
+    "j3": "Cebolla",
+    "j4": "Atún",
+    "j5": "Sal",
+    "fresh": "Chile",
+    "where": "¡El número\n4, porfa!",
+    "how": "¿Dónde\nvan?",
+    "got": "¡Aquí!",
+    "move": "¡A un lado!",
+    "easy": "¡Hecho!",
+    "open": "abiertas",
+    "steps": "1 paso",
+    "moved": "movidos",
+    "find": "Ir a un número",
+    "add": "Añadir en el medio",
+    "end": "fin",
+    "memory": "Memoria",
+    "reads": "leídos",
+    "read": "leídos",
+    "place": "Lugar",
+    "fast": "directo",
+    "slow": "paso a paso",
+    "push": "mover el resto",
+    "notes": "dos notas",
+    "none": "0 movidas"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "question": "Und wenn aus 10 Gästen 1.000 werden?",
+  "code": [
+    "Vier Aufgaben, vier Arten zu wachsen"
+  ],
+  "chapters": [
+    "Von 10 Gästen zu 1.000",
+    "Vier Aufgaben im Laden",
+    "Ein Bild für alle vier",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "10 Gäste schaffen wir leicht. Aber wenn 1.000 kommen? Welche Aufgaben bleiben klein, und welche explodieren?",
+    "bell": "Aufgabe eins: die Glocke läuten. Einmal reicht für 10 Gäste und auch für 1.000.",
+    "book": "Aufgabe zwei: einen Namen im sortierten Buch finden. Mitte aufschlagen, Hälfte weg, noch mal. 1.000 Namen, nur 10 Blicke.",
+    "slice": "Aufgabe drei: jedem Gast ein Stück geben. 1.000 Gäste, 1.000 Stücke.",
+    "shake": "Aufgabe vier: Jeder gibt jedem die Hand. Bei 10 Gästen sind das 45 Händedrücke. Bei 1.000 fast eine halbe Million!",
+    "chart": "Jetzt kommen immer mehr Gäste. Eine Linie schießt hoch, eine steigt mit, und zwei bleiben fast am Boden.",
+    "name": "Das heißt Big O. Es sagt dir, wie die Arbeit wächst, wenn mehr Gäste kommen.",
+    "words": "Das n ist die Zahl der Gäste. Die Arbeit kann gleich bleiben, kaum wachsen, mitwachsen oder explodieren.",
+    "sort": "Eine einfache Art, eine Liste zu sortieren, vergleicht jeden Namen mit allen anderen. Das ist wieder das Händeschütteln.",
+    "seconds": "Bei Big O geht es ums Wachsen, nicht um Sekunden. Auch ein 10-mal schnellerer Computer kommt irgendwann nicht mehr mit.",
+    "few": "Aber bei wenigen Gästen sind alle vier klein. Da reicht auch ein einfacher, langsamer Weg.",
+    "recap": "Big O in einem Satz: Wenn es mehr wird, wie viel mehr Arbeit ist das dann?"
+  },
+  "words": {
+    "guests": "Gäste",
+    "easy": "Leicht!",
+    "what": "Und wenn\n1.000 kommen?",
+    "bell": "Glocke läuten",
+    "book": "Namen finden",
+    "slice": "Stücke verteilen",
+    "shake": "Hände geben",
+    "look": "Blick",
+    "left": "Namen übrig",
+    "one": "1 Name übrig",
+    "axis": "Gäste",
+    "ring": "Läuten",
+    "rings": "Läuten",
+    "looks": "Blicke",
+    "slices": "Stücke",
+    "shakes": "Händedrücke",
+    "work": "Arbeit",
+    "same": "bleibt gleich",
+    "hardly": "wächst kaum",
+    "along": "wächst mit",
+    "explodes": "explodiert",
+    "more": "100-mal so viele Gäste",
+    "m0": "gleich viel",
+    "m1": "nur 6 Blicke mehr",
+    "m2": "100-mal so viel",
+    "m3": "11.100-mal so viel",
+    "faster": "10-mal schneller",
+    "pairs": "Vergleiche",
+    "names": "Namen",
+    "list": "NAMEN",
+    "few": "Alle vier sind klein"
+  }
+}

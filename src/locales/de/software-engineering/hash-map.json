@@ -1,0 +1,51 @@
+{
+  "question": "Wie findest du eine Jacke unter 500?",
+  "code": [
+    "Vom Namen zum Haken"
+  ],
+  "chapters": [
+    "500 Jacken",
+    "Rechne mit den Buchstaben",
+    "Zwei Jacken, ein Haken",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "500 Jacken hängen an der Tür. Ada will ihre zurück, also prüfen wir eine nach der anderen.",
+    "idea": "Und wenn uns schon der Name den Haken verrät?",
+    "sum": "Gib jedem Buchstaben eine Zahl und zähl sie zusammen. Ada ist 1, 4 und 1. Das macht 6: Haken 6.",
+    "digit": "Leo ergibt 32. Wir haben aber nur zehn Haken. Also zählt nur die Endziffer: Haken 2.",
+    "find": "Ada kommt zurück. Wir rechnen genauso, haben wieder 6 und gehen direkt zu ihrer Jacke.",
+    "crash": "Jetzt kommt Efe. 5, 6 und 5 macht 16. Das ist wieder Haken 6, und der ist schon besetzt!",
+    "share": "Kein Problem: Beide hängen dort, mit Namensschild. Wir prüfen zwei Jacken statt 500.",
+    "name": "Das ist eine Hash Map. Der Name ist der Key, die Jacke ist der Value, und unsere Regel ist die Hash Function.",
+    "computer": "Computer machen das ständig. Ein Benutzername geht rein, das richtige Profil kommt raus, ganz ohne Suchen.",
+    "grow": "Teilen sich zu viele einen Haken, wird es langsam. Dann bekommt die Hash Map mehr Haken, und alle ziehen um.",
+    "sorted": "Und die Haken sind nicht nach dem Alphabet sortiert. Dafür brauchst du eine sortierte Liste.",
+    "recap": "Hash Map in einem Satz: Der Name sagt dir, wo du nachsehen musst, also suchst du nie."
+  },
+  "words": {
+    "mine": "Meine Jacke,\nbitte!",
+    "checked": "Jacken geprüft",
+    "which": "Welcher\nHaken?",
+    "hook": "Haken",
+    "last": "Endziffer",
+    "back": "Wieder da!",
+    "taken": "Schon\nbesetzt!",
+    "thanks": "Danke!",
+    "key": "Key",
+    "value": "Value",
+    "rule": "Hash Function",
+    "coat": "Jacke",
+    "profile": "Profil",
+    "user": "Benutzername",
+    "most": "Meiste pro Haken",
+    "hooks": "Haken",
+    "order": "Nach Haken",
+    "abc": "A bis Z",
+    "look": "2 Jacken prüfen",
+    "name": "Name",
+    "never": "kein Suchen",
+    "found": "Gefunden"
+  }
+}

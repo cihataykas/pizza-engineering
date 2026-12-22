@@ -1,0 +1,36 @@
+{
+  "question": "E se o rádio parar de funcionar?",
+  "code": [
+    "Salve aqui primeiro, mande depois"
+  ],
+  "chapters": [
+    "Sem rádio",
+    "Anote aqui primeiro",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "O food truck manda cada pedido para a cozinha principal pelo rádio.",
+    "cut": "Aí uma tempestade corta o rádio. O chef espera, e o cliente também.",
+    "leaves": "Sem rádio, sem pedido. O cliente vai embora com fome.",
+    "book": "Vamos deixar um caderno no truck. Todo pedido vai primeiro para o caderno.",
+    "work": "O rádio ainda não voltou, mas o truck continua trabalhando. Três pedidos esperam no caderno.",
+    "sync": "Quando o rádio volta, os pedidos do caderno vão um por um.",
+    "name": "Isso se chama offline first. O app trabalha com a própria cópia, mesmo sem internet.",
+    "word": "Mandar as mudanças depois se chama sync. A tela nunca precisa esperar por isso.",
+    "conflict": "Um caderno é fácil. Mas dois trucks podem mudar o mesmo pedido enquanto estão offline.",
+    "rule": "Aí você precisa de uma regra. Por exemplo: vale a última mudança, ou uma pessoa decide.",
+    "recap": "Offline first em uma frase: anote aqui e mande quando der."
+  },
+  "words": {
+    "book": "Caderno do truck",
+    "kitchen": "Cozinha",
+    "wait": "esperando",
+    "sent": "enviado",
+    "truck": "Truck",
+    "large": "grande",
+    "small": "pequena",
+    "wins": "vence",
+    "noBook": "sem caderno"
+  }
+}

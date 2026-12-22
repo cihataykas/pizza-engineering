@@ -1,0 +1,51 @@
+{
+  "question": "Musst du wissen, wie der Ofen funktioniert?",
+  "code": [
+    "Ein Knopf, zwei Arten von Ofen"
+  ],
+  "chapters": [
+    "Zu viele Ventile",
+    "Nur ein Knopf",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Zum Heizen dreht der Koch das Gas auf, lässt Luft hinein, zündet die Flamme an und passt auf.",
+    "hard": "Vergiss einen Schritt, und die Pizza verbrennt. Und jedes Mal ist es wieder dieselbe Arbeit.",
+    "knob": "Also verstecken wir alles hinter einer Klappe. Außen ist nur noch ein Knopf.",
+    "turn": "Jetzt sagt der Koch nur noch: 250 Grad. Wie es heiß wird, darum kümmert sich der Ofen.",
+    "swap": "Eines Tages tauschen wir Gas gegen Strom. Innen ist alles neu. Der Knopf bleibt gleich.",
+    "name": "Das heißt Abstraction: Zeig, was es macht, und versteck, wie es das macht.",
+    "save": "Dein Handy macht das auch. Du drückst auf Sichern. Wie eine Disk funktioniert, ist dir dabei egal.",
+    "layers": "Ein Ofen hat eine Klappe. Ein Computer hat viele Schichten, und jede versteckt die darunter.",
+    "leak": "Manchmal merkst du doch, was innen los ist. Der Elektro-Ofen heizt langsam, also muss der Koch trotzdem warten.",
+    "much": "Und ein Knopf kann auch zu viel verstecken. Jetzt kann keiner mehr die Pizza nur von oben backen.",
+    "recap": "Abstraction in einem Satz: außen einfach, auch wenn es innen schwierig ist."
+  },
+  "words": {
+    "cook": "der Koch",
+    "oven": "der Ofen",
+    "gas": "Gas",
+    "air": "Luft",
+    "flame": "Flamme",
+    "watch": "Warten",
+    "wires": "Kabel",
+    "coils": "Drähte",
+    "fan": "Wind",
+    "forgot": "Oh nein,\ndie Luft!",
+    "easy": "So einfach!",
+    "same": "Knopf bleibt!",
+    "wait": "Noch kalt?",
+    "top": "Nur oben,\nbitte!",
+    "save": "Sichern",
+    "app": "App",
+    "appDo": "sichere dieses Foto",
+    "system": "System",
+    "systemDo": "such freien Platz",
+    "disk": "Disk",
+    "diskDo": "schreib es hin",
+    "electric": "Strom",
+    "hotTop": "oben",
+    "hotBottom": "unten"
+  }
+}

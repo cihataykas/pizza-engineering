@@ -1,0 +1,35 @@
+{
+  "question": "Quem prova primeiro uma receita nova?",
+  "code": [
+    "A esteira, passo a passo"
+  ],
+  "chapters": [
+    "Direto para os clientes",
+    "Monte uma esteira",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "O chef tem uma receita nova e já serve para todo mundo de uma vez.",
+    "salty": "Ninguém provou antes. Ficou salgada demais, e agora está na mesa de todos.",
+    "belt": "Então a gente monta uma esteira. Toda receita nova passa pelos mesmos passos.",
+    "steps": "Conferir, provar, embalar, servir. Sempre nessa ordem.",
+    "fail": "Muito sal! A esteira trava aqui. Os clientes continuam comendo a pizza boa de ontem.",
+    "pass": "O chef põe menos sal e tenta de novo. Desta vez, a pizza vai até o fim.",
+    "name": "Essa esteira se chama CI/CD. Ela tem duas metades.",
+    "ci": "O CI confere cada mudança sozinho, assim que você escreve.",
+    "cd": "O CD pega as mudanças que passaram e entrega para as pessoas.",
+    "blind": "Quem prova percebe qualquer coisa estranha. Um teste só confere o que você mandou conferir.",
+    "recap": "CI/CD em uma frase: confira cada mudança e entregue sempre do mesmo jeito."
+  },
+  "words": {
+    "salty": "Muito sal!",
+    "good": "Delícia!",
+    "check": "Conferir",
+    "taste": "Provar",
+    "box": "Embalar",
+    "serve": "Servir",
+    "guests": "Na mesa",
+    "odd": "Alguém testou\na borda?"
+  }
+}

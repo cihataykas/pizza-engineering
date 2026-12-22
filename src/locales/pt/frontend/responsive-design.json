@@ -1,0 +1,38 @@
+{
+  "question": "Um único menu cabe em todas as mesas?",
+  "code": [
+    "Mais colunas quando tem espaço"
+  ],
+  "chapters": [
+    "Um tamanho para tudo",
+    "Deixe os cartões se ajeitarem",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "O dono imprime um menu enorme. Na parede, fica lindo.",
+    "hangs": "Mas nas mesas ele sobra dos dois lados. A mesa pequena até some.",
+    "shrink": "E se a gente encolher até caber? Aí ninguém consegue ler.",
+    "cut": "Então vamos cortar o menu em cartões. Eles ocupam o espaço que tiver.",
+    "columns": "Uma coluna na mesa pequena, duas na mesa grande e quatro na parede.",
+    "same": "Ainda é um menu só: os mesmos cartões, na mesma ordem. Só muda a arrumação.",
+    "name": "Na web, isso se chama responsive design: uma página para todas as telas.",
+    "breakpoint": "A largura em que a arrumação muda se chama breakpoint. Aqui são duas: 600 e 900.",
+    "turn": "Uma mesa nunca muda de tamanho. A tela muda: a gente vira o celular ou estica a janela.",
+    "finger": "E tamanho não é tudo. Um dedo precisa de um botão maior que o mouse.",
+    "recap": "Responsive design em uma frase: deixe a página se ajustar à tela."
+  },
+  "words": {
+    "width": "Largura",
+    "columns": "Colunas",
+    "wall": "Parede",
+    "big": "Mesa grande",
+    "small": "Mesa pequena",
+    "column": "colunas",
+    "mouse": "Mouse",
+    "finger": "Dedo",
+    "order": "Pedir",
+    "fits": "cabe",
+    "readable": "dá pra ler"
+  }
+}

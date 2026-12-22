@@ -1,0 +1,43 @@
+{
+  "question": "Wie kommen wir zurück zum Menü?",
+  "code": [
+    "Eine Karte obendrauf legen und wieder abheben"
+  ],
+  "chapters": [
+    "Eine winzige Theke",
+    "Leg sie obendrauf",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Der Wagen hat eine winzige Theke. Darauf passt immer nur eine Karte.",
+    "swap": "Der Gast will Napoli sehen. Also nimmt der Koch das Menü weg und zeigt eine neue Karte.",
+    "stuck": "Jetzt will der Gast zurück. Aber wo ist das Menü? Der Koch muss es erst suchen.",
+    "push": "Legen wir die neue Karte oben auf das Menü. Das Menü bleibt direkt darunter.",
+    "push-more": "Extra Käse? Noch eine Karte kommt obendrauf. Jetzt sind es drei.",
+    "pop": "Zum Zurückgehen hebst du die oberste Karte ab. Die darunter ist noch genau wie vorher.",
+    "name": "Das ist ein Navigation Stack. Jeder neue Bildschirm kommt oben auf den letzten.",
+    "words": "Einen Bildschirm draufzulegen heißt Push. Zurückzugehen heißt Pop.",
+    "memory": "Papier kostet nichts. Aber jeder Bildschirm darunter braucht Speicher. Ein sehr hoher Stack macht die App träge.",
+    "reset": "Nach dem Bezahlen räum den Stack leer. Keiner soll zurückgehen und zweimal zahlen.",
+    "recap": "Navigation Stack in einem Satz: Neues kommt obendrauf, und Zurück nimmt das Oberste weg."
+  },
+  "words": {
+    "cards": [
+      "Menü",
+      "Napoli",
+      "Käse",
+      "Korb",
+      "Zahlen",
+      "Fertig"
+    ],
+    "see": "Napoli?",
+    "back": "Zurück,\nbitte",
+    "where": "Hmm…",
+    "stack": "Stack",
+    "card": "Karte",
+    "lost": "Menü = ?",
+    "top": "oben",
+    "twice": "doppelt?"
+  }
+}

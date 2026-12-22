@@ -1,6 +1,8 @@
-import { clamp, during, ease, mix, ramp, type Lang } from '../../../engine/timeline'
+import type { Lang } from '../../../engine/language'
+import { clamp, during, ease, mix, ramp } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
 import { Arrow, Bubble, Cut, Mark, Node, Plate } from '../../../shop/Labels'
+import { fitSize, textWidth } from '../../../shop/measure'
 import { color } from '../../../shop/palette'
 import { Cook, OWNER, Person } from '../../../shop/People'
 import { Pizza } from '../../../shop/Pizza'
@@ -8,12 +10,9 @@ import { Bench, PlainWall } from '../../../shop/Station'
 import type { SceneProps } from '../../types'
 import { base, leo, leoSalt, lines, merge, mia, miaSalt, type Card } from './merge'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { salt: 'Salt', basil: 'Basil', cheese: 'Cheese', main: 'Main card', wall: 'On the wall', lost: 'lost!', choose: 'a person chooses', salty: 'Too salty!', mon: 'Mon', tue: 'Tue', yesterday: 'Yesterday', today: 'Today', joined: 'Joined', taste: 'Taste', server: 'Server', folder: 'pizza-app' },
-  tr: { salt: 'Tuz', basil: 'Fesleğen', cheese: 'Peynir', main: 'Ana kart', wall: 'Duvarda', lost: 'kayboldu!', choose: 'bir insan seçer', salty: 'Çok tuzlu!', mon: 'Pzt', tue: 'Sal', yesterday: 'Dün', today: 'Bugün', joined: 'Birleşti', taste: 'Tadı', server: 'Sunucu', folder: 'pizza-app' },
-} satisfies Record<Lang, Record<string, string>>
 type Words = (typeof words)[Lang]
 
 const RED = color.sauce
@@ -162,7 +161,7 @@ function RecipeCard({ x, y, card, from = card, tone, opacity = 1, unsure, good =
         return (
           <g key={line}>
             {(changed || open) && <rect x={7} y={lineY - 23} width={146} height={32} rx={5} fill={open ? RED : color.cheese} />}
-            <text x={14} y={lineY} fontSize={21} fontWeight={changed || open ? 750 : 550} fill={open ? '#fff' : color.ink}>{w[line]}</text>
+            <text x={14} y={lineY} fontSize={fitSize(w[line] as string, 21, 126 - textWidth(open ? '?' : String(amount(card, line)), 23))} fontWeight={changed || open ? 750 : 550} fill={open ? '#fff' : color.ink}>{w[line]}</text>
             <text x={147} y={lineY} fontSize={21} fontWeight={750} textAnchor="end" fill={open ? '#fff' : color.ink}>{open ? '?' : amount(card, line)}</text>
           </g>
         )

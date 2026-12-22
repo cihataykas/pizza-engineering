@@ -30,4 +30,4 @@ export const color = {
  */
 export const orderColor = ['#d8412f', '#2b8a57', '#d9930d'] as const
 
-export const minutes: Text = { en: 'min', tr: 'dk' }
+export const minutes: Text = { en: 'min', tr: 'dk', zh: '分', hi: 'मिनट', es: 'min', ar: 'د', fr: 'min', pt: 'min', de: 'Min.', ja: '分' }

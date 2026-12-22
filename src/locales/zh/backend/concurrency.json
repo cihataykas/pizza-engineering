@@ -1,0 +1,49 @@
+{
+  "question": "一位厨师怎么应付三份订单？",
+  "code": [
+    "一个一个来",
+    "concurrent：穿插着来"
+  ],
+  "chapters": [
+    "一个一个来",
+    "把等待的时间用起来",
+    "它真正的名字",
+    "到了电脑里",
+    "披萨比喻不灵的地方"
+  ],
+  "lines": {
+    "open": "晚饭时间到了。有三份订单，只有一位厨师。",
+    "first-prep": "做一个披萨要 2 分钟，烤要 6 分钟。",
+    "first-bake": "第一个披萨进了烤炉。厨师就站在那里干等。",
+    "the-rest": "第二个披萨也是这样，第三个还是这样。",
+    "slow-total": "三个披萨用了 24 分钟，其中 18 分钟，厨师只是在等。",
+    "again": "我们再来一次。还是这位厨师，还是这个烤炉。",
+    "overlap": "第一个披萨在烤的时候，厨师就做第二个。",
+    "overlap-more": "前两个还在烤，厨师又做起了第三个。",
+    "come-out": "然后，披萨一个接一个地出炉了。",
+    "fast-total": "这次只用了 12 分钟。时间少了一半，厨师还是只有一位。",
+    "name": "这就叫 concurrency，也叫并发：几件事来回切换，一起往前走。",
+    "one-pair-of-hands": "厨师手上还是一次只做一个披萨，其他的都在烤炉里。",
+    "parallel": "两位厨师同时做两个披萨，那是另一回事，叫 parallelism，也就是并行。",
+    "mapping": "在 backend 里，订单是 request，厨师是 thread，烤炉是 database。",
+    "no-idle": "database 还在准备答案的时候，thread 可以先去处理别的 request。",
+    "speed": "厨师换个活儿得走几步路。电脑一秒钟能切换几千次。",
+    "limit": "烤炉也会塞满。一下子来太多 request，database 会变慢，大家都得等。",
+    "recap": "一句话总结 concurrency：一件事在等，就先推进另一件。"
+  },
+  "words": {
+    "cook": "厨师",
+    "oven": "烤炉",
+    "cook1": "厨师 1",
+    "cook2": "厨师 2",
+    "wait": "干等",
+    "saved": "省了 12 分钟",
+    "request": "request",
+    "thread": "thread",
+    "database": "database",
+    "databaseRow": "Database",
+    "oneByOne": "一个一个来",
+    "usual": "平时",
+    "switches": "切换次数"
+  }
+}

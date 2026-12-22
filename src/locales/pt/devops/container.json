@@ -1,0 +1,37 @@
+{
+  "question": "Dá para colocar a cozinha numa caixa?",
+  "code": [
+    "O que vai na caixa"
+  ],
+  "chapters": [
+    "Aqui funciona",
+    "Embale a cozinha inteira",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Na nossa cozinha, esta receita sempre sai perfeita.",
+    "send": "A gente manda a receita para a outra pizzaria. Eles seguem cada linha.",
+    "burnt": "Queimou! O forno deles é mais quente, e a farinha é diferente.",
+    "excuse": "Nosso chef diz: “Mas na minha cozinha funciona!”",
+    "box": "Então a gente embala mais do que a receita. A farinha, a forma e o forno vão junto.",
+    "ship": "A caixa viaja até a outra pizzaria e é aberta lá. Sai a mesma pizza!",
+    "many": "Precisamos de dez pizzarias? Então mandamos dez cópias da caixa.",
+    "name": "Essa caixa se chama container: um app embalado com tudo de que ele precisa.",
+    "image": "O pacote guardado na prateleira é uma image. Quando você abre e roda, vira um container.",
+    "shared": "Não tem um forno de verdade lá dentro. Os containers dividem o kernel do computador onde rodam.",
+    "light": "É por isso que eles são pequenos e ligam em segundos.",
+    "recap": "Container em uma frase: embale uma vez e rode igual em qualquer lugar."
+  },
+  "words": {
+    "ours": "Nossa pizzaria",
+    "theirs": "Outra pizzaria",
+    "excuse": "Mas na minha cozinha\nfunciona!",
+    "recipe": "receita",
+    "flour": "farinha",
+    "oven": "forno",
+    "pan": "forma",
+    "kernel": "o kernel do computador",
+    "app": "app"
+  }
+}

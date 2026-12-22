@@ -1,0 +1,43 @@
+{
+  "question": "Qui te dit que la pizza est prête ?",
+  "code": [
+    "Donner son adresse, puis attendre"
+  ],
+  "chapters": [
+    "Elle est déjà prête ?",
+    "Laisse la pizzeria te prévenir",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "La pizza prend du temps, alors le client va attendre sous un arbre.",
+    "ask": "Chaque minute, il revient demander : elle est prête ? Pas encore !",
+    "tired": "Quatre trajets, et seul le dernier a servi à quelque chose. Ça fait beaucoup de marche.",
+    "address": "Cette fois, le client laisse une adresse et reste sous son arbre.",
+    "ring": "Quand la pizza est prête, un messager arrive et sonne une cloche. Un seul trajet suffit.",
+    "name": "C’est une push notification. Le serveur envoie la nouvelle, l’appli n’a pas besoin de demander.",
+    "service": "Le messager est un service d’Apple ou de Google. Il garde une ligne ouverte vers chaque téléphone.",
+    "token": "L’adresse s’appelle un token. Elle appartient à une appli sur un téléphone, et elle peut changer.",
+    "maybe": "Une cloche sonne toujours. Une notification peut être en retard, désactivée, ou ne jamais arriver.",
+    "truth": "Le message n’est donc qu’un indice. Quand l’appli s’ouvre, elle demande la vérité au serveur.",
+    "recap": "Push notification en une phrase : ne demande pas sans arrêt, laisse une adresse et reçois un message."
+  },
+  "words": {
+    "ready": "Prête ?",
+    "not": "Pas encore !",
+    "yes": "Prête !",
+    "asks": "Trajets",
+    "truck": "Camion",
+    "messenger": "Messager",
+    "guest": "Client",
+    "message": "Pizza prête",
+    "server": "Serveur",
+    "service": "Apple / Google",
+    "phone": "Téléphone",
+    "late": "retard",
+    "off": "désactivée",
+    "lost": "perdue",
+    "truth": "C’est vrai ?",
+    "ok": "Oui, prête"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "question": "¿Quién te avisa de que la pizza está lista?",
+  "code": [
+    "Da tu dirección y espera"
+  ],
+  "chapters": [
+    "¿Ya está lista?",
+    "Que te avisen ellos",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "La pizza va a tardar, así que la clienta espera debajo de un árbol.",
+    "ask": "Cada minuto vuelve a preguntar: ¿ya está? ¡Todavía no!",
+    "tired": "Cuatro viajes, y solo sirvió el último. Eso es mucho caminar.",
+    "address": "Esta vez, la clienta deja una dirección y se queda debajo del árbol.",
+    "ring": "Cuando la pizza está lista, viene una mensajera y toca el timbre. Con un viaje basta.",
+    "name": "Esto es una push notification. El servidor manda el aviso, y la app no tiene que preguntar.",
+    "service": "La mensajera es un servicio de Apple o Google. Mantiene una línea abierta con cada teléfono.",
+    "token": "La dirección se llama token. Es de una app en un teléfono concreto, y puede cambiar.",
+    "maybe": "Un timbre suena siempre. Una notification puede llegar tarde, estar desactivada o perderse.",
+    "truth": "Así que el mensaje es solo una pista. Al abrirse, la app le pregunta la verdad al servidor.",
+    "recap": "Push notification en una frase: no preguntes a cada rato, deja tu dirección y te avisan."
+  },
+  "words": {
+    "ready": "¿Ya está?",
+    "not": "¡Aún no!",
+    "yes": "¡Sí!",
+    "asks": "Viajes",
+    "truck": "Camión",
+    "messenger": "Mensajera",
+    "guest": "Clienta",
+    "message": "Pizza lista",
+    "server": "Servidor",
+    "service": "Apple / Google",
+    "phone": "Teléfono",
+    "late": "tarde",
+    "off": "desactivada",
+    "lost": "perdida",
+    "truth": "¿Es verdad?",
+    "ok": "Sí, lista"
+  }
+}

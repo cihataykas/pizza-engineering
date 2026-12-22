@@ -1,0 +1,36 @@
+{
+  "question": "Pourquoi dessiner la carte du menu une seule fois ?",
+  "code": [
+    "Une carte, utilisée deux fois"
+  ],
+  "chapters": [
+    "Carte après carte",
+    "Fabrique un pochoir",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Le patron fait des cartes de menu pour la vitrine.",
+    "first": "Chaque carte a besoin d’un cadre, d’une image, d’un nom et d’un prix.",
+    "rest": "Avec cinq cartes, ça fait 20 choses à dessiner à la main.",
+    "round": "Et maintenant, le patron veut des étiquettes rondes. Il faut corriger chaque carte.",
+    "missed": "Et c’est facile d’en oublier une. Les cartes ne vont plus ensemble.",
+    "stencil": "Alors le patron fabrique un pochoir et laisse en blanc ce qui change.",
+    "stamp": "On remplit le nom et le prix, et la carte est prête. Puis la suivante.",
+    "change": "Pour des étiquettes rondes, change le pochoir une fois. Toutes les cartes suivent.",
+    "name": "En frontend, ce pochoir s’appelle un component. Tu l’écris une fois et tu t’en sers souvent.",
+    "props": "Les valeurs qui remplissent les blancs s’appellent des props.",
+    "nesting": "Un component peut en contenir d’autres : le menu contient des cartes, la carte contient une étiquette.",
+    "alive": "Une carte imprimée ne change plus. Un component reste vivant : il se met à jour quand ses props changent.",
+    "recap": "Component en une phrase : construis un morceau une fois, puis réutilise-le."
+  },
+  "words": {
+    "hand": "À la main",
+    "fixes": "Retouches",
+    "round": "Rondes,\nplutôt !",
+    "stencil": "Pochoir",
+    "name": "nom",
+    "price": "prix",
+    "props": "props"
+  }
+}

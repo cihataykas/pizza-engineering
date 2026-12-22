@@ -1,0 +1,39 @@
+{
+  "question": "Qui reçoit la nouvelle recette en premier ?",
+  "code": [
+    "Une nouvelle version, étape par étape"
+  ],
+  "chapters": [
+    "Tout le monde d’un coup",
+    "Une table d’abord",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Le chef a une nouvelle sauce. Ce soir, les 10 tables la reçoivent.",
+    "salty": "Elle est beaucoup trop salée. Et voilà 10 tables déçues.",
+    "one": "On recommence. Cette fois, seule 1 table goûte la nouvelle sauce.",
+    "watch": "Les 9 autres gardent l’ancienne, et on observe bien la première table.",
+    "back": "Trop salé ! On remet l’ancienne sauce. Seule 1 table a été déçue.",
+    "grow": "On corrige le sel et on réessaie : d’abord 1 table, puis 5, puis les 10.",
+    "name": "Essayer d’abord avec quelques personnes, c’est une canary release. Revenir en arrière, c’est un rollback.",
+    "bird": "Canary, c’est le canari. Les mineurs en emportaient un : il sentait le mauvais air avant eux.",
+    "measure": "Un client sent le sel tout de suite. Un logiciel peut rater en silence, alors il faut compter les erreurs.",
+    "data": "L’ancien code revient en une minute. Les données modifiées, pas toujours : prévois ça d’abord.",
+    "recap": "En une phrase : essaie avec peu de monde, observe, et sois prêt à revenir en arrière."
+  },
+  "words": {
+    "old": "avant",
+    "fresh": "après",
+    "salty": "Trop salé !",
+    "good": "Miam !",
+    "sauce": "Sauce neuve",
+    "sad": "Déçus",
+    "errors": "Erreurs",
+    "code": "Code",
+    "data": "Data",
+    "oldV": "version 1",
+    "newV": "version 2",
+    "watch": "on observe"
+  }
+}

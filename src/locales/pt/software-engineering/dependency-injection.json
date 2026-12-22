@@ -1,0 +1,49 @@
+{
+  "question": "Quem traz um forno para o chef?",
+  "code": [
+    "Entregue um forno ao chef"
+  ],
+  "chapters": [
+    "O forno embutido",
+    "Traga de fora",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Este chef primeiro constrói um forno a lenha, grudado no balcão. É sempre o mesmo.",
+    "stuck": "Agora a gente compra um forno elétrico. Mas, para usar, tem que quebrar o balcão inteiro.",
+    "hand": "Então vamos inverter. O chef só diz: preciso de um forno. E alguém traz.",
+    "swap": "Hoje a lenha, amanhã elétrico. O chef trabalha exatamente do mesmo jeito.",
+    "toy": "E para treinar, a gente traz um forno de brinquedo. É seguro e fica pronto na hora.",
+    "name": "Isso se chama dependency injection. O forno é a dependency. Entregar o forno é a injection.",
+    "test": "Quem programa adora isso para fazer testes. Entra um banco falso, e nenhum dinheiro real se mexe.",
+    "who": "Na pizzaria, pessoas carregam o forno. Num programa, um lugar só, no início, entrega todas as peças.",
+    "shape": "Toda peça tem que encaixar: a mesma porta, o mesmo botão. No código, esse formato é uma interface.",
+    "real": "E um forno de brinquedo não prova tudo. Asse uma pizza de verdade antes de abrir.",
+    "recap": "Dependency injection em uma frase: não construa o que você precisa, deixe que entreguem a você."
+  },
+  "words": {
+    "built": "Fui eu\nque fiz!",
+    "stuck": "Está grudado\nem mim!",
+    "need": "Preciso de\num forno.",
+    "ding": "Plim!\nPronto!",
+    "raw": "Ainda\ncrua…",
+    "yum": "Isso sim\né pizza!",
+    "cook": "chef",
+    "brick": "forno a lenha",
+    "electric": "forno elétrico",
+    "toy": "de brinquedo",
+    "fire": "fogueira",
+    "any": "um forno?",
+    "pay": "pagamento",
+    "bank": "banco real",
+    "fake": "banco falso",
+    "start": "início",
+    "oven": "forno",
+    "bankShort": "banco",
+    "mail": "e-mail",
+    "news": "avisos",
+    "practice": "rápido e seguro",
+    "truth": "o sabor real"
+  }
+}

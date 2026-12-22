@@ -1,0 +1,40 @@
+{
+  "question": "Quand apporter les dix pizzas suivantes ?",
+  "code": [
+    "En charger plus vers la fin"
+  ],
+  "chapters": [
+    "Un très long menu",
+    "Regarde où il en est",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Cette pizzeria a 60 pizzas. Un client veut toutes les regarder.",
+    "all": "Apporter les 60 cartes d’un coup ? Le client attend longtemps et n’en lit que 10.",
+    "pages": "Ou alors 10 à la fois, avec un bouton : suivant, suivant, suivant. Ça coupe la lecture.",
+    "near": "Observons plutôt le client. Quand il approche de la fin, on apporte les 10 suivantes.",
+    "smooth": "Le client continue de lire. Les nouvelles cartes arrivent juste à temps.",
+    "name": "C’est l’infinite loading. Beaucoup de gens disent aussi infinite scroll.",
+    "once": "Demande une seule fois. Pendant que les 10 suivantes sont en route, ne les redemande pas.",
+    "late": "Et si elles sont en retard, montre que quelque chose arrive.",
+    "footer": "Un menu en papier a un bas de page. Ici, l’adresse de la pizzeria s’éloigne sans cesse du client.",
+    "end": "Alors donne une fin à la liste, et dis-le clairement : c’est tout, tu as vu les 60.",
+    "recap": "Infinite loading en une phrase : apporte la suite juste avant qu’on en ait besoin."
+  },
+  "words": {
+    "long": "Vous avez\nquoi ?",
+    "wait": "J’attends\nencore…",
+    "next": "Suivant",
+    "cards": "Cartes",
+    "read": "Lues",
+    "asked": "Demandé",
+    "times": "×",
+    "coming": "en route",
+    "quiet": "en attente",
+    "street": "5 rue des Pizzas",
+    "all": "C’est tout : 60",
+    "end": "C’est tout : 60",
+    "window": "vitrine"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "question": "Como um chef só dá conta de três pedidos?",
+  "code": [
+    "Um de cada vez",
+    "Concurrent"
+  ],
+  "chapters": [
+    "Um de cada vez",
+    "Aproveite a espera",
+    "O nome de verdade",
+    "Dentro do computador",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "É hora do jantar. São três pedidos e um chef só.",
+    "first-prep": "Montar uma pizza leva 2 minutos. Assar leva 6.",
+    "first-bake": "A primeira pizza entra no forno. O chef fica ali parado, esperando.",
+    "the-rest": "Com a segunda pizza é a mesma coisa. E com a terceira também.",
+    "slow-total": "Três pizzas levaram 24 minutos. Em 18 deles, o chef só esperou.",
+    "again": "Vamos tentar de novo, com o mesmo chef e o mesmo forno.",
+    "overlap": "Enquanto a primeira pizza assa, o chef monta a segunda.",
+    "overlap-more": "Enquanto essas duas assam, ele monta a terceira.",
+    "come-out": "Depois as pizzas vão saindo, uma atrás da outra.",
+    "fast-total": "Desta vez levou 12 minutos. É metade do tempo, sem nenhum chef a mais.",
+    "name": "Isso se chama concurrency: tocar vários trabalhos juntos, trocando de um para o outro.",
+    "one-pair-of-hands": "O chef continua montando uma pizza por vez. As outras estão no forno.",
+    "parallel": "Dois chefs montando duas pizzas no mesmo instante já é outra coisa: parallelism.",
+    "mapping": "No backend, os pedidos são requests, o chef é uma thread e o forno é o database.",
+    "no-idle": "Enquanto o database prepara uma resposta, a thread pode começar outro request.",
+    "speed": "O chef precisa andar para trocar de tarefa. O computador troca milhares de vezes por segundo.",
+    "limit": "E forno também enche. Requests demais de uma vez deixam o database lento para todo mundo.",
+    "recap": "Concurrency em uma frase: enquanto um trabalho espera, adiante outro."
+  },
+  "words": {
+    "cook": "Chef",
+    "oven": "Forno",
+    "cook1": "Chef 1",
+    "cook2": "Chef 2",
+    "wait": "esperando",
+    "saved": "12 min a menos",
+    "request": "request",
+    "thread": "thread",
+    "database": "database",
+    "databaseRow": "Database",
+    "oneByOne": "Um por um",
+    "usual": "normal",
+    "switches": "Trocas"
+  }
+}

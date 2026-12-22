@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import type { Lang } from '../engine/timeline'
+import { inLang, languages, type Lang } from '../engine/language'
 import { catalog, type Entry } from '../episodes/catalog'
 import { ui } from '../i18n'
 import { Pizza } from '../shop/Pizza'
@@ -47,13 +47,18 @@ export function Sidebar({ entry, lang, onLang }: Props) {
         </div>
       </div>
 
-      <div className="langs" role="group" aria-label={t.language}>
-        {(['en', 'tr'] as const).map((code) => (
-          <button key={code} aria-pressed={lang === code} onClick={() => onLang(code)}>
-            {code === 'en' ? 'English' : 'Türkçe'}
-          </button>
-        ))}
-      </div>
+      <label className="langs">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 3A9 9 0 1 0 12.01 3ZM3.5 9H20.5M3.5 15H20.5M12 3Q7.5 7.5 7.5 12T12 21Q16.5 16.5 16.5 12T12 3" />
+        </svg>
+        <select value={lang} aria-label={t.language} onChange={(e) => onLang(e.target.value as Lang)}>
+          {languages.map(({ code, name }) => (
+            <option key={code} value={code} lang={code}>
+              {name}
+            </option>
+          ))}
+        </select>
+      </label>
 
       <nav aria-label={t.episodes} ref={list}>
         {catalog.map((category) => {
@@ -80,7 +85,7 @@ export function Sidebar({ entry, lang, onLang }: Props) {
                         {concept.title}
                         {!concept.episode && <em> {t.soon}</em>}
                       </b>
-                      <span>{concept.question[lang]}</span>
+                      <span>{inLang(concept.question, lang)}</span>
                     </>
                   )
                   return (

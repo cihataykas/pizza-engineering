@@ -1,4 +1,5 @@
-import { clamp, during, ease, mix, ramp, type Lang } from '../../../engine/timeline'
+import type { Lang } from '../../../engine/language'
+import { clamp, during, ease, mix, ramp } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
 import { COUNTER_Y, Flames, Smoke, STAGE } from '../../../shop/Kitchen'
 import { Arrow, Cut, Mark, Node, Plate } from '../../../shop/Labels'
@@ -8,13 +9,9 @@ import { Bench, OvenAt, PlainWall } from '../../../shop/Station'
 import { OrderBook } from '../../../shop/Street'
 import type { SceneProps } from '../../types'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { book: 'Book', copy: 'Copy', other: 'Other street', lost: 'How much may we lose?', back: 'How fast must we be back?', live: 'Live copy', backup: 'Backup', orders: 'orders', day: '1 day', hour: '1 hour', empty: 'empty!' },
-  tr: { book: 'Defter', copy: 'Kopya', other: 'Başka sokak', lost: 'Ne kadarını kaybedebiliriz?', back: 'Ne kadar çabuk dönmeliyiz?', live: 'Canlı kopya', backup: 'Backup', orders: 'sipariş', day: '1 gün', hour: '1 saat', empty: 'boş!' },
-} satisfies Record<Lang, Record<string, string>>
-
 const BOOK = 660
 const SHELF = { x: 188, y: 262 }
 const SAVED = 9

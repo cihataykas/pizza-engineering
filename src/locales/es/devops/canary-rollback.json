@@ -1,0 +1,39 @@
+{
+  "question": "¿Quién recibe primero la receta nueva?",
+  "code": [
+    "La versión nueva, paso a paso"
+  ],
+  "chapters": [
+    "Todos a la vez",
+    "Primero una mesa",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "El chef tiene una salsa nueva. Esta noche la reciben las 10 mesas.",
+    "salty": "Está saladísima. Ahora hay 10 mesas tristes.",
+    "one": "Volvamos a empezar. Esta vez, solo 1 mesa prueba la salsa nueva.",
+    "watch": "Las otras 9 siguen con la vieja, y observamos bien la primera mesa.",
+    "back": "¡Muy salada! Traemos de vuelta la salsa vieja. Solo hubo 1 mesa triste.",
+    "grow": "Arreglamos la sal y probamos otra vez: primero 1 mesa, luego 5 y luego las 10.",
+    "name": "Probar primero con unos pocos es un canary release. Volver atrás es un rollback.",
+    "bird": "Los mineros llevaban un canario a la mina. El pajarito notaba antes el aire malo.",
+    "measure": "Un cliente nota la sal al instante. El software puede fallar en silencio: cuenta los errores.",
+    "data": "El código viejo vuelve en un minuto. Los datos cambiados quizá no, así que planéalo antes.",
+    "recap": "En una frase: prueba con pocos, observa y prepárate para volver atrás."
+  },
+  "words": {
+    "old": "vieja",
+    "fresh": "nueva",
+    "salty": "¡Muy salada!",
+    "good": "¡Rica!",
+    "sauce": "Salsa nueva",
+    "sad": "Tristes",
+    "errors": "Errores",
+    "code": "Código",
+    "data": "Datos",
+    "oldV": "versión vieja",
+    "newV": "versión nueva",
+    "watch": "observamos"
+  }
+}

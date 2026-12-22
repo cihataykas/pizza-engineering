@@ -1,0 +1,43 @@
+{
+  "question": "Und wenn wir gar nicht mehr auflegen?",
+  "code": [
+    "Eine Leitung öffnen und offen lassen"
+  ],
+  "chapters": [
+    "Anrufen, fragen, auflegen",
+    "Bleib dran",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Der Kellner fragt die Küche am Telefon. Für jede Frage muss er neu anrufen.",
+    "dial": "Wählen, fragen, zuhören, auflegen. Und dann alles wieder von vorn.",
+    "late": "Und die Küche kann nur antworten. Diese Pizza ist fertig, aber keiner ruft an.",
+    "stay": "Also ruft der Kellner einmal an und legt nicht auf. Die Leitung bleibt offen.",
+    "both": "Jetzt können beide Seiten jederzeit reden. Keiner muss auf eine Frage warten.",
+    "name": "Das heißt WebSocket: eine offene Verbindung, die in beide Richtungen geht.",
+    "upgrade": "Am Anfang steht ein normaler HTTP-Request. Dann machen beide Seiten ab: Die Leitung bleibt offen.",
+    "where": "Chat-Apps machen das so. Eine neue Nachricht ist einfach da, und du musst nie neu laden.",
+    "drop": "Am Telefon hörst du, wenn die Leitung abbricht. Ein Programm muss einen Ping schicken, um es zu merken.",
+    "cost": "Jede offene Leitung braucht auch Speicher auf dem Server. Eine Seite, die sich selten ändert, braucht keine.",
+    "recap": "WebSocket in einem Satz: Ruf einmal an, dann können beide Seiten reden."
+  },
+  "words": {
+    "q": "Suppe fertig?",
+    "a": "Noch nicht",
+    "tell": "Sie ist\nfertig…",
+    "olives": "Tisch 4:\nohne Oliven!",
+    "napoli": "Napoli\nist fertig!",
+    "table": "Noch eine\nfür Tisch 2!",
+    "oven": "Ofen ist\nfrei!",
+    "waiter": "Kellner",
+    "kitchen": "Küche",
+    "off": "Hallo?",
+    "page": "Über uns",
+    "once": "ein Request",
+    "keep": "Lassen wir die Leitung offen?",
+    "sure": "Ja, ich bleibe dran",
+    "hungry": "Heute Pizza?",
+    "yes": "Ja!"
+  }
+}

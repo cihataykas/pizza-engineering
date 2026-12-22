@@ -1,4 +1,5 @@
-import { clamp, during, ease, ramp, type Lang } from '../../../engine/timeline'
+import { formatNumber, type Lang } from '../../../engine/language'
+import { clamp, during, ease, ramp } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
 import { Arrow, Bubble, Cut, Mark, Node, Plate, Tally } from '../../../shop/Labels'
 import { color } from '../../../shop/palette'
@@ -7,13 +8,10 @@ import { PlainWall } from '../../../shop/Station'
 import { OrderBook } from '../../../shop/Street'
 import type { SceneProps } from '../../types'
 import { script } from './script'
+import { words } from './words'
 import { guests, mostLooks, search, TARGET } from './search'
 
 const { at } = script
-const words = {
-  en: { ask: "I'm Mia B.\nAm I in it?", look: 'Look', left: 'names left', one: 'name left', after: 'After Leo!', yes: 'Welcome,\nMia!', wow: 'Only 20?', names: 'names', looks: 'looks', sorted: 'sorted', mixed: 'mixed up', name: 'name', index: 'sorted index', row: 'guest card', you: 'you', computer: 'computer', of: 'of' },
-  tr: { ask: 'Ben Mia B.\nListede miyim?', look: 'Bakış', left: 'isim kaldı', one: 'isim kaldı', after: 'Leo’dan sonra!', yes: 'Hoş geldin\nMia!', wow: 'Sadece 20 mi?', names: 'isim', looks: 'bakış', sorted: 'sıralı', mixed: 'karışık', name: 'isim', index: 'sıralı index', row: 'müşteri kartı', you: 'sen', computer: 'bilgisayar', of: '/' },
-} satisfies Record<Lang, Record<string, string>>
 type Words = (typeof words)[Lang]
 
 const looks = search(guests, TARGET)
@@ -27,7 +25,6 @@ const FOUND = moments[looks.length - 1]!
 /** How long it takes to see which half goes. */
 const verdict = (i: number) => (i === 0 ? at('half') + 0.4 : moments[i]! + 0.7)
 
-const number = (n: number, lang: Lang) => n.toLocaleString(lang === 'tr' ? 'tr-TR' : 'en-US')
 const readAt = (time: number) => Math.max(0, Math.floor((time - at('slow') - 0.4) * 9))
 /** The same names in a useless order. 337 shares no factor with 1,000. */
 const shuffled = (i: number) => guests[(i * 337 + 121) % guests.length]!
@@ -172,15 +169,15 @@ function Range({ time, w, lang, step }: { time: number; w: Words; lang: Lang; st
   return (
     <g>
       <text x={40} y={404} fontSize={27} fontWeight={700} fill={color.ink}>
-        {look ? `${w.look} ${step + 1}` : read > 0 ? `${w.look} ${read}` : `${number(guests.length, lang)} ${w.names}`}
+        {look ? `${w.look} ${step + 1}` : read > 0 ? `${w.look} ${read}` : `${formatNumber(guests.length, lang)} ${w.names}`}
       </text>
-      {look && <text x={920} y={404} fontSize={27} fontWeight={700} textAnchor="end" fill={color.counter}>{number(count, lang)} {count === 1 ? w.one : w.left}</text>}
+      {look && <text x={920} y={404} fontSize={27} fontWeight={700} textAnchor="end" fill={color.counter}>{formatNumber(count, lang)} {count === 1 ? w.one : w.left}</text>}
       <rect x={STRIP.x} y={424} width={STRIP.width} height={36} rx={6} fill={color.track} stroke={color.muted} strokeWidth={2} strokeDasharray="5 5" />
       <rect x={x} y={424} width={width} height={36} rx={Math.min(6, width / 2)} fill={step === looks.length - 1 ? color.leaf : color.counter} />
       {read > 0 && <rect x={STRIP.x} y={424} width={Math.max(4, stripX(read) - STRIP.x)} height={36} rx={2} fill={color.sauce} />}
       {look && <path d={`M${stripX(look.middle + 0.5)} 428L${stripX(look.middle + 0.5) - 11} 412H${stripX(look.middle + 0.5) + 11}Z`} fill={color.sauce} stroke="#fff" strokeWidth={2} />}
       {looks.map((l, i) => (
-        <Node key={i} x={83 + i * 88.2} y={498} width={80} height={46} size={23} text={i <= step ? number(l.left, lang) : ''}
+        <Node key={i} x={83 + i * 88.2} y={498} width={80} height={46} size={23} text={i <= step ? formatNumber(l.left, lang) : ''}
           fill={i === step ? color.cheese : i < step ? '#d6e6e0' : color.track} opacity={reading ? 0.45 : 1} />
       ))}
     </g>
@@ -196,7 +193,7 @@ function Million({ time, w, lang }: { time: number; w: Words; lang: Lang }) {
         const done = clamp((time - start - 0.4 - i * 1.8) / 2) * most
         return (
           <g key={count}>
-            <RowLabel y={427 + i * 66}>{`${number(count, lang)} ${w.names}`}</RowLabel>
+            <RowLabel y={427 + i * 66}>{`${formatNumber(count, lang)} ${w.names}`}</RowLabel>
             <Tally x={282} y={406 + i * 66} total={20} done={done} size={22} gap={4} fill={i ? color.leaf : color.counter} />
             <text x={932} y={427 + i * 66} fontSize={25} fontWeight={700} textAnchor="end" fill={color.ink} opacity={done >= most ? 1 : 0}>{most} {w.looks}</text>
           </g>

@@ -1,0 +1,51 @@
+{
+  "question": "Como achar um casaco no meio de 500?",
+  "code": [
+    "De um nome a um gancho"
+  ],
+  "chapters": [
+    "500 casacos",
+    "Some as letras",
+    "Dois casacos, um gancho",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "São 500 casacos pendurados na porta. Ada quer o dela, então a gente olha um por um.",
+    "idea": "E se o próprio nome pudesse dizer qual é o gancho?",
+    "sum": "Dê um número a cada letra e some tudo. Ada é 1, 4 e 1. Isso dá 6: gancho 6.",
+    "digit": "Leo dá 32. Só temos dez ganchos, então a gente fica com o dígito final: gancho 2.",
+    "find": "Ada volta. A gente faz a mesma conta, dá 6 de novo, e vai direto no casaco dela.",
+    "crash": "Agora chega o Efe. 5, 6 e 5 dão 16. É o gancho 6 de novo, e ele está ocupado!",
+    "share": "Sem problema: os dois ficam ali, com etiquetas de nome. A gente olha dois casacos, não 500.",
+    "name": "Isso é um hash map. O nome é a key, o casaco é o value, e a nossa regra é a hash function.",
+    "computer": "O computador usa isso o dia todo. Entra um nome de usuário e sai o perfil certo, sem procurar.",
+    "grow": "Quando muita gente divide um gancho, fica lento. Aí o hash map põe mais ganchos e dá um lugar novo a todos.",
+    "sorted": "E os ganchos não ficam em ordem alfabética. Para isso, você precisa de uma lista ordenada.",
+    "recap": "Hash map em uma frase: o nome diz onde olhar, e você nunca precisa procurar."
+  },
+  "words": {
+    "mine": "Meu casaco,\npor favor!",
+    "checked": "Casacos vistos",
+    "which": "Qual\ngancho?",
+    "hook": "gancho",
+    "last": "dígito final",
+    "back": "Voltei!",
+    "taken": "Está\nocupado!",
+    "thanks": "Valeu!",
+    "key": "key",
+    "value": "value",
+    "rule": "hash function",
+    "coat": "casaco",
+    "profile": "perfil",
+    "user": "Nome de usuário",
+    "most": "Máximo num gancho",
+    "hooks": "ganchos",
+    "order": "Nos ganchos",
+    "abc": "De A a Z",
+    "look": "Olhar 2 casacos",
+    "name": "nome",
+    "never": "sem busca",
+    "found": "Achou"
+  }
+}

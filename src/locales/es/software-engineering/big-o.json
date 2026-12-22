@@ -1,0 +1,59 @@
+{
+  "question": "¿Y si 10 clientes se vuelven 1.000?",
+  "code": [
+    "Cuatro tareas, cuatro formas de crecer"
+  ],
+  "chapters": [
+    "De 10 clientes a 1.000",
+    "Cuatro tareas en la pizzería",
+    "Un solo gráfico",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Con 10 clientes es fácil. Pero ¿y si vienen 1.000? ¿Qué tareas siguen pequeñas y cuáles explotan?",
+    "bell": "Tarea uno: tocar el timbre. Un toque basta para 10 clientes, y también para 1.000.",
+    "book": "Tarea dos: buscar un nombre en un libro ordenado. Abre el medio, quita la mitad, repite. 1.000 nombres, solo 10 miradas.",
+    "slice": "Tarea tres: dar un trozo a cada cliente. 1.000 clientes, 1.000 trozos.",
+    "shake": "Tarea cuatro: todos se dan la mano con todos. 10 clientes son 45 saludos. ¡1.000 son casi medio millón!",
+    "chart": "Ahora, que venga más gente. Una línea se dispara, otra sube con la gente y dos se quedan casi en el suelo.",
+    "name": "Esto se llama Big O. Dice cuánto crece el trabajo cuando crece la gente.",
+    "words": "La n es el número de clientes. El trabajo puede seguir igual, casi no crecer, crecer a la par o explotar.",
+    "sort": "Una forma simple de ordenar una lista compara cada nombre con todos los demás. Son los saludos otra vez.",
+    "seconds": "Big O habla de crecimiento, no de segundos. Hasta una computadora 10 veces más veloz acaba atascada.",
+    "few": "Pero con pocos clientes, las cuatro son pequeñas. Una forma simple y lenta va muy bien.",
+    "recap": "Big O en una frase: si hay más de todo, ¿cuánto más trabajo es?"
+  },
+  "words": {
+    "guests": "clientes",
+    "easy": "¡Fácil!",
+    "what": "¿Y si vienen\n1.000?",
+    "bell": "Tocar el timbre",
+    "book": "Buscar nombre",
+    "slice": "Repartir trozos",
+    "shake": "Dar la mano",
+    "look": "Mirada",
+    "left": "nombres",
+    "one": "1 nombre",
+    "axis": "Clientes",
+    "ring": "toque",
+    "rings": "toques",
+    "looks": "miradas",
+    "slices": "trozos",
+    "shakes": "saludos",
+    "work": "Pasos",
+    "same": "sigue igual",
+    "hardly": "casi no crece",
+    "along": "crece a la par",
+    "explodes": "explota",
+    "more": "100 veces más clientes",
+    "m0": "lo mismo",
+    "m1": "solo 6 miradas más",
+    "m2": "100 veces el trabajo",
+    "m3": "11.100 veces el trabajo",
+    "faster": "10 veces más veloz",
+    "pairs": "comparaciones",
+    "names": "nombres",
+    "list": "NOMBRES",
+    "few": "Las 4 son pequeñas"
+  }
+}

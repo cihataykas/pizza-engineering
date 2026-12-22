@@ -1,0 +1,41 @@
+{
+  "question": "Faut-il apporter tous les menus avant d’ouvrir ?",
+  "code": [
+    "Le charger quand on le montre"
+  ],
+  "chapters": [
+    "Tout d’un coup",
+    "Apporte-le quand il faut",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "C’est le matin, et le premier client attend. Le guichet est encore fermé.",
+    "heavy": "Le patron apporte d’abord 6 cartons : menu, desserts, boissons et plus encore. Ça prend 6 secondes.",
+    "waste": "Mais le client veut juste voir le menu. Cinq cartons restent fermés.",
+    "first": "Alors n’apporte d’abord que le menu. Le guichet ouvre maintenant après 1 seconde.",
+    "ask": "Quand un client demande un dessert, le patron apporte juste ce carton. Ça prend 1 seconde de plus.",
+    "again": "Le client suivant n’attend pas. Les desserts sont déjà là.",
+    "name": "C’est le lazy loading : ne charger une partie que quand quelqu’un en a besoin.",
+    "split": "Pour ça, on découpe l’appli en petits fichiers. C’est le code splitting.",
+    "early": "Mais ne sois pas trop paresseux. Ce que tout le monde voit en premier doit arriver tout de suite.",
+    "near": "Le patron ne lit pas dans les pensées. Une page peut commencer à charger quand la souris approche du bouton.",
+    "recap": "Lazy loading en une phrase : ne porte pas ce que personne n’a demandé."
+  },
+  "words": {
+    "closed": "Fermé",
+    "wait": "Vous ouvrez\nquand ?",
+    "want": "Un dessert,\nmerci !",
+    "carries": "Apporte",
+    "open": "Guichet",
+    "isOpen": "ouvert",
+    "sec": "s",
+    "desserts": "Desserts",
+    "menu": "menu",
+    "now": "d’abord",
+    "later": "après",
+    "click": "clic",
+    "loading": "chargement",
+    "ready": "prêt"
+  }
+}

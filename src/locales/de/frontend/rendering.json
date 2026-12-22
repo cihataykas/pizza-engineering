@@ -1,0 +1,32 @@
+{
+  "question": "Müssen wir das ganze Schaufenster neu bemalen?",
+  "code": [
+    "Eine Liste mit Namensschildern"
+  ],
+  "chapters": [
+    "Alles noch mal malen",
+    "Erst eine Skizze",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Zwölf Preise sind auf das Schaufenster gemalt.",
+    "change": "Heute ändert sich nur einer davon: Aus 90 wird 100.",
+    "wipe": "Die Chefin wischt das ganze Fenster ab und fängt von vorn an.",
+    "repaint": "Zwölf Preise werden neu gemalt. Elf davon hatten sich gar nicht geändert.",
+    "sketch": "Es geht auch schlauer. Zeichne das neue Fenster zuerst auf Papier.",
+    "compare": "Dann vergleich es mit der alten Skizze und such den Unterschied.",
+    "patch": "Nur ein Preis ist anders. Also wird auch nur ein Preis gemalt.",
+    "name": "Aus deinen Daten das zu machen, was Leute auf dem Bildschirm sehen, heißt Rendering.",
+    "react": "React arbeitet wie unsere Chefin. Es macht eine neue Skizze, vergleicht und ändert nur, was anders ist.",
+    "keys": "Jede Pizza hat ihren eigenen Key. So findet React sie auch, wenn sich die Reihenfolge ändert.",
+    "cost": "Eine Skizze geht schnell, kostet aber auch Zeit. Bei Tausenden Pizzen dauert sogar das Vergleichen.",
+    "recap": "Gutes Rendering in einem Satz: Ändere nur, was anders ist."
+  },
+  "words": {
+    "painted": "Gemalt",
+    "old": "Alte Skizze",
+    "next": "Neue Skizze",
+    "bubble": "Die hier\nkostet 100"
+  }
+}

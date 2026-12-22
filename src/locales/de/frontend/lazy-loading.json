@@ -1,0 +1,41 @@
+{
+  "question": "Müssen wir alles hereintragen, bevor wir öffnen?",
+  "code": [
+    "Erst laden, wenn man es sieht"
+  ],
+  "chapters": [
+    "Alles auf einmal",
+    "Hol es, wenn es gebraucht wird",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Es ist Morgen, und der erste Gast wartet. Das Fenster ist noch zu.",
+    "heavy": "Die Chefin trägt zuerst 6 Kisten herein: Speisekarte, Nachtisch, Getränke und mehr. Das dauert 6 Sekunden.",
+    "waste": "Aber der Gast will nur die Speisekarte sehen. Fünf Kisten bleiben zu.",
+    "first": "Also holen wir zuerst nur die Speisekarte. Jetzt geht das Fenster schon nach 1 Sekunde auf.",
+    "ask": "Will ein Gast Nachtisch, holt die Chefin genau diese eine Kiste. Das dauert noch mal 1 Sekunde.",
+    "again": "Der nächste Gast muss nicht warten. Der Nachtisch ist schon da.",
+    "name": "Das heißt Lazy Loading: Lade einen Teil erst, wenn ihn jemand braucht.",
+    "split": "Dafür wird die App in kleinere Dateien zerschnitten. Das heißt Code Splitting.",
+    "early": "Lazy heißt faul. Aber sei nicht zu faul: Was alle zuerst sehen, soll auch sofort da sein.",
+    "near": "Die Chefin kann keine Gedanken lesen. Eine Seite kann schon laden, wenn die Maus in die Nähe vom Knopf kommt.",
+    "recap": "Lazy Loading in einem Satz: Schlepp nichts an, was keiner haben wollte."
+  },
+  "words": {
+    "closed": "Zu",
+    "wait": "Wann macht\nihr auf?",
+    "want": "Nachtisch,\nbitte!",
+    "carries": "Schleppt",
+    "open": "Fenster",
+    "isOpen": "offen",
+    "sec": "s",
+    "desserts": "Nachtisch",
+    "menu": "Karte",
+    "now": "sofort",
+    "later": "später",
+    "click": "Klick",
+    "loading": "lädt",
+    "ready": "fertig"
+  }
+}

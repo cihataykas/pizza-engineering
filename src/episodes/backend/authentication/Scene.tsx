@@ -1,8 +1,10 @@
-import { clamp, during, ease, follow, ramp, type Keyframe, type Lang } from '../../../engine/timeline'
+import type { Lang } from '../../../engine/language'
+import { clamp, during, ease, follow, ramp, type Keyframe } from '../../../engine/timeline'
 import { Safe } from '../../../shop/Backroom'
 import { Board, RowLabel } from '../../../shop/Board'
 import { STAGE } from '../../../shop/Kitchen'
 import { Arrow, Bubble, Cut, Mark, Node, Plate } from '../../../shop/Labels'
+import { fitSize } from '../../../shop/measure'
 import { color } from '../../../shop/palette'
 import { Cook, OWNER, Person, WAITER } from '../../../shop/People'
 import { Pizza } from '../../../shop/Pizza'
@@ -10,21 +12,9 @@ import { Paper } from '../../../shop/Props'
 import { Bench, PlainWall } from '../../../shop/Station'
 import type { SceneProps } from '../../types'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: {
-    ask: 'Badge?', none: 'Err…', again: 'Badge again,\nplease', stranger: 'Stranger', waiter: 'Waiter', chef: 'Chef', kitchen: 'Kitchen', recipe: 'Recipe',
-    who: 'Who are you?', may: 'May you?', answer: 'Answer', r0: 'Stranger: enter', r1: 'Waiter: open safe', r2: 'Chef: open safe',
-    request: 'Request', hidden: 'hidden button', still: 'server checks', secret: 'Secret\nsauce',
-  },
-  tr: {
-    ask: 'Kartın?', none: 'Şey…', again: 'Kartını yine\ngöreyim', stranger: 'Yabancı', waiter: 'Garson', chef: 'Şef', kitchen: 'Mutfak', recipe: 'Tarif',
-    who: 'Kimsin?', may: 'İznin var mı?', answer: 'Cevap', r0: 'Yabancı: giriş', r1: 'Garson: kasa', r2: 'Şef: kasa',
-    request: 'İstek', hidden: 'gizli düğme', still: 'server bakar', secret: 'Gizli\nsos',
-  },
-} satisfies Record<Lang, Record<string, string>>
-
 const [HALL, GUARD, DOOR, SAFE] = [160, 268, 346, 806] as const
 const NEAR_SAFE = SAFE - 104
 
@@ -149,7 +139,7 @@ function Recipe({ text, hidden }: { text: string; hidden: boolean }) {
   return (
     <Paper x={-34} y={-112} width={68} height={78}>
       {text.split('\n').map((line, i) => (
-        <text key={line} x={34} y={32 + i * 24} fontSize={20} fontWeight={700} textAnchor="middle" fill={color.sauce}>{line}</text>
+        <text key={line} x={34} y={32 + i * 24} fontSize={fitSize(line, 20, 60)} fontWeight={700} textAnchor="middle" fill={color.sauce}>{line}</text>
       ))}
     </Paper>
   )

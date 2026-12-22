@@ -1,4 +1,5 @@
-import { clamp, during, ease, mix, ramp, type Lang } from '../../../engine/timeline'
+import type { Lang } from '../../../engine/language'
+import { clamp, during, ease, mix, ramp } from '../../../engine/timeline'
 import { Handset } from '../../../shop/Backroom'
 import { Board, RowLabel } from '../../../shop/Board'
 import { COUNTER_Y } from '../../../shop/Kitchen'
@@ -9,13 +10,9 @@ import { Pizza } from '../../../shop/Pizza'
 import { Bench, PlainWall, SteelOven } from '../../../shop/Station'
 import type { SceneProps } from '../../types'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { q: 'Soup ready?', a: 'Not yet', tell: 'It is\nready…', olives: 'Table 4:\nno olives!', napoli: 'Napoli\nis ready!', table: 'One more\nfor table 2!', oven: 'Oven is\nfree!', waiter: 'Waiter', kitchen: 'Kitchen', off: 'Hello?', page: 'About us', once: 'one request', keep: 'Can we keep this line open?', sure: 'Yes, let us keep it', hungry: 'Pizza tonight?', yes: 'Yes!' },
-  tr: { q: 'Çorba hazır mı?', a: 'Daha değil', tell: 'Hazır\nama…', olives: 'Masa 4\nzeytinsiz!', napoli: 'Napoli\nhazır!', table: 'Masa 2’ye\nbir tane daha!', oven: 'Fırın\nboşaldı!', waiter: 'Garson', kitchen: 'Mutfak', off: 'Alo?', page: 'Hakkımızda', once: 'tek istek', keep: 'Bu hattı açık tutalım mı?', sure: 'Olur, açık kalsın', hungry: 'Akşama pizza?', yes: 'Olur!' },
-} satisfies Record<Lang, Record<string, string>>
-
 const [W, K] = [256, 566] as const
 /** One old call: dial, ask, answer, hang up. */
 const CALL = 3

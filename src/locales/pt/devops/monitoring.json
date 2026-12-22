@@ -1,0 +1,39 @@
+{
+  "question": "Como saber se o forno está quente demais?",
+  "code": [
+    "Quando tocar o sino"
+  ],
+  "chapters": [
+    "Ninguém está olhando",
+    "Meça",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "O forno está ligado o dia todo. Ninguém confere a temperatura.",
+    "hotter": "Aos poucos ele vai esquentando. Por fora, parece tudo bem.",
+    "burnt": "Fumaça! A gente só descobre quando a pizza já queimou.",
+    "gauge": "Então a gente pendura um termômetro e anota o número a cada minuto.",
+    "graph": "Os números viram uma linha. Agora dá para ver o problema chegando.",
+    "alarm": "A gente também desenha um limite. Se a linha passa dele, um sino toca antes de queimar.",
+    "name": "Isso se chama monitoring: ficar de olho no sistema enquanto ele funciona.",
+    "words": "Cada número que você acompanha é uma metric. O sino é um alert.",
+    "why": "O sino diz que tem algo errado, mas não diz o porquê. Para isso, você lê os logs.",
+    "noise": "E se o sino toca o dia inteiro à toa, ninguém mais presta atenção.",
+    "recap": "Monitoring em uma frase: descubra o problema antes dos seus clientes."
+  },
+  "words": {
+    "unknown": "Quantos graus? Sei lá.",
+    "limit": "limite",
+    "oven": "Forno",
+    "fix": "Já estou indo!",
+    "again": "De novo?",
+    "lines": [
+      "18:02  porta aberta",
+      "18:04  mais lenha",
+      "18:05  mais lenha",
+      "18:06  mais lenha"
+    ],
+    "wood": "lenha demais"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "question": "¿Hay que pintar de nuevo toda la ventana?",
+  "code": [
+    "Una lista con etiquetas"
+  ],
+  "chapters": [
+    "Pintarlo todo otra vez",
+    "Primero un boceto",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Hay doce precios pintados en la ventana de la pizzería.",
+    "change": "Hoy cambia solo uno de ellos: 90 pasa a ser 100.",
+    "wipe": "El dueño borra toda la ventana y empieza de cero.",
+    "repaint": "Vuelve a pintar doce precios. Once de ellos no habían cambiado nada.",
+    "sketch": "Hay una forma más lista. Primero, dibuja un boceto de la ventana nueva.",
+    "compare": "Luego compáralo con el boceto viejo y busca la diferencia.",
+    "patch": "Solo un precio es distinto, así que solo se pinta un precio.",
+    "name": "Convertir tus datos en lo que la gente ve en la pantalla se llama rendering.",
+    "react": "React trabaja como nuestro dueño: hace un boceto nuevo, compara y cambia solo lo distinto.",
+    "keys": "Cada pizza tiene su propia key. Así React la encuentra aunque cambie el orden.",
+    "cost": "Hacer bocetos es rápido, pero no gratis. Con miles de cosas, hasta comparar lleva tiempo.",
+    "recap": "Buen rendering en una frase: cambia solo lo que es distinto."
+  },
+  "words": {
+    "painted": "Pintados",
+    "old": "Boceto viejo",
+    "next": "Boceto nuevo",
+    "bubble": "Este ahora\nvale 100"
+  }
+}

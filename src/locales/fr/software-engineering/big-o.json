@@ -1,0 +1,59 @@
+{
+  "question": "Et si 10 clients deviennent 1 000 ?",
+  "code": [
+    "Quatre tâches, quatre façons de grandir"
+  ],
+  "chapters": [
+    "De 10 clients à 1 000",
+    "Quatre tâches à la pizzeria",
+    "Un seul graphique",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "10 clients, c’est facile. Mais s’il en vient 1 000 ? Quelles tâches restent petites, et lesquelles explosent ?",
+    "bell": "Première tâche : sonner la cloche. Un coup suffit pour 10 clients, et aussi pour 1 000.",
+    "book": "Deuxième : trouver un nom dans un cahier trié. Ouvre au milieu, élimine une moitié, répète. 1 000 noms, 10 essais seulement.",
+    "slice": "Troisième : donner une part à chaque client. 1 000 clients, 1 000 parts.",
+    "shake": "Quatrième : tout le monde serre la main à tout le monde. 10 clients, 45 poignées de main. 1 000 clients, presque un demi-million !",
+    "chart": "Et maintenant, la foule grandit. Une courbe s’envole, une autre monte avec la foule, et deux restent près du sol.",
+    "name": "On appelle ça Big O. Ça dit comment le travail grandit quand la foule grandit.",
+    "words": "Le n, c’est le nombre de clients. Le travail peut rester pareil, bouger à peine, suivre la foule ou exploser.",
+    "sort": "Une façon simple de trier une liste compare chaque nom avec tous les autres. Encore les poignées de main !",
+    "seconds": "Big O parle de croissance, pas de secondes. Même un ordinateur 10 fois plus rapide se cogne au mur.",
+    "few": "Mais avec peu de clients, les quatre sont petites. Une façon simple et lente convient très bien.",
+    "recap": "Big O en une phrase : quand il y en a plus, combien de travail en plus ?"
+  },
+  "words": {
+    "guests": "clients",
+    "easy": "Facile !",
+    "what": "Et si 1 000\narrivent ?",
+    "bell": "La cloche",
+    "book": "Le cahier",
+    "slice": "Les parts",
+    "shake": "Les poignées",
+    "look": "Essai",
+    "left": "noms restent",
+    "one": "1 nom reste",
+    "axis": "Clients",
+    "ring": "coup",
+    "rings": "coups",
+    "looks": "essais",
+    "slices": "parts",
+    "shakes": "poignées",
+    "work": "Effort",
+    "same": "reste pareil",
+    "hardly": "bouge à peine",
+    "along": "suit la foule",
+    "explodes": "explose",
+    "more": "100 fois plus de clients",
+    "m0": "même travail",
+    "m1": "seulement 6 essais de plus",
+    "m2": "100 fois le travail",
+    "m3": "11 100 fois le travail",
+    "faster": "10 fois plus vite",
+    "pairs": "comparaisons",
+    "names": "noms",
+    "list": "NOMS",
+    "few": "Les 4 sont petites"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "question": "Qui aura la dernière mozzarella ?",
+  "code": [
+    "Deux étapes, puis une seule"
+  ],
+  "chapters": [
+    "La dernière mozzarella",
+    "Une seule clé",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Deux chefs, deux commandes, et une seule mozzarella.",
+    "look": "Les deux chefs regardent au même moment. Les deux voient une mozzarella.",
+    "promise": "Alors les deux disent à leur client : « Oui, on en a ! »",
+    "clash": "Ils tendent la main tous les deux. Un seul peut l’avoir, et un client est déçu.",
+    "key": "On ajoute donc une règle : seul le chef qui a la clé peut regarder et prendre.",
+    "first": "Le premier chef prend la clé, regarde, prend la mozzarella et rend la clé.",
+    "second": "Maintenant, le deuxième chef regarde et voit la vérité : il n’y en a plus. Pas de fausse promesse.",
+    "name": "Cette pagaille s’appelle une race condition : le résultat dépend de qui arrive en premier.",
+    "gap": "Le problème se cache dans l’écart entre regarder et prendre. Il faut supprimer l’écart.",
+    "blind": "Les chefs peuvent se voir et se parler. Les programmes, non, sauf si tu t’en occupes.",
+    "rare": "Ça peut marcher mille fois, puis rater une fois. C’est pour ça que c’est dur à trouver.",
+    "recap": "Race condition en une phrase : regarder et prendre doivent être un seul geste."
+  },
+  "words": {
+    "cook": "Chef",
+    "see": "voit :",
+    "take": "prend",
+    "yes": "Oui !",
+    "none": "Plus rien",
+    "had": "En stock",
+    "promised": "Promises",
+    "wait": "attend",
+    "gap": "l’écart"
+  }
+}

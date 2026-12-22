@@ -1,4 +1,5 @@
-import { clamp, during, ease, mix, ramp, type Lang } from '../../../engine/timeline'
+import type { Lang } from '../../../engine/language'
+import { clamp, during, ease, mix, ramp } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
 import { Cut, Mark, Node, Plate } from '../../../shop/Labels'
 import { color } from '../../../shop/palette'
@@ -7,13 +8,9 @@ import { Pizza } from '../../../shop/Pizza'
 import { PlainWall } from '../../../shop/Station'
 import type { SceneProps } from '../../types'
 import { columnsFor, script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { width: 'Width', columns: 'Columns', wall: 'Wall', big: 'Big table', small: 'Small table', column: 'column', mouse: 'Mouse', finger: 'Finger', order: 'Order', fits: 'fits', readable: 'readable' },
-  tr: { width: 'Genişlik', columns: 'Sütun', wall: 'Duvar', big: 'Büyük masa', small: 'Küçük masa', column: 'sütun', mouse: 'Fare', finger: 'Parmak', order: 'Sipariş', fits: 'sığıyor', readable: 'okunuyor' },
-} satisfies Record<Lang, Record<string, string>>
-
 const CARDS = 4
 const GAP = 10
 /** In one column the cards lie flat, with the picture beside the number. */

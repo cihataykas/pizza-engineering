@@ -1,0 +1,40 @@
+{
+  "question": "¿Cómo encuentras la pizzería por su nombre?",
+  "code": [
+    "El record detrás del nombre"
+  ],
+  "chapters": [
+    "Un nombre no es un lugar",
+    "Pregunta en información",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Quieres comer en Pizza Napoli. Solo sabes el nombre.",
+    "need": "Un taxi no puede ir a un nombre. Necesita una dirección.",
+    "ask": "Así que preguntas en información. La respuesta está en su libro: Calle Horno 12.",
+    "go": "La escribes en una nota, y el taxi te lleva hasta allí.",
+    "again": "La próxima vez no hace falta preguntar. Solo miras tu nota.",
+    "name": "En internet, esa oficina de información se llama DNS. Convierte un nombre en una dirección IP.",
+    "chain": "Una sola oficina no sabe todos los nombres. Pregunta a otras, paso a paso, hasta que una lo sabe.",
+    "move": "Si la pizzería se muda, quien tiene una nota vieja sigue yendo a la calle de antes.",
+    "ttl": "Por eso las notas tienen un tiempo límite, llamado TTL. Ponlo corto antes de mudarte.",
+    "many": "Una pizzería tiene una dirección. En internet, un nombre puede llevar a muchos servidores.",
+    "recap": "DNS en una frase: la libreta de direcciones de internet."
+  },
+  "words": {
+    "where": "¿Pizza Napoli?",
+    "to": "¿Qué dirección?",
+    "answer": "Calle Horno 12",
+    "note": "C. Horno 12",
+    "gone": "¡No hay nadie!",
+    "name": "Nombre",
+    "book": "Libro",
+    "address": "Dirección",
+    "noteTitle": "Nota",
+    "street": "Calle Horno 12",
+    "old": "nota vieja",
+    "fresh": "nota nueva",
+    "left": "segundos"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "question": "Une étagère numérotée ou une chaîne de boîtes ?",
+  "code": [
+    "Le même bocal, de deux façons"
+  ],
+  "chapters": [
+    "Six bocaux",
+    "Une chaîne de boîtes",
+    "Leurs vrais noms",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "On a six bocaux de garniture. Comment les ranger pour les retrouver vite ?",
+    "shelf": "Première façon : une étagère avec des numéros, à partir de 0. Le bocal numéro 4 ? On y va tout droit.",
+    "push": "Mais un nouveau bocal doit aller à la place 2. Quatre bocaux doivent se pousser pour lui faire de la place.",
+    "chain": "Deuxième façon : des boîtes n’importe où dans la pièce. Un mot sur chaque boîte dit où est la suivante.",
+    "insert": "Ajouter une boîte est facile. On écrit deux mots, et aucune autre boîte ne bouge.",
+    "walk": "Mais où est la numéro 4 ? On part de 0 et on suit les mots. On ouvre cinq boîtes.",
+    "name": "L’étagère avec des numéros est un array. Les boîtes avec des mots sont une linked list.",
+    "memory": "Dans un ordinateur, un array est rangé côte à côte en mémoire. Chaque numéro est donc à un saut.",
+    "pointer": "Une linked list est éparpillée. Chaque élément garde l’adresse du suivant : un pointer.",
+    "limits": "Un ordinateur lit les voisins ensemble, d’un seul coup. Dans la vraie vie, un array est donc souvent plus rapide quand même.",
+    "recap": "En une phrase : un array trouve un numéro d’un coup, une linked list ajoute sans pousser les autres."
+  },
+  "words": {
+    "j0": "Olive",
+    "j1": "Maïs",
+    "j2": "Basilic",
+    "j3": "Oignon",
+    "j4": "Thon",
+    "j5": "Sel",
+    "fresh": "Piment",
+    "where": "Numéro 4,\nmerci !",
+    "how": "On les\nmet où ?",
+    "got": "Trouvé !",
+    "move": "Poussez-vous !",
+    "easy": "Voilà !",
+    "open": "ouvertes",
+    "steps": "1 étape",
+    "moved": "décalés",
+    "find": "Trouver par n°",
+    "add": "Ajouter au milieu",
+    "end": "fin",
+    "memory": "Mémoire",
+    "reads": "accès",
+    "read": "accès",
+    "place": "Place",
+    "fast": "d’un coup",
+    "slow": "pas à pas",
+    "push": "tout décaler",
+    "notes": "deux mots",
+    "none": "0 décalée"
+  }
+}

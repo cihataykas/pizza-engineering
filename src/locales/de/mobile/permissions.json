@@ -1,0 +1,52 @@
+{
+  "question": "Darf ich in den Garten kommen?",
+  "code": [
+    "Frag, und rechne auch mit einem Nein"
+  ],
+  "chapters": [
+    "Einfach in den Garten",
+    "Frag am Tor",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Die Pizza ist fertig. Der Bote will sie an den Tisch im Garten bringen.",
+    "barge": "Er macht das Tor auf und läuft einfach hinein. Wer hier wohnt, findet das gar nicht gut.",
+    "early": "Gleich am ersten Tag nach allen Schlüsseln zu fragen ist auch nicht besser. Wer sagt da schon Ja?",
+    "ask": "Also wartet der Bote am Tor und sagt, warum: Darf ich die Pizza an den Tisch bringen?",
+    "yes": "Die Antwort ist Ja, und das Tor geht auf. Nur dieses Tor, nicht das Haus.",
+    "no": "Manchmal ist die Antwort Nein. Dann reicht der Bote die Pizza über den Zaun.",
+    "name": "Auf dem Handy heißt das Permissions, also Erlaubnisse. Kamera, Standort und Kontakte haben je ein Tor.",
+    "system": "Die App kann das Tor nicht selbst öffnen. Das Handy fragt dich und merkt sich deine Antwort.",
+    "once": "Nachbarn darfst du vielleicht noch mal fragen. Ein Handy fragt nach einem klaren Nein meist nicht mehr.",
+    "settings": "Danach kannst nur du es ändern, in den Einstellungen. Auch ein Ja kannst du dort zurücknehmen.",
+    "recap": "Permissions in einem Satz: Frag im richtigen Moment, sag warum und nimm auch ein Nein an."
+  },
+  "words": {
+    "garden": "Garten",
+    "house": "Haus",
+    "garage": "Garage",
+    "cellar": "Keller",
+    "keys": "Alle Schlüssel,\nbitte!",
+    "may": "Darf ich damit\nan den Tisch?",
+    "yes": "Ja!",
+    "no": "Nein, danke",
+    "angry": "He!",
+    "camera": "Kamera",
+    "place": "Standort",
+    "people": "Kontakte",
+    "app": "App",
+    "phone": "Handy",
+    "you": "Du",
+    "ask": "fragt",
+    "allow": "Erlauben",
+    "deny": "Ablehnen",
+    "again": "Neu fragen",
+    "settings": "Optionen",
+    "silent": "keine Frage",
+    "why": [
+      "Den nächsten",
+      "Wagen finden?"
+    ]
+  }
+}

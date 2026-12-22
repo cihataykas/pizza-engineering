@@ -1,0 +1,35 @@
+{
+  "question": "Und wenn fünfzig Bestellungen auf einmal kommen?",
+  "code": [
+    "Zettel aufhängen, Zettel nehmen"
+  ],
+  "chapters": [
+    "Fünfzig auf einmal",
+    "Häng einen Zettel auf",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Das Spiel ist aus, und fünfzig hungrige Leute stürmen herein.",
+    "shout": "Alle rufen dem Koch gleichzeitig ihre Bestellung zu.",
+    "lost": "Ein paar davon bekommt der Koch mit. Der Rest geht einfach verloren.",
+    "ticket": "Jetzt wird aus jeder Bestellung ein Zettel an der Leiste. Ihn zu schreiben dauert eine Sekunde.",
+    "pace": "Der Koch nimmt einen nach dem anderen, ganz in Ruhe. Nichts geht verloren.",
+    "workers": "Muss es schneller gehen? Hol mehr Köche. Alle nehmen Zettel von derselben Leiste.",
+    "name": "Das ist eine Queue, also eine Warteschlange. Die Arbeit wartet, bis jemand Zeit für sie hat.",
+    "worker": "Das Programm, das die Zettel nimmt, heißt Worker.",
+    "twice": "Ein Zettel kann aus Versehen zweimal drankommen. Das darf keinen Schaden anrichten.",
+    "endless": "Und eine Queue kann nicht zaubern. Kommt immer mehr dazu, als du backen kannst, hört sie nie auf.",
+    "recap": "Queue in einem Satz: Nimm die Arbeit jetzt an und erledige sie der Reihe nach."
+  },
+  "words": {
+    "orders": "Bestellt",
+    "done": "Fertig",
+    "left": "Wartet",
+    "lost": "Weg",
+    "twice": "Zettel 7, zweimal",
+    "arriving": "3 kommen",
+    "baking": "2 fertig",
+    "minute": "jede Minute"
+  }
+}

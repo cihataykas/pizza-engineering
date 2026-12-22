@@ -1,0 +1,45 @@
+{
+  "question": "Como achar um nome em dez olhadas?",
+  "code": [
+    "Olhe no meio, corte metade"
+  ],
+  "chapters": [
+    "Mil nomes",
+    "Abra no meio",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Noite de festa! O livro de convidados tem 1.000 nomes, de A a Z. A Mia B. está nele?",
+    "slow": "Ler desde o primeiro nome poderia levar mil olhadas.",
+    "middle": "Então a gente abre o livro no meio. Está escrito Leo. Mia vem depois de Leo.",
+    "half": "Então Mia não pode estar na primeira metade. Uma olhada, e 500 nomes já eram.",
+    "again": "Agora a gente abre no meio do que sobrou. E de novo. Cada olhada corta metade.",
+    "found": "No máximo dez olhadas, e só sobra um nome. Aqui está: Mia B.",
+    "name": "Isso se chama binary search: olhe no meio, corte metade, repita.",
+    "million": "Lista comprida não é problema. Um milhão de nomes só precisa de 20 olhadas.",
+    "index": "Um database faz algo parecido. Ele guarda um index em ordem e assim pula quase tudo.",
+    "sorted": "Só funciona quando os nomes estão em ordem. Num livro misturado, o meio não diz nada.",
+    "guess": "Você já abriria o livro perto do M. O computador não chuta. Ele vai no meio exato.",
+    "recap": "Binary search em uma frase: pergunte ao meio e jogue metade fora."
+  },
+  "words": {
+    "ask": "Sou a Mia B.\nEstou na lista?",
+    "look": "Olhada",
+    "left": "nomes sobram",
+    "one": "nome sobra",
+    "after": "Depois do Leo!",
+    "yes": "Pode entrar,\nMia!",
+    "wow": "Só 20?",
+    "names": "nomes",
+    "looks": "olhadas",
+    "sorted": "em ordem",
+    "mixed": "misturado",
+    "name": "nome",
+    "index": "index em ordem",
+    "row": "ficha completa",
+    "you": "você",
+    "computer": "computador",
+    "of": "de"
+  }
+}

@@ -1,4 +1,5 @@
-import { clamp, during, ease, mix, ramp, type Lang } from '../../../engine/timeline'
+import type { Lang } from '../../../engine/language'
+import { clamp, during, ease, mix, ramp } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
 import { Arrow, Bubble, Cut, Mark, Node, Plate } from '../../../shop/Labels'
 import { color } from '../../../shop/palette'
@@ -8,13 +9,9 @@ import { GLASS, menu, MenuCard, PAVEMENT, Storefront } from '../../../shop/Store
 import { BehindGlass } from '../../../shop/Window'
 import type { SceneProps } from '../../types'
 import { BOXES, script, SECONDS } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { closed: 'Closed', wait: 'When do\nyou open?', want: 'Desserts,\nplease!', carries: 'Carries', open: 'Window', isOpen: 'open', sec: 's', desserts: 'Desserts', menu: 'menu', now: 'right away', later: 'later', click: 'click', loading: 'loading', ready: 'ready' },
-  tr: { closed: 'Kapalı', wait: 'Ne zaman\naçılıyor?', want: 'Tatlı\nlütfen!', carries: 'Taşıma', open: 'Vitrin', isOpen: 'açık', sec: 'sn', desserts: 'Tatlılar', menu: 'menü', now: 'hemen', later: 'sonra', click: 'tıklama', loading: 'yükleniyor', ready: 'hazır' },
-} satisfies Record<Lang, Record<string, string>>
-
 const tones = [color.counter, '#a8486b', '#2f6f94', '#8a5aa8', '#b0701c', '#54706a']
 const files = ['menu', 'desserts', 'drinks', 'party', 'photos', 'map']
 /** When each round of carrying starts. One second of video is one second of work. */

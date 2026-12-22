@@ -1,0 +1,38 @@
+{
+  "question": "¿Cabe un mismo menú en todas las mesas?",
+  "code": [
+    "Más columnas cuando hay sitio"
+  ],
+  "chapters": [
+    "Una talla para todo",
+    "Deja que las fichas se acomoden",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "El dueño imprime un menú enorme. En la pared se ve genial.",
+    "hangs": "Pero en las mesas sobresale por los dos lados. La mesa pequeña desaparece.",
+    "shrink": "¿Lo encogemos hasta que quepa? Entonces no lo puede leer nadie.",
+    "cut": "Mejor cortemos el menú en fichas. Las fichas llenan el espacio que haya.",
+    "columns": "Una columna en la mesa pequeña, dos en la mesa grande y cuatro en la pared.",
+    "same": "Sigue siendo un solo menú: las mismas fichas, en el mismo orden. Solo se colocan distinto.",
+    "name": "En la web, esto se llama responsive design: una página para todas las pantallas.",
+    "breakpoint": "El ancho en el que cambia el diseño se llama breakpoint. Aquí son 600 y 900.",
+    "turn": "Una mesa nunca cambia de tamaño. Una pantalla sí: giras el teléfono o estiras la ventana.",
+    "finger": "Y el tamaño no lo es todo. Un dedo necesita un botón más grande que un mouse.",
+    "recap": "Responsive design en una frase: que la página se adapte a la pantalla."
+  },
+  "words": {
+    "width": "Ancho",
+    "columns": "Columnas",
+    "wall": "Pared",
+    "big": "Mesa grande",
+    "small": "Mesa pequeña",
+    "column": "columnas",
+    "mouse": "Mouse",
+    "finger": "Dedo",
+    "order": "Pedir",
+    "fits": "cabe",
+    "readable": "se lee"
+  }
+}

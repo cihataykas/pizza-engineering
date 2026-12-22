@@ -1,4 +1,5 @@
-import { clamp, during, mix, ramp, type Lang } from '../../../engine/timeline'
+import type { Lang } from '../../../engine/language'
+import { clamp, during, mix, ramp } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
 import { STAGE } from '../../../shop/Kitchen'
 import { Arrow, Cut, Mark, Node, Plate } from '../../../shop/Labels'
@@ -8,13 +9,9 @@ import { Booth, PlainWall } from '../../../shop/Station'
 import type { SceneProps } from '../../types'
 import { CLOSES, countersFor, guestsAt, MAX, MIN, OPENS } from './scale'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { guests: 'Guests', counters: 'Counters', closed: 'closed', perCounter: 'per counter', busy: 'busy', empty: 'empty', max: 'max', min: 'min', needed: 'needed', open: 'open', late: 'late', server: 'server', wait: 'all wait here' },
-  tr: { guests: 'Müşteri', counters: 'Kasa', closed: 'kapalı', perCounter: 'kasa başına', busy: 'dolu', empty: 'boş', max: 'en çok', min: 'en az', needed: 'gereken', open: 'açık', late: 'geç', server: 'sunucu', wait: 'hepsi burada bekliyor' },
-} satisfies Record<Lang, Record<string, string>>
-
 const BOOTH_X = [100, 290, 480, 670, 860] as const
 
 /** The hour on the clock at each moment of the episode. */

@@ -1,0 +1,41 @@
+{
+  "question": "¿Y si un solo cliente pide cien pizzas?",
+  "code": [
+    "Llena el tazón, luego toma un token"
+  ],
+  "chapters": [
+    "Un cliente que grita mucho",
+    "Un tazón con tokens",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Un cliente no para de gritar pedidos. Diez, cincuenta, cien.",
+    "others": "El chef solo oye a ese cliente. A nadie más le toca su turno.",
+    "bowl": "Por eso cada cliente recibe un tazón con 5 tokens, como fichas. Un pedido cuesta un token.",
+    "empty": "Cinco pedidos rápidos, y el tazón queda vacío. El sexto tiene que esperar.",
+    "refill": "Cada 2 segundos cae un token nuevo. Entonces puedes volver a pedir.",
+    "fair": "Ahora los demás clientes también reciben su pizza.",
+    "name": "Esto se llama rate limiting: un límite de cuántas veces puedes pedir.",
+    "status": "El servidor responde 429: demasiados requests. También puede decirte cuándo volver.",
+    "who": "Nosotros vemos a cada cliente. Un servidor solo ve una dirección, y muchos pueden compartirla.",
+    "many": "Y si hay tres servidores, todos deben mirar el mismo tazón. Si no, 5 se convierten en 15.",
+    "recap": "Rate limiting en una frase: nadie se lo lleva todo, y así hay para todos."
+  },
+  "words": {
+    "more": "¡Una más!\n¡Una más!",
+    "me": "¿Y yo?",
+    "wait": "¡Espera!",
+    "guest": "Cliente {n}",
+    "orders": "Pedidos",
+    "tokens": "Tokens",
+    "sec": "s",
+    "people": "Una dirección",
+    "bowl": "un tazón",
+    "own": "tazón propio",
+    "shared": "tazón común",
+    "slow": "Demasiados requests",
+    "one": "Un pedido más",
+    "later": "Prueba otra vez en 1 segundo"
+  }
+}

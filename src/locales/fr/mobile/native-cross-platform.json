@@ -1,0 +1,33 @@
+{
+  "question": "Un seul camion pour toutes les routes ?",
+  "code": [
+    "Une cuisine, deux jeux de pneus"
+  ],
+  "chapters": [
+    "Un camion pour chaque route",
+    "Un camion, deux jeux de pneus",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "On veut vendre des pizzas sur deux routes. L’une s’appelle iOS, l’autre Android.",
+    "roads": "L’une des routes est bien lisse. L’autre est pleine de cailloux.",
+    "two": "Alors on construit un camion par route. Six tâches ici, six tâches là. Douze en tout.",
+    "change": "Puis on ajoute une nouvelle pizza. Il faut le faire deux fois, une par camion.",
+    "one": "Et si on construisait un seul camion, en changeant juste les pneus ?",
+    "shared": "Cinq tâches sont partagées. Chaque route en ajoute une à elle. Ça fait sept, pas douze.",
+    "name": "Construire pour chaque téléphone séparément, c’est du native. Partager une seule appli, c’est du cross-platform.",
+    "languages": "Les applis native utilisent les outils du téléphone : Swift pour iOS, Kotlin pour Android.",
+    "more": "Des pneus, ça se change vite. Mais les boutons, les gestes et les permissions changent aussi.",
+    "choose": "Aucun des deux ne gagne toujours. Le native pour ce qui est propre au téléphone, le partage pour le reste.",
+    "recap": "En une phrase : construis deux fois pour du sur-mesure, ou partage et adapte les bords."
+  },
+  "words": {
+    "shared": "Partagé",
+    "buttons": "Boutons",
+    "gestures": "Geste retour",
+    "asks": "Permissions",
+    "special": "Widgets, montre, AR",
+    "same": "Menu, panier, compte"
+  }
+}

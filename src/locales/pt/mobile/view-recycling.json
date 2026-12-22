@@ -1,0 +1,31 @@
+{
+  "question": "Seis pratos conseguem mostrar mil pizzas?",
+  "code": [
+    "Uma lista que reaproveita os pratos"
+  ],
+  "chapters": [
+    "Mil pratos",
+    "Use os mesmos pratos de novo",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "O food truck quer mostrar mil pizzas, uma depois da outra.",
+    "plates": "Um prato para cada pizza? Mil pratos nunca vão caber aqui.",
+    "waste": "E olhe só: dá para ver apenas quatro pratos por vez.",
+    "six": "Então a gente pega só seis pratos. Quatro para mostrar e dois de reserva.",
+    "loop": "Quando o prato A sai por cima, ele volta por baixo com uma pizza nova.",
+    "many": "O cliente rola e rola a lista. As pizzas mudam, mas são sempre os mesmos seis pratos.",
+    "name": "Isso se chama view recycling. Uma view é um pedaço da tela, como o nosso prato.",
+    "why": "Criar uma view nova é lento. Trocar o texto e a foto dela é rápido.",
+    "dirty": "Um prato de verdade você lava. Uma view reaproveitada guarda o que tinha até você mudar.",
+    "reset": "Então preencha tudo de novo, sempre. Senão a pizza 7 pode aparecer com o coração da pizza 1.",
+    "recap": "View recycling em uma frase: poucos pratos bastam para um menu enorme."
+  },
+  "words": {
+    "plates": "Pratos",
+    "seen": "Visíveis",
+    "make": "View nova",
+    "change": "Texto novo"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "question": "Quando a gente abre mais um caixa?",
+  "code": [
+    "Entre 1 e 5 servidores"
+  ],
+  "chapters": [
+    "De menos ou de mais",
+    "Acompanhe o movimento",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "De manhã vêm poucos clientes. Um caixa dá conta.",
+    "lunch": "Ao meio-dia são 20 clientes, um caixa e uma fila enorme.",
+    "all": "Dava para abrir 5 caixas o dia todo. Mas quase sempre ficariam vazios, gastando dinheiro.",
+    "rule": "Melhor ter uma regra. Um caixa atende 5 clientes, então 20 clientes precisam de 4 caixas.",
+    "day": "Veja um dia inteiro. Os caixas abrem quando os clientes chegam e fecham quando eles vão embora.",
+    "name": "Isso é autoscaling: o número de servidores (servers) acompanha o número de visitantes.",
+    "limits": "Você define um mínimo e um máximo, para a conta não crescer sem fim.",
+    "slow": "Um servidor novo demora um pouco para ligar. Se a multidão já chegou, pode ser tarde.",
+    "oven": "E mais caixas não ajudam se todos eles esperam o mesmo forno.",
+    "recap": "Autoscaling em uma frase: mais servidores quando enche, menos quando esvazia."
+  },
+  "words": {
+    "guests": "Clientes",
+    "counters": "Caixas",
+    "closed": "fechado",
+    "perCounter": "por caixa",
+    "busy": "cheio",
+    "empty": "vazio",
+    "max": "máx.",
+    "min": "mín.",
+    "needed": "precisa",
+    "open": "aberto",
+    "late": "tarde",
+    "server": "server",
+    "wait": "todos esperam aqui"
+  }
+}

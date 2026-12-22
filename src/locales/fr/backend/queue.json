@@ -1,0 +1,35 @@
+{
+  "question": "Et si cinquante commandes arrivent d’un coup ?",
+  "code": [
+    "Accrocher un ticket, prendre un ticket"
+  ],
+  "chapters": [
+    "Cinquante d’un coup",
+    "Accroche un ticket",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Le match est fini, et cinquante personnes affamées débarquent.",
+    "shout": "Tout le monde crie sa commande au chef en même temps.",
+    "lost": "Le chef en attrape quelques-unes. Les autres sont tout simplement perdues.",
+    "ticket": "Maintenant, chaque commande devient un ticket accroché à la barre. L’écrire prend une seconde.",
+    "pace": "Le chef les prend un par un, à son rythme. Plus rien ne se perd.",
+    "workers": "C’est pressé ? Ajoute des chefs. Ils prennent tous leurs tickets sur la même barre.",
+    "name": "C’est une queue, une file d’attente. Le travail attend son tour jusqu’à ce que quelqu’un soit libre.",
+    "worker": "Le programme qui prend les tickets s’appelle un worker.",
+    "twice": "Un ticket peut être donné deux fois par erreur. Le faire deux fois ne doit rien casser.",
+    "endless": "Et une queue n’est pas magique. Si les commandes arrivent toujours plus vite que tu ne cuis, elle ne finit jamais.",
+    "recap": "Queue en une phrase : accepte le travail maintenant, fais-le dans l’ordre."
+  },
+  "words": {
+    "orders": "Commandes",
+    "done": "Cuites",
+    "left": "En attente",
+    "lost": "Perdues",
+    "twice": "Ticket 7, 2 fois",
+    "arriving": "3 arrivent",
+    "baking": "2 cuites",
+    "minute": "chaque minute"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "Pourquoi attendre une part qui vient de si loin ?",
+  "code": [
+    "Combien de temps garder une copie ?"
+  ],
+  "chapters": [
+    "Une seule cuisine, très loin",
+    "Une vitrine dans chaque ville",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Notre seule cuisine est à Naples, mais on nous commande du monde entier.",
+    "far": "Pour aller à Tokyo, une part fait un très long voyage. Le client attend, attend…",
+    "case": "Alors on installe une petite vitrine à pizzas dans chaque grande ville.",
+    "first": "Le premier client attend encore. La part vient de Naples, et une copie reste ici.",
+    "next": "Tous les suivants reçoivent une part qui vient du coin de la rue.",
+    "name": "C’est un CDN, un content delivery network : des copies de tes fichiers, tout près des gens.",
+    "what": "C’est parfait pour ce qui est pareil pour tout le monde, comme les photos et les vidéos.",
+    "own": "Mais ma commande n’est pas la tienne. Celle-là doit toujours venir de la cuisine.",
+    "purge": "Et une mauvaise photo est mauvaise dans toutes les villes. Il faut alors effacer les copies partout.",
+    "recap": "CDN en une phrase : garde des copies près de ceux qui les veulent."
+  },
+  "words": {
+    "naples": "Naples",
+    "wait": "en route",
+    "copy": "copie",
+    "photo": "photo pizza",
+    "mine": "ma commande",
+    "same": "pareil pour tous",
+    "own": "rien qu’à toi",
+    "stale": "mauvaise",
+    "clear": "effacée"
+  }
+}

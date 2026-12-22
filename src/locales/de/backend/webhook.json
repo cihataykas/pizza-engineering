@@ -1,0 +1,48 @@
+{
+  "question": "Warum dauernd fragen: „Schon fertig?“",
+  "code": [
+    "Die Adresse, die angerufen wird"
+  ],
+  "chapters": [
+    "Ist sie schon fertig?",
+    "Ruf lieber mich an",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Ada hat von zu Hause eine große Pizza bestellt. Wann ist sie fertig?",
+    "ask": "Ada ruft jede Minute an. Ist sie fertig? Nein. Ist sie fertig? Noch nicht.",
+    "waste": "Neun Anrufe, und nur der letzte hat etwas gebracht. Der Koch ist schon ganz genervt.",
+    "leave": "Also lässt Ada ihre Nummer da: Ruft mich an, wenn sie fertig ist.",
+    "wait": "Jetzt kann Ada ein Buch lesen, und der Koch hat seine Ruhe.",
+    "ring": "Die Pizza ist fertig, und das Telefon klingelt. Ein Anruf, genau zur richtigen Zeit.",
+    "name": "Das heißt Webhook. Du gibst einem Programm deine Adresse, und es meldet sich bei dir.",
+    "sign": "Die Stimme vom Koch kennst du. Ein Server prüft eine Unterschrift, die Signatur. Sonst könnte jeder lügen.",
+    "quick": "Antworte schnell und mach die lange Arbeit später. Kommt keine Antwort, rufen sie noch einmal an.",
+    "twice": "So kann derselbe Anruf zweimal kommen. Schau auf die Nummer und erledige ihn nur einmal.",
+    "recap": "Webhook in einem Satz: Frag nicht dauernd nach, lass dir Bescheid sagen."
+  },
+  "words": {
+    "ready": "Ist sie\nfertig?",
+    "no": "Nein.",
+    "yes": "Fertig!",
+    "call": "Ruft mich an!",
+    "here": "Sie ist fertig!",
+    "asks": "Ada fragt",
+    "calls": "Küche ruft",
+    "real": "Küche",
+    "fake": "Fremder",
+    "stamp": "Signatur",
+    "none": "keine Signatur",
+    "answer": "Antwort",
+    "work": "viel Arbeit",
+    "again": "Funkstille",
+    "id": "Nummer 12",
+    "news": "Anruf",
+    "message": "Nummer 12 ist fertig",
+    "shop": "Pizzeria",
+    "refuse": "Nein",
+    "done": "erledigt",
+    "seen": "schon bekannt"
+  }
+}

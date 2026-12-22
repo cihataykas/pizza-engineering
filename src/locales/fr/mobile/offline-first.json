@@ -1,0 +1,36 @@
+{
+  "question": "Et si la radio est coupée ?",
+  "code": [
+    "Noter ici d’abord, envoyer plus tard"
+  ],
+  "chapters": [
+    "Plus de radio",
+    "Note-le d’abord ici",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Le camion envoie chaque commande par radio à la grande cuisine.",
+    "cut": "Puis un orage coupe la radio. Le chef attend, et le client aussi.",
+    "leaves": "Pas de radio, pas de commande. Le client repart affamé.",
+    "book": "Gardons un cahier dans le camion. Chaque commande va d’abord dans le cahier.",
+    "work": "La radio est toujours coupée, mais le camion continue. Trois commandes attendent dans le cahier.",
+    "sync": "Quand la radio revient, le cahier les envoie une par une.",
+    "name": "On appelle ça offline first. L’appli travaille avec sa propre copie, même sans Internet.",
+    "word": "Envoyer les changements plus tard, c’est la sync. L’écran n’a jamais besoin de l’attendre.",
+    "conflict": "Un seul cahier, c’est facile. Mais deux camions hors ligne peuvent changer la même commande.",
+    "rule": "Il faut alors une règle. Par exemple, le dernier changement gagne, ou une personne décide.",
+    "recap": "Offline first en une phrase : note-le ici, et envoie-le quand tu peux."
+  },
+  "words": {
+    "book": "Cahier du camion",
+    "kitchen": "Grande cuisine",
+    "wait": "attend",
+    "sent": "envoyé",
+    "truck": "Camion",
+    "large": "grande",
+    "small": "petite",
+    "wins": "gagne",
+    "noBook": "sans cahier"
+  }
+}

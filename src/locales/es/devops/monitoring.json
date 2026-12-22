@@ -1,0 +1,39 @@
+{
+  "question": "¿Cómo sabemos que el horno está muy caliente?",
+  "code": [
+    "Cuándo tocar la campana"
+  ],
+  "chapters": [
+    "Nadie está mirando",
+    "Mídelo",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "El horno lleva todo el día encendido. Nadie mira a cuánto está.",
+    "hotter": "Poco a poco se calienta más y más. Por fuera, todo parece normal.",
+    "burnt": "¡Humo! Nos enteramos cuando la pizza ya está quemada.",
+    "gauge": "Así que ponemos un termómetro y anotamos el número cada minuto.",
+    "graph": "Los números forman una línea. Ahora ves venir el problema.",
+    "alarm": "También marcamos un límite. Si la línea lo cruza, suena una campana antes de que algo se queme.",
+    "name": "Esto se llama monitoring: vigilar tu sistema mientras funciona.",
+    "words": "Cada número que sigues es una metric. La campana es una alert.",
+    "why": "La campana dice que algo va mal, pero no por qué. Para eso lees los logs.",
+    "noise": "Y si la campana suena todo el día por nada, la gente deja de hacerle caso.",
+    "recap": "Monitoring en una frase: entérate antes que tus clientes."
+  },
+  "words": {
+    "unknown": "¿A cuánto? Nadie lo sabe.",
+    "limit": "límite",
+    "oven": "Horno",
+    "fix": "¡Voy a arreglarlo!",
+    "again": "¿Otra vez?",
+    "lines": [
+      "18:02  puerta abierta",
+      "18:04  más leña",
+      "18:05  más leña",
+      "18:06  más leña"
+    ],
+    "wood": "demasiada leña"
+  }
+}

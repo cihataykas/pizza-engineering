@@ -1,5 +1,6 @@
+import type { Lang } from '../../../engine/language'
 import type { ReactNode } from 'react'
-import { clamp, during, ease, mix, ramp, type Lang } from '../../../engine/timeline'
+import { clamp, during, ease, mix, ramp } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
 import { COUNTER_Y, Smoke, STAGE } from '../../../shop/Kitchen'
 import { Arrow, Cut, Mark, Node, Plate } from '../../../shop/Labels'
@@ -9,12 +10,9 @@ import { Pizza } from '../../../shop/Pizza'
 import { Bench, PlainWall, SteelOven } from '../../../shop/Station'
 import type { SceneProps } from '../../types'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { dough: 'Dough', oven: 'Oven', bike: 'Delivery', inside: 'In one program', between: 'Between servers', sec: 's', again: 'Try again' },
-  tr: { dough: 'Hamur', oven: 'Fırın', bike: 'Teslimat', inside: 'Tek programda', between: 'Server’lar arası', sec: 'sn', again: 'Yeniden dene' },
-} satisfies Record<Lang, Record<string, string>>
 type Words = (typeof words)[Lang]
 
 const ROOM = STAGE.width / 3

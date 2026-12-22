@@ -1,0 +1,58 @@
+{
+  "question": "Como dois chefs assam a mesma pizza?",
+  "code": [
+    "Ache o maior número"
+  ],
+  "chapters": [
+    "Mesmo pedido, duas pizzas",
+    "Anote os passos",
+    "O nome de verdade",
+    "Dentro do computador",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Dois clientes pedem a mesma pizza. Dois chefs começam ao mesmo tempo.",
+    "differ": "Mas cada chef faz de memória. Uma pizza sai branquela. A outra sai queimada.",
+    "recipe": "Então a gente escreve uma receita: passos pequenos, um depois do outro.",
+    "same": "Agora os dois chefs seguem os mesmos cinco passos. E as duas pizzas saem iguais.",
+    "name": "Uma receita assim se chama algorithm, o algoritmo: passos claros que levam a um resultado.",
+    "exact": "Cada passo tem que ser exato. “Assar um pouco” é um chute. “Assar 8 minutos” é um passo.",
+    "order": "A ordem também conta. Se você assa primeiro e põe o queijo depois, ele nunca derrete.",
+    "biggest": "O computador também trabalha assim. Qual destes números é o maior?",
+    "compare": "Ele pega o primeiro e olha o seguinte. Fica com o maior dos dois e continua assim até o fim.",
+    "guess": "Um chef adivinha quando falta um passo. O computador não. Ele só faz o que os passos dizem.",
+    "choice": "E uma tarefa pode ter muitos algorithms. Todos dão o mesmo resultado, mas alguns usam menos passos.",
+    "recap": "Algorithm em uma frase: passos claros, em ordem, que chegam a um resultado."
+  },
+  "words": {
+    "cook": "Chef",
+    "dough": "Massa",
+    "sauce": "Molho",
+    "cheese": "Queijo",
+    "bake": "Assar",
+    "slice": "Fatiar",
+    "recipe": "RECEITA",
+    "min": "min",
+    "little": "Assar um pouco",
+    "exact": "Assar 8 min",
+    "howLong": "Um pouco\né quanto?",
+    "clear": "8 minutos.\nEntendi!",
+    "cold": "O queijo ainda\nestá frio!",
+    "right": "Ordem certa",
+    "wrong": "Ordem errada",
+    "best": "Maior até agora",
+    "numbers": "Números",
+    "which": "Qual é\no maior?",
+    "found": "Achei!",
+    "salt": "Um pouco de sal",
+    "pinch": "Uma pitada,\neu acho.",
+    "howMuch": "“Um pouco”\né quanto?",
+    "stop": "PAROU",
+    "trips": "idas à geladeira",
+    "trip": "ida à geladeira",
+    "one": "Um por um",
+    "all": "De uma vez só",
+    "person": "O chef adivinha",
+    "computer": "O computador para"
+  }
+}

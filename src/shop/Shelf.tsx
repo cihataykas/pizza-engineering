@@ -1,4 +1,5 @@
 import { memo, type ReactNode } from 'react'
+import { fitSize } from './measure'
 import { color } from './palette'
 
 /** Things that are kept in order: plates, jars, coats, pages. `y` is the surface they stand on. */
@@ -14,7 +15,7 @@ export function Dish({ x, y, text, width = 136, tone = '#ffffff', opacity = 1 }:
       <path d={`M${-r}-20Q${-r * 0.86} 0 ${-r * 0.5} 0H${r * 0.5}Q${r * 0.86} 0 ${r}-20Z`} fill={tone} stroke="#a9c4bc" strokeWidth={2} />
       <ellipse cy={-20} rx={r} ry={6} fill="#eef5f2" stroke="#a9c4bc" strokeWidth={2} />
       <ellipse cy={-20} rx={r * 0.66} ry={3} fill="#d5e2de" />
-      {text && <text y={-0.5} fontSize={20} fontWeight={750} textAnchor="middle" fill={color.ink}>{text}</text>}
+      {text && <text y={-0.5} fontSize={fitSize(text, 20, width * 0.8)} fontWeight={750} textAnchor="middle" fill={color.ink}>{text}</text>}
     </g>
   )
 }
@@ -31,7 +32,7 @@ export function NamedJar({ x, y, text, tone, width = 70, opacity = 1, glow = 0 }
       <rect x={-r} y={-74} width={width} height={74} rx={10} fill="#eaf5f1" stroke="#a9c4bc" strokeWidth={2} />
       <path d={`M${-r + 5}-58H${r - 5}V-10Q${r - 5}-5 ${r - 10}-5H${-r + 10}Q${-r + 5}-5 ${-r + 5}-10Z`} fill={tone} />
       <rect x={-r} y={-46} width={width} height={28} fill="#fffdf6" />
-      <text y={-25} fontSize={20} fontWeight={700} textAnchor="middle" fill={color.ink}>{text}</text>
+      <text y={-25} fontSize={fitSize(text, 20, width - 8)} fontWeight={700} textAnchor="middle" fill={color.ink}>{text}</text>
       <rect x={-r + 5} y={-84} width={width - 10} height={13} rx={4} fill={color.counterDark} />
     </g>
   )
@@ -68,7 +69,7 @@ export function ChainBox({ x, y, text, tone, spot, next, glow = 0, opacity = 1, 
       <rect x={-54} y={-86} width={108} height={86} rx={4} fill="#d6a566" />
       <rect x={-54} y={-86} width={108} height={9} rx={3} fill="#e9c48d" />
       <rect x={-54} y={-77} width={10} height={77} fill={tone} />
-      <text x={5} y={-51} fontSize={22} fontWeight={700} textAnchor="middle" fill={color.ink}>{text}</text>
+      <text x={5} y={-51} fontSize={fitSize(text, 22, 92)} fontWeight={700} textAnchor="middle" fill={color.ink}>{text}</text>
       <rect x={-36} y={-40} width={82} height={31} rx={3} fill={fresh > 0 ? color.cheese : '#fffdf6'} />
       <text x={5} y={-17} fontSize={21} fontWeight={750} textAnchor="middle" fill={color.sauce}>→ {next}</text>
       <g transform="translate(-40 -88)">

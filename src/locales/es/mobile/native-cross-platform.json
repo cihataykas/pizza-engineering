@@ -1,0 +1,33 @@
+{
+  "question": "¿Un solo camión para todos los caminos?",
+  "code": [
+    "Una cocina, dos juegos de ruedas"
+  ],
+  "chapters": [
+    "Un camión para cada camino",
+    "Un camión, dos juegos de ruedas",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Queremos vender pizza en dos caminos. Uno se llama iOS y el otro, Android.",
+    "roads": "Un camino es liso. El otro está lleno de piedras.",
+    "two": "Así que hacemos un camión para cada camino. Seis tareas aquí, seis allá. Doce en total.",
+    "change": "Ahora añadimos una pizza nueva. Hay que hacerlo dos veces, una por camión.",
+    "one": "¿Y si hacemos un solo camión y solo cambiamos las ruedas?",
+    "shared": "Cinco tareas son comunes. Cada camino añade una propia. Son siete, no doce.",
+    "name": "Hacer una app aparte para cada teléfono se llama native. Compartir una sola, cross-platform.",
+    "languages": "Las apps native usan las herramientas del propio teléfono: Swift en iOS, Kotlin en Android.",
+    "more": "Cambiar ruedas es fácil. Los teléfonos también se distinguen en botones, gestos y permisos.",
+    "choose": "No hay un ganador fijo. Para lo especial de cada teléfono, native. Para pantallas comunes, compartir.",
+    "recap": "En una frase: haz dos para que encajen perfecto, o comparte una y adapta los detalles."
+  },
+  "words": {
+    "shared": "Común",
+    "buttons": "Botones",
+    "gestures": "Gesto de volver",
+    "asks": "Permisos",
+    "special": "Widgets, reloj, AR",
+    "same": "Menú, carrito, cuenta"
+  }
+}

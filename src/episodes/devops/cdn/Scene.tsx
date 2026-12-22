@@ -1,4 +1,5 @@
-import { clamp, during, ease, mix, ramp, type Lang } from '../../../engine/timeline'
+import type { Lang } from '../../../engine/language'
+import { clamp, during, ease, mix, ramp } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
 import { COUNTER_Y, STAGE } from '../../../shop/Kitchen'
 import { Arrow, Mark, Node, Plate } from '../../../shop/Labels'
@@ -8,13 +9,9 @@ import { Pizza, Slice } from '../../../shop/Pizza'
 import { Bench, OvenAt, PlainWall } from '../../../shop/Station'
 import type { SceneProps } from '../../types'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { naples: 'Naples', wait: 'on the way', copy: 'copy', photo: 'pizza photo', mine: 'my order', same: 'the same for all', own: 'only for you', stale: 'wrong', clear: 'cleared' },
-  tr: { naples: 'Napoli', wait: 'yolda', copy: 'kopya', photo: 'pizza resmi', mine: 'siparişim', same: 'herkese aynı', own: 'sadece sana', stale: 'yanlış', clear: 'silindi' },
-} satisfies Record<Lang, Record<string, string>>
-
 const CITIES = [
   { name: 'Tokyo', x: 402, far: 250, sky: '#f3b8a0', look: 1 },
   { name: 'São Paulo', x: 626, far: 210, sky: '#a8dcc0', look: 3 },

@@ -1,0 +1,54 @@
+{
+  "question": "Regal mit Nummern oder Kette aus Kisten?",
+  "code": [
+    "Dasselbe Glas, zwei Wege"
+  ],
+  "chapters": [
+    "Sechs Gläser",
+    "Eine Kette aus Kisten",
+    "Die richtigen Namen",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Wir haben sechs Gläser mit Belag. Wie stellen wir sie hin, damit wir sie schnell finden?",
+    "shelf": "Weg eins: ein Regal mit Nummern, angefangen bei 0. Glas Nummer 4? Da greifen wir direkt hin.",
+    "push": "Aber ein neues Glas soll auf Platz 2. Jetzt müssen vier Gläser zur Seite rücken.",
+    "chain": "Weg zwei: Kisten, irgendwo im Raum. Ein Zettel an jeder Kiste sagt, wo die nächste steht.",
+    "insert": "Eine Kiste dazuzustellen ist leicht. Wir schreiben zwei Zettel, und keine andere Kiste muss rücken.",
+    "walk": "Aber wo ist Nummer 4? Wir fangen bei 0 an und folgen den Zetteln. Wir öffnen fünf Kisten.",
+    "name": "Das Regal mit Nummern ist ein Array. Die Kisten mit Zetteln sind eine Linked List.",
+    "memory": "Im Computer liegt ein Array dicht an dicht im Speicher. Darum ist jede Nummer nur einen Sprung entfernt.",
+    "pointer": "Eine Linked List liegt verstreut. Jeder Eintrag merkt sich die Adresse vom nächsten: einen Pointer.",
+    "limits": "Ein Computer liest Nachbarn gleich zusammen, in einem Rutsch. Darum ist ein Array in echt oft trotzdem schneller.",
+    "recap": "In einem Satz: Ein Array findet jede Nummer sofort, eine Linked List nimmt Neues auf, ohne dass der Rest rückt."
+  },
+  "words": {
+    "j0": "Olive",
+    "j1": "Mais",
+    "j2": "Rucola",
+    "j3": "Zwiebel",
+    "j4": "Fisch",
+    "j5": "Salz",
+    "fresh": "Chili",
+    "where": "Nummer 4,\nbitte!",
+    "how": "Wohin\ndamit?",
+    "got": "Hab sie!",
+    "move": "Rückt mal!",
+    "easy": "Fertig!",
+    "open": "geöffnet",
+    "steps": "1 Griff",
+    "moved": "gerückt",
+    "find": "Nummer finden",
+    "add": "In die Mitte stellen",
+    "end": "Ende",
+    "memory": "Speicher",
+    "reads": "Blicke",
+    "read": "Blick",
+    "place": "Platz",
+    "fast": "sofort",
+    "slow": "nacheinander",
+    "push": "Rest rückt",
+    "notes": "zwei Zettel",
+    "none": "0 gerückt"
+  }
+}

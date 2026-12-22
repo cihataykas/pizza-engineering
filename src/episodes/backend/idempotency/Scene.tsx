@@ -1,4 +1,5 @@
-import { clamp, during, ease, mix, ramp, type Lang } from '../../../engine/timeline'
+import type { Lang } from '../../../engine/language'
+import { clamp, during, ease, mix, ramp } from '../../../engine/timeline'
 import { Slip } from '../../../shop/Backroom'
 import { Board, RowLabel } from '../../../shop/Board'
 import { COUNTER_Y } from '../../../shop/Kitchen'
@@ -10,13 +11,9 @@ import { Paper } from '../../../shop/Props'
 import { Room } from '../../../shop/Room'
 import type { SceneProps } from '../../types'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { hello: 'Hello…?', one: 'I wanted\none!', yay: 'One pizza!', order: 'Order', pizzas: 'Pizzas', bill: 'Bill', book: 'Book', number: 'Number', answer: 'Answer', ready: 'pizza is ready', set: 'Price: 90', add: 'Price: +10', first: '1st time', second: '2nd time', copy: 'Copy', seen: 'seen' },
-  tr: { hello: 'Orada\nmısınız?', one: 'Ben bir tane\nistedim!', yay: 'Tek pizza!', order: 'Sipariş', pizzas: 'Pizza', bill: 'Hesap', book: 'Defter', number: 'Numara', answer: 'Cevap', ready: 'pizza hazır', set: 'Fiyat: 90', add: 'Fiyat: +10', first: '1. kez', second: '2. kez', copy: 'Kopya', seen: 'görüldü' },
-} satisfies Record<Lang, Record<string, string>>
-
 const [ADA, COOK] = [122, 470] as const
 const PRICE = 90
 /** The rope hangs a little in the middle. `t` runs from Ada to the cook. */

@@ -1,0 +1,35 @@
+{
+  "question": "E se cinquenta pedidos chegarem de uma vez?",
+  "code": [
+    "Pendure uma comanda, pegue uma comanda"
+  ],
+  "chapters": [
+    "Cinquenta de uma vez",
+    "Pendure uma comanda",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "O jogo acabou, e cinquenta pessoas com fome entram correndo.",
+    "shout": "Todas gritam seus pedidos para o chef ao mesmo tempo.",
+    "lost": "O chef consegue pegar alguns. O resto simplesmente se perde.",
+    "ticket": "Agora cada pedido vira uma comanda pendurada no varal. Escrever leva um segundo.",
+    "pace": "O chef pega uma por uma, no seu ritmo. Nada se perde.",
+    "workers": "Está com pressa? Chame mais chefs. Todos pegam comandas do mesmo varal.",
+    "name": "Isso é uma queue, uma fila. O trabalho espera a vez até alguém ficar livre.",
+    "worker": "O programa que pega as comandas se chama worker.",
+    "twice": "Uma comanda pode sair duas vezes por engano. Fazer de novo não pode causar problema.",
+    "endless": "E uma queue não faz mágica. Se os pedidos chegam mais rápido do que você assa, ela não acaba nunca.",
+    "recap": "Queue em uma frase: aceite o trabalho agora e faça quando chegar a vez."
+  },
+  "words": {
+    "orders": "Pedidos",
+    "done": "Prontas",
+    "left": "Na fila",
+    "lost": "Sumiram",
+    "twice": "Comanda 7, 2 vezes",
+    "arriving": "chegam 3",
+    "baking": "saem 2",
+    "minute": "a cada minuto"
+  }
+}

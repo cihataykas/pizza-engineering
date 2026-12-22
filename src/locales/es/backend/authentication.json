@@ -1,0 +1,45 @@
+{
+  "question": "¿Quién puede abrir la caja fuerte?",
+  "code": [
+    "¿Quién es? ¿Y puede hacer esto?"
+  ],
+  "chapters": [
+    "Una puerta abierta",
+    "Dos preguntas",
+    "Sus verdaderos nombres",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "En esta cocina entra cualquiera. Hasta un extraño.",
+    "recipe": "El extraño abre la caja fuerte y lee la receta de nuestra salsa secreta.",
+    "badge": "Por eso ponemos un guardia en la puerta. Sin pase, no entras.",
+    "enter": "La camarera sí tiene pase. El guardia lo revisa y le abre la puerta.",
+    "safe": "Pero la camarera no puede abrir la caja fuerte. Eso solo lo puede hacer el chef.",
+    "who": "¿Quién eres? Comprobar eso se llama authentication.",
+    "may": "¿Qué puedes hacer? Comprobar eso se llama authorization.",
+    "codes": "Si fallas la primera pregunta, recibes un 401. Si fallas la segunda, un 403.",
+    "token": "Un guardia recuerda tu cara. Un servidor no, por eso cada request lleva un token.",
+    "hide": "Ocultar un botón es como tapar la caja fuerte con un cuadro. La cerradura debe revisar de todos modos.",
+    "recap": "En una frase: primero pregunta quién es y luego qué puede hacer."
+  },
+  "words": {
+    "ask": "¿Tu pase?",
+    "none": "Eh…",
+    "again": "¿Tu pase,\notra vez?",
+    "stranger": "Extraño",
+    "waiter": "Camarera",
+    "chef": "Chef",
+    "kitchen": "Cocina",
+    "recipe": "Receta",
+    "who": "¿Quién eres?",
+    "may": "¿Puedes?",
+    "answer": "Código",
+    "r0": "Extraño: entrar",
+    "r1": "Camarera: abrir caja",
+    "r2": "Chef: abrir caja",
+    "request": "Request",
+    "hidden": "botón oculto",
+    "still": "servidor revisa",
+    "secret": "Salsa\nsecreta"
+  }
+}

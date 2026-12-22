@@ -1,0 +1,41 @@
+{
+  "question": "Qui repère l’erreur sur le bon de commande ?",
+  "code": [
+    "Des règles que le navigateur sait vérifier"
+  ],
+  "chapters": [
+    "Aller, retour, aller, retour",
+    "Vérifie sur place",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Un client remplit un bon de commande, mais oublie de dire combien.",
+    "trip": "Le bon part en cuisine. Le chef le lit et le renvoie. Voilà deux minutes de perdues.",
+    "again": "Maintenant, le client écrit 0. Le bon repart, et il revient encore.",
+    "check": "Alors on vérifie le bon ici, avant qu’il parte. Chaque bonne ligne est cochée.",
+    "note": "Une ligne fausse reçoit un petit mot à côté. Il dit comment la corriger : de 1 à 10.",
+    "fixed": "Le client écrit 2. Maintenant, le bon ne part qu’une fois.",
+    "name": "Vérifier ce que les gens écrivent avant de s’en servir, c’est la form validation.",
+    "kind": "Fais-le gentiment. Vérifie une ligne quand le client l’a finie, pas dès la première lettre.",
+    "server": "Sur Internet, n’importe qui peut envoyer un bon sans passer par le guichet. Alors la cuisine vérifie aussi.",
+    "both": "Le guichet vérifie pour aider. La cuisine vérifie pour la sécurité.",
+    "recap": "Form validation en une phrase : repère les erreurs tôt, et dis comment les corriger."
+  },
+  "words": {
+    "name": "Nom",
+    "pizza": "Pizza",
+    "count": "Combien",
+    "hint": "Écris de 1 à 10",
+    "many": "Combien ?",
+    "window": "Guichet",
+    "kitchen": "Cuisine",
+    "lost": "Perdu",
+    "order": "Commander",
+    "someone": "Un inconnu",
+    "early": "en cours",
+    "late": "terminé",
+    "helpful": "aide",
+    "safe": "sécurité"
+  }
+}

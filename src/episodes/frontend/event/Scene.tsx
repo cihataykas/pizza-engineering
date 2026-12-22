@@ -1,4 +1,5 @@
-import { clamp, during, ease, follow, mix, ramp, type Lang } from '../../../engine/timeline'
+import type { Lang } from '../../../engine/language'
+import { clamp, during, ease, follow, mix, ramp } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
 import { Arrow, Bubble, Cut, Mark, Node, Plate, Tally } from '../../../shop/Labels'
 import { color } from '../../../shop/palette'
@@ -8,13 +9,9 @@ import { PAVEMENT } from '../../../shop/Storefront'
 import { DOOR, Entrance } from '../../../shop/Window'
 import type { SceneProps } from '../../types'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { hello: 'Hello?', welcome: 'Welcome!', looks: 'Looks', tables: 'Tables', event: 'Event', nobody: 'nobody', opens: 'opens the door', waits: 'waits', works: 'runs', what: 'what', which: 'which', where: 'where', button: 'button', card: 'card', page: 'page', click: 'click', key: 'key press', scroll: 'scroll' },
-  tr: { hello: 'Kimse\nyok mu?', welcome: 'Hoş geldin!', looks: 'Bakış', tables: 'Masalar', event: 'Event', nobody: 'kimse yok', opens: 'kapıyı açar', waits: 'bekliyor', works: 'çalışıyor', what: 'ne', which: 'hangisi', where: 'nerede', button: 'düğme', card: 'kart', page: 'sayfa', click: 'tıklama', key: 'tuş', scroll: 'kaydırma' },
-} satisfies Record<Lang, Record<string, string>>
-
 const BELL_X = 292
 const TABLES = 4
 /** The moments the waiter looks outside. */

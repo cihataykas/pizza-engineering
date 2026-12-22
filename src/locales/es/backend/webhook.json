@@ -1,0 +1,48 @@
+{
+  "question": "¿Para qué preguntar tanto si ya está?",
+  "code": [
+    "La dirección a la que llaman"
+  ],
+  "chapters": [
+    "¿Ya está lista?",
+    "Mejor llámame tú",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Ada pidió una pizza grande desde casa. ¿Cuándo estará lista?",
+    "ask": "Ada llama cada minuto. ¿Ya está? No. ¿Ya está? Todavía no.",
+    "waste": "Nueve llamadas, y solo sirvió la última. El chef ya está harto.",
+    "leave": "Entonces Ada deja su número de teléfono: llámame cuando esté lista.",
+    "wait": "Ahora Ada puede leer un libro, y el chef puede trabajar en paz.",
+    "ring": "La pizza está lista y suena el teléfono. Una sola llamada, justo a tiempo.",
+    "name": "Esto se llama webhook. Le das tu dirección a un programa, y él te llama a ti.",
+    "sign": "Tú reconoces la voz del chef. Un servidor debe revisar la firma, o cualquiera podría mentir.",
+    "quick": "Responde rápido y deja lo lento para después. Si no respondes, vuelven a llamar.",
+    "twice": "Así que la misma llamada puede llegar dos veces. Mira su número y atiéndela una vez.",
+    "recap": "Webhook en una frase: no preguntes a cada rato, deja que te avisen."
+  },
+  "words": {
+    "ready": "¿Ya\nestá?",
+    "no": "No.",
+    "yes": "¡Lista!",
+    "call": "¡Llámame!",
+    "here": "¡Ya está lista!",
+    "asks": "Ada llama",
+    "calls": "Le llaman",
+    "real": "Cocina",
+    "fake": "Extraño",
+    "stamp": "firma",
+    "none": "sin firma",
+    "answer": "responde",
+    "work": "lo lento",
+    "again": "no responde",
+    "id": "pedido 12",
+    "news": "llamada",
+    "message": "Pedido 12 listo",
+    "shop": "Pizzería",
+    "refuse": "No",
+    "done": "atendido",
+    "seen": "ya lo vimos"
+  }
+}

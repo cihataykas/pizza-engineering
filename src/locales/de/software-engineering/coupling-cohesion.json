@@ -1,0 +1,45 @@
+{
+  "question": "Warum gehen alle Schubladen auf, wenn du an einer ziehst?",
+  "code": [
+    "Jede Datei weiß nur eine Sache"
+  ],
+  "chapters": [
+    "Schubladen an der Schnur",
+    "Erst schneiden, dann sortieren",
+    "Zwei richtige Namen",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Der Koch braucht einen Löffel. Er zieht an einer Schublade, und alle vier fliegen auf.",
+    "strings": "Die Schubladen sind zusammengebunden. Fasst du eine an, wackeln die anderen mit.",
+    "mixed": "Und in jeder liegt ein bisschen von allem: Löffel, Gewürze, Kassenbons, Tücher.",
+    "cut": "Zuerst schneiden wir die Schnüre durch. Jetzt geht jede Schublade einzeln auf.",
+    "sort": "Dann sortieren wir. Löffel zu Löffeln, Gewürze zu Gewürzen, Papier zu Papier.",
+    "coupling": "Wie fest die Teile aneinanderhängen, heißt Coupling. Davon willst du wenig.",
+    "cohesion": "Wie gut die Dinge in einem Teil zusammenpassen, heißt Cohesion. Davon willst du viel.",
+    "code": "Auch Code hat Schubladen. Hängt alles zusammen, macht eine kleine Änderung beim Bezahlen vielleicht die Speisekarte kaputt.",
+    "few": "Aber ein paar Schnüre braucht der Code. „Bezahlen“ muss „Bestellen“ nach dem Preis fragen. Nimm nur wenige, die man gut sieht.",
+    "tiny": "Und bau nicht für jeden Löffel eine eigene Schublade. Bei zu vielen Teilen blickt auch keiner mehr durch.",
+    "recap": "In einem Satz: Was sich zusammen ändert, gehört zusammen, und alles andere bleibt getrennt."
+  },
+  "words": {
+    "spoon": "Ein Löffel…",
+    "whoa": "Doch nicht\nalle!",
+    "where": "Wo ist der\nLöffel?",
+    "neat": "Gefunden!",
+    "which": "Welche?",
+    "low": "wenig",
+    "high": "viel",
+    "ties": "Schnüre",
+    "tidy": "Ordnung",
+    "spoons": "Löffel",
+    "spices": "Gewürze",
+    "receipts": "Bons",
+    "towels": "Tücher",
+    "menu": "Karte",
+    "orders": "Bestellen",
+    "delivery": "Liefern",
+    "payments": "Bezahlen",
+    "price": "Preis?"
+  }
+}

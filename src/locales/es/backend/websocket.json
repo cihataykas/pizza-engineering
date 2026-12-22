@@ -1,0 +1,43 @@
+{
+  "question": "¿Y si nunca colgamos el teléfono?",
+  "code": [
+    "Abre una línea y déjala abierta"
+  ],
+  "chapters": [
+    "Llama, pregunta, cuelga",
+    "No cuelgues",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "La camarera pregunta a la cocina por teléfono. Cada pregunta es una llamada nueva.",
+    "dial": "Marcar, preguntar, escuchar, colgar. Y luego todo otra vez.",
+    "late": "Y la cocina solo puede responder. Esta pizza ya está lista, pero nadie llama.",
+    "stay": "Así que la camarera llama una vez y no cuelga. La línea queda abierta.",
+    "both": "Ahora los dos pueden hablar cuando quieran. Nadie tiene que esperar una pregunta.",
+    "name": "Esto se llama WebSocket: una conexión abierta que funciona en las dos direcciones.",
+    "upgrade": "Empieza como un request HTTP normal. Después, los dos lados acuerdan dejar la línea abierta.",
+    "where": "Así funcionan los chats. Aparece el mensaje de un amigo sin que recargues la página.",
+    "drop": "En el teléfono, oyes si se corta la línea. Un programa tiene que mandar un ping para saberlo.",
+    "cost": "Cada línea abierta también ocupa memoria en el servidor. Una página que casi no cambia no la necesita.",
+    "recap": "WebSocket en una frase: llama una vez, y los dos pueden hablar."
+  },
+  "words": {
+    "q": "¿Ya está la sopa?",
+    "a": "Todavía no",
+    "tell": "Ya está\nlista…",
+    "olives": "Mesa 4:\n¡sin olivas!",
+    "napoli": "¡Napoli\nlista!",
+    "table": "¡Una más para\nla mesa 2!",
+    "oven": "¡Horno\nlibre!",
+    "waiter": "Camarera",
+    "kitchen": "Cocina",
+    "off": "¿Hola?",
+    "page": "Nosotros",
+    "once": "un request",
+    "keep": "¿Dejamos esta línea abierta?",
+    "sure": "Sí, la dejamos abierta",
+    "hungry": "¿Pizza hoy?",
+    "yes": "¡Sí!"
+  }
+}

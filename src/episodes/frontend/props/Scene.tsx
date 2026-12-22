@@ -1,4 +1,5 @@
-import { clamp, during, ease, mix, ramp, type Lang } from '../../../engine/timeline'
+import type { Lang } from '../../../engine/language'
+import { clamp, during, ease, mix, ramp } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
 import { Arrow, Bubble, Cut, Mark, Node, Plate } from '../../../shop/Labels'
 import { color, orderColor } from '../../../shop/palette'
@@ -6,13 +7,9 @@ import { OWNER, Person } from '../../../shop/People'
 import { menu, MenuCard, PAVEMENT, Storefront, type MenuItem } from '../../../shop/Storefront'
 import type { SceneProps } from '../../types'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { want: 'Funghi,\nplease!', stencil: 'Stencil', list: 'Owner’s list', card: 'Card', text: 'text', items: 'list', fn: 'function' },
-  tr: { want: 'Funghi\nlütfen!', stencil: 'Kalıp', list: 'Sahibin listesi', card: 'Kart', text: 'yazı', items: 'liste', fn: 'fonksiyon' },
-} satisfies Record<Lang, Record<string, string>>
-
 const cardX = (i: number) => 354 + i * 112
 const CARVED = 4
 const FUNGHI = 2

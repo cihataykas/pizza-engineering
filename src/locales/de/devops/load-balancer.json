@@ -1,0 +1,33 @@
+{
+  "question": "Zu welcher Theke sollst du gehen?",
+  "code": [
+    "Drei Server, eine Tür"
+  ],
+  "chapters": [
+    "Eine lange Schlange",
+    "Jemand an der Tür",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Der Laden hat jetzt drei Theken. Aber alle gehen zur ersten.",
+    "line": "Ein Koch kommt nicht mehr hinterher, und zwei andere haben nichts zu tun.",
+    "host": "Also steht jetzt ein Platzanweiser an der Tür. Er schickt jeden Gast reihum zur nächsten Theke.",
+    "spread": "Eins, zwei, drei, und wieder von vorn. Jetzt ist keine Schlange mehr lang.",
+    "broken": "Oh nein, Theke 2 geht kaputt! Der Platzanweiser merkt es und lässt sie aus.",
+    "back": "Ist sie repariert, bekommt sie wieder Gäste. Niemand musste gehen.",
+    "name": "Der Platzanweiser ist ein Load Balancer. Er verteilt Requests auf mehrere Server.",
+    "health": "Er fragt jeden Server immer wieder: „Alles gut?“ Das ist ein Health Check.",
+    "memory": "Kennt nur Theke 1 deine Bestellung, weiß Theke 3 nichts davon. Server müssen ihre Notizen teilen.",
+    "single": "Und wenn der Platzanweiser krank wird? Große Webseiten haben noch einen zweiten bereit.",
+    "recap": "Load Balancer in einem Satz: Verteil die Arbeit und lass aus, was kaputt ist."
+  },
+  "words": {
+    "counter": "Theke",
+    "guests": "Gäste",
+    "ok": "Alles gut?",
+    "yes": "Ja!",
+    "where": "Deine Bestellung?\nKenn ich nicht.",
+    "spare": "Ersatz"
+  }
+}

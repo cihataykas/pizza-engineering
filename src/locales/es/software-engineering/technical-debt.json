@@ -1,0 +1,50 @@
+{
+  "question": "¿Pueden los platos esperar a mañana?",
+  "code": [
+    "Un atajo que dice cuándo se pagará"
+  ],
+  "chapters": [
+    "Hoy no se lava",
+    "La pila crece",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Esta noche la pizzería está llena. Los platos que esperen, ¡todos a cocinar!",
+    "win": "¡Funciona! Servimos 24 pedidos por hora en vez de 20.",
+    "morning": "A la mañana siguiente, el fregadero está lleno. Cada pedido empieza por lavar un plato.",
+    "grow": "No hay tiempo para limpiar, así que lo dejamos otra vez. La pila crece.",
+    "slow": "El martes servimos 15 pedidos por hora. El jueves, solo 10, y somos los mismos chefs.",
+    "name": "En el software, esto se llama technical debt: un atajo hoy que te cuesta más adelante.",
+    "interest": "Una deuda tiene intereses. Aquí son el tiempo extra que paga cada pedido.",
+    "program": "En un programa es código copiado, tests que faltan o un parche rápido que se quedó.",
+    "fair": "A veces es una buena decisión. Una pizzería llena vale un fregadero de platos.",
+    "pay": "Pero planea el día en que la pagas. Lava los platos, y vuelve la velocidad.",
+    "hidden": "Los platos sucios los ve todo el mundo. La deuda de un programa se esconde, así que anótala.",
+    "recap": "Technical debt en una frase: un atajo está bien si lo pagas pronto."
+  },
+  "words": {
+    "days": "Lunes,Martes,Miércoles,Jueves",
+    "short": "Lun,Mar,Mié,Jue",
+    "rate": "pedidos / hora",
+    "with": "Lavando",
+    "without": "Sin lavar",
+    "clean": "Limpio",
+    "cook": "cocinar",
+    "interest": "intereses",
+    "usual": "normal",
+    "tonight": "Esta noche",
+    "after": "Los días después",
+    "copied": "Copia y pega",
+    "tests": "Sin tests",
+    "quick": "Parche rápido",
+    "orders": "pedidos por hora",
+    "sink": "un fregadero lleno",
+    "dishes": "Platos",
+    "speed": "Pedidos / hora",
+    "list": "Por pagar",
+    "one": "Precio menú",
+    "two": "Faltan tests",
+    "app": "pizza-app"
+  }
+}

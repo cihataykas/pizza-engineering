@@ -1,0 +1,37 @@
+{
+  "question": "¿Por qué los camiones tienen menús distintos?",
+  "code": [
+    "La cocina atiende a apps viejas y nuevas"
+  ],
+  "chapters": [
+    "Un menú nuevo para todos",
+    "Lo viejo y lo nuevo, juntos",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Tenemos cinco camiones en la calle. Hoy queremos darles el menú 2.",
+    "review": "Primero un inspector tiene que revisar el menú. Puede tardar horas, a veces días.",
+    "broken": "La cocina no quiso esperar y pasó al menú 2. Ahora nadie atiende a los camiones con el menú 1.",
+    "both": "Así que la cocina aprende a servir los dos menús, el viejo y el nuevo.",
+    "first": "El inspector dice que sí. Un camión recibe primero el menú nuevo, y lo observamos.",
+    "rest": "Todo va bien, y los demás lo siguen. Pero el último camión vuelve una semana después.",
+    "name": "Esto es un app release. El inspector es la store review de la App Store o de Google Play.",
+    "staged": "Empezar con poca gente se llama staged rollout. Si algo falla, puedes ponerlo en pausa.",
+    "stay": "Un camión vuelve a casa algún día. Pero hay gente que nunca actualiza su app.",
+    "back": "Y no puedes quitarle una versión a un teléfono. Solo puedes mandar otra más nueva.",
+    "recap": "App release en una frase: sal paso a paso y que la versión vieja siga funcionando."
+  },
+  "words": {
+    "menu": "Menú",
+    "trucks": "Camiones",
+    "kitchen": "Cocina",
+    "day": "Día",
+    "on": "con menú 2",
+    "inspector": "A ver, a ver…",
+    "yes": "Aprobado",
+    "phones": "Teléfonos",
+    "never": "nunca\nactualizan",
+    "fix": "arreglo nuevo"
+  }
+}

@@ -1,4 +1,5 @@
-import { clamp, during, ease, follow, mix, ramp, type Keyframe, type Lang } from '../../../engine/timeline'
+import type { Lang } from '../../../engine/language'
+import { clamp, during, ease, follow, mix, ramp, type Keyframe } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
 import { Arrow, Bubble, Cut, Mark, Node, Plate } from '../../../shop/Labels'
 import { color } from '../../../shop/palette'
@@ -9,12 +10,9 @@ import { Bench, PlainWall } from '../../../shop/Station'
 import type { SceneProps } from '../../types'
 import { orderOut } from './order'
 import { script } from './script'
+import { words } from './words'
 
 const { at } = script
-const words = {
-  en: { in: 'In', out: 'Out', first: 'I was\nfirst!', tired: 'I’m\nleaving!', undo: 'Undo', base: 'Add sauce', cheese: 'Add cheese', pine: 'Add pineapple', oops: 'Oops!', back: 'Back button', same: 'works the same way', page: 'Page', top: 'top', newest: 'newest first', oldest: 'oldest first', memory: 'Memory', full: 'FULL', printer: 'Printer', changes: 'Changes', middle: 'not from the middle' },
-  tr: { in: 'Giren', out: 'Çıkan', first: 'İlk ben\ngeldim!', tired: 'Ben\ngidiyorum!', undo: 'Geri al', base: 'Sos koy', cheese: 'Peynir koy', pine: 'Ananas koy', oops: 'Olmadı!', back: 'Geri tuşu', same: 'da böyle çalışır', page: 'Sayfa', top: 'üst', newest: 'önce en yeni', oldest: 'önce en eski', memory: 'Bellek', full: 'DOLU', printer: 'Yazıcı', changes: 'Değişiklikler', middle: 'ortadan çıkılmaz' },
-} satisfies Record<Lang, Record<string, string>>
 type Words = (typeof words)[Lang]
 interface Part { time: number; w: Words }
 

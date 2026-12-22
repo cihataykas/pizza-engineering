@@ -1,0 +1,45 @@
+{
+  "question": "Por que uma gaveta abre todas as outras?",
+  "code": [
+    "Cada arquivo cuida de uma coisa só"
+  ],
+  "chapters": [
+    "Gavetas amarradas",
+    "Corte, depois arrume",
+    "Os dois nomes de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "O chef precisa de uma colher. Puxa uma gaveta, e as quatro se abrem de uma vez.",
+    "strings": "As gavetas estão amarradas umas nas outras. Mexeu numa, balançou o resto.",
+    "mixed": "E cada uma tem um pouco de tudo: colheres, temperos, recibos, panos.",
+    "cut": "Primeiro a gente corta os barbantes. Agora cada gaveta abre sozinha.",
+    "sort": "Depois a gente arruma. Colher com colher, tempero com tempero, papel com papel.",
+    "coupling": "O quanto as partes estão amarradas umas nas outras se chama coupling. Quanto menos, melhor.",
+    "cohesion": "O quanto as coisas de uma parte combinam entre si se chama cohesion. Quanto mais, melhor.",
+    "code": "Código também tem gavetas. Se está tudo amarrado, uma mudancinha no pagamento pode quebrar o menu.",
+    "few": "Mas o código precisa de alguns barbantes. O pagamento pergunta o preço ao pedido. Que sejam poucos e fáceis de ver.",
+    "tiny": "E não faça uma gaveta para cada colher. Partes demais também confundem.",
+    "recap": "Em uma frase: deixe junto o que muda junto, e separe o resto."
+  },
+  "words": {
+    "spoon": "Uma colher…",
+    "whoa": "Todas\nnão!",
+    "where": "Cadê\nela?",
+    "neat": "Achei!",
+    "which": "Qual delas?",
+    "low": "pouco",
+    "high": "muito",
+    "ties": "ligadas",
+    "tidy": "arrumadas",
+    "spoons": "colheres",
+    "spices": "temperos",
+    "receipts": "recibos",
+    "towels": "panos",
+    "menu": "menu",
+    "orders": "pedidos",
+    "delivery": "entrega",
+    "payments": "pagamento",
+    "price": "preço?"
+  }
+}
