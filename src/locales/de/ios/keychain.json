@@ -1,0 +1,65 @@
+{
+  "question": "Wo wohnt der Schlüssel vom Tresor?",
+  "code": [
+    "Ein Token in die Keychain legen"
+  ],
+  "chapters": [
+    "Der Schlüssel in der Schublade",
+    "Kleine Fächer im Keller",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Dieser kleine Schlüssel öffnet unseren Tresor. Wer ihn hat, kann alles nehmen.",
+    "drawer": "Er liegt in der Schublade unter der Theke, neben den Speisekarten und den Stiften.",
+    "found": "Aber eine Schublade hat kein Schloss. Wer sie aufmacht, sieht den Schlüssel sofort.",
+    "locker": "Im Keller hat der Hausmeister eine Wand mit kleinen Schließfächern. Eins davon gehört uns.",
+    "neighbor": "Es öffnet sich nur für unseren Laden. Der Bäcker von nebenan bekommt nichts.",
+    "face": "Bei den wichtigsten Dingen schaut der Hausmeister dir zuerst ins Gesicht.",
+    "name": "Auf dem iPhone ist das die Keychain. Sie bewahrt kleine Geheimnisse auf, etwa ein Passwort oder ein Token.",
+    "locked": "Ein Token ist ein Ausweis, mit dem du angemeldet bleibst. Das System verschlüsselt es, niemand sonst kann es lesen.",
+    "defaults": "Die offene Schublade heißt UserDefaults. Für Einstellungen ist sie gut, aber nie für Geheimnisse.",
+    "faceid": "Apps von anderen Firmen können nicht hineinsehen. Und du kannst vor dem Öffnen Face ID verlangen.",
+    "stays": "Zieht unser Laden aus, leeren wir das Fach. In der Keychain kann etwas bleiben, auch wenn die App gelöscht ist.",
+    "recap": "Keychain in einem Satz: Kleine Geheimnisse kommen ins Schließfach vom System, nicht in die Schublade."
+  },
+  "words": {
+    "opens": "öffnet",
+    "all": "alles",
+    "inside": "In der Schublade",
+    "things": [
+      "Karten",
+      "Stifte",
+      "Schlüssel"
+    ],
+    "who": "Wer kann sie öffnen?",
+    "everyone": "Jeder",
+    "found": "Oh, ein Schlüssel!",
+    "ours": "Unser Laden",
+    "baker": "Der Bäcker",
+    "nothing": "nichts",
+    "no": "Nicht deins!",
+    "please": "Dein Gesicht,\nbitte!",
+    "steps": [
+      "Unser Laden",
+      "Das richtige Gesicht",
+      "Offen"
+    ],
+    "secrets": [
+      "Passwort",
+      "Token"
+    ],
+    "pass": "Token",
+    "logged": "Noch angemeldet",
+    "scrambled": "Verschlüsselt",
+    "settings": "Einstellungen",
+    "secret": "Geheimnisse",
+    "other": "Eine andere App",
+    "app": "Unsere App",
+    "bye": "Wir ziehen um!",
+    "gone": "App gelöscht",
+    "left": "Eintrag ist noch da",
+    "drawer": "Schublade",
+    "locker": "Schließfach"
+  }
+}

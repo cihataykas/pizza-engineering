@@ -1,0 +1,52 @@
+{
+  "question": "Quem cuida de cada sala?",
+  "code": [
+    "Acenda as velas, apague as velas"
+  ],
+  "chapters": [
+    "Três salas, ninguém cuidando",
+    "Um garçom para cada sala",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Nossa pizzaria tem três salas. Ninguém cuida de nenhuma delas.",
+    "dark": "Chegam clientes na primeira sala, mas ninguém acende a vela para eles.",
+    "waste": "Na terceira sala, os clientes foram embora faz tempo, e a vela continua acesa.",
+    "assign": "Então cada sala ganha o seu próprio garçom, que cuida daquela sala e de nenhuma outra.",
+    "come": "O garçom recebe um aviso: vêm clientes. A vela já está acesa antes de eles chegarem à mesa.",
+    "go": "E o garçom também é avisado quando eles vão embora. Aí a vela se apaga.",
+    "name": "No UIKit, um garçom assim se chama view controller. Normalmente existe um para cada tela.",
+    "told": "O iOS avisa quando a tela dele aparece e quando desaparece. Assim ele sabe quando começar e quando parar.",
+    "both": "O UIKit é mais antigo que o SwiftUI. Muitos apps ainda usam, e os dois podem trabalhar no mesmo app.",
+    "huge": "Um garçom com tarefas demais reclama. Um view controller só cresce, até ninguém mais entender.",
+    "recap": "View controller em uma frase: um responsável por uma tela, e por mais nada."
+  },
+  "words": {
+    "room": "Sala {n}",
+    "screen": "Tela {n}",
+    "guests": "Clientes",
+    "candle": "Vela",
+    "waiter": "Garçom {n}",
+    "coming": "Vêm chegando!",
+    "gone": "Já foram embora!",
+    "appears": "aparece",
+    "disappears": "desaparece",
+    "start": "começa",
+    "stop": "para",
+    "app": "Um app só",
+    "older": "mais antigo",
+    "newer": "mais novo",
+    "much": "É demais!",
+    "jobs": [
+      "Velas",
+      "Música",
+      "Contas",
+      "Pedidos",
+      "Fotos",
+      "Telefone",
+      "Cartas",
+      "Limpeza"
+    ]
+  }
+}

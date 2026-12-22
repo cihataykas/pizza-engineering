@@ -1,0 +1,63 @@
+{
+  "question": "Como o celular lembra os pedidos?",
+  "code": [
+    "Um cartão que fica"
+  ],
+  "chapters": [
+    "De manhã, tudo sumiu",
+    "Um armário cheio de cartões",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "O dia todo, os pedidos ficam no balcão como papéis soltos.",
+    "gone": "À noite, o balcão é limpo. De manhã, não sobrou nem um pedido.",
+    "ask": "Um cliente pede a pizza de ontem. Ninguém lembra qual era.",
+    "card": "Então a gente decide como é um cartão. Todo pedido vira um cartão desses e vai para uma gaveta.",
+    "board": "Um quadro na parede mostra todos os pedidos abertos. Um cartão novo na gaveta aparece ali sozinho.",
+    "link": "E cada cliente também tem um cartão, amarrado a todos os seus pedidos.",
+    "name": "No iPhone, isso se chama SwiftData. O cartão é um model, e fica salvo no celular.",
+    "query": "O quadro é uma query: uma pergunta que continua aberta. Quando os dados mudam, a tela acompanha.",
+    "migration": "Quer um campo novo no cartão? Então os cartões antigos também precisam mudar. Isso é uma migration.",
+    "here": "Todos os garçons dividem o nosso armário. O SwiftData mora neste celular. Sincronizar com o iCloud é opcional.",
+    "recap": "SwiftData em uma frase: descreva o cartão, e o celular guarda e mostra."
+  },
+  "words": {
+    "today": "Hoje",
+    "next": "Na manhã seguinte",
+    "orders": "{n} pedidos",
+    "yesterday": "Igual à de ontem,\npor favor!",
+    "which": "Qual era?",
+    "unknown": "A pizza de ontem",
+    "card": "Pedido",
+    "boxes": [
+      "Número",
+      "Pizza",
+      "Aberto?",
+      "Mesa"
+    ],
+    "open": "Pedidos abertos",
+    "pizzas": [
+      "Queijo",
+      "Cogumelo",
+      "Azeitona",
+      "Tomate",
+      "Pimentão"
+    ],
+    "cabinet": "No armário",
+    "board": "No quadro",
+    "guest": "Ada",
+    "order": "Pedido {n}",
+    "saved": "Salvo no celular",
+    "data": "Dados",
+    "screen": "Tela",
+    "old": "Cartão antigo",
+    "fresh": "Cartão novo",
+    "ours": "Um para todos",
+    "phone": "Neste celular",
+    "optional": "só se você quiser",
+    "describe": "Descreva",
+    "keep": "Guarde",
+    "show": "Mostre"
+  }
+}

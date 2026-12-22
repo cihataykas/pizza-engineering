@@ -1,0 +1,63 @@
+{
+  "question": "¿Cómo recuerda el teléfono los pedidos?",
+  "code": [
+    "Una tarjeta que se queda"
+  ],
+  "chapters": [
+    "Por la mañana ya no están",
+    "Un armario lleno de tarjetas",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Durante todo el día, los pedidos están en el mostrador como notas sueltas.",
+    "gone": "Por la noche se limpia el mostrador. Por la mañana no queda ni un pedido.",
+    "ask": "Un cliente pide la pizza de ayer. Nadie recuerda cuál era.",
+    "card": "Así que decidimos cómo es una tarjeta. Cada pedido se convierte en una y va a un cajón.",
+    "board": "Un tablero en la pared muestra todos los pedidos abiertos. Una tarjeta nueva en el cajón aparece ahí sola.",
+    "link": "Y cada cliente también tiene una tarjeta, atada a todos sus pedidos.",
+    "name": "En el iPhone esto se llama SwiftData. La tarjeta es un model, y se guarda en el teléfono.",
+    "query": "El tablero es una query: una pregunta que sigue abierta. Cuando cambian los datos, la pantalla los sigue.",
+    "migration": "¿Quieres una casilla nueva en la tarjeta? Entonces las viejas también deben cambiar. Eso es una migration.",
+    "here": "Todas las camareras comparten nuestro armario. SwiftData vive en este teléfono. Sincronizar con iCloud es opcional.",
+    "recap": "SwiftData en una frase: describe la tarjeta, y el teléfono la guarda y la muestra."
+  },
+  "words": {
+    "today": "Hoy",
+    "next": "Al día siguiente",
+    "orders": "{n} pedidos",
+    "yesterday": "¡Como la de ayer,\nporfa!",
+    "which": "¿Cuál era?",
+    "unknown": "La pizza de ayer",
+    "card": "Pedido",
+    "boxes": [
+      "Número",
+      "Pizza",
+      "¿Abierto?",
+      "Mesa"
+    ],
+    "open": "Pedidos abiertos",
+    "pizzas": [
+      "Queso",
+      "Champiñón",
+      "Olivas",
+      "Tomate",
+      "Pimiento"
+    ],
+    "cabinet": "En el armario",
+    "board": "En el tablero",
+    "guest": "Ada",
+    "order": "Pedido {n}",
+    "saved": "Guardado en el teléfono",
+    "data": "Datos",
+    "screen": "Pantalla",
+    "old": "Tarjeta vieja",
+    "fresh": "Tarjeta nueva",
+    "ours": "Uno para todos",
+    "phone": "En este teléfono",
+    "optional": "solo si quieres",
+    "describe": "Describe",
+    "keep": "Guarda",
+    "show": "Muestra"
+  }
+}

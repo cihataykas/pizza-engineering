@@ -1,0 +1,62 @@
+{
+  "question": "Como saber se a pizza é mesmo nossa?",
+  "code": [
+    "Olhe o lacre e depois embale o app"
+  ],
+  "chapters": [
+    "É nossa de verdade?",
+    "Um lacre em cada caixa",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Chega uma pizza. A caixa tem o nosso nome, mas qualquer um pode escrever um nome numa caixa.",
+    "swap": "No caminho, alguém abriu e colocou outra pizza.",
+    "same": "Por fora, as duas caixas são iguais. Como um cliente vai saber?",
+    "seal": "Então a gente fecha cada caixa com um lacre. Só a nossa pizzaria tem este carimbo.",
+    "broken": "Se alguém abre a caixa, o lacre se rompe. O zelador na porta não deixa ela entrar.",
+    "taste": "E, antes de vender uma pizza nova para todo mundo, alguns clientes provam.",
+    "name": "Nos apps, o lacre se chama code signing. O iPhone confere antes de deixar o app rodar.",
+    "cert": "Um certificate diz de quem é o carimbo. Quem desenvolve recebe o seu da Apple.",
+    "testflight": "Com o TestFlight, testers convidados experimentam o app primeiro. Os avisos deles ajudam a corrigir.",
+    "review": "Depois vem a review: a Apple olha o app antes de ele entrar na App Store.",
+    "taste2": "Um lacre não diz que a pizza é boa. Um app assinado ainda pode ter erros.",
+    "recap": "Code signing em uma frase: mostra quem fez o app, e que ninguém mexeu nele."
+  },
+  "words": {
+    "name": "Nossa Pizza",
+    "wrote": "Quem escreveu?",
+    "answers": [
+      "A gente?",
+      "Outra pessoa?"
+    ],
+    "before": "O que mandamos",
+    "after": "O que chegou",
+    "outside": "Fora",
+    "inside": "Dentro",
+    "stamp": "Nosso carimbo",
+    "others": "Outros",
+    "whole": "Lacre inteiro",
+    "broken": "Lacre rompido",
+    "enter": "pode entrar",
+    "out": "fica de fora",
+    "no": "Ela foi\naberta!",
+    "salty": "Muito salgada!",
+    "good": "Muito boa!",
+    "app": "App",
+    "check": "iPhone confere",
+    "runs": "Pode rodar",
+    "from": "De",
+    "apple": "Apple",
+    "owner": "Carimbo de",
+    "testers": "Testers",
+    "report": "Trava aqui!",
+    "fix": "A gente corrige",
+    "reviewer": "Review",
+    "signed": "Assinado por nós",
+    "perfect": "Sem erros",
+    "who": "Quem fez?",
+    "changed": "Foi mudado?",
+    "nobody": "Não"
+  }
+}

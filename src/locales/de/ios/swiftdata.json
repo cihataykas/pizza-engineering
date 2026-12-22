@@ -1,0 +1,63 @@
+{
+  "question": "Wie merkt sich das Handy die Bestellungen?",
+  "code": [
+    "Eine Karte, die bleibt"
+  ],
+  "chapters": [
+    "Am Morgen ist alles weg",
+    "Ein Schrank voller Karten",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Den ganzen Tag liegen die Bestellungen als lose Zettel auf der Theke.",
+    "gone": "Am Abend wird die Theke sauber gewischt. Am Morgen ist keine einzige Bestellung mehr da.",
+    "ask": "Ein Gast möchte die Pizza von gestern. Niemand weiß mehr, welche das war.",
+    "card": "Also legen wir fest, wie eine Karte aussieht. Jede Bestellung wird so eine Karte und kommt in eine Schublade.",
+    "board": "Eine Tafel an der Wand zeigt alle offenen Bestellungen. Eine neue Karte erscheint dort von selbst.",
+    "link": "Und jeder Gast hat auch eine Karte, verbunden mit allen seinen Bestellungen.",
+    "name": "Auf dem iPhone heißt das SwiftData. Die Karte ist ein Model, und sie wird auf dem Gerät gespeichert.",
+    "query": "Die Tafel ist eine Query: eine Frage, die offen bleibt. Ändern sich die Daten, zieht der Bildschirm mit.",
+    "migration": "Du willst ein neues Feld auf der Karte? Dann müssen sich auch die alten ändern. Das ist eine Migration.",
+    "here": "Alle Kellner teilen sich unseren Schrank. SwiftData lebt auf diesem einen Handy. Abgleich mit iCloud geht, muss aber nicht.",
+    "recap": "SwiftData in einem Satz: Beschreib die Karte, und das Handy bewahrt sie auf und zeigt sie."
+  },
+  "words": {
+    "today": "Heute",
+    "next": "Am Morgen danach",
+    "orders": "{n} Zettel",
+    "yesterday": "Wie gestern,\nbitte!",
+    "which": "Welche denn?",
+    "unknown": "Pizza von gestern",
+    "card": "Bestellung",
+    "boxes": [
+      "Nummer",
+      "Pizza",
+      "Offen?",
+      "Tisch"
+    ],
+    "open": "Offene Bestellungen",
+    "pizzas": [
+      "Käse",
+      "Pilze",
+      "Oliven",
+      "Tomate",
+      "Paprika"
+    ],
+    "cabinet": "Im Schrank",
+    "board": "An der Tafel",
+    "guest": "Ada",
+    "order": "Bestellung {n}",
+    "saved": "Auf dem Gerät gespeichert",
+    "data": "Daten",
+    "screen": "Bildschirm",
+    "old": "Alte Karte",
+    "fresh": "Neue Karte",
+    "ours": "Einer für alle",
+    "phone": "Auf diesem Handy",
+    "optional": "nur wenn du willst",
+    "describe": "Beschreiben",
+    "keep": "Aufbewahren",
+    "show": "Zeigen"
+  }
+}

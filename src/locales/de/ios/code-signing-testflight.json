@@ -1,0 +1,62 @@
+{
+  "question": "Woher weißt du, dass die Pizza wirklich von uns ist?",
+  "code": [
+    "Das Siegel ansehen, dann die App einpacken"
+  ],
+  "chapters": [
+    "Ist sie wirklich von uns?",
+    "Ein Siegel auf jedem Karton",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Eine Pizza kommt an. Unser Name steht auf dem Karton, aber einen Namen kann jeder draufschreiben.",
+    "swap": "Unterwegs hat jemand ihn aufgemacht und eine andere Pizza hineingelegt.",
+    "same": "Von außen sehen beide Kartons gleich aus. Woher soll ein Gast das wissen?",
+    "seal": "Also verschließen wir jeden Karton mit einem Siegel. Nur unser Laden hat diesen Stempel.",
+    "broken": "Öffnet jemand den Karton, bricht das Siegel. Der Hausmeister an der Tür lässt ihn nicht hinein.",
+    "taste": "Und bevor wir eine neue Pizza an alle verkaufen, dürfen ein paar Gäste sie testen.",
+    "name": "Bei Apps heißt das Siegel Code Signing. Das iPhone prüft es, bevor die App laufen darf.",
+    "cert": "Ein Certificate sagt, wem der Stempel gehört. Entwickler bekommen ihres von Apple.",
+    "testflight": "Mit TestFlight probieren eingeladene Tester die App zuerst aus. Ihre Berichte helfen beim Reparieren.",
+    "review": "Dann kommt die Review: Apple sieht sich die App an, bevor sie in den App Store kommt.",
+    "taste2": "Ein Siegel sagt nicht, dass die Pizza gut ist. Auch eine signierte App kann Fehler haben.",
+    "recap": "Code Signing in einem Satz: Es zeigt, wer die App gemacht hat und dass niemand sie verändert hat."
+  },
+  "words": {
+    "name": "Unsere Pizza",
+    "wrote": "Wer schrieb das?",
+    "answers": [
+      "Wir?",
+      "Jemand anders?"
+    ],
+    "before": "Losgeschickt",
+    "after": "Angekommen",
+    "outside": "Außen",
+    "inside": "Innen",
+    "stamp": "Unser Stempel",
+    "others": "Andere",
+    "whole": "Siegel ist ganz",
+    "broken": "Siegel kaputt",
+    "enter": "darf hinein",
+    "out": "bleibt draußen",
+    "no": "Der war\nschon offen!",
+    "salty": "Zu salzig!",
+    "good": "Sehr lecker!",
+    "app": "App",
+    "check": "iPhone prüft",
+    "runs": "App darf laufen",
+    "from": "Von",
+    "apple": "Apple",
+    "owner": "Stempel von",
+    "testers": "Tester",
+    "report": "Hier hängt es!",
+    "fix": "Wir reparieren",
+    "reviewer": "Review",
+    "signed": "Von uns signiert",
+    "perfect": "Ohne Fehler",
+    "who": "Wer hat sie gemacht?",
+    "changed": "Verändert?",
+    "nobody": "Nein"
+  }
+}

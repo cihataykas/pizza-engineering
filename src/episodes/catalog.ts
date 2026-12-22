@@ -85,6 +85,16 @@ import { responsiveDesign } from './frontend/responsive-design'
 import { routing } from './frontend/routing'
 import { state } from './frontend/state'
 import { virtualScrolling } from './frontend/virtual-scrolling'
+import { autoLayout } from './ios/auto-layout'
+import { backgroundTasks } from './ios/background-tasks'
+import { codeSigning } from './ios/code-signing-testflight'
+import { keychain } from './ios/keychain'
+import { mainThread } from './ios/main-thread'
+import { observable } from './ios/observable'
+import { stateBinding } from './ios/state-binding'
+import { swiftData } from './ios/swiftdata'
+import { swiftui } from './ios/swiftui'
+import { viewController } from './ios/view-controller'
 import { appLifecycle } from './mobile/app-lifecycle'
 import { appRelease } from './mobile/app-release'
 import { nativeCrossPlatform } from './mobile/native-cross-platform'
@@ -240,6 +250,22 @@ export const catalog: Category[] = [
       { slug: 'retain-cycle', title: 'Retain cycle', question: { en: 'What if two people wait for each other?', tr: 'İki kişi birbirini beklerse ne olur?' }, episode: retainCycle },
       { slug: 'async-await-tasks', title: 'async/await & tasks', question: { en: 'How do we start three jobs and wait for all?', tr: 'Üç işi birden başlatıp nasıl bekleriz?' }, episode: asyncAwaitTasks },
       { slug: 'actors', title: 'Actors', question: { en: 'Why does only one person go to the till at a time?', tr: 'Kasaya neden tek tek girilir?' }, episode: actors },
+    ],
+  },
+  {
+    slug: 'ios',
+    title: 'iOS',
+    concepts: [
+      { slug: 'swiftui', title: 'SwiftUI', question: { en: 'Can a window build itself from a description?', tr: 'Vitrini tarif etsek kendi kurulur mu?' }, episode: swiftui },
+      { slug: 'view-controller', title: 'UIKit & view controller', question: { en: 'Who is in charge of each room?', tr: 'Her salonun sorumlusu kim?' }, episode: viewController },
+      { slug: 'state-binding', title: '@State & @Binding', question: { en: 'Whose number is it, and who may change it?', tr: 'Sayı kimin, kim değiştirebilir?' }, episode: stateBinding },
+      { slug: 'observable', title: 'Observable', question: { en: 'Who hears it when the notebook changes?', tr: 'Defter değişince kim haber alır?' }, episode: observable },
+      { slug: 'auto-layout', title: 'Auto Layout', question: { en: 'How do the tables fit in every room?', tr: 'Masalar her odaya nasıl sığar?' }, episode: autoLayout },
+      { slug: 'main-thread', title: 'Main thread', question: { en: 'Why may only one person touch the window?', tr: 'Vitrine neden tek kişi dokunur?' }, episode: mainThread },
+      { slug: 'swiftdata', title: 'SwiftData', question: { en: 'How does the phone remember the orders?', tr: 'Telefon siparişleri nasıl hatırlar?' }, episode: swiftData },
+      { slug: 'keychain', title: 'Keychain', question: { en: 'Where does the key of the safe live?', tr: 'Kasanın anahtarı nerede durur?' }, episode: keychain },
+      { slug: 'background-tasks', title: 'Background tasks', question: { en: 'How much can we do with the shutter down?', tr: 'Kepenk kapalıyken ne kadar iş yapabiliriz?' }, episode: backgroundTasks },
+      { slug: 'code-signing-testflight', title: 'Code signing & TestFlight', question: { en: 'How do you know the pizza is really from us?', tr: 'Pizzanın bizden geldiği nereden belli?' }, episode: codeSigning },
     ],
   },
   {

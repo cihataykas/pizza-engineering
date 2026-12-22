@@ -1,0 +1,48 @@
+{
+  "question": "Quem fica sabendo quando o caderno muda?",
+  "code": [
+    "Aqui só se lê o dinheiro"
+  ],
+  "chapters": [
+    "Um sino para todos",
+    "Um sino para cada linha",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Os três usam um caderno só. O chef precisa das pizzas, o garçom das mesas, o dono do dinheiro.",
+    "bell": "Quando alguma coisa muda, toca um sino grande, e os três vêm olhar.",
+    "waste": "Mas só o dinheiro mudou. O chef e o garçom pararam o trabalho à toa.",
+    "strings": "Então o caderno lembra quem lê cada linha e amarra um fio no sino daquela pessoa.",
+    "money": "Agora o dinheiro muda, e só o sino do dono toca.",
+    "pizzas": "Um pedido novo de pizza? Só o chef escuta. Os outros continuam trabalhando.",
+    "name": "No Swift, um caderno assim é uma class marcada com @Observable. Muitas views podem dividir o mesmo.",
+    "track": "Enquanto o SwiftUI desenha uma view, ele anota quais properties ela lê. Ninguém precisa se inscrever.",
+    "update": "Se uma property muda, só as views que leem essa property são atualizadas.",
+    "when": "O nosso pessoal pode olhar a qualquer hora. O SwiftUI só conta o que uma view lê enquanto é desenhada.",
+    "recap": "Observable em uma frase: um caderno de todos que só avisa quem lê aquela linha."
+  },
+  "words": {
+    "book": "Caderno",
+    "lines": [
+      "Pizzas",
+      "Mesas",
+      "Dinheiro"
+    ],
+    "people": [
+      "Chef",
+      "Garçom",
+      "Dono"
+    ],
+    "view": "View {n}",
+    "looks": "vem olhar",
+    "works": "segue trabalhando",
+    "updated": "atualizada",
+    "same": "nem mexeu",
+    "drawing": "Enquanto é desenhada",
+    "later": "Depois",
+    "counts": "conta",
+    "not": "não conta",
+    "reads": "lê"
+  }
+}

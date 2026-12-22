@@ -1,0 +1,42 @@
+{
+  "question": "Por que só uma pessoa pode mexer na vitrine?",
+  "code": [
+    "Vá, trabalhe, volte"
+  ],
+  "chapters": [
+    "A vitrine congelada",
+    "O chef faz o trabalho pesado",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Na vitrine da pizzaria só trabalha o garçom. Ele atende os clientes e troca a placa.",
+    "heavy": "Hoje o garçom também tem que ralar uma montanha de queijo na cozinha.",
+    "freeze": "Os clientes batem no vidro, e nada acontece. A vitrine parece congelada.",
+    "split": "Deixe o chef ralar o queijo. O garçom fica na vitrine e responde a cada batida.",
+    "back": "Quando o queijo fica pronto, o chef não mexe na vitrine. Ele avisa o garçom.",
+    "sign": "E o garçom põe isso na placa. Uma pessoa só na vitrine, assim ninguém se atrapalha.",
+    "name": "Um app também tem um garçom assim: a main thread. Ela cuida de cada toque e de cada mudança na tela.",
+    "away": "Trabalho pesado, como uma foto grande ou um cálculo longo, vai para uma background thread.",
+    "return": "Depois o resultado volta para a main thread. No Swift, @MainActor marca o que é de lá.",
+    "fast": "Um cliente pode esperar. Uma tela mostra 60 imagens por segundo ou mais, então até uma paradinha aparece.",
+    "recap": "Main thread em uma frase: só trabalho leve aqui, e toda mudança da tela."
+  },
+  "words": {
+    "slices": "{n} fatias",
+    "extra": "Mais queijo!",
+    "hello": "Olá?",
+    "ready": "O queijo está pronto!",
+    "waiter": "Garçom",
+    "cook": "Chef",
+    "knocks": "Batidas",
+    "cheese": "Queijo",
+    "main": "Main",
+    "background": "Background",
+    "tap": "Toque",
+    "heavy": "Foto grande",
+    "show": "Mostre",
+    "smooth": "Suave",
+    "stop": "Uma paradinha"
+  }
+}

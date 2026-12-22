@@ -1,0 +1,48 @@
+{
+  "question": "Wer hört es, wenn sich das Notizbuch ändert?",
+  "code": [
+    "Hier wird nur das Geld gelesen"
+  ],
+  "chapters": [
+    "Eine Glocke für alle",
+    "Eine Glocke pro Zeile",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Alle drei benutzen ein Notizbuch. Der Koch braucht die Pizzen, der Kellner die Tische, die Chefin das Geld.",
+    "bell": "Ändert sich darin etwas, läutet eine große Glocke, und alle drei kommen nachsehen.",
+    "waste": "Aber nur das Geld hat sich geändert. Koch und Kellner haben ihre Arbeit umsonst unterbrochen.",
+    "strings": "Also merkt sich das Notizbuch, wer welche Zeile liest, und spannt eine Schnur zu dessen Glocke.",
+    "money": "Jetzt ändert sich das Geld, und nur die Glocke der Chefin läutet.",
+    "pizzas": "Eine neue Pizzabestellung? Nur der Koch hört es. Die anderen arbeiten weiter.",
+    "name": "In Swift ist so ein Notizbuch eine Class mit @Observable davor. Viele Views können dieselbe benutzen.",
+    "track": "Während SwiftUI eine View zeichnet, merkt es sich, welche Eigenschaften sie liest. Niemand muss sich anmelden.",
+    "update": "Ändert sich eine Eigenschaft, werden nur die Views aktualisiert, die sie lesen.",
+    "when": "Unsere Leute dürfen jederzeit nachsehen. Bei SwiftUI zählt nur, was eine View liest, während sie gezeichnet wird.",
+    "recap": "Observable in einem Satz: ein gemeinsames Notizbuch, das nur denen Bescheid sagt, die diese Zeile lesen."
+  },
+  "words": {
+    "book": "Notizbuch",
+    "lines": [
+      "Pizzen",
+      "Tische",
+      "Geld"
+    ],
+    "people": [
+      "Koch",
+      "Kellner",
+      "Chefin"
+    ],
+    "view": "View {n}",
+    "looks": "kommt nachsehen",
+    "works": "arbeitet weiter",
+    "updated": "aktualisiert",
+    "same": "unberührt",
+    "drawing": "Beim Zeichnen",
+    "later": "Später",
+    "counts": "zählt",
+    "not": "zählt nicht",
+    "reads": "liest"
+  }
+}

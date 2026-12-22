@@ -1,0 +1,42 @@
+{
+  "question": "¿Por qué solo una persona puede tocar la ventana?",
+  "code": [
+    "Vete, trabaja, vuelve"
+  ],
+  "chapters": [
+    "La ventana congelada",
+    "El chef hace el trabajo pesado",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "En la ventana de la pizzería solo trabaja la camarera. Atiende a los clientes y cambia el letrero.",
+    "heavy": "Hoy la camarera también tiene que rallar una montaña de queso en la cocina.",
+    "freeze": "Los clientes golpean el vidrio, y no pasa nada. La ventana parece congelada.",
+    "split": "Que el chef ralle el queso. La camarera se queda en la ventana y responde a cada golpecito.",
+    "back": "Cuando el queso está listo, el chef no toca la ventana. Le avisa a la camarera.",
+    "sign": "Y ella lo pone en el letrero. Una sola persona en la ventana, así nadie se estorba.",
+    "name": "Una app también tiene una camarera así: el main thread. Atiende cada toque y cada cambio en la pantalla.",
+    "away": "El trabajo pesado, como una foto grande o un cálculo largo, va a un background thread.",
+    "return": "Luego el resultado vuelve al main thread. En Swift, @MainActor marca lo que va ahí.",
+    "fast": "Un cliente puede esperar. Una pantalla muestra 60 imágenes por segundo o más, así que se nota hasta una pausa chiquita.",
+    "recap": "Main thread en una frase: aquí solo trabajo ligero, y todos los cambios de la pantalla."
+  },
+  "words": {
+    "slices": "{n} trozos",
+    "extra": "¡Más queso!",
+    "hello": "¿Hola?",
+    "ready": "¡El queso está listo!",
+    "waiter": "Camarera",
+    "cook": "Chef",
+    "knocks": "Golpes",
+    "cheese": "Queso",
+    "main": "Main",
+    "background": "Background",
+    "tap": "Toque",
+    "heavy": "Foto grande",
+    "show": "Muéstrala",
+    "smooth": "Fluido",
+    "stop": "Una pausita"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "question": "Kann ein Fenster aus einer Beschreibung entstehen?",
+  "code": [
+    "Ein Fenster aus einer Beschreibung"
+  ],
+  "chapters": [
+    "Schritt für Schritt",
+    "Sag was, nicht wie",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Die Chefin will ein neues Fenster und ruft jeden Schritt: Schild hoch, Pizza links, Pizza rechts.",
+    "more": "Dann kommt eine dritte Pizza. Das heißt mehr Schritte: die hier schieben, die da schieben, eine dazu.",
+    "wrong": "Ein Schritt wurde vergessen. Jetzt sind es drei Pizzen, aber auf dem Schild steht immer noch 2.",
+    "note": "Schreiben wir lieber einen Zettel. Darauf steht nur, wie das Fenster am Ende aussehen soll.",
+    "build": "Der Hausmeister liest den Zettel und baut das ganze Fenster auf.",
+    "change": "Noch eine Pizza? Die Chefin schreibt einen neuen Zettel. Der Hausmeister ändert nur, was anders ist.",
+    "name": "Auf dem iPhone heißt das SwiftUI. Du beschreibst den Bildschirm, und das System zeichnet ihn.",
+    "views": "Jeder Teil der Beschreibung ist eine View: ein Text, ein Bild, eine Reihe. Eine View kann andere enthalten.",
+    "light": "Eine View ist nur eine leichte Beschreibung, nicht das Ding auf dem Bildschirm. Eine neue kostet wenig.",
+    "often": "Unser Hausmeister liest einen Zettel einmal. SwiftUI liest ihn vielleicht oft, also halt langsame Arbeit heraus.",
+    "recap": "SwiftUI in einem Satz: Sag, was der Bildschirm zeigen soll, und lass das System zeichnen."
+  },
+  "words": {
+    "sign": "{n} Pizzen",
+    "steps": [
+      "Schild aufhängen",
+      "Pizza links",
+      "Pizza rechts",
+      "Nach links",
+      "Nach rechts",
+      "Pizza dazu",
+      "Schild ändern"
+    ],
+    "note": "Zettel",
+    "window": "Fenster",
+    "newNote": "Neuer Zettel",
+    "changes": "Änderungen",
+    "screen": "Bildschirm",
+    "view": "View",
+    "column": "Spalte",
+    "text": "Text",
+    "row": "Reihe",
+    "picture": "Bild",
+    "notes": "Beschreibungen",
+    "painted": "Im Bild geändert",
+    "read": "Gelesen",
+    "slow": "Langsame Arbeit"
+  }
+}

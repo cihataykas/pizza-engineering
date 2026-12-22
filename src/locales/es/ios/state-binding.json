@@ -1,0 +1,39 @@
+{
+  "question": "¿De quién es el número y quién puede cambiarlo?",
+  "code": [
+    "Un valor y un cable hasta él"
+  ],
+  "chapters": [
+    "Una copia en papel",
+    "Un cable a través de la pared",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "El dueño decide cuántas pizzas horneamos esta noche. El número es 4.",
+    "copy": "El chef de al lado recibe el número en un papel. Eso es una copia.",
+    "apart": "Llega un pedido grande. El chef escribe 6, pero el número del dueño sigue siendo 4.",
+    "line": "Pasemos un cable por la pared. El chef recibe un panel pequeño que no guarda ningún número propio.",
+    "press": "El chef pulsa más dos veces. El número del dueño pasa a ser 6, y los dos lo ven.",
+    "read": "La camarera solo tiene que saber el número. Así que recibe una pantalla sin botones.",
+    "state": "En SwiftUI, el número del dueño se llama @State. Pertenece a una sola view.",
+    "binding": "El cable se llama @Binding. Por él, una child view puede leer el valor y cambiarlo.",
+    "follow": "Cuando cambia el valor, SwiftUI actualiza todas las views que lo muestran. No repintas nada a mano.",
+    "who": "Nuestro dueño puede preguntar quién pulsó el botón. @State no, así que da bindings solo donde hagan falta.",
+    "recap": "En una frase: @State guarda el valor, y @Binding es un cable hasta él."
+  },
+  "words": {
+    "tonight": "Esta noche",
+    "copy": "Copia",
+    "more": "¡2 más!",
+    "owner": "Dueño",
+    "cook": "Chef",
+    "waiter": "Camarera",
+    "view": "View",
+    "child": "Child view",
+    "reads": "solo lee",
+    "empty": "sin número",
+    "who": "¿Quién\nfue?",
+    "none": "Sin binding"
+  }
+}

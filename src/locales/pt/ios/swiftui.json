@@ -1,0 +1,51 @@
+{
+  "question": "Uma vitrine pode se montar a partir de uma descrição?",
+  "code": [
+    "Uma vitrine a partir de uma descrição"
+  ],
+  "chapters": [
+    "Passo a passo",
+    "Diga o quê, não como",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "O dono quer uma vitrine nova e vai gritando cada passo: placa no alto, pizza à esquerda, pizza à direita.",
+    "more": "Aí chega uma terceira pizza. Isso são mais passos: mova esta, mova aquela, ponha mais uma.",
+    "wrong": "Um passo foi esquecido. Agora são três pizzas, mas a placa ainda diz 2.",
+    "note": "Em vez disso, vamos escrever um recado. Ele só diz como a vitrine deve ficar no fim.",
+    "build": "O zelador do prédio lê o recado e monta a vitrine inteira.",
+    "change": "Mais uma pizza? O dono escreve um recado novo. O zelador muda só o que está diferente.",
+    "name": "No iPhone, isso se chama SwiftUI. Você descreve a tela, e o sistema desenha.",
+    "views": "Cada parte da descrição é uma view: um texto, uma imagem, uma linha. Uma view pode ter outras dentro.",
+    "light": "Uma view é só uma descrição leve, não a coisa na tela. Fazer uma nova custa pouco.",
+    "often": "Nosso zelador lê o recado uma vez. O SwiftUI pode ler muitas vezes, então não ponha trabalho lento ali.",
+    "recap": "SwiftUI em uma frase: diga o que a tela deve mostrar e deixe o sistema desenhar."
+  },
+  "words": {
+    "sign": "{n} pizzas",
+    "steps": [
+      "Pendure a placa",
+      "Pizza à esquerda",
+      "Pizza à direita",
+      "Mova à esquerda",
+      "Mova à direita",
+      "Ponha uma pizza",
+      "Mude a placa"
+    ],
+    "note": "Recado",
+    "window": "Vitrine",
+    "newNote": "Recado novo",
+    "changes": "Mudanças",
+    "screen": "Tela",
+    "view": "View",
+    "column": "Coluna",
+    "text": "Texto",
+    "row": "Linha",
+    "picture": "Imagem",
+    "notes": "Descrições",
+    "painted": "Mudou na tela",
+    "read": "Lido",
+    "slow": "Trabalho lento"
+  }
+}

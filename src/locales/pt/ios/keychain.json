@@ -1,0 +1,65 @@
+{
+  "question": "Onde mora a chave do cofre?",
+  "code": [
+    "Ponha um token no Keychain"
+  ],
+  "chapters": [
+    "A chave na gaveta",
+    "Armarinhos no porão",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Esta chavinha abre o nosso cofre. Quem estiver com ela pode levar tudo.",
+    "drawer": "A gente guarda ela na gaveta do balcão, junto com os menus e as canetas.",
+    "found": "Mas gaveta não tem tranca. Quem abre vê a chave na hora.",
+    "locker": "No porão, o zelador do prédio tem uma parede de armarinhos. Um deles é nosso.",
+    "neighbor": "Ele só abre para a nossa loja. O padeiro do lado não recebe nada.",
+    "face": "Para as coisas mais importantes, o zelador olha o seu rosto primeiro.",
+    "name": "No iPhone, isso é o Keychain. Ele guarda segredos pequenos, como uma senha ou um token.",
+    "locked": "Um token é um passe que mantém você logado. O sistema criptografa, então ninguém mais consegue ler.",
+    "defaults": "A gaveta aberta se chama UserDefaults. Ela serve para ajustes, mas nunca para segredos.",
+    "faceid": "Apps de outras empresas não conseguem olhar dentro. E você pode pedir Face ID antes de abrir.",
+    "stays": "Se a nossa loja se muda, a gente esvazia o armarinho. Um item no Keychain pode ficar mesmo com o app apagado.",
+    "recap": "Keychain em uma frase: segredos pequenos vão para o armarinho do sistema, não para a gaveta."
+  },
+  "words": {
+    "opens": "abre",
+    "all": "tudo",
+    "inside": "Na gaveta",
+    "things": [
+      "Menus",
+      "Canetas",
+      "Chave"
+    ],
+    "who": "Quem pode abrir?",
+    "everyone": "Todo mundo",
+    "found": "Olha, uma chave!",
+    "ours": "Nossa loja",
+    "baker": "O padeiro",
+    "nothing": "nada",
+    "no": "Não é seu!",
+    "please": "Seu rosto,\npor favor!",
+    "steps": [
+      "Nossa loja",
+      "O rosto certo",
+      "Aberto"
+    ],
+    "secrets": [
+      "Senha",
+      "Token"
+    ],
+    "pass": "Token",
+    "logged": "Continua logado",
+    "scrambled": "Criptografado",
+    "settings": "Ajustes",
+    "secret": "Segredos",
+    "other": "Outro app",
+    "app": "Nosso app",
+    "bye": "Vamos nos mudar!",
+    "gone": "App apagado",
+    "left": "O item continua lá",
+    "drawer": "Gaveta",
+    "locker": "Armarinho"
+  }
+}

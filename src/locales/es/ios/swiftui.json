@@ -1,0 +1,51 @@
+{
+  "question": "¿Puede una ventana armarse sola con una descripción?",
+  "code": [
+    "Una ventana a partir de una descripción"
+  ],
+  "chapters": [
+    "Paso a paso",
+    "Di qué, no cómo",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "El dueño quiere una ventana nueva y va gritando cada paso: letrero arriba, pizza izquierda, pizza derecha.",
+    "more": "Luego llega una tercera pizza. Eso son más pasos: mueve esta, mueve esa, añade una.",
+    "wrong": "Se olvidó un paso. Ahora hay tres pizzas, pero el letrero sigue diciendo 2.",
+    "note": "Mejor escribamos una nota. Solo dice cómo debe verse la ventana al final.",
+    "build": "El conserje del edificio lee la nota y monta toda la ventana.",
+    "change": "¿Una pizza más? El dueño escribe una nota nueva. El conserje cambia solo lo que es distinto.",
+    "name": "En el iPhone esto se llama SwiftUI. Tú describes la pantalla, y el sistema la dibuja.",
+    "views": "Cada parte de la descripción es una view: un texto, una imagen, una fila. Una view puede tener otras dentro.",
+    "light": "Una view es solo una descripción ligera, no la cosa en la pantalla. Hacer una nueva cuesta poco.",
+    "often": "Nuestro conserje lee la nota una vez. SwiftUI puede leerla muchas veces, así que no pongas ahí trabajo lento.",
+    "recap": "SwiftUI en una frase: di qué debe mostrar la pantalla y deja que el sistema la dibuje."
+  },
+  "words": {
+    "sign": "{n} pizzas",
+    "steps": [
+      "Cuelga el letrero",
+      "Pizza izquierda",
+      "Pizza derecha",
+      "Mueve a la izquierda",
+      "Mueve a la derecha",
+      "Añade una pizza",
+      "Cambia el letrero"
+    ],
+    "note": "Nota",
+    "window": "Ventana",
+    "newNote": "Nota nueva",
+    "changes": "Cambios",
+    "screen": "Pantalla",
+    "view": "View",
+    "column": "Columna",
+    "text": "Texto",
+    "row": "Fila",
+    "picture": "Imagen",
+    "notes": "Descripciones",
+    "painted": "Cambió en pantalla",
+    "read": "Leída",
+    "slow": "Trabajo lento"
+  }
+}

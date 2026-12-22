@@ -1,0 +1,63 @@
+{
+  "question": "Quanto dá para fazer com a porta de aço fechada?",
+  "code": [
+    "Por favor, me acorde mais tarde"
+  ],
+  "chapters": [
+    "As luzes se apagam",
+    "Peça ao zelador",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "É noite, e a porta de aço desce. O chef ainda quer fazer um monte de coisas.",
+    "off": "Mas logo o zelador do prédio apaga a nossa luz. Tudo para onde está.",
+    "why": "Existe um bom motivo. O prédio inteiro funciona com uma bateria só.",
+    "finish": "Então o chef pede um instante. Tudo bem, diz o zelador: termine esta pizza e pare.",
+    "note": "Para a massa de amanhã, o chef deixa um recado: por favor, me acorde mais tarde.",
+    "night": "De madrugada a bateria está carregando. O zelador escolhe esse momento e acende a nossa luz de novo.",
+    "name": "Um app de iPhone que sai da tela logo fica suspended. Ele continua na memória, mas não faz nada.",
+    "extra": "Ele pode pedir um tempinho extra para terminar algo curto, como salvar o seu trabalho.",
+    "later": "E pode pedir uma background task, como buscar notícias. O iOS decide quando ela roda.",
+    "maybe": "Nosso zelador vem toda noite. O iOS não promete nada: um app que você quase não abre pode esperar muito.",
+    "recap": "Background tasks em uma frase: termine rápido, peça para depois e deixe o sistema escolher quando."
+  },
+  "words": {
+    "sign": "Pizza",
+    "todo": [
+      "Pizza",
+      "Massa",
+      "Caixas"
+    ],
+    "building": [
+      "Padaria",
+      "Nossa loja",
+      "Flores"
+    ],
+    "moment": "Só mais um pouco!",
+    "fine": "Termine\ne pare.",
+    "wake": "Me\nacorde!",
+    "light": "Luz",
+    "battery": "Bateria",
+    "evening": "Noite",
+    "night": "Madrugada",
+    "morning": "Manhã",
+    "pizza": "Pizza",
+    "dough": "Massa",
+    "screen": "Na tela",
+    "memory": "Na memória",
+    "works": "Trabalha",
+    "extra": "Tempo extra",
+    "save": "salvar",
+    "picks": "O iOS escolhe a hora",
+    "task": "Background task",
+    "often": "Aberto todo dia",
+    "rarely": "Quase não aberto",
+    "waits": "espera",
+    "recap": [
+      "Termine rápido",
+      "Peça para depois",
+      "O iOS diz quando"
+    ]
+  }
+}

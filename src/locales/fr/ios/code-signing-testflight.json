@@ -1,0 +1,62 @@
+{
+  "question": "Comment savoir si la pizza vient vraiment de chez nous ?",
+  "code": [
+    "Regarde le sceau, puis emballe l’app"
+  ],
+  "chapters": [
+    "C’est vraiment la nôtre ?",
+    "Un sceau sur chaque boîte",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Une pizza arrive. Notre nom est sur la boîte, mais n’importe qui peut écrire un nom sur une boîte.",
+    "swap": "En route, quelqu’un l’a ouverte et y a mis une autre pizza.",
+    "same": "De l’extérieur, les deux boîtes se ressemblent. Comment le client peut-il savoir ?",
+    "seal": "Alors on ferme chaque boîte avec un sceau. Seule notre pizzeria a ce tampon.",
+    "broken": "Si quelqu’un ouvre la boîte, le sceau se casse. Le gardien à la porte ne la laisse pas entrer.",
+    "taste": "Et avant de vendre une nouvelle pizza à tout le monde, quelques clients peuvent la tester.",
+    "name": "Pour les apps, le sceau s’appelle code signing. L’iPhone le vérifie avant de laisser l’app démarrer.",
+    "cert": "Un certificate dit à qui est le tampon. Les développeurs reçoivent le leur d’Apple.",
+    "testflight": "Avec TestFlight, des testeurs invités essaient l’app en premier. Leurs retours aident à la réparer.",
+    "review": "Puis vient la review : Apple regarde l’app avant qu’elle entre dans l’App Store.",
+    "taste2": "Un sceau ne dit pas que la pizza est bonne. Une app signée peut quand même avoir des erreurs.",
+    "recap": "Code signing en une phrase : ça montre qui a fait l’app, et que personne ne l’a changée."
+  },
+  "words": {
+    "name": "Notre Pizza",
+    "wrote": "Qui l’a écrit ?",
+    "answers": [
+      "Nous ?",
+      "Quelqu’un d’autre ?"
+    ],
+    "before": "Envoyé",
+    "after": "Arrivé",
+    "outside": "Dehors",
+    "inside": "Dedans",
+    "stamp": "Notre tampon",
+    "others": "Les autres",
+    "whole": "Sceau intact",
+    "broken": "Sceau cassé",
+    "enter": "peut entrer",
+    "out": "reste dehors",
+    "no": "On l’a\nouverte !",
+    "salty": "Trop salée !",
+    "good": "Très bonne !",
+    "app": "App",
+    "check": "L’iPhone vérifie",
+    "runs": "L’app démarre",
+    "from": "De",
+    "apple": "Apple",
+    "owner": "Tampon de",
+    "testers": "Testeurs",
+    "report": "Ça bloque ici !",
+    "fix": "On répare",
+    "reviewer": "Review",
+    "signed": "Signée par nous",
+    "perfect": "Sans erreur",
+    "who": "Qui l’a faite ?",
+    "changed": "Changée ?",
+    "nobody": "Non"
+  }
+}

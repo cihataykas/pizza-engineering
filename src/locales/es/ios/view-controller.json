@@ -1,0 +1,52 @@
+{
+  "question": "¿Quién está a cargo de cada sala?",
+  "code": [
+    "Enciende las velas, apágalas"
+  ],
+  "chapters": [
+    "Tres salas, nadie a cargo",
+    "Una camarera para cada sala",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Nuestra pizzería tiene tres salas. Nadie está a cargo de ninguna.",
+    "dark": "Llegan clientes a la primera sala, pero nadie les enciende la vela.",
+    "waste": "En la tercera sala los clientes se fueron hace rato, y la vela sigue encendida.",
+    "assign": "Así que cada sala recibe su propia camarera, que cuida esa sala y ninguna otra.",
+    "come": "A la camarera le avisan: vienen clientes. La vela está encendida antes de que lleguen a la mesa.",
+    "go": "Y también le avisan cuando se han ido. Entonces la vela se apaga.",
+    "name": "En UIKit, una camarera así se llama view controller. Normalmente hay uno por cada pantalla.",
+    "told": "iOS le avisa cuando su pantalla aparece y cuando desaparece. Así sabe cuándo empezar y cuándo parar.",
+    "both": "UIKit es más viejo que SwiftUI. Muchas apps todavía lo usan, y los dos pueden trabajar en la misma app.",
+    "huge": "Una camarera con demasiadas tareas se queja. Un view controller solo crece, hasta que nadie lo entiende.",
+    "recap": "View controller en una frase: un encargado para una pantalla, y para nada más."
+  },
+  "words": {
+    "room": "Sala {n}",
+    "screen": "Pantalla {n}",
+    "guests": "Clientes",
+    "candle": "Vela",
+    "waiter": "Camarera {n}",
+    "coming": "¡Ya vienen!",
+    "gone": "¡Ya se fueron!",
+    "appears": "aparece",
+    "disappears": "desaparece",
+    "start": "empieza",
+    "stop": "para",
+    "app": "Una sola app",
+    "older": "más viejo",
+    "newer": "más nuevo",
+    "much": "¡Es demasiado!",
+    "jobs": [
+      "Velas",
+      "Música",
+      "Cuentas",
+      "Pedidos",
+      "Fotos",
+      "Teléfono",
+      "Cartas",
+      "Limpieza"
+    ]
+  }
+}

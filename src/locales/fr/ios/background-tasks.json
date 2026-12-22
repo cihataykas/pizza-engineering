@@ -1,0 +1,63 @@
+{
+  "question": "Que peut-on faire quand le rideau est baissé ?",
+  "code": [
+    "Réveille-moi plus tard, s’il te plaît"
+  ],
+  "chapters": [
+    "On éteint tout",
+    "Demander au gardien",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "C’est le soir et le rideau descend. Le chef veut encore faire plein de choses.",
+    "off": "Mais bientôt, le gardien de l’immeuble éteint notre lumière. Tout s’arrête là où c’est.",
+    "why": "Il a une bonne raison. Tout l’immeuble marche sur une seule batterie.",
+    "finish": "Alors le chef demande un petit moment. D’accord, dit le gardien : finis cette pizza, puis arrête.",
+    "note": "Pour la pâte de demain, le chef laisse une note : réveille-moi plus tard, s’il te plaît.",
+    "night": "La nuit, la batterie se recharge. Le gardien choisit ce moment et rallume notre lumière.",
+    "name": "Sur iPhone, une app qui quitte l’écran est vite suspended. Elle reste en mémoire, mais ne fait rien.",
+    "extra": "Elle peut demander un peu de temps en plus pour finir une chose courte, comme enregistrer ton travail.",
+    "later": "Et elle peut demander une background task, par exemple pour charger les nouvelles. iOS décide quand.",
+    "maybe": "Notre gardien passe chaque nuit. iOS ne promet rien : une app que tu ouvres rarement peut attendre très longtemps.",
+    "recap": "Background tasks en une phrase : finis vite, demande pour plus tard, et laisse le système choisir quand."
+  },
+  "words": {
+    "sign": "Pizza",
+    "todo": [
+      "Pizza",
+      "Pâte",
+      "Boîtes"
+    ],
+    "building": [
+      "Boulangerie",
+      "Chez nous",
+      "Fleurs"
+    ],
+    "moment": "Encore un moment !",
+    "fine": "Finis,\npuis arrête.",
+    "wake": "Réveille-\nmoi !",
+    "light": "Lumière",
+    "battery": "Batterie",
+    "evening": "Soir",
+    "night": "Nuit",
+    "morning": "Matin",
+    "pizza": "Pizza",
+    "dough": "Pâte",
+    "screen": "À l’écran",
+    "memory": "En mémoire",
+    "works": "Travaille",
+    "extra": "Temps en plus",
+    "save": "enregistrer",
+    "picks": "iOS choisit le moment",
+    "task": "Background task",
+    "often": "Ouverte chaque jour",
+    "rarely": "Rarement ouverte",
+    "waits": "attend",
+    "recap": [
+      "Finis vite",
+      "Demande pour après",
+      "iOS choisit quand"
+    ]
+  }
+}

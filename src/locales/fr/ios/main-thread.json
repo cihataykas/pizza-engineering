@@ -1,0 +1,42 @@
+{
+  "question": "Pourquoi une seule personne peut-elle toucher la vitrine ?",
+  "code": [
+    "Pars, travaille, reviens"
+  ],
+  "chapters": [
+    "La vitrine figée",
+    "Le chef fait le gros travail",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Seule la serveuse travaille à la vitrine. Elle répond aux clients et change le panneau.",
+    "heavy": "Aujourd’hui, elle doit aussi râper une montagne de fromage dans la cuisine.",
+    "freeze": "Les clients frappent à la vitre, et rien ne se passe. La vitrine a l’air figée.",
+    "split": "Laissons le chef râper le fromage. La serveuse reste à la vitrine et répond à chaque client.",
+    "back": "Quand le fromage est prêt, le chef ne touche pas à la vitrine. Il prévient la serveuse.",
+    "sign": "Et c’est elle qui l’écrit sur le panneau. Une seule personne à la vitrine, et personne ne se gêne.",
+    "name": "Une app a aussi une telle serveuse : le main thread. Il gère chaque tap et chaque changement à l’écran.",
+    "away": "Le gros travail, comme une grande photo ou un long calcul, va dans un background thread.",
+    "return": "Le résultat revient ensuite au main thread. En Swift, @MainActor marque ce qui va là.",
+    "fast": "Un client peut attendre. Un écran montre au moins 60 images par seconde : même un tout petit arrêt se voit.",
+    "recap": "Main thread en une phrase : seulement du travail léger ici, et tous les changements de l’écran."
+  },
+  "words": {
+    "slices": "{n} parts",
+    "extra": "Extra fromage !",
+    "hello": "Il y a quelqu’un ?",
+    "ready": "Fromage prêt !",
+    "waiter": "Serveuse",
+    "cook": "Chef",
+    "knocks": "Toc toc",
+    "cheese": "Fromage",
+    "main": "Main",
+    "background": "Background",
+    "tap": "Tap",
+    "heavy": "Grande photo",
+    "show": "Afficher",
+    "smooth": "Fluide",
+    "stop": "Petit arrêt"
+  }
+}
