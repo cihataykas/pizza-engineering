@@ -44,9 +44,6 @@ export const script = buildScript([
     cue('keys', 7,
       'Each pizza has its own key, so React can still find it when the order changes.',
       'Her pizzanın bir key’i vardır. Böylece sıra değişse de React onu tanır.'),
-    cue('code', 9,
-      'In code, you describe the whole list. React works out which part to repaint.',
-      'Kodda bütün listeyi tarif edersin. Hangi parçanın boyanacağını React bulur.'),
   ]),
   chapter('Where the pizza stops helping', 'Pizza örneği nerede yetmiyor?', [
     cue('cost', 8,

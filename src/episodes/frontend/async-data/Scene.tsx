@@ -1,12 +1,11 @@
 import { clamp, during, mix, ramp, type Lang } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
-import { CodeCard } from '../../../shop/Code'
 import { Bubble, Cut, Mark, Node, Plate } from '../../../shop/Labels'
 import { color, orderColor } from '../../../shop/palette'
 import { Person } from '../../../shop/People'
 import { menu, MenuCard, PAVEMENT, Storefront } from '../../../shop/Storefront'
 import type { SceneProps } from '../../types'
-import { code, script } from './script'
+import { script } from './script'
 
 const { at } = script
 const words = {
@@ -59,9 +58,8 @@ export function Scene({ time, lang }: SceneProps) {
       <Plate x={630} y={56} size={36} text="Async data" opacity={show('name', 'states') + show('recap')} />
 
       <Board>
-        {racing ? <Race time={time} w={w} /> : <States time={time} w={w} phase={phase} all={show('states', 'code')} />}
+        {racing ? <Race time={time} w={w} /> : <States time={time} w={w} phase={phase} all={show('states', 'order')} />}
       </Board>
-      <CodeCard source={code} title="React" opacity={show('code', 'order')} />
       <Cut time={time} at={[at('loading'), at('name')]} />
     </>
   )

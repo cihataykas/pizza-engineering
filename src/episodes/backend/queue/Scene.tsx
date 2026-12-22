@@ -1,6 +1,5 @@
 import { clamp, during, ease, mix, ramp, type Lang } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
-import { CodeCard } from '../../../shop/Code'
 import { COUNTER_Y, Tickets } from '../../../shop/Kitchen'
 import { Arrow, Bubble, Cut, Mark, Node, Plate } from '../../../shop/Labels'
 import { color, orderColor } from '../../../shop/palette'
@@ -9,7 +8,7 @@ import { Pizza } from '../../../shop/Pizza'
 import { Room } from '../../../shop/Room'
 import type { SceneProps } from '../../types'
 import { finished, ORDERS, REMEMBERED, waiting } from './orders'
-import { code, script } from './script'
+import { script } from './script'
 
 const { at } = script
 const words = {
@@ -72,14 +71,13 @@ export function Scene({ time, lang }: SceneProps) {
           opacity={ramp(time, at('shout') + i * 0.5, 0.3) * (1 - ramp(time, at('lost') + 0.6 + i * 0.4))} />
       ))}
       <Plate x={500} y={58} size={34} text="Queue" opacity={show('name', 'worker') + show('recap')} />
-      {COOK_X.map((x) => <Plate key={x} x={x} y={330} size={22} text="worker" fill={color.cheese} ink={color.ink} opacity={show('worker', 'code')} />)}
+      {COOK_X.map((x) => <Plate key={x} x={x} y={330} size={22} text="worker" fill={color.cheese} ink={color.ink} opacity={show('worker', 'twice')} />)}
 
       <Board>
         {time >= at('twice') && time < at('endless') ? <Twice w={w} time={time} />
           : time >= at('endless') && time < at('recap') ? <Endless w={w} time={time} />
           : <Orders w={w} rail={rail} arrived={rail ? hung : clamp((time - at('shout') - 0.4) / 4) * ORDERS} done={rail ? done : 0} fading={rail ? 0 : ramp(time, at('lost') + 1, 2.5)} />}
       </Board>
-      <CodeCard source={code} title="JavaScript" opacity={show('code', 'twice')} />
       <Cut time={time} at={[at('ticket')]} />
     </>
   )

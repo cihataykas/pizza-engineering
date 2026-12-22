@@ -42,9 +42,6 @@ export const script = buildScript([
     cue('image', 7,
       'The packed copy on the shelf is an image. When you open and run it, it is a container.',
       'Rafta duran paketin adı image. Açıp çalıştırınca container olur.'),
-    cue('code', 9,
-      'This list tells Docker what to pack and how to start.',
-      'Bu liste Docker’a neyi paketleyeceğini ve nasıl başlatacağını söyler.'),
   ]),
   chapter('Where the pizza stops helping', 'Pizza örneği nerede yetmiyor?', [
     cue('shared', 8,

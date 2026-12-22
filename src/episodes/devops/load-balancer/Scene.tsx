@@ -1,6 +1,5 @@
 import { clamp, during, ease, mix, ramp, type Lang } from '../../../engine/timeline'
 import { Board } from '../../../shop/Board'
-import { CodeCard } from '../../../shop/Code'
 import { Smoke } from '../../../shop/Kitchen'
 import { Arrow, Bubble, Cut, Mark, Node, Plate } from '../../../shop/Labels'
 import { color } from '../../../shop/palette'
@@ -9,7 +8,7 @@ import { Pizza } from '../../../shop/Pizza'
 import { Booth, PlainWall } from '../../../shop/Station'
 import type { SceneProps } from '../../types'
 import { COUNTERS, route } from './routing'
-import { code, script } from './script'
+import { script } from './script'
 
 const { at } = script
 const words = {
@@ -36,7 +35,7 @@ export function Scene({ time, lang }: SceneProps) {
   const show = (from: string, to?: string) => during(script, time, from, to)
   const hosted = time >= at('host')
   const broken = ramp(time, breaks, 0.4) * (1 - ramp(time, fixed, 0.4))
-  const asking = show('health', 'code')
+  const asking = show('health', 'memory')
   const lone = clamp((time - at('open') + 1.4) / 6) * 6
 
   const here = guests.map((guest) => ({ ...guest, age: time - START - guest.arrives })).filter((g) => g.age > 0 && g.age < TO_HOST + TO_COUNTER + WAITS + 0.7)
@@ -90,8 +89,7 @@ export function Scene({ time, lang }: SceneProps) {
       <Board>
         <Map time={time} w={w} hosted={hosted} load={BOOTHS.map((_, i) => atCounter(i))} broken={broken} asking={asking} />
       </Board>
-      <CodeCard source={code} title="nginx" opacity={show('code', 'memory')} size={22} />
-      <Cut time={time} at={[at('host')]} />
+      <Cut time={time} at={[at('host'), at('memory')]} />
     </>
   )
 }

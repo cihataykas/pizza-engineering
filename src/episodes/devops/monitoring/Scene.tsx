@@ -1,6 +1,5 @@
 import { clamp, during, follow, mix, ramp, type Lang } from '../../../engine/timeline'
 import { Board, RowLabel } from '../../../shop/Board'
-import { CodeCard } from '../../../shop/Code'
 import { COUNTER_Y, SPOT } from '../../../shop/Kitchen'
 import { Bubble, Cut, Mark, Plate } from '../../../shop/Labels'
 import { color } from '../../../shop/palette'
@@ -8,7 +7,7 @@ import { Cook, Person } from '../../../shop/People'
 import { Pizza } from '../../../shop/Pizza'
 import { Room } from '../../../shop/Room'
 import type { SceneProps } from '../../types'
-import { code, script } from './script'
+import { script } from './script'
 
 const { at } = script
 const words = {
@@ -65,8 +64,8 @@ export function Scene({ time, lang }: SceneProps) {
       <Bubble x={SPOT.counter} y={90} text={w.again} opacity={noisy} />
       <Mark x={906} y={120} ok={false} r={24} opacity={burnt ? ramp(time, at('burnt') + 1.4) : 0} />
       <Plate x={400} y={48} size={36} text="Monitoring" opacity={show('name', 'words') + show('recap')} />
-      <Plate x={902} y={186} size={22} text="metric" fill={color.cheese} ink={color.ink} opacity={show('words', 'code')} />
-      <Plate x={654} y={136} size={22} text="alert" fill={color.cheese} ink={color.ink} opacity={show('words', 'code')} />
+      <Plate x={902} y={186} size={22} text="metric" fill={color.cheese} ink={color.ink} opacity={show('words', 'why')} />
+      <Plate x={654} y={136} size={22} text="alert" fill={color.cheese} ink={color.ink} opacity={show('words', 'why')} />
 
       <Board>
         {blind ? (
@@ -81,7 +80,6 @@ export function Scene({ time, lang }: SceneProps) {
           <Graph time={time} w={w} noisy={noisy > 0.5} />
         )}
       </Board>
-      <CodeCard source={code} title="Prometheus" opacity={show('code', 'why')} />
       <Cut time={time} at={[at('gauge')]} />
     </>
   )

@@ -8,7 +8,8 @@ New episodes, better explanations, translations and drawings are all welcome. Fo
 2. **Stay in the shop.** The kitchen is the backend and the oven is something slow that you wait for. Keep these roles the same across episodes.
 3. **Be correct.** Simple is good. Wrong is not. If a number is in the narration, take it from the same code that moves the drawing, and test it.
 4. **Say where the pizza stops helping.** Every comparison breaks somewhere. Show where.
-5. **Keep it to about two minutes,** with short sentences.
+5. **Explain the idea, not the syntax.** Do not show code in the episode. A short example goes in `index.ts` and appears below the player.
+6. **Keep it to about a minute and a half,** with short sentences.
 
 ## Build one
 
@@ -16,7 +17,7 @@ New episodes, better explanations, translations and drawings are all welcome. Fo
 2. Write `script.ts` first. Each line has an id, a length in seconds, and text in English and Turkish.
 3. Draw `Scene.tsx`. It receives `time` and must not keep any state of its own. Use `script.at('cue-id')` instead of typing seconds, so the timing still works when the script changes.
 4. Reuse the parts in `src/shop`. If you need a new prop, add it there so that others can use it too.
-5. Add your episode to its concept in `src/episodes/catalog.ts`.
+5. Add your episode to its concept in `src/episodes/catalog.ts`. A new concept also needs an icon in `src/nav/icons.tsx`.
 6. Look at every line at once on the contact sheet. Run `npm run dev` and open `/sheet.html?ep=backend/cache&lang=en`. Add `&at=0.3` to see an earlier moment of each line.
 7. Run `npm run voice` to make the English voice. Do this again whenever you change an English line. If the model says a word wrong, add it to `SAY` in `tools/voice/generate.py`. If you cannot run it, say so in your pull request.
 

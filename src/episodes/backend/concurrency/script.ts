@@ -53,9 +53,6 @@ export const script = buildScript([
     cue('no-idle', 7,
       'While the database prepares one answer, the thread can start another request.',
       'Veritabanı bir cevabı hazırlarken thread başka bir isteğe başlayabilir.'),
-    cue('code', 9,
-      'In JavaScript, the first way waits every time. The second starts them all, then waits once.',
-      'JavaScript’te ilk yol her seferinde bekler. İkincisi hepsini başlatır, sonra bir kez bekler.'),
   ]),
   chapter('Where the pizza stops helping', 'Pizza örneği nerede yetmiyor?', [
     cue('speed', 7,

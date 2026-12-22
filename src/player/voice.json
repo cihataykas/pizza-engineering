@@ -56,19 +56,71 @@
    "text": "Components can hold other components: a menu holds cards, a card holds a price tag."
   },
   {
-   "id": "code",
-   "start": 70.0,
-   "text": "In React, a component is a function. Its props come in, and a piece of the page comes out."
-  },
-  {
    "id": "alive",
-   "start": 79.0,
+   "start": 70.0,
    "text": "A printed card never changes. A component stays alive and updates when its props change."
   },
   {
    "id": "recap",
-   "start": 87.0,
+   "start": 78.0,
    "text": "Component in one line: build a piece once, then reuse it."
+  }
+ ],
+ "frontend/props": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The owner has a stencil for menu cards. Press it, and a card comes out."
+  },
+  {
+   "id": "same",
+   "start": 6.0,
+   "text": "But Napoli and 90 are carved into it. So every card says the same thing."
+  },
+  {
+   "id": "guest",
+   "start": 13.0,
+   "text": "A guest wants Funghi, but the window knows only one pizza."
+  },
+  {
+   "id": "blank",
+   "start": 19.0,
+   "text": "So the owner cuts out two blanks: one for the name, one for the price."
+  },
+  {
+   "id": "slips",
+   "start": 26.0,
+   "text": "Now a small slip goes in with each card. Same stencil, but a new card each time."
+  },
+  {
+   "id": "name",
+   "start": 34.0,
+   "text": "In frontend, the values you hand to a component are called props."
+  },
+  {
+   "id": "oneway",
+   "start": 41.0,
+   "text": "Props travel one way: from the parent, down to the card."
+  },
+  {
+   "id": "readonly",
+   "start": 48.0,
+   "text": "The card must not change them. Here it wrote its own price, and now it is wrong."
+  },
+  {
+   "id": "ask",
+   "start": 56.0,
+   "text": "To change a price, change it in the owner’s list. Then the card is drawn again."
+  },
+  {
+   "id": "more",
+   "start": 64.0,
+   "text": "A paper slip holds only words. Props can also carry a list, or even a function."
+  },
+  {
+   "id": "recap",
+   "start": 72.0,
+   "text": "Props in one line: same component, different values from outside."
   }
  ],
  "frontend/state": [
@@ -123,19 +175,71 @@
    "text": "“Sold out” is not another state. You can work it out from the number."
   },
   {
-   "id": "code",
-   "start": 65.0,
-   "text": "In React, useState gives you the number and a function that changes it."
-  },
-  {
    "id": "forget",
-   "start": 74.0,
+   "start": 65.0,
    "text": "A notebook is still there tomorrow. State is lost when the page closes, unless you save it."
   },
   {
    "id": "recap",
-   "start": 82.0,
+   "start": 73.0,
    "text": "State in one line: keep one true value, and let the screen follow it."
+  }
+ ],
+ "frontend/event": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The waiter wants to welcome every guest at the door."
+  },
+  {
+   "id": "check",
+   "start": 6.0,
+   "text": "So the waiter opens the door to look. Nobody. Again, nobody. The tables stay empty."
+  },
+  {
+   "id": "miss",
+   "start": 14.0,
+   "text": "And when a guest does come, the waiter has just turned away."
+  },
+  {
+   "id": "bell",
+   "start": 20.0,
+   "text": "So we hang a bell by the door. Now the waiter can set the tables."
+  },
+  {
+   "id": "ring",
+   "start": 27.0,
+   "text": "A guest pulls the cord. The waiter hears the bell, and opens the door."
+  },
+  {
+   "id": "name",
+   "start": 34.0,
+   "text": "In frontend, that ring is called an event: a click, a key press, a scroll."
+  },
+  {
+   "id": "listener",
+   "start": 41.0,
+   "text": "The one who waits for it is an event listener. It runs only when the event happens."
+  },
+  {
+   "id": "info",
+   "start": 49.0,
+   "text": "An event also brings details: what happened, on which button, and where the mouse was."
+  },
+  {
+   "id": "bubble",
+   "start": 57.0,
+   "text": "A doorbell has one listener. A click rises: first the button hears it, then the card, then the page."
+  },
+  {
+   "id": "stop",
+   "start": 66.0,
+   "text": "If the card should not hear it too, you can stop the event on its way up."
+  },
+  {
+   "id": "recap",
+   "start": 73.0,
+   "text": "Event in one line: do not keep checking, wait for the bell."
   }
  ],
  "frontend/rendering": [
@@ -190,19 +294,247 @@
    "text": "Each pizza has its own key, so React can still find it when the order changes."
   },
   {
-   "id": "code",
-   "start": 63.0,
-   "text": "In code, you describe the whole list. React works out which part to repaint."
-  },
-  {
    "id": "cost",
-   "start": 72.0,
+   "start": 63.0,
    "text": "Sketching is quick, but not free. With thousands of items, even comparing takes time."
   },
   {
    "id": "recap",
-   "start": 80.0,
+   "start": 71.0,
    "text": "Good rendering in one line: change only what is different."
+  }
+ ],
+ "frontend/form-validation": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "A guest fills in an order slip, but forgets to say how many."
+  },
+  {
+   "id": "trip",
+   "start": 6.0,
+   "text": "The slip goes to the kitchen. The cook reads it and sends it back. Two minutes are gone."
+  },
+  {
+   "id": "again",
+   "start": 14.0,
+   "text": "Now the guest writes 0. The slip goes again, and comes back again."
+  },
+  {
+   "id": "check",
+   "start": 21.0,
+   "text": "So we check the slip right here, before it leaves. Good lines get a tick."
+  },
+  {
+   "id": "note",
+   "start": 28.0,
+   "text": "A wrong line gets a note beside it. The note says how to fix it: 1 to 10."
+  },
+  {
+   "id": "fixed",
+   "start": 35.0,
+   "text": "The guest writes 2. Now the slip goes only once."
+  },
+  {
+   "id": "name",
+   "start": 41.0,
+   "text": "Checking what people type before you use it is called form validation."
+  },
+  {
+   "id": "kind",
+   "start": 48.0,
+   "text": "Be polite about it. Check a line when the guest has finished it, not at the first letter."
+  },
+  {
+   "id": "server",
+   "start": 56.0,
+   "text": "On the internet, anyone can send a slip without coming to the window. So the kitchen checks too."
+  },
+  {
+   "id": "both",
+   "start": 65.0,
+   "text": "The window checks to be helpful. The kitchen checks to be safe."
+  },
+  {
+   "id": "recap",
+   "start": 72.0,
+   "text": "Form validation in one line: catch mistakes early, and say how to fix them."
+  }
+ ],
+ "frontend/routing": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The window can show many pages: the menu, and one page for each pizza."
+  },
+  {
+   "id": "tell",
+   "start": 6.0,
+   "text": "A guest finds the Funghi page and tells a friend: look at this one!"
+  },
+  {
+   "id": "lost",
+   "start": 13.0,
+   "text": "But there is only one address, pizza.shop. The friend lands on the first page."
+  },
+  {
+   "id": "signs",
+   "start": 20.0,
+   "text": "So every page gets its own address. A list says which address shows what."
+  },
+  {
+   "id": "go",
+   "start": 27.0,
+   "text": "The guest picks the menu, then Funghi. The address changes, and only the window changes with it."
+  },
+  {
+   "id": "back",
+   "start": 35.0,
+   "text": "The back button works too: one step back shows the menu again."
+  },
+  {
+   "id": "share",
+   "start": 42.0,
+   "text": "And the friend can open the same address, and see the Funghi at once."
+  },
+  {
+   "id": "name",
+   "start": 49.0,
+   "text": "Choosing what to show from the address is called routing. Each line is a route."
+  },
+  {
+   "id": "param",
+   "start": 56.0,
+   "text": "One route can cover many pages. The last part can be funghi, napoli or orto."
+  },
+  {
+   "id": "missing",
+   "start": 64.0,
+   "text": "And if no route fits, say so clearly: 404, this page does not exist."
+  },
+  {
+   "id": "server",
+   "start": 71.0,
+   "text": "A shop is always there. A web page is not: open the address directly, and the server must know it too."
+  },
+  {
+   "id": "recap",
+   "start": 80.0,
+   "text": "Routing in one line: the address decides what you see."
+  }
+ ],
+ "frontend/responsive-design": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The owner prints one big menu. On the wall it looks great."
+  },
+  {
+   "id": "hangs",
+   "start": 6.0,
+   "text": "But on the tables it sticks out on both sides. The small table disappears."
+  },
+  {
+   "id": "shrink",
+   "start": 13.0,
+   "text": "Shall we shrink it until it fits? Then nobody can read it."
+  },
+  {
+   "id": "cut",
+   "start": 20.0,
+   "text": "So let us cut the menu into cards. Cards can fill the space that is there."
+  },
+  {
+   "id": "columns",
+   "start": 27.0,
+   "text": "One column on the small table, two on the big table, and four on the wall."
+  },
+  {
+   "id": "same",
+   "start": 35.0,
+   "text": "It is still one menu: the same cards, in the same order. Only the layout changes."
+  },
+  {
+   "id": "name",
+   "start": 42.0,
+   "text": "On the web this is called responsive design: one page for every screen."
+  },
+  {
+   "id": "breakpoint",
+   "start": 49.0,
+   "text": "The width where the layout changes is called a breakpoint. Here they are 600 and 900."
+  },
+  {
+   "id": "turn",
+   "start": 58.0,
+   "text": "A table never changes its size. A screen does: people turn the phone, or resize the window."
+  },
+  {
+   "id": "finger",
+   "start": 66.0,
+   "text": "And size is not everything. A finger needs a bigger button than a mouse does."
+  },
+  {
+   "id": "recap",
+   "start": 74.0,
+   "text": "Responsive design in one line: let the page fit the screen."
+  }
+ ],
+ "frontend/accessibility": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Ela is blind, and loves this shop. Today Ela wants to try something new."
+  },
+  {
+   "id": "pictures",
+   "start": 6.0,
+   "text": "Ela’s phone reads the menu aloud. But the menu is only pictures: image, image, image."
+  },
+  {
+   "id": "sign",
+   "start": 14.0,
+   "text": "And the order button is just a drawing. The phone does not know that you can press it."
+  },
+  {
+   "id": "words",
+   "start": 22.0,
+   "text": "So we write words behind every picture: Funghi, pizza with mushrooms, 85."
+  },
+  {
+   "id": "button",
+   "start": 29.0,
+   "text": "And we use a real button. It says its name, and that you can press it."
+  },
+  {
+   "id": "order",
+   "start": 36.0,
+   "text": "Now Ela moves through the menu, hears each pizza, and orders one."
+  },
+  {
+   "id": "name",
+   "start": 43.0,
+   "text": "Building things that everyone can use is called accessibility. The app that reads is a screen reader."
+  },
+  {
+   "id": "many",
+   "start": 52.0,
+   "text": "It helps many of us: with one arm in a cast, in bright sun, or in a noisy room."
+  },
+  {
+   "id": "keyboard",
+   "start": 60.0,
+   "text": "Try it: put the mouse away, and press only Tab and Enter. Can you still order?"
+  },
+  {
+   "id": "alone",
+   "start": 68.0,
+   "text": "In a shop, you can always ask the waiter. A web page has no waiter, so build it in."
+  },
+  {
+   "id": "recap",
+   "start": 76.0,
+   "text": "Accessibility in one line: make it work for everyone."
   }
  ],
  "frontend/async-data": [
@@ -247,24 +579,641 @@
    "text": "So every screen like this has at least three faces: loading, ready, and error."
   },
   {
-   "id": "code",
-   "start": 53.0,
-   "text": "In code, you check them one by one before you show the menu."
-  },
-  {
    "id": "order",
-   "start": 62.0,
+   "start": 53.0,
    "text": "On the internet, answers can arrive in the wrong order. An old one can come last."
   },
   {
    "id": "ignore",
-   "start": 70.0,
+   "start": 61.0,
    "text": "So check which question an answer belongs to, and ignore the old ones."
   },
   {
    "id": "recap",
-   "start": 77.0,
+   "start": 68.0,
    "text": "Async data in one line: always show people what is happening."
+  }
+ ],
+ "frontend/lazy-loading": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "It is morning, and the first guest is waiting. The window is still closed."
+  },
+  {
+   "id": "heavy",
+   "start": 7.0,
+   "text": "The owner carries in 6 boxes first: menu, desserts, drinks and more. That takes 6 seconds."
+  },
+  {
+   "id": "waste",
+   "start": 15.0,
+   "text": "But the guest only wants to see the menu. Five boxes stay shut."
+  },
+  {
+   "id": "first",
+   "start": 21.0,
+   "text": "So bring only the menu first. Now the window opens after 1 second."
+  },
+  {
+   "id": "ask",
+   "start": 28.0,
+   "text": "When a guest asks for desserts, the owner brings that one box. It takes 1 more second."
+  },
+  {
+   "id": "again",
+   "start": 36.0,
+   "text": "The next guest does not wait. The desserts are already here."
+  },
+  {
+   "id": "name",
+   "start": 42.0,
+   "text": "This is called lazy loading: load a part only when someone needs it."
+  },
+  {
+   "id": "split",
+   "start": 49.0,
+   "text": "For this, the app is cut into smaller files. That is called code splitting."
+  },
+  {
+   "id": "early",
+   "start": 57.0,
+   "text": "But do not be too lazy. What everyone sees first should come right away."
+  },
+  {
+   "id": "near",
+   "start": 65.0,
+   "text": "The owner cannot read minds. A page can start loading when the mouse comes near the button."
+  },
+  {
+   "id": "recap",
+   "start": 74.0,
+   "text": "Lazy loading in one line: do not carry what nobody asked for."
+  }
+ ],
+ "frontend/infinite-loading": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "This shop has 60 pizzas. A guest wants to look through them."
+  },
+  {
+   "id": "all",
+   "start": 6.0,
+   "text": "Bring all 60 cards at once? The guest waits long, and reads only 10."
+  },
+  {
+   "id": "pages",
+   "start": 13.0,
+   "text": "Or 10 at a time, with a button: next, next, next. That breaks the reading."
+  },
+  {
+   "id": "near",
+   "start": 20.0,
+   "text": "So let us watch the guest. When they come near the end, we bring the next 10."
+  },
+  {
+   "id": "smooth",
+   "start": 28.0,
+   "text": "The guest keeps reading. New cards arrive just in time."
+  },
+  {
+   "id": "name",
+   "start": 35.0,
+   "text": "This is called infinite loading. Many people also say infinite scroll."
+  },
+  {
+   "id": "once",
+   "start": 41.0,
+   "text": "Ask only once. While the next 10 are on the way, do not ask for them again."
+  },
+  {
+   "id": "late",
+   "start": 49.0,
+   "text": "And if they are late, show that something is coming."
+  },
+  {
+   "id": "footer",
+   "start": 56.0,
+   "text": "A paper menu has a bottom. Here, the shop’s address keeps running away from the guest."
+  },
+  {
+   "id": "end",
+   "start": 64.0,
+   "text": "So give the list an end, and say it clearly: that was all 60."
+  },
+  {
+   "id": "recap",
+   "start": 71.0,
+   "text": "Infinite loading in one line: bring more just before it is needed."
+  }
+ ],
+ "frontend/virtual-scrolling": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "This menu has 10,000 pizzas, and all of them are already in the shop."
+  },
+  {
+   "id": "all",
+   "start": 6.0,
+   "text": "The owner hangs up every card. Now each small move is slow and heavy."
+  },
+  {
+   "id": "see",
+   "start": 13.0,
+   "text": "But look at the window: it shows only 4 cards. The others hang where nobody looks."
+  },
+  {
+   "id": "only",
+   "start": 20.0,
+   "text": "So hang only the 4 cards in the window, with one more above and one below. That is 6."
+  },
+  {
+   "id": "move",
+   "start": 28.0,
+   "text": "When the guest scrolls, a card goes away at the top, and a new one comes at the bottom."
+  },
+  {
+   "id": "height",
+   "start": 36.0,
+   "text": "The empty space stays as tall as the whole list. So the scroll bar still tells the truth."
+  },
+  {
+   "id": "name",
+   "start": 44.0,
+   "text": "This is called virtual scrolling: a long list, but only a small part is drawn."
+  },
+  {
+   "id": "versus",
+   "start": 51.0,
+   "text": "It is not infinite loading. That one is about fetching cards. This one is about drawing them."
+  },
+  {
+   "id": "find",
+   "start": 60.0,
+   "text": "In a shop, you can look in the drawer. The browser’s own search cannot find a card that is not drawn."
+  },
+  {
+   "id": "recap",
+   "start": 69.0,
+   "text": "Virtual scrolling in one line: draw only what people can see."
+  }
+ ],
+ "mobile/native-cross-platform": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "We want to sell pizza on two roads. One is called iOS, the other Android."
+  },
+  {
+   "id": "roads",
+   "start": 7.0,
+   "text": "One road is smooth. The other is full of stones."
+  },
+  {
+   "id": "two",
+   "start": 12.0,
+   "text": "So we build a truck for each road. Six jobs here, six jobs there. Twelve in total."
+  },
+  {
+   "id": "change",
+   "start": 19.0,
+   "text": "Now we add a new pizza. We must do it twice, once in each truck."
+  },
+  {
+   "id": "one",
+   "start": 25.0,
+   "text": "What if we build one truck, and change only the tires?"
+  },
+  {
+   "id": "shared",
+   "start": 30.0,
+   "text": "Five jobs are shared. Each road adds one of its own. That makes seven, not twelve."
+  },
+  {
+   "id": "name",
+   "start": 37.0,
+   "text": "Building for each phone separately is called native. Sharing one app is called cross-platform."
+  },
+  {
+   "id": "languages",
+   "start": 45.0,
+   "text": "Native apps use the phone’s own tools: Swift for iOS, Kotlin for Android."
+  },
+  {
+   "id": "more",
+   "start": 52.0,
+   "text": "Tires are easy to swap. Phones also differ in buttons, gestures and permissions."
+  },
+  {
+   "id": "choose",
+   "start": 59.0,
+   "text": "So neither way always wins. Phone-only features suit native. Common screens suit sharing."
+  },
+  {
+   "id": "recap",
+   "start": 67.0,
+   "text": "In one line: build twice for a perfect fit, or share once and adapt the edges."
+  }
+ ],
+ "mobile/app-lifecycle": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The truck is open. The cook keeps three orders in mind."
+  },
+  {
+   "id": "drain",
+   "start": 5.0,
+   "text": "The shutter comes down, but the oven stays on. The battery runs low."
+  },
+  {
+   "id": "lost",
+   "start": 11.0,
+   "text": "Then the truck is switched off. The three orders are gone, because nobody wrote them down."
+  },
+  {
+   "id": "save",
+   "start": 19.0,
+   "text": "Let us try again. When the shutter comes down, the cook writes the orders in a book first."
+  },
+  {
+   "id": "rest",
+   "start": 27.0,
+   "text": "Then the cook turns the oven off. The battery stays full."
+  },
+  {
+   "id": "return",
+   "start": 33.0,
+   "text": "After a full stop, the truck opens again. The book still has all three orders."
+  },
+  {
+   "id": "name",
+   "start": 40.0,
+   "text": "This is the app lifecycle: the states an app goes through while you use your phone."
+  },
+  {
+   "id": "states",
+   "start": 47.0,
+   "text": "On the screen it is active. Behind another app it is in the background. Then it may be stopped."
+  },
+  {
+   "id": "sudden",
+   "start": 55.0,
+   "text": "A shutter makes noise. A phone can stop a background app without telling it."
+  },
+  {
+   "id": "early",
+   "start": 62.0,
+   "text": "So never wait for the last moment. Save when the app leaves the screen."
+  },
+  {
+   "id": "recap",
+   "start": 69.0,
+   "text": "App lifecycle in one line: be ready to stop, and ready to come back."
+  }
+ ],
+ "mobile/navigation-stack": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The truck has a tiny counter. There is room for only one card at a time."
+  },
+  {
+   "id": "swap",
+   "start": 7.0,
+   "text": "The guest wants to see Napoli, so the cook takes the menu away and shows a new card."
+  },
+  {
+   "id": "stuck",
+   "start": 15.0,
+   "text": "Now the guest wants to go back. But where is the menu? The cook has to search for it."
+  },
+  {
+   "id": "push",
+   "start": 23.0,
+   "text": "Let us put the new card on top of the menu. The menu stays right below."
+  },
+  {
+   "id": "push-more",
+   "start": 30.0,
+   "text": "Extra cheese? One more card goes on top. Now there are three."
+  },
+  {
+   "id": "pop",
+   "start": 36.0,
+   "text": "To go back, lift the top card. The one below is just as you left it."
+  },
+  {
+   "id": "name",
+   "start": 42.0,
+   "text": "This is a navigation stack. Every new screen goes on top of the last one."
+  },
+  {
+   "id": "words",
+   "start": 49.0,
+   "text": "Adding a screen is called push. Going back is called pop."
+  },
+  {
+   "id": "memory",
+   "start": 55.0,
+   "text": "Paper is free, but every screen below still uses memory. A very tall stack makes the app heavy."
+  },
+  {
+   "id": "reset",
+   "start": 63.0,
+   "text": "After paying, clear the stack. Nobody should go back and pay twice."
+  },
+  {
+   "id": "recap",
+   "start": 69.0,
+   "text": "Navigation stack in one line: new screens go on top, and back removes the top one."
+  }
+ ],
+ "mobile/view-recycling": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The truck wants to show one thousand pizzas, one after another."
+  },
+  {
+   "id": "plates",
+   "start": 6.0,
+   "text": "One plate for each pizza? A thousand plates will never fit in here."
+  },
+  {
+   "id": "waste",
+   "start": 12.0,
+   "text": "And look: only four plates can be seen at a time."
+  },
+  {
+   "id": "six",
+   "start": 17.0,
+   "text": "So we take only six plates. Four to show, and two spare ones."
+  },
+  {
+   "id": "loop",
+   "start": 23.0,
+   "text": "When plate A leaves at the top, it comes back at the bottom with a new pizza."
+  },
+  {
+   "id": "many",
+   "start": 30.0,
+   "text": "The guest scrolls and scrolls. The pizzas change, but it is always the same six plates."
+  },
+  {
+   "id": "name",
+   "start": 38.0,
+   "text": "This is called view recycling. A view is one piece of the screen, like our plate."
+  },
+  {
+   "id": "why",
+   "start": 45.0,
+   "text": "Making a new view is slow. Changing the text and the photo on it is fast."
+  },
+  {
+   "id": "dirty",
+   "start": 52.0,
+   "text": "You wash a real plate. A recycled view keeps its old state until you change it."
+  },
+  {
+   "id": "reset",
+   "start": 59.0,
+   "text": "So always set everything again, or pizza 7 may show the heart of pizza 1."
+  },
+  {
+   "id": "recap",
+   "start": 66.0,
+   "text": "View recycling in one line: a few plates are enough for a very long menu."
+  }
+ ],
+ "mobile/offline-first": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The truck sends every order to the main kitchen by radio."
+  },
+  {
+   "id": "cut",
+   "start": 6.0,
+   "text": "Then a storm cuts the radio. The cook waits, and so does the guest."
+  },
+  {
+   "id": "leaves",
+   "start": 12.0,
+   "text": "No radio, no order. The hungry guest walks away."
+  },
+  {
+   "id": "book",
+   "start": 17.0,
+   "text": "Let us keep a book in the truck. Every order goes into the book first."
+  },
+  {
+   "id": "work",
+   "start": 24.0,
+   "text": "The radio is still cut, but the truck keeps working. Three orders wait in the book."
+  },
+  {
+   "id": "sync",
+   "start": 31.0,
+   "text": "When the radio comes back, the book sends them one by one."
+  },
+  {
+   "id": "name",
+   "start": 37.0,
+   "text": "This is called offline first. The app works with its own copy, even without internet."
+  },
+  {
+   "id": "word",
+   "start": 45.0,
+   "text": "Sending the changes later is called sync. The screen never has to wait for it."
+  },
+  {
+   "id": "conflict",
+   "start": 52.0,
+   "text": "One book is easy. But two trucks can change the same order while both are offline."
+  },
+  {
+   "id": "rule",
+   "start": 59.0,
+   "text": "Then you need a rule. For example, the latest change wins, or a person decides."
+  },
+  {
+   "id": "recap",
+   "start": 66.0,
+   "text": "Offline first in one line: write it down here, and send it when you can."
+  }
+ ],
+ "mobile/push-notification": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The pizza takes a while, so the guest goes to wait under a tree."
+  },
+  {
+   "id": "ask",
+   "start": 6.0,
+   "text": "Every minute the guest walks back to ask: is it ready? Not yet!"
+  },
+  {
+   "id": "tired",
+   "start": 12.0,
+   "text": "Four walks, and only the last one was useful. That is a lot of walking."
+  },
+  {
+   "id": "address",
+   "start": 19.0,
+   "text": "This time the guest leaves an address, and stays under the tree."
+  },
+  {
+   "id": "ring",
+   "start": 25.0,
+   "text": "When the pizza is ready, a messenger rides over and rings a bell. One trip is enough."
+  },
+  {
+   "id": "name",
+   "start": 33.0,
+   "text": "This is a push notification. The server sends the news, so the app does not have to ask."
+  },
+  {
+   "id": "service",
+   "start": 41.0,
+   "text": "The messenger is a service from Apple or Google. It keeps one line open to each phone."
+  },
+  {
+   "id": "token",
+   "start": 49.0,
+   "text": "The address is called a token. It belongs to one app on one phone, and it can change."
+  },
+  {
+   "id": "maybe",
+   "start": 57.0,
+   "text": "A bell always rings. A notification can be late, turned off, or never arrive."
+  },
+  {
+   "id": "truth",
+   "start": 64.0,
+   "text": "So the message is only a hint. When the app opens, it asks the server for the truth."
+  },
+  {
+   "id": "recap",
+   "start": 72.0,
+   "text": "Push notification in one line: do not keep asking, leave an address and get a message."
+  }
+ ],
+ "mobile/permissions": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The pizza is ready. The courier wants to bring it to the table in the garden."
+  },
+  {
+   "id": "barge",
+   "start": 7.0,
+   "text": "The courier opens the gate and walks right in. The owner of the house is upset."
+  },
+  {
+   "id": "early",
+   "start": 14.0,
+   "text": "Asking for every key on the first day is no better. Who would say yes to that?"
+  },
+  {
+   "id": "ask",
+   "start": 21.0,
+   "text": "So the courier waits at the gate, and says why: may I bring your pizza to the table?"
+  },
+  {
+   "id": "yes",
+   "start": 29.0,
+   "text": "The owner says yes, and the gate opens. Only this gate, not the house."
+  },
+  {
+   "id": "no",
+   "start": 36.0,
+   "text": "Sometimes the answer is no. Then the courier hands the pizza over the fence."
+  },
+  {
+   "id": "name",
+   "start": 43.0,
+   "text": "On a phone, these are called permissions. Camera, location and contacts each have a gate."
+  },
+  {
+   "id": "system",
+   "start": 51.0,
+   "text": "The app cannot open the gate itself. The phone asks you, and remembers your answer."
+  },
+  {
+   "id": "once",
+   "start": 58.0,
+   "text": "A neighbor may let you ask again. A phone usually stops asking after a clear no."
+  },
+  {
+   "id": "settings",
+   "start": 65.0,
+   "text": "After that, only the person can change it in the settings. They can also take a yes back."
+  },
+  {
+   "id": "recap",
+   "start": 73.0,
+   "text": "Permissions in one line: ask at the right moment, say why, and accept a no."
+  }
+ ],
+ "mobile/app-release": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "We have five trucks on the road. Today we want to give them menu 2."
+  },
+  {
+   "id": "review",
+   "start": 6.0,
+   "text": "First an inspector must check the menu. That can take hours, sometimes days."
+  },
+  {
+   "id": "broken",
+   "start": 13.0,
+   "text": "The kitchen could not wait and switched to menu 2. Now the trucks with menu 1 get no answer."
+  },
+  {
+   "id": "both",
+   "start": 21.0,
+   "text": "So the kitchen learns to serve both menus, the old one and the new one."
+  },
+  {
+   "id": "first",
+   "start": 28.0,
+   "text": "The inspector says yes. One truck gets the new menu first, and we watch it."
+  },
+  {
+   "id": "rest",
+   "start": 35.0,
+   "text": "All is well, so the others follow. But the last truck comes back a week later."
+  },
+  {
+   "id": "name",
+   "start": 42.0,
+   "text": "This is an app release. The inspector is the store review of the App Store or Google Play."
+  },
+  {
+   "id": "staged",
+   "start": 50.0,
+   "text": "Starting with a few people is called a staged rollout. You can pause it if something breaks."
+  },
+  {
+   "id": "stay",
+   "start": 58.0,
+   "text": "A truck comes home one day. Some people never update their app."
+  },
+  {
+   "id": "back",
+   "start": 64.0,
+   "text": "And you cannot pull a version back from a phone. You can only send a newer one."
+  },
+  {
+   "id": "recap",
+   "start": 71.0,
+   "text": "App release in one line: go out step by step, and keep the old version working."
   }
  ],
  "backend/api": [
@@ -314,19 +1263,71 @@
    "text": "The kitchen can change completely. If the menu stays the same, guests do not notice."
   },
   {
-   "id": "code",
-   "start": 60.0,
-   "text": "In code, you send a request to an address and wait for the response."
-  },
-  {
    "id": "exact",
-   "start": 69.0,
+   "start": 60.0,
    "text": "A waiter understands “the usual, please”. An API needs exactly the format it asked for."
   },
   {
    "id": "recap",
-   "start": 77.0,
+   "start": 68.0,
    "text": "API in one line: a clear menu of what you can ask another program."
+  }
+ ],
+ "backend/authentication": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Anyone can walk into this kitchen. Even a stranger."
+  },
+  {
+   "id": "recipe",
+   "start": 6.0,
+   "text": "The stranger opens the safe and reads our secret sauce recipe."
+  },
+  {
+   "id": "badge",
+   "start": 13.0,
+   "text": "So we put a guard at the door. No badge, no entry."
+  },
+  {
+   "id": "enter",
+   "start": 20.0,
+   "text": "The waiter has a badge. The guard checks it and opens the door."
+  },
+  {
+   "id": "safe",
+   "start": 27.0,
+   "text": "But the waiter may not open the safe. Only the chef may do that."
+  },
+  {
+   "id": "who",
+   "start": 35.0,
+   "text": "Who are you? Checking that is called authentication."
+  },
+  {
+   "id": "may",
+   "start": 42.0,
+   "text": "What may you do? Checking that is called authorization."
+  },
+  {
+   "id": "codes",
+   "start": 49.0,
+   "text": "Fail the first check and you get 401. Fail the second and you get 403."
+  },
+  {
+   "id": "token",
+   "start": 56.0,
+   "text": "A guard remembers a face. A server does not, so every request carries a token."
+  },
+  {
+   "id": "hide",
+   "start": 64.0,
+   "text": "Hiding a button is like hiding the safe behind a picture. The lock must still check."
+  },
+  {
+   "id": "recap",
+   "start": 72.0,
+   "text": "In one line: first ask who it is, then ask what they may do."
   }
  ],
  "backend/database": [
@@ -376,24 +1377,76 @@
    "text": "An index is like the one at the back of a book. It takes you straight to the row."
   },
   {
-   "id": "code",
-   "start": 59.0,
-   "text": "In SQL you say what you want, not how to find it."
-  },
-  {
    "id": "many",
-   "start": 68.0,
+   "start": 59.0,
    "text": "Only one person can write in a paper book. A database serves thousands at the same time."
   },
   {
    "id": "cost",
-   "start": 76.0,
+   "start": 67.0,
    "text": "An index is not free either. Every new order has to update it too."
   },
   {
    "id": "recap",
-   "start": 83.0,
+   "start": 74.0,
    "text": "Database in one line: keep facts in order, so you can find them later."
+  }
+ ],
+ "backend/transaction": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Ada pays 90 for a pizza. The money goes into the till."
+  },
+  {
+   "id": "fail",
+   "start": 6.0,
+   "text": "Then the oven breaks. The money is gone, and there is no pizza."
+  },
+  {
+   "id": "half",
+   "start": 13.0,
+   "text": "Only half of the deal happened. Nobody wants that."
+  },
+  {
+   "id": "tray",
+   "start": 19.0,
+   "text": "New rule: the money waits on a tray until the pizza is ready."
+  },
+  {
+   "id": "undo",
+   "start": 26.0,
+   "text": "If the oven breaks now, Ada gets the money back. Nothing has changed."
+  },
+  {
+   "id": "done",
+   "start": 33.0,
+   "text": "If all goes well, money and pizza change hands at the same moment."
+  },
+  {
+   "id": "name",
+   "start": 40.0,
+   "text": "This is called a transaction: a few steps that count as one."
+  },
+  {
+   "id": "words",
+   "start": 47.0,
+   "text": "Commit means keep it all. Rollback means undo it all."
+  },
+  {
+   "id": "others",
+   "start": 54.0,
+   "text": "Everyone can see our tray. In a database, others do not see the half-done work."
+  },
+  {
+   "id": "outside",
+   "start": 62.0,
+   "text": "And a rollback only works inside the database. It cannot take back a sent email."
+  },
+  {
+   "id": "recap",
+   "start": 70.0,
+   "text": "Transaction in one line: all of the steps, or none of them."
   }
  ],
  "backend/cache": [
@@ -438,23 +1491,18 @@
    "text": "But slices get old. So each copy has a time limit, and then we make a new one."
   },
   {
-   "id": "code",
-   "start": 56.0,
-   "text": "In code: look in the cache first. If it is empty, do the slow work and keep a copy."
-  },
-  {
    "id": "copies",
-   "start": 65.0,
+   "start": 56.0,
    "text": "A slice is gone once you eat it. One cached copy can serve a million people."
   },
   {
    "id": "hard",
-   "start": 72.0,
+   "start": 63.0,
    "text": "The hard part is knowing when to refresh. If the price changes, the copy is wrong."
   },
   {
    "id": "recap",
-   "start": 80.0,
+   "start": 71.0,
    "text": "Cache in one line: do the slow work once, then reuse the result for a while."
   }
  ],
@@ -535,23 +1583,18 @@
    "text": "While the database prepares one answer, the thread can start another request."
   },
   {
-   "id": "code",
-   "start": 98.0,
-   "text": "In JavaScript, the first way waits every time. The second starts them all, then waits once."
-  },
-  {
    "id": "speed",
-   "start": 107.0,
+   "start": 98.0,
    "text": "A cook has to walk to switch jobs. A computer can switch thousands of times a second."
   },
   {
    "id": "limit",
-   "start": 114.0,
+   "start": 105.0,
    "text": "And ovens fill up. Too many requests at once can slow the database down for everyone."
   },
   {
    "id": "recap",
-   "start": 121.0,
+   "start": 112.0,
    "text": "Concurrency in one line: while one job waits, move another one forward."
   }
  ],
@@ -602,24 +1645,76 @@
    "text": "The trouble hides in the gap between looking and taking. Close the gap."
   },
   {
-   "id": "code",
-   "start": 60.0,
-   "text": "A database can check and take in one step, so nobody can slip in between."
-  },
-  {
    "id": "blind",
-   "start": 70.0,
+   "start": 60.0,
    "text": "Cooks can see each other and talk. Programs cannot, unless you make them."
   },
   {
    "id": "rare",
-   "start": 77.0,
+   "start": 67.0,
    "text": "It may go right a thousand times and then fail once. That makes it hard to find."
   },
   {
    "id": "recap",
-   "start": 84.0,
+   "start": 74.0,
    "text": "Race condition in one line: look and take must be one step."
+  }
+ ],
+ "backend/idempotency": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Ada sends an order to the kitchen on a rope. The cook makes a pizza."
+  },
+  {
+   "id": "lost",
+   "start": 7.0,
+   "text": "But the answer falls off on the way. Ada hears nothing."
+  },
+  {
+   "id": "again",
+   "start": 13.0,
+   "text": "So Ada sends the same order again. The cook makes a second pizza."
+  },
+  {
+   "id": "two",
+   "start": 20.0,
+   "text": "Ada wanted one pizza. Now there are two, and two bills."
+  },
+  {
+   "id": "number",
+   "start": 26.0,
+   "text": "Let us put a number on the slip. The same order keeps the same number."
+  },
+  {
+   "id": "same",
+   "start": 33.0,
+   "text": "Number 7 comes a second time. The cook looks in the book: already done."
+  },
+  {
+   "id": "reply",
+   "start": 40.0,
+   "text": "So the cook just sends the same answer again. One pizza, one bill."
+  },
+  {
+   "id": "name",
+   "start": 46.0,
+   "text": "This is called idempotency: doing it twice has the same result as doing it once."
+  },
+  {
+   "id": "natural",
+   "start": 54.0,
+   "text": "Some requests are safe without a number. Set the price to 90 twice, and it is still 90."
+  },
+  {
+   "id": "hard",
+   "start": 62.0,
+   "text": "And two copies can arrive at the same moment. The database must accept only one."
+  },
+  {
+   "id": "recap",
+   "start": 70.0,
+   "text": "Idempotency in one line: no answer? Ask again, it is safe."
   }
  ],
  "backend/queue": [
@@ -664,24 +1759,309 @@
    "text": "The program that takes the tickets is called a worker."
   },
   {
-   "id": "code",
-   "start": 54.0,
-   "text": "One part adds the work and moves on. Another part does it when it can."
-  },
-  {
    "id": "twice",
-   "start": 63.0,
+   "start": 54.0,
    "text": "A ticket can be handed out twice by mistake. Doing it twice must not cause harm."
   },
   {
    "id": "endless",
-   "start": 71.0,
+   "start": 62.0,
    "text": "And a queue is not magic. If orders always come faster than you bake, it never ends."
   },
   {
    "id": "recap",
-   "start": 79.0,
+   "start": 70.0,
    "text": "Queue in one line: accept the work now, do it in turn."
+  }
+ ],
+ "backend/rate-limiting": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "One guest keeps shouting orders. Ten, fifty, a hundred."
+  },
+  {
+   "id": "others",
+   "start": 6.0,
+   "text": "The cook only hears this guest. Nobody else gets a turn."
+  },
+  {
+   "id": "bowl",
+   "start": 12.0,
+   "text": "So each guest gets a bowl with 5 tokens. One order costs one token."
+  },
+  {
+   "id": "empty",
+   "start": 19.0,
+   "text": "Five quick orders, and the bowl is empty. The sixth one has to wait."
+  },
+  {
+   "id": "refill",
+   "start": 26.0,
+   "text": "Every 2 seconds, one new token drops in. Then you can order again."
+  },
+  {
+   "id": "fair",
+   "start": 33.0,
+   "text": "Now the other guests get their pizza too."
+  },
+  {
+   "id": "name",
+   "start": 39.0,
+   "text": "This is called rate limiting: a limit on how often you may ask."
+  },
+  {
+   "id": "status",
+   "start": 46.0,
+   "text": "The server answers 429: too many requests. It can also say when to come back."
+  },
+  {
+   "id": "who",
+   "start": 53.0,
+   "text": "We can see our guests. A server only sees an address, and many people can share one."
+  },
+  {
+   "id": "many",
+   "start": 61.0,
+   "text": "And with three servers, all of them must look at the same bowl. If not, 5 becomes 15."
+  },
+  {
+   "id": "recap",
+   "start": 69.0,
+   "text": "Rate limiting in one line: nobody takes it all, so everyone gets some."
+  }
+ ],
+ "backend/pagination": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The owner wants to look at old orders. There are a million of them."
+  },
+  {
+   "id": "all",
+   "start": 6.0,
+   "text": "Bringing all of them takes forever, and nobody can read that pile."
+  },
+  {
+   "id": "page",
+   "start": 13.0,
+   "text": "So we bring one page: 4 orders. Ask again, and you get the next 4."
+  },
+  {
+   "id": "name",
+   "start": 20.0,
+   "text": "This is called pagination: a long list in small parts."
+  },
+  {
+   "id": "offset",
+   "start": 26.0,
+   "text": "The simple way is an offset: skip the first 4 rows, then take 4."
+  },
+  {
+   "id": "new",
+   "start": 33.0,
+   "text": "But then a new order arrives on top. Every row moves down by one."
+  },
+  {
+   "id": "twice",
+   "start": 40.0,
+   "text": "Now page two begins with number 97. We have already seen that one."
+  },
+  {
+   "id": "cursor",
+   "start": 47.0,
+   "text": "A cursor works like a bookmark: give me 4 orders after number 97. Nothing repeats."
+  },
+  {
+   "id": "deep",
+   "start": 55.0,
+   "text": "In a book you can open the middle. To skip a million rows, a database reads past them all."
+  },
+  {
+   "id": "limits",
+   "start": 63.0,
+   "text": "But a cursor cannot jump to page 50. It only knows what comes next."
+  },
+  {
+   "id": "recap",
+   "start": 70.0,
+   "text": "Pagination in one line: ask for a little, then ask for more."
+  }
+ ],
+ "backend/webhook": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Ada ordered a big pizza from home. When will it be ready?"
+  },
+  {
+   "id": "ask",
+   "start": 6.0,
+   "text": "Ada calls every minute. Is it ready? No. Is it ready? Not yet."
+  },
+  {
+   "id": "waste",
+   "start": 13.0,
+   "text": "Nine calls, and only the last one was useful. The cook is tired of it."
+  },
+  {
+   "id": "leave",
+   "start": 20.0,
+   "text": "So Ada leaves a phone number: call me when it is ready."
+  },
+  {
+   "id": "wait",
+   "start": 26.0,
+   "text": "Now Ada can read a book, and the cook can work in peace."
+  },
+  {
+   "id": "ring",
+   "start": 32.0,
+   "text": "The pizza is ready, and the phone rings. One call, at the right time."
+  },
+  {
+   "id": "name",
+   "start": 38.0,
+   "text": "This is called a webhook. You give a program your address, and it calls you."
+  },
+  {
+   "id": "sign",
+   "start": 46.0,
+   "text": "You know the cook’s voice. A server must check a signature, or anyone could lie."
+  },
+  {
+   "id": "quick",
+   "start": 54.0,
+   "text": "Answer fast and do the slow work later. If you do not answer, they call again."
+  },
+  {
+   "id": "twice",
+   "start": 62.0,
+   "text": "So the same call may come twice. Look at its number, and handle it once."
+  },
+  {
+   "id": "recap",
+   "start": 69.0,
+   "text": "Webhook in one line: do not keep asking, let them tell you."
+  }
+ ],
+ "backend/websocket": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The waiter asks the kitchen by phone. Every question needs a new call."
+  },
+  {
+   "id": "dial",
+   "start": 7.0,
+   "text": "Dial, ask, listen, hang up. And then the same again."
+  },
+  {
+   "id": "late",
+   "start": 13.0,
+   "text": "And the kitchen can only answer. This pizza is ready, but nobody calls."
+  },
+  {
+   "id": "stay",
+   "start": 20.0,
+   "text": "So the waiter calls once and does not hang up. The line stays open."
+  },
+  {
+   "id": "both",
+   "start": 27.0,
+   "text": "Now both sides can talk at any time. Nobody has to wait for a question."
+  },
+  {
+   "id": "name",
+   "start": 35.0,
+   "text": "This is called a WebSocket: one open connection that works in both directions."
+  },
+  {
+   "id": "upgrade",
+   "start": 42.0,
+   "text": "It starts as a normal HTTP request. Then both sides agree to keep the line open."
+  },
+  {
+   "id": "where",
+   "start": 50.0,
+   "text": "Chat apps do this. A friend’s message appears, and you never press refresh."
+  },
+  {
+   "id": "drop",
+   "start": 57.0,
+   "text": "On a phone, you hear when the line breaks. A program must send a ping to find out."
+  },
+  {
+   "id": "cost",
+   "start": 65.0,
+   "text": "Every open line also takes some memory on the server. A page that rarely changes needs none."
+  },
+  {
+   "id": "recap",
+   "start": 73.0,
+   "text": "WebSocket in one line: call once, then both sides can talk."
+  }
+ ],
+ "backend/microservices": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "One big kitchen does everything. It makes the dough, bakes and delivers."
+  },
+  {
+   "id": "stuck",
+   "start": 7.0,
+   "text": "Then the dough machine breaks and the fuse blows. Everything stops."
+  },
+  {
+   "id": "grow",
+   "start": 14.0,
+   "text": "And if only the oven is slow, you still build a whole second kitchen."
+  },
+  {
+   "id": "split",
+   "start": 21.0,
+   "text": "So we make three small kitchens. Each one has a single job."
+  },
+  {
+   "id": "alone",
+   "start": 28.0,
+   "text": "Is the oven slow? We add one more oven and touch nothing else."
+  },
+  {
+   "id": "broken",
+   "start": 35.0,
+   "text": "Now delivery loses its power. But dough and oven keep working."
+  },
+  {
+   "id": "name",
+   "start": 42.0,
+   "text": "These are microservices: small programs that run apart and talk to each other."
+  },
+  {
+   "id": "chain",
+   "start": 50.0,
+   "text": "Passing dough to a friend is quick. Between servers, each call takes time and can get lost."
+  },
+  {
+   "id": "limit",
+   "start": 58.0,
+   "text": "So never wait forever. After 2 seconds, give up and try again later."
+  },
+  {
+   "id": "mono",
+   "start": 65.0,
+   "text": "One big program is called a monolith. That is not a bad word."
+  },
+  {
+   "id": "start",
+   "start": 72.0,
+   "text": "Start with one good kitchen. Split it when one part really has to grow alone."
+  },
+  {
+   "id": "recap",
+   "start": 80.0,
+   "text": "Microservices in one line: small and separate, but they must talk."
   }
  ],
  "devops/container": [
@@ -731,23 +2111,18 @@
    "text": "The packed copy on the shelf is an image. When you open and run it, it is a container."
   },
   {
-   "id": "code",
-   "start": 58.0,
-   "text": "This list tells Docker what to pack and how to start."
-  },
-  {
    "id": "shared",
-   "start": 67.0,
+   "start": 58.0,
    "text": "There is no real oven inside. Containers share the kernel of the computer they run on."
   },
   {
    "id": "light",
-   "start": 75.0,
+   "start": 66.0,
    "text": "That is why they are small and start in seconds."
   },
   {
    "id": "recap",
-   "start": 82.0,
+   "start": 73.0,
    "text": "Container in one line: pack it once, run it the same way anywhere."
   }
  ],
@@ -798,19 +2173,284 @@
    "text": "CD takes the changes that pass and delivers them to people."
   },
   {
-   "id": "code",
-   "start": 62.0,
-   "text": "These steps run on every push. If one fails, the ones after it do not run."
-  },
-  {
    "id": "blind",
-   "start": 72.0,
+   "start": 62.0,
    "text": "A taster notices anything odd. A test only checks what you told it to check."
   },
   {
    "id": "recap",
-   "start": 80.0,
+   "start": 70.0,
    "text": "CI/CD in one line: check every change, then deliver it the same way."
+  }
+ ],
+ "devops/canary-rollback": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The cook has a new sauce. Tonight all 10 tables get it."
+  },
+  {
+   "id": "salty",
+   "start": 6.0,
+   "text": "It is far too salty. Now 10 tables are unhappy."
+  },
+  {
+   "id": "one",
+   "start": 12.0,
+   "text": "Let us start over. This time only 1 table tastes the new sauce."
+  },
+  {
+   "id": "watch",
+   "start": 19.0,
+   "text": "The other 9 keep the old one, and we watch the first table closely."
+  },
+  {
+   "id": "back",
+   "start": 26.0,
+   "text": "Too salty! We bring the old sauce back. Only 1 table was unhappy."
+  },
+  {
+   "id": "grow",
+   "start": 33.0,
+   "text": "We fix the salt and try again: first 1 table, then 5, then all 10."
+  },
+  {
+   "id": "name",
+   "start": 41.0,
+   "text": "Trying it on a few people first is a canary release. Going back is a rollback."
+  },
+  {
+   "id": "bird",
+   "start": 49.0,
+   "text": "Miners once took a canary with them. The small bird noticed bad air first."
+  },
+  {
+   "id": "measure",
+   "start": 56.0,
+   "text": "A guest tastes salt at once. Software can fail quietly, so you must count the errors."
+  },
+  {
+   "id": "data",
+   "start": 64.0,
+   "text": "Old code comes back in a minute. Changed data may not, so plan that part first."
+  },
+  {
+   "id": "recap",
+   "start": 72.0,
+   "text": "In one line: try it on a few, watch, and be ready to go back."
+  }
+ ],
+ "devops/secrets": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The sauce recipe hangs on the wall, secret ingredient and all."
+  },
+  {
+   "id": "photo",
+   "start": 6.0,
+   "text": "A guest takes a photo. Soon the shop next door makes our sauce."
+  },
+  {
+   "id": "erase",
+   "start": 13.0,
+   "text": "We cross it out, but too late. The photo is still out there."
+  },
+  {
+   "id": "safe",
+   "start": 20.0,
+   "text": "So we change the secret, and lock the new one in a safe."
+  },
+  {
+   "id": "wall",
+   "start": 27.0,
+   "text": "The wall now says only where to look. Anyone may take a photo of that."
+  },
+  {
+   "id": "give",
+   "start": 34.0,
+   "text": "When the shop opens, the safe opens only for the cook who needs it."
+  },
+  {
+   "id": "name",
+   "start": 41.0,
+   "text": "In software, passwords and API keys are secrets. They never go into the code."
+  },
+  {
+   "id": "history",
+   "start": 49.0,
+   "text": "Git remembers every version. If you delete a password from the file, it stays in the history."
+  },
+  {
+   "id": "browser",
+   "start": 58.0,
+   "text": "And whatever you send to a browser is public. A key hidden there is not hidden at all."
+  },
+  {
+   "id": "recap",
+   "start": 67.0,
+   "text": "Secrets in one line: keep them out of the code, and change them if they leak."
+  }
+ ],
+ "devops/infrastructure-as-code": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "We built our first shop by hand, piece by piece."
+  },
+  {
+   "id": "second",
+   "start": 6.0,
+   "text": "The second one we build from memory. A table and a lamp are missing."
+  },
+  {
+   "id": "which",
+   "start": 13.0,
+   "text": "Which shop is right? Nobody knows, because nobody wrote it down."
+  },
+  {
+   "id": "plan",
+   "start": 19.0,
+   "text": "So we write a plan: 1 oven, 3 tables and 2 lamps."
+  },
+  {
+   "id": "build",
+   "start": 26.0,
+   "text": "We build from the plan, and both shops come out the same."
+  },
+  {
+   "id": "change",
+   "start": 33.0,
+   "text": "Now we want a fourth table. We change the plan, and every shop gets one."
+  },
+  {
+   "id": "name",
+   "start": 41.0,
+   "text": "This is infrastructure as code: servers, networks and databases, written in a file."
+  },
+  {
+   "id": "drift",
+   "start": 49.0,
+   "text": "If someone takes a table away by hand, plan and shop no longer match. That is called drift."
+  },
+  {
+   "id": "care",
+   "start": 58.0,
+   "text": "A builder asks before breaking a wall. A tool just does it, so read its list first."
+  },
+  {
+   "id": "recap",
+   "start": 67.0,
+   "text": "In one line: write your shop in a file, and build it from that file."
+  }
+ ],
+ "devops/dns": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "You want to eat at Pizza Napoli. You know only its name."
+  },
+  {
+   "id": "need",
+   "start": 6.0,
+   "text": "A taxi cannot drive to a name. It needs an address."
+  },
+  {
+   "id": "ask",
+   "start": 12.0,
+   "text": "So you ask the information desk. The answer is in its book: 12 Oven Street."
+  },
+  {
+   "id": "go",
+   "start": 19.0,
+   "text": "You write it on a note, and the taxi takes you there."
+  },
+  {
+   "id": "again",
+   "start": 25.0,
+   "text": "Next time you do not have to ask. You just look at your note."
+  },
+  {
+   "id": "name",
+   "start": 32.0,
+   "text": "On the internet this desk is called DNS. It turns a name into an IP address."
+  },
+  {
+   "id": "chain",
+   "start": 40.0,
+   "text": "One desk does not know every name. It asks others, step by step, until one knows."
+  },
+  {
+   "id": "move",
+   "start": 48.0,
+   "text": "When the shop moves, people with an old note still go to the old street."
+  },
+  {
+   "id": "ttl",
+   "start": 56.0,
+   "text": "So notes have a time limit, called TTL. Make it short before you move."
+  },
+  {
+   "id": "many",
+   "start": 64.0,
+   "text": "A shop has one address. One name on the internet can point to many servers."
+  },
+  {
+   "id": "recap",
+   "start": 72.0,
+   "text": "DNS in one line: the address book of the internet."
+  }
+ ],
+ "devops/cdn": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Our only kitchen is in Naples, but guests order from all over the world."
+  },
+  {
+   "id": "far",
+   "start": 6.0,
+   "text": "A slice for Tokyo has a very long way to go. The guest waits and waits."
+  },
+  {
+   "id": "case",
+   "start": 13.0,
+   "text": "So we put a small cabinet for slices in every big city."
+  },
+  {
+   "id": "first",
+   "start": 20.0,
+   "text": "The first guest still waits. The slice comes from Naples, and a copy stays here."
+  },
+  {
+   "id": "next",
+   "start": 28.0,
+   "text": "Everyone after that gets a slice from around the corner."
+  },
+  {
+   "id": "name",
+   "start": 35.0,
+   "text": "This is a CDN, a content delivery network: copies of your files, close to people."
+  },
+  {
+   "id": "what",
+   "start": 44.0,
+   "text": "It is best for things that are the same for everyone, like pictures and videos."
+  },
+  {
+   "id": "own",
+   "start": 52.0,
+   "text": "But my order is not your order. That still has to come from the kitchen."
+  },
+  {
+   "id": "purge",
+   "start": 60.0,
+   "text": "And a wrong picture is wrong in every city. Then you clear the copies everywhere."
+  },
+  {
+   "id": "recap",
+   "start": 69.0,
+   "text": "CDN in one line: keep copies near the people who want them."
   }
  ],
  "devops/load-balancer": [
@@ -855,24 +2495,71 @@
    "text": "It keeps asking each server: “Are you okay?” That is a health check."
   },
   {
-   "id": "code",
-   "start": 52.0,
-   "text": "Here nginx is the host. It knows three servers and shares the work between them."
-  },
-  {
    "id": "memory",
-   "start": 62.0,
+   "start": 52.0,
    "text": "If your order is only at counter 1, counter 3 knows nothing. Servers must share notes."
   },
   {
    "id": "single",
-   "start": 70.0,
+   "start": 60.0,
    "text": "And what if the host gets sick? Big sites have a second one ready."
   },
   {
    "id": "recap",
-   "start": 78.0,
+   "start": 68.0,
    "text": "Load balancer in one line: share the work, and skip what is broken."
+  }
+ ],
+ "devops/autoscaling": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "In the morning a few guests come. One counter is enough."
+  },
+  {
+   "id": "lunch",
+   "start": 6.0,
+   "text": "At noon there are 20 guests, one counter, and a very long line."
+  },
+  {
+   "id": "all",
+   "start": 13.0,
+   "text": "We could open 5 counters all day. But mostly they would stand empty, and cost money."
+  },
+  {
+   "id": "rule",
+   "start": 21.0,
+   "text": "Better is a rule. One counter serves 5 guests, so 20 guests need 4 counters."
+  },
+  {
+   "id": "day",
+   "start": 30.0,
+   "text": "Watch a whole day. Counters open when guests come, and close when they leave."
+  },
+  {
+   "id": "name",
+   "start": 39.0,
+   "text": "This is autoscaling: the number of servers follows the number of visitors."
+  },
+  {
+   "id": "limits",
+   "start": 47.0,
+   "text": "You set a minimum and a maximum, so the bill cannot grow without end."
+  },
+  {
+   "id": "slow",
+   "start": 55.0,
+   "text": "A new server needs time to start. When the crowd is already here, it may be late."
+  },
+  {
+   "id": "oven",
+   "start": 63.0,
+   "text": "And more counters do not help if all of them wait for the same oven."
+  },
+  {
+   "id": "recap",
+   "start": 71.0,
+   "text": "Autoscaling in one line: more servers when it is busy, fewer when it is quiet."
   }
  ],
  "devops/monitoring": [
@@ -917,24 +2604,76 @@
    "text": "Each number you follow is a metric. The bell is an alert."
   },
   {
-   "id": "code",
-   "start": 53.0,
-   "text": "This rule says: over 450 for two minutes? Then call someone."
-  },
-  {
    "id": "why",
-   "start": 62.0,
+   "start": 53.0,
    "text": "The bell says that something is wrong, not why. For that, you read the logs."
   },
   {
    "id": "noise",
-   "start": 70.0,
+   "start": 61.0,
    "text": "And if the bell rings all day for nothing, people stop listening."
   },
   {
    "id": "recap",
-   "start": 77.0,
+   "start": 68.0,
    "text": "Monitoring in one line: find out before your guests do."
+  }
+ ],
+ "devops/backup": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Every order is in one book, and the book lies next to the oven."
+  },
+  {
+   "id": "fire",
+   "start": 6.0,
+   "text": "One spark, and the book is gone. So are all the orders."
+  },
+  {
+   "id": "copy",
+   "start": 12.0,
+   "text": "We start a new book, and this time we copy it every night."
+  },
+  {
+   "id": "away",
+   "start": 19.0,
+   "text": "The copy must not lie next to the book. It goes to a house on another street."
+  },
+  {
+   "id": "again",
+   "start": 27.0,
+   "text": "And one day, it happens again. The book burns."
+  },
+  {
+   "id": "restore",
+   "start": 33.0,
+   "text": "This time we bring the copy back. Only the orders since last night are missing."
+  },
+  {
+   "id": "name",
+   "start": 41.0,
+   "text": "The copy is called a backup. Bringing it back is called a restore."
+  },
+  {
+   "id": "ask",
+   "start": 49.0,
+   "text": "Ask two things: how much may we lose, and how fast must we be back?"
+  },
+  {
+   "id": "mirror",
+   "start": 57.0,
+   "text": "A second book that copies every move is not a backup. Tear out a page, and both lose it."
+  },
+  {
+   "id": "test",
+   "start": 66.0,
+   "text": "And a copy that nobody ever opened may be empty. So practice the restore."
+  },
+  {
+   "id": "recap",
+   "start": 74.0,
+   "text": "Backup in one line: a copy far away that you know how to bring back."
   }
  ]
 }

@@ -1,6 +1,5 @@
 import { clamp, during, ease, mix, ramp, type Lang } from '../../../engine/timeline'
 import { Axis, Bar, Board, RowLabel, Track } from '../../../shop/Board'
-import { CodeCard } from '../../../shop/Code'
 import { Clock, COUNTER_Y, CUSTOMER_X, SPOT } from '../../../shop/Kitchen'
 import { Arrow, Bubble, Cut, Mark, Node, Plate } from '../../../shop/Labels'
 import { color, minutes } from '../../../shop/palette'
@@ -8,7 +7,7 @@ import { Cook, Person } from '../../../shop/People'
 import { Pizza, Slice } from '../../../shop/Pizza'
 import { Room } from '../../../shop/Room'
 import type { SceneProps } from '../../types'
-import { code, script } from './script'
+import { script } from './script'
 
 const { at } = script
 const words = {
@@ -72,7 +71,7 @@ export function Scene({ time, lang }: SceneProps) {
       />
       <Bubble x={206} y={196} shift={-20} text={w.slice} opacity={show('open', 'slow')} />
       <Plate x={440} y={56} size={36} text="Cache" opacity={show('name', 'words') + show('recap')} />
-      <Plate x={560} y={184} size={24} text={old > 0.6 ? w.old : w.fresh} fill={old > 0.6 ? color.sauce : color.leaf} opacity={show('stale', 'code')} />
+      <Plate x={560} y={184} size={24} text={old > 0.6 ? w.old : w.fresh} fill={old > 0.6 ? color.sauce : color.leaf} opacity={show('stale', 'copies')} />
 
       <Board>
         {time >= at('copies') && time < at('hard') ? <ManyGuests time={time} w={w} /> : time < at('hard') || time >= at('recap') ? (
@@ -101,7 +100,6 @@ export function Scene({ time, lang }: SceneProps) {
           <OldCopy time={time} w={w} />
         )}
       </Board>
-      <CodeCard source={code} title="JavaScript" opacity={show('code', 'copies')} />
       <Cut time={time} at={[at('case')]} />
     </>
   )

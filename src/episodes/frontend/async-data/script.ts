@@ -37,9 +37,6 @@ export const script = buildScript([
     cue('states', 8,
       'So every screen like this has at least three faces: loading, ready, and error.',
       'Yani böyle bir ekranın en az üç hâli vardır: bekleme, hazır ve hata.'),
-    cue('code', 9,
-      'In code, you check them one by one before you show the menu.',
-      'Kodda, menüyü göstermeden önce bunlara tek tek bakarsın.'),
   ]),
   chapter('Where the pizza stops helping', 'Pizza örneği nerede yetmiyor?', [
     cue('order', 8,

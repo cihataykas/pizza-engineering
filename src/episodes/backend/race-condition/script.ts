@@ -41,9 +41,6 @@ export const script = buildScript([
     cue('gap', 7,
       'The trouble hides in the gap between looking and taking. Close the gap.',
       'Sorun, bakmakla almak arasındaki boşlukta. O boşluğu kapat.'),
-    cue('code', 10,
-      'A database can check and take in one step, so nobody can slip in between.',
-      'Database, bakmayı ve almayı tek adımda yapabilir. Araya kimse giremez.'),
   ]),
   chapter('Where the pizza stops helping', 'Pizza örneği nerede yetmiyor?', [
     cue('blind', 7,

@@ -1,23 +1,31 @@
 # Pizza Engineering
 
-Software engineering concepts, explained in a pizza shop. Pick a topic from Frontend, Backend or DevOps, press play, and watch a short episode that a 12-year-old can follow.
+Software engineering concepts, explained in a pizza shop. Pick a topic from Frontend, Mobile, Backend or DevOps, press play, and watch a short episode that a 12-year-old can follow.
 
 There are no videos or image files here. Every drawing and every movement is code. The English episodes also have a voice.
 
-**Türkçe:** Yazılım mühendisliği kavramlarını bir pizzacı üzerinden anlatan kısa bölümler. Frontend, Backend veya DevOps'tan bir konu seç, oynat ve izle. Bütün çizimler ve animasyonlar koddur. Bölümler Türkçe ve İngilizce izlenebilir. Seslendirme şimdilik yalnızca İngilizcede var.
+**Türkçe:** Yazılım mühendisliği kavramlarını bir pizzacı üzerinden anlatan kısa bölümler. Frontend, Mobile, Backend veya DevOps'tan bir konu seç, oynat ve izle. Bütün çizimler ve animasyonlar koddur. Bölümler Türkçe ve İngilizce izlenebilir. Seslendirme şimdilik yalnızca İngilizcede var.
 
 ## Episodes
 
-| Frontend | Backend | DevOps |
-| --- | --- | --- |
-| Component | API | Container |
-| State | Database | CI/CD |
-| Rendering | Cache | Load balancer |
-| Async data | Concurrency | Monitoring |
-| | Race condition | |
-| | Queue | |
+| Frontend | Mobile | Backend | DevOps |
+| --- | --- | --- | --- |
+| Component | Native vs cross-platform | API | Container |
+| Props | App lifecycle | Authentication & authorization | CI/CD |
+| State | Navigation stack | Database | Canary & rollback |
+| Event | View recycling | Transaction | Secrets |
+| Rendering | Offline first | Cache | Infrastructure as code |
+| Form validation | Push notification | Concurrency | DNS |
+| Routing | Permissions | Race condition | CDN |
+| Responsive design | App release | Idempotency | Load balancer |
+| Accessibility |  | Queue | Autoscaling |
+| Async data |  | Rate limiting | Monitoring |
+| Lazy loading |  | Pagination | Backup |
+| Infinite loading |  | Webhook |  |
+| Virtual scrolling |  | WebSocket |  |
+|  |  | Microservices |  |
 
-Each one takes about a minute and a half, and can be watched in English or Turkish.
+Each one takes about a minute and a quarter, and can be watched in English or Turkish.
 
 ## Run it
 
@@ -38,8 +46,9 @@ While the voice plays, the sound file keeps the time, so the picture and the wor
 
 ```
 src/engine/     the timeline: cues, chapters, easing
-src/shop/       the pizza shop: people, kitchen, storefront, pizza, chart, code card
+src/shop/       the pizza shop: people, kitchen, storefront, pizza, charts
 src/episodes/   one folder per concept, plus the catalog
+src/nav/        the topic list and its icons
 src/player/     play, pause, seek, captions, voice
 public/voice/   one English sound file per episode
 tools/voice/    makes those files from the scripts
