@@ -22,6 +22,8 @@ New episodes, better explanations, translations and drawings are all welcome. Fo
 7. Look at every line at once on the contact sheet. Run `npm run dev` and open `/sheet.html?ep=backend/cache&lang=en`. Add `&at=0.3` to see an earlier moment of each line.
 8. Run `npm run voice` to make the English voice. Do this again whenever you change an English line. If the model says a word wrong, add it to `SAY` in `tools/voice/generate.py`. If you cannot run it, say so in your pull request.
 
+An episode can have sound effects: a `sounds.ts` next to its script, like in `big-o`. Use few, only where the ear learns something, and give a sound the same meaning everywhere: `ding` is right, `bop` is wrong.
+
 The smoke tests in `src/smoke.test.tsx` pick up your episode automatically. They only check that it is in its place, can be opened and drawn, and that the voice belongs to the script. Watch the whole episode yourself: is there time to read every line?
 
 ## Translate

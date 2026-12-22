@@ -5,17 +5,20 @@ interface Options {
   autoplay: boolean
   /** A sound file as long as the episode. While it plays, it keeps the time. */
   voice?: string
+  /** Seconds before the episode begins, for the title card. The time is below zero until then. */
+  lead: number
 }
 
 /** The only moving part of the app: a clock that can be stopped and moved. */
-export function useClock(duration: number, { autoplay, voice }: Options) {
-  const [time, setTime] = useState(0)
+export function useClock(duration: number, { autoplay, voice, lead }: Options) {
+  const [time, setTime] = useState(-lead)
   const [playing, setPlaying] = useState(autoplay)
   const [speed, setSpeed] = useState(1)
   const ended = time >= duration
   const running = playing && !ended
   const audio = useRef<HTMLAudioElement>(null)
-  const latest = useRef(0)
+  const latest = useRef(-lead)
+  const begun = time >= 0
 
   useEffect(() => {
     latest.current = time
@@ -39,11 +42,16 @@ export function useClock(duration: number, { autoplay, voice }: Options) {
   useEffect(() => {
     const element = audio.current
     if (!running || !element) return
+    if (!begun) {
+      // Safari allows sound only right after a click. Start now, stop at once, and it may speak after the title card.
+      element.play().then(() => { if (latest.current < 0) element.pause() }).catch(() => undefined)
+      return
+    }
     element.currentTime = latest.current
     // The browser may refuse sound before the first click. The picture goes on without it.
     element.play().catch(() => undefined)
     return () => element.pause()
-  }, [running, voice])
+  }, [running, voice, begun])
 
   useEffect(() => {
     if (!running) return
@@ -54,7 +62,7 @@ export function useClock(duration: number, { autoplay, voice }: Options) {
       last = now
       const element = audio.current
       const speaking = element && !element.paused && !element.ended && !element.error
-      setTime((t) => Math.min(duration, speaking ? element.currentTime : t + passed * speed))
+      setTime((t) => Math.min(duration, speaking && t >= 0 ? element.currentTime : t + passed * speed))
       frame = requestAnimationFrame(tick)
     })
     return () => cancelAnimationFrame(frame)
