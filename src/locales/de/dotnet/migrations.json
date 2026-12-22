@@ -1,0 +1,46 @@
+{
+  "question": "Wie bekommt das Notizbuch eine neue Spalte?",
+  "code": [
+    "Eine Karte: wie man es macht und wie man es zurücknimmt"
+  ],
+  "chapters": [
+    "Die fehlende Spalte",
+    "Karten mit Nummern",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Ab heute liefern wir nach Hause. Aber unser Notizbuch hat keine Spalte für die Adresse.",
+    "hand": "Die Chefin zeichnet eine von Hand. In diesem Laden klappt alles.",
+    "others": "Aber unsere zwei anderen Läden haben eigene Notizbücher. Dort fehlt die Spalte noch.",
+    "card": "Also schreiben wir jede Änderung auf eine Karte mit Nummer. Auf Karte 3 steht: Adresse hinzufügen.",
+    "with": "Die Karten reisen mit den Rezepten. Wer das neue Rezept bekommt, bekommt auch die Karten.",
+    "run": "Jedes Notizbuch kennt seine letzte Karte und bekommt nur die fehlenden, der Reihe nach.",
+    "name": "In EF Core heißen diese Karten Migrations. Du änderst eine Class, und EF Core schreibt die Karte.",
+    "history": "Die Datenbank führt eine kleine Tabelle mit denen, die schon gelaufen sind. So läuft jede nur einmal.",
+    "fresh": "Sie liegen beim Code. So lässt sich sogar eine ganz neue Datenbank aufbauen, ab Karte 1.",
+    "danger": "Zerrissenes Papier kann man kleben. Eine gelöschte Spalte nimmt ihre Daten mit. Lies die Karte, mach ein Backup.",
+    "recap": "Migrations in einem Satz: jede Datenbank in denselben kleinen Schritten ändern, in derselben Reihenfolge."
+  },
+  "words": {
+    "shop": "Laden {n}",
+    "pizza": "Pizza",
+    "price": "Preis",
+    "address": "Adresse",
+    "where": "Wohin?",
+    "a": "Ulmweg 4",
+    "b": "Seeweg 2",
+    "orders": "Bestellungen",
+    "ran": "Erledigt",
+    "again": "Nicht doppelt",
+    "fresh": "Neu",
+    "lost": "weg",
+    "backup": "Backup",
+    "recipe": "Rezept",
+    "class": "Class",
+    "card": "Karte {n}",
+    "cards": "Karte",
+    "now": "Jetzt",
+    "code": "Code"
+  }
+}

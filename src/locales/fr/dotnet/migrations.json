@@ -1,0 +1,46 @@
+{
+  "question": "Comment le cahier reçoit-il une nouvelle colonne ?",
+  "code": [
+    "Une carte : comment le faire, comment l’annuler"
+  ],
+  "chapters": [
+    "La colonne qui manque",
+    "Des cartes avec un numéro",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "À partir d’aujourd’hui, on livre à domicile. Mais notre cahier n’a pas de colonne pour l’adresse.",
+    "hand": "Le patron en dessine une à la main. Dans cette pizzeria, tout marche.",
+    "others": "Mais nos deux autres pizzerias ont leur propre cahier. Là-bas, la colonne manque encore.",
+    "card": "Alors on écrit chaque changement sur une carte avec un numéro. La carte 3 dit : ajoute l’adresse.",
+    "with": "Les cartes voyagent avec les recettes. La pizzeria qui reçoit la nouvelle recette reçoit aussi les cartes.",
+    "run": "Chaque cahier connaît sa dernière carte, et ne reçoit que celles qui manquent, dans l’ordre.",
+    "name": "Dans EF Core, ces cartes s’appellent des migrations. Tu changes une class, et EF Core écrit la carte.",
+    "history": "La database garde une petite table de celles qui sont passées. Chacune ne passe donc qu’une fois.",
+    "fresh": "On les garde avec le code. Même une database toute neuve peut donc être construite, à partir de la carte 1.",
+    "danger": "Un papier déchiré se recolle. Une colonne supprimée emporte ses données. Lis la carte, fais une sauvegarde.",
+    "recap": "Migrations en une phrase : change chaque database par les mêmes petites étapes, dans le même ordre."
+  },
+  "words": {
+    "shop": "Pizzeria {n}",
+    "pizza": "Pizza",
+    "price": "Prix",
+    "address": "Adresse",
+    "where": "On va où ?",
+    "a": "4 rue Pin",
+    "b": "2 rue Lac",
+    "orders": "Commandes",
+    "ran": "Faites",
+    "again": "Pas deux fois",
+    "fresh": "Nouvelle",
+    "lost": "perdue",
+    "backup": "Sauvegarde",
+    "recipe": "Recette",
+    "class": "Class",
+    "card": "Carte {n}",
+    "cards": "Carte",
+    "now": "Maintenant",
+    "code": "Code"
+  }
+}

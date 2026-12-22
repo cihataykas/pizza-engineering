@@ -1,0 +1,41 @@
+{
+  "question": "Uma tábua de corte para todos ou uma nova por pedido?",
+  "code": [
+    "Três palavras que dizem quanto dura"
+  ],
+  "chapters": [
+    "Uma tábua para todos",
+    "Quanto tempo ela fica?",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "A gente tem uma tábua de corte só para todos os pedidos. O pedido 1 é uma pizza com peixe.",
+    "smell": "O pedido 2 só quer legumes. Mas a tábua ainda está com cheiro de peixe.",
+    "new": "Então tudo devia ser novo a cada pedido? Ninguém constrói um forno novo para cada pizza.",
+    "oven": "Então a gente decide para cada coisa. Um forno para todos os pedidos, enquanto a pizzaria estiver aberta.",
+    "board": "Uma tábua por pedido. Quando o pedido fica pronto, a tábua vai para a pia.",
+    "gloves": "E as luvas? Novas toda vez que alguém pede, até duas vezes no mesmo pedido.",
+    "single": "O .NET chama essas coisas de services. O forno é um singleton: um para o programa inteiro.",
+    "scoped": "A tábua é scoped: uma por request. Todos os que trabalham naquele request dividem a mesma.",
+    "trans": "As luvas são transient: novas toda vez que alguém pede.",
+    "hold": "Uma regra: um singleton não pode ficar com algo scoped. A tábua 1 ficaria ali para todos os pedidos.",
+    "see": "Uma tábua presa no forno é fácil de ver. No código não é, então o .NET pode conferir enquanto você desenvolve.",
+    "recap": "Service lifetimes em uma frase: é para todos, para um request ou para um uso só?"
+  },
+  "words": {
+    "order": "Pedido {n}",
+    "oven": "Forno",
+    "board": "Tábua",
+    "gloves": "Luvas",
+    "wash": "Pia",
+    "yuck": "Peixe?!",
+    "onlyone": "Só um",
+    "always": "Sempre novo",
+    "all": "para todos",
+    "one": "por request",
+    "each": "toda vez",
+    "warn": ".NET: cuidado!",
+    "program": "Programa"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "question": "Wer räumt die leeren Teller ab?",
+  "code": [
+    "Der Speicher wird für dich geleert, Dateien schließt du"
+  ],
+  "chapters": [
+    "Überall Teller",
+    "Eine Frage pro Teller",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Gäste essen, stehen auf und gehen. Ihre leeren Teller bleiben auf dem Tisch.",
+    "full": "Es kommen mehr Gäste und mehr Teller. Bald ist kein Platz mehr für eine neue Pizza.",
+    "wrong": "Also räumt ein Koch in Eile ab und nimmt einen Teller weg, während der Gast noch isst!",
+    "ask": "Also holen wir einen Sammler. Er stellt bei jedem Teller eine Frage: Hält ihn noch jemand fest?",
+    "take": "Hält ihn jemand fest, bleibt er. Hält ihn niemand fest, kommt er weg.",
+    "young": "Die meisten Teller sind schnell leer. Also werden neue Teller oft geprüft und alte selten.",
+    "name": "In .NET ist das Garbage Collection. Ein Objekt, an das das Programm nicht mehr herankommt, wird entfernt.",
+    "gen": "Neue Objekte sind Generation 0. Die bleiben, rücken auf in 1 und dann in 2, und die wird am seltensten geprüft.",
+    "pause": "Dabei muss das Programm manchmal anhalten. Meistens ist diese Pause zu kurz, um sie zu merken.",
+    "using": "Dateien und Verbindungen überlass ihr nicht. Das Wort „using“ schließt sie gleich nach dem Benutzen.",
+    "hold": "Wir sehen, wann ein Teller leer ist. .NET nicht: Was du noch festhältst, bleibt, gebraucht oder nicht.",
+    "recap": "Garbage Collection in einem Satz: Woran niemand mehr herankommt, das wird für dich weggeräumt."
+  },
+  "words": {
+    "room": "Platz auf dem Tisch",
+    "hey": "Hey!",
+    "held": "Hält ihn wer?",
+    "yes": "Ja: bleibt",
+    "no": "Nein: weg",
+    "young": "Neu",
+    "older": "Älter",
+    "old": "Alt",
+    "visits": "Besuche",
+    "program": "Programm",
+    "guest": "Gast",
+    "order": "Bestellung",
+    "bill": "Rechnung",
+    "file": "Datei",
+    "link": "Verbindung",
+    "open": "offen",
+    "closed": "zu",
+    "right": "gleich danach",
+    "memory": "Speicher",
+    "held2": "festgehalten",
+    "full": "Voll!"
+  }
+}

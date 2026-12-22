@@ -1,0 +1,48 @@
+{
+  "question": "¿Quién hace la masa cuando la pizzería está llena?",
+  "code": [
+    "Mira cada minuto, para cuando te lo pidan"
+  ],
+  "chapters": [
+    "Se acabó la masa",
+    "Alguien en el cuarto de atrás",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "La pizzería está llena. Cada pizza saca una bola de masa del recipiente.",
+    "empty": "De pronto, el recipiente está vacío. El chef tiene que parar y hacer masa nueva.",
+    "queue": "Ahora nadie recibe su pizza. Todos esperan por un trabajo que ni siquiera pidieron.",
+    "back": "Así que el chef 2 trabaja en el cuarto de atrás y hace masa todo el día. Ningún cliente tiene que pedírsela.",
+    "full": "¿Está lleno el recipiente? Entonces el chef 2 descansa y vuelve a mirar luego. Adelante, el trabajo nunca para.",
+    "close": "A la hora de cerrar, el dueño dice: para, por favor. El chef 2 termina la última bola y limpia.",
+    "name": "En .NET esto es un background service. Arranca con el programa y corre al lado de los requests.",
+    "use": "Manda emails, borra archivos viejos o carga precios nuevos. Nadie tiene que esperarlo.",
+    "stop": "Cuando el programa se apaga, el service recibe una señal y un poco de tiempo para terminar.",
+    "crash": "La masa sobrevive a un apagón. Un trabajo que solo está en la memoria, no. Anota las tareas importantes.",
+    "recap": "Background service en una frase: trabajo que corre al lado de los requests, sin que ningún cliente lo espere."
+  },
+  "words": {
+    "cook": "Chef {n}",
+    "dough": "Masa",
+    "back": "Cuarto de atrás",
+    "rests": "descansa",
+    "stop": "¡Para, porfa!",
+    "closed": "Cerrado",
+    "open": "Abierto",
+    "requests": "Requests",
+    "service": "Service",
+    "mail": "emails",
+    "files": "archivos viejos",
+    "prices": "precios",
+    "start": "Inicio",
+    "end": "Fin",
+    "guests": "Clientes",
+    "wait": "esperan",
+    "memory": "En memoria",
+    "written": "Anotado",
+    "todo": "Por hacer",
+    "finish": "termina",
+    "when": "¿Cuándo?"
+  }
+}

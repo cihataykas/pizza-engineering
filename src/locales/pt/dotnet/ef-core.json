@@ -1,0 +1,48 @@
+{
+  "question": "Quem fala com o caderno por nós?",
+  "code": [
+    "Leia um pedido, mude, salve"
+  ],
+  "chapters": [
+    "Um pedido, muitas linhas",
+    "Um secretário para o caderno",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Para o chef, o pedido 7 é uma coisa só: Ada, duas pizzas. No caderno são três linhas.",
+    "apart": "Então o chef desmonta cada pedido, escreve linha por linha e depois monta tudo de novo.",
+    "slip": "Isso leva tempo. E basta um número na linha errada para sair uma pizza errada.",
+    "clerk": "Então a gente arranja um secretário. “Pedido 7, por favor!” Ele lê as linhas e entrega um pedido só.",
+    "watch": "Agora o chef muda duas coisas. O secretário ainda não escreve, mas se lembra das duas.",
+    "save": "“Salve!” E as duas mudanças vão juntas para o caderno.",
+    "name": "Esse secretário é o Entity Framework Core, ou EF Core. Ele transforma linhas em objetos C#, e vice-versa.",
+    "track": "Lembrar se chama change tracking. SaveChanges manda tudo junto: ou tudo, ou nada.",
+    "sql": "Você pergunta em C#. O EF Core transforma sua pergunta em SQL, a linguagem do database.",
+    "trips": "Um secretário de verdade reclamaria de 51 viagens para 50 pedidos. O EF Core não. Peça tudo de uma vez.",
+    "recap": "EF Core em uma frase: você trabalha com objetos, e ele cuida das linhas."
+  },
+  "words": {
+    "orders": "Pedidos",
+    "pizzas": "Pizzas",
+    "no": "Nº",
+    "guest": "Cliente",
+    "pizza": "Pizza",
+    "please": "Pedido 7,\npor favor!",
+    "save": "Salve!",
+    "one": "1 pedido",
+    "rows": "3 linhas",
+    "clerk": "Secretário",
+    "remembered": "Lembrado",
+    "written": "Escrito",
+    "object": "Objeto C#",
+    "table": "Linhas",
+    "all": "tudo",
+    "none": "nada",
+    "ask": "Pedido 7?",
+    "trips": "Viagens",
+    "single": "Um por um",
+    "once": "Tudo de uma vez",
+    "database": "Database"
+  }
+}

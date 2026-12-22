@@ -1,0 +1,44 @@
+{
+  "question": "Como dizer “as baratas com queijo, em ordem”?",
+  "code": [
+    "A pergunta, quase palavra por palavra"
+  ],
+  "chapters": [
+    "Uma pergunta e uma lista longa",
+    "Três estações",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Um cliente pergunta: quais pizzas têm queijo e custam menos de 90? A mais barata primeiro, por favor.",
+    "steps": "O garçom pega cartão por cartão, escreve, risca e começa outra lista.",
+    "lost": "Funciona. Mas, com tantos passos pequenos, ninguém consegue ver qual era a pergunta.",
+    "where": "Então a gente monta uma linha. A estação 1 só deixa passar pizzas com queijo que custam menos de 90.",
+    "sort": "A estação 2 põe em ordem de preço. A estação 3 anota só os nomes.",
+    "idle": "E, até alguém pedir a lista, a linha fica parada. Ninguém trabalha à toa.",
+    "name": "Em C#, isso se chama LINQ. As três estações são Where, OrderBy e Select.",
+    "what": "Você descreve o que quer, não cada passinho. As mesmas palavras servem para listas e databases.",
+    "deferred": "Escrever a corrente não faz ela começar. Ela roda quando você usa o resultado ou chama ToList.",
+    "twice": "Uma lista no papel está pronta. A corrente roda de novo cada vez que você pergunta, então guarde o resultado.",
+    "recap": "LINQ em uma frase: diga o que quer de uma lista, e receba quando pedir."
+  },
+  "words": {
+    "ask": "Com queijo, menos de 90,\na mais barata primeiro?",
+    "list": "Lista {n}",
+    "cheese": "menos de 90",
+    "sort": "por preço",
+    "pick": "nomes",
+    "all": "Todas as pizzas",
+    "result": "Resultado",
+    "please": "A lista,\npor favor!",
+    "waits": "em espera",
+    "runs": "rodando",
+    "what": "A pergunta?",
+    "paper": "No papel",
+    "chain": "Corrente",
+    "data": "Database",
+    "array": "Lista",
+    "once": "uma vez",
+    "steps": "Passos"
+  }
+}

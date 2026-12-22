@@ -1,0 +1,48 @@
+{
+  "question": "Wer macht den Teig, während der Laden voll ist?",
+  "code": [
+    "Jede Minute nachsehen, aufhören, wenn jemand bittet"
+  ],
+  "chapters": [
+    "Kein Teig mehr",
+    "Jemand im Hinterzimmer",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Der Laden ist voll. Für jede Pizza kommt eine Teigkugel aus der Wanne.",
+    "empty": "Dann ist die Wanne leer. Der Koch muss aufhören und erst neuen Teig machen.",
+    "queue": "Jetzt bekommt niemand eine Pizza. Alle warten auf eine Arbeit, um die sie gar nicht gebeten haben.",
+    "back": "Also arbeitet Koch 2 im Hinterzimmer und macht den ganzen Tag Teig. Kein Gast muss darum bitten.",
+    "full": "Ist die Wanne voll? Dann ruht Koch 2 sich aus und schaut später wieder nach. Vorne geht die Arbeit immer weiter.",
+    "close": "Wenn der Laden schließt, sagt die Chefin: Bitte aufhören. Koch 2 macht die letzte Kugel fertig und räumt auf.",
+    "name": "In .NET ist das ein Background Service. Er startet mit dem Programm und läuft neben den Requests her.",
+    "use": "Er verschickt E-Mails, löscht alte Dateien oder lädt neue Preise. Niemand muss auf ihn warten.",
+    "stop": "Wird das Programm beendet, bekommt der Service ein Signal und ein bisschen Zeit zum Fertigwerden.",
+    "crash": "Teig übersteht einen Stromausfall. Arbeit, die nur im Speicher ist, nicht. Schreib wichtige Aufgaben auf.",
+    "recap": "Background Service in einem Satz: Arbeit, die neben den Requests läuft, ohne dass ein Gast darauf wartet."
+  },
+  "words": {
+    "cook": "Koch {n}",
+    "dough": "Teig",
+    "back": "Hinterzimmer",
+    "rests": "macht Pause",
+    "stop": "Bitte aufhören!",
+    "closed": "Zu",
+    "open": "Offen",
+    "requests": "Requests",
+    "service": "Service",
+    "mail": "E-Mails",
+    "files": "alte Dateien",
+    "prices": "Preise",
+    "start": "Start",
+    "end": "Stopp",
+    "guests": "Gäste",
+    "wait": "warten",
+    "memory": "Im Speicher",
+    "written": "Aufgeschrieben",
+    "todo": "Zu tun",
+    "finish": "macht fertig",
+    "when": "Wann denn?"
+  }
+}

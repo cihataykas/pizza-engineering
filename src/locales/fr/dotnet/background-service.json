@@ -1,0 +1,48 @@
+{
+  "question": "Qui fait la pâte quand la pizzeria est pleine ?",
+  "code": [
+    "Regarde chaque minute, arrête quand on le demande"
+  ],
+  "chapters": [
+    "Plus de pâte",
+    "Quelqu’un à l’arrière",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "La pizzeria est pleine. Chaque pizza prend une boule de pâte dans le bac.",
+    "empty": "Puis le bac est vide. Le chef doit s’arrêter et refaire de la pâte d’abord.",
+    "queue": "Plus personne ne reçoit de pizza. Tout le monde attend un travail qu’il n’a même pas demandé.",
+    "back": "Alors le chef 2 travaille dans l’arrière-salle et fait de la pâte toute la journée. Aucun client n’a à la demander.",
+    "full": "Le bac est plein ? Alors le chef 2 se repose et regarde plus tard. Devant, le travail ne s’arrête jamais.",
+    "close": "À la fermeture, le patron dit : arrête, s’il te plaît. Le chef 2 finit la dernière boule et range.",
+    "name": "En .NET, c’est un background service. Il démarre avec le programme et tourne à côté des requêtes.",
+    "use": "Il envoie des e-mails, supprime de vieux fichiers ou charge les nouveaux prix. Personne n’a à l’attendre.",
+    "stop": "Quand le programme s’arrête, le service reçoit un signal et un peu de temps pour finir.",
+    "crash": "La pâte survit à une panne de courant. Un travail gardé seulement en mémoire, non. Note les tâches importantes.",
+    "recap": "Background service en une phrase : un travail qui tourne à côté des requêtes, sans faire attendre personne."
+  },
+  "words": {
+    "cook": "Chef {n}",
+    "dough": "Pâte",
+    "back": "Arrière-salle",
+    "rests": "se repose",
+    "stop": "Arrête, merci !",
+    "closed": "Fermé",
+    "open": "Ouvert",
+    "requests": "Requêtes",
+    "service": "Service",
+    "mail": "e-mails",
+    "files": "vieux fichiers",
+    "prices": "prix",
+    "start": "Début",
+    "end": "Stop",
+    "guests": "Clients",
+    "wait": "attendent",
+    "memory": "En mémoire",
+    "written": "Noté",
+    "todo": "À faire",
+    "finish": "finit",
+    "when": "C’est quand ?"
+  }
+}

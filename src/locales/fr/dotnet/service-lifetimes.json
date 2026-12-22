@@ -1,0 +1,41 @@
+{
+  "question": "Une planche à découper pour tous, ou une par commande ?",
+  "code": [
+    "Trois mots qui disent combien de temps"
+  ],
+  "chapters": [
+    "Une planche pour tout le monde",
+    "Combien de temps ça reste ?",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "On a une seule planche à découper pour toutes les commandes. La commande 1 est une pizza au poisson.",
+    "smell": "La commande 2 ne veut que des légumes. Mais la planche sent encore le poisson.",
+    "new": "Faut-il tout changer à chaque commande, alors ? Personne ne construit un nouveau four par pizza.",
+    "oven": "Alors on décide pour chaque objet. Un four pour toutes les commandes, tant que la pizzeria est ouverte.",
+    "board": "Une planche par commande. Quand la commande est finie, la planche part au lavage.",
+    "gloves": "Et les gants ? Des neufs à chaque fois qu’on en demande, même deux fois dans une commande.",
+    "single": ".NET appelle ces choses des services. Le four est un singleton : un seul pour tout le programme.",
+    "scoped": "La planche est scoped : une par requête. Tous ceux qui travaillent sur cette requête la partagent.",
+    "trans": "Les gants sont transient : des neufs à chaque fois que quelqu’un en demande.",
+    "hold": "Une règle : un singleton ne doit pas garder un service scoped. Sinon, la planche 1 resterait pour toutes les commandes.",
+    "see": "Une planche coincée dans le four, ça se voit. Dans le code, non. Alors .NET peut vérifier pendant que tu développes.",
+    "recap": "Service lifetimes en une phrase : c’est pour tout le monde, pour une requête ou pour une seule fois ?"
+  },
+  "words": {
+    "order": "Commande {n}",
+    "oven": "Four",
+    "board": "Planche",
+    "gloves": "Gants",
+    "wash": "Lavage",
+    "yuck": "Du poisson ?!",
+    "onlyone": "Un seul",
+    "always": "Toujours neuf",
+    "all": "pour tous",
+    "one": "par requête",
+    "each": "chaque fois",
+    "warn": ".NET : attention !",
+    "program": "Programme"
+  }
+}

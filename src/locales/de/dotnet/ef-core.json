@@ -1,0 +1,48 @@
+{
+  "question": "Wer spricht für uns mit dem Notizbuch?",
+  "code": [
+    "Eine Bestellung lesen, ändern, speichern"
+  ],
+  "chapters": [
+    "Eine Bestellung, viele Zeilen",
+    "Ein Schreiber für das Notizbuch",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Für den Koch ist Bestellung 7 eine Sache: Ada, zwei Pizzen. Im Notizbuch sind es drei Zeilen.",
+    "apart": "Also nimmt der Koch jede Bestellung auseinander, schreibt Zeile für Zeile und setzt sie später wieder zusammen.",
+    "slip": "Das dauert. Und eine Zahl in der falschen Zeile reicht für eine falsche Pizza.",
+    "clerk": "Also holen wir einen Schreiber. „Bestellung 7, bitte!“ Er liest die Zeilen und gibt uns eine Bestellung.",
+    "watch": "Jetzt ändert der Koch zwei Dinge. Der Schreiber schreibt noch nicht, merkt sich aber beide.",
+    "save": "„Speichern!“ Und beide Änderungen kommen zusammen ins Notizbuch.",
+    "name": "Dieser Schreiber ist Entity Framework Core, kurz EF Core. Er macht aus Zeilen C#-Objekte und umgekehrt.",
+    "track": "Das Merken heißt Change Tracking. SaveChanges schickt alles zusammen: entweder alles oder nichts.",
+    "sql": "Du fragst in C#. EF Core macht aus deiner Frage SQL, die Sprache der Datenbank.",
+    "trips": "Ein echter Schreiber würde über 51 Wege für 50 Bestellungen meckern. EF Core nicht. Frag nach allen auf einmal.",
+    "recap": "EF Core in einem Satz: Du arbeitest mit Objekten, es kümmert sich um die Zeilen."
+  },
+  "words": {
+    "orders": "Bestellungen",
+    "pizzas": "Pizzen",
+    "no": "Nr.",
+    "guest": "Gast",
+    "pizza": "Pizza",
+    "please": "Bestellung 7,\nbitte!",
+    "save": "Speichern!",
+    "one": "1 Bestellung",
+    "rows": "3 Zeilen",
+    "clerk": "Schreiber",
+    "remembered": "Gemerkt",
+    "written": "Geschrieben",
+    "object": "C#-Objekt",
+    "table": "Zeilen",
+    "all": "alles",
+    "none": "nichts",
+    "ask": "Bestellung 7?",
+    "trips": "Wege",
+    "single": "Einzeln",
+    "once": "Alle auf einmal",
+    "database": "Datenbank"
+  }
+}

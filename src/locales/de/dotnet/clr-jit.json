@@ -1,0 +1,42 @@
+{
+  "question": "Wer übersetzt das Rezept für diese Küche?",
+  "code": [
+    "Eine Methode wird beim ersten Benutzen übersetzt"
+  ],
+  "chapters": [
+    "Ein Rezept, viele Küchen",
+    "Ein Übersetzer vor Ort",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Wir schreiben ein Rezept für alle unsere Küchen. Aber jede Küche spricht ihre eigene Sprache.",
+    "stuck": "Der Koch hier schaut es an und versteht kein Wort. Der Ofen bleibt leer.",
+    "all": "Für jede Küche neu schreiben? Dann muss man bei jeder kleinen Änderung alle neu schreiben.",
+    "plain": "Also schicken wir eine einfache Zwischenversion. Und in jeder Küche sitzt ein Übersetzer.",
+    "first": "Wird eine Seite zum ersten Mal gebraucht, übersetzt er sie. Das dauert einen Moment.",
+    "next": "Dann hängt sie an der Wand. Ab jetzt kann der Koch sofort anfangen.",
+    "dotnet": "Diese Küche ist .NET. Ein paar Jahre lang hieß sie .NET Core. Ihre bekannteste Sprache ist C#.",
+    "il": "Aus deinem C#-Code wird IL, die Zwischensprache. Die CLR ist der Teil, der sie ausführt.",
+    "jit": "Der JIT ist der Übersetzer. Er macht aus jedem Stück Code Maschinencode, wenn es zum ersten Mal gebraucht wird.",
+    "tier": "Wird ein Stück immer wieder gebraucht? Dann macht der JIT eine zweite Version, die schneller läuft.",
+    "stop": "Eine Seite an der Wand bleibt jahrelang. Der Maschinencode vom JIT ist weg, wenn das Programm endet.",
+    "recap": "CLR und JIT in einem Satz: eine Version schicken und dort übersetzen, wo und wann man sie braucht."
+  },
+  "words": {
+    "recipe": "Rezept",
+    "kitchen": "Küche {n}",
+    "translator": "Übersetzer",
+    "what": "???",
+    "change": "Änderungen",
+    "first": "1. Mal",
+    "second": "2. Mal",
+    "often": "Oft",
+    "translate": "Übersetzen",
+    "bake": "Backen",
+    "code": "Maschinencode",
+    "run1": "Montag",
+    "run2": "Dienstag",
+    "stopped": "Stopp"
+  }
+}

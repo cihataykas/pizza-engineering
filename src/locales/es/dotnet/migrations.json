@@ -1,0 +1,46 @@
+{
+  "question": "¿Cómo recibe el cuaderno una columna nueva?",
+  "code": [
+    "Una tarjeta: cómo hacerlo, cómo deshacerlo"
+  ],
+  "chapters": [
+    "La columna que falta",
+    "Tarjetas con números",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Desde hoy llevamos pizzas a tu casa. Pero nuestro cuaderno no tiene columna para la dirección.",
+    "hand": "El dueño dibuja una a mano. En este local, todo funciona.",
+    "others": "Pero nuestros otros dos locales tienen sus propios cuadernos. Allí la columna sigue faltando.",
+    "card": "Así que escribimos cada cambio en una tarjeta con un número. La tarjeta 3 dice: añade la dirección.",
+    "with": "Las tarjetas viajan con las recetas. El local que recibe la receta nueva recibe también las tarjetas.",
+    "run": "Cada cuaderno sabe cuál fue su última tarjeta, y recibe solo las que faltan, en orden.",
+    "name": "En EF Core estas tarjetas se llaman migrations. Tú cambias una class, y EF Core escribe la tarjeta.",
+    "history": "La database guarda una pequeña tabla con las que ya se ejecutaron. Así cada una corre una sola vez.",
+    "fresh": "Se guardan junto al código. Así hasta una database recién creada se puede construir, desde la tarjeta 1.",
+    "danger": "Un papel roto se puede pegar. Una columna borrada se lleva sus datos. Lee la tarjeta y haz un backup.",
+    "recap": "Migrations en una frase: cambia todas las databases con los mismos pasos pequeños, en el mismo orden."
+  },
+  "words": {
+    "shop": "Local {n}",
+    "pizza": "Pizza",
+    "price": "Precio",
+    "address": "Dirección",
+    "where": "¿Adónde?",
+    "a": "C. Olmo 4",
+    "b": "C. Lago 2",
+    "orders": "Pedidos",
+    "ran": "Hechas",
+    "again": "Dos veces no",
+    "fresh": "Nueva",
+    "lost": "perdida",
+    "backup": "Backup",
+    "recipe": "Receta",
+    "class": "Class",
+    "card": "Tarjeta {n}",
+    "cards": "Tarjeta",
+    "now": "Ahora",
+    "code": "Código"
+  }
+}

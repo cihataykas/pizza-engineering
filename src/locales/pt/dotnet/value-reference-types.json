@@ -1,0 +1,46 @@
+{
+  "question": "Uma cópia da receita ou o endereço dela?",
+  "code": [
+    "O struct é copiado, a class é dividida"
+  ],
+  "chapters": [
+    "Quem pôs pimenta aqui?",
+    "Uma cópia ou o endereço?",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "O chef 1 guarda uma receita na prateleira 7 e diz ao chef 2: você acha ela lá.",
+    "chili": "O chef 2 gosta de comida ardida: vai até a prateleira 7 e escreve “pimenta” na receita.",
+    "hot": "O chef 1 faz a mesma pizza de sempre. Está ardendo demais! Os dois usavam a mesma folha.",
+    "copy": "Desta vez o chef 2 ganha uma cópia. Pimenta na cópia não muda a primeira receita.",
+    "both": "Então existem dois jeitos de passar algo adiante: dar uma cópia ou dar o endereço.",
+    "size": "Um recado pequeno é rápido de copiar. Para um livro grosso, o endereço é melhor.",
+    "struct": "Em C#, um struct é um value type. Quem recebe tem a sua própria cópia.",
+    "class": "Uma class é um reference type. O que você passa é a reference: o endereço de um objeto dividido por todos.",
+    "usual": "Números e datas são structs. Coisas maiores, como um cliente ou um pedido, costumam ser classes.",
+    "look": "Na pizzaria você vê o que tem na mão. No código os dois parecem iguais, então você precisa conhecer o tipo.",
+    "recap": "Value types e reference types em uma frase: um struct é copiado, uma class é dividida."
+  },
+  "words": {
+    "recipe": "receita",
+    "cook": "Chef {n}",
+    "tomato": "Tomate",
+    "cheese": "Queijo",
+    "chili": "Pimenta",
+    "shelf": "Prateleira 7",
+    "copy": "Cópia",
+    "address": "Endereço",
+    "one": "uma receita",
+    "two": "duas receitas",
+    "note": "Recado",
+    "book": "Livro",
+    "number": "Número",
+    "date": "Data",
+    "guest": "Cliente",
+    "order": "Pedido",
+    "same": "No código",
+    "which": "Qual?",
+    "hot": "Que ardido!"
+  }
+}
