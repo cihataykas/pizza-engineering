@@ -1,0 +1,49 @@
+{
+  "question": "Warum herumstehen, während der Ofen backt?",
+  "code": [
+    "Lesen starten und weitermachen"
+  ],
+  "chapters": [
+    "Den Ofen anstarren",
+    "Klingel, wenn es fertig ist",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Der Kellner schiebt eine Pizza in den Ofen. Sie braucht acht Minuten.",
+    "stand": "Er bleibt stehen und schaut zu. Das Telefon klingelt, und niemand geht ran.",
+    "idle": "Acht Minuten später gibt es eine Pizza, und sonst ist nichts passiert.",
+    "start": "Machen wir den Ofen an, stellen seine Klingel und gehen weg.",
+    "go": "Während die Pizza backt, geht der Kellner ans Telefon und nimmt eine Bestellung auf.",
+    "ring": "Die Klingel läutet. Erst jetzt kommt der Kellner zurück und holt die Pizza heraus.",
+    "name": "Das heißt Non-blocking I/O. I/O steht für Input und Output: eine Datei lesen, einen Server fragen.",
+    "os": "Beim Netzwerk wartet das Betriebssystem für dich. Es kann Tausende Verbindungen im Blick behalten.",
+    "pool": "Dateien gehen an ein kleines Team im Hinterzimmer, den Thread Pool. Normalerweise hat er vier Threads.",
+    "sync": "Aber nicht jeder Aufruf geht weg. Die mit Sync am Ende, wie readFileSync, bleiben stehen und warten.",
+    "recap": "Non-blocking I/O in einem Satz: starten, weitermachen und gerufen werden, wenn es fertig ist."
+  },
+  "words": {
+    "oven": "Ofen",
+    "waiter": "Kellner",
+    "phone": "Telefon",
+    "bakes": "backt",
+    "watches": "schaut zu",
+    "call": "Telefon",
+    "order": "Bestellung",
+    "drinks": "Kaffee",
+    "takes": "raus",
+    "program": "Programm",
+    "input": "Eingabe",
+    "output": "Ausgabe",
+    "file": "Datei",
+    "server": "Server",
+    "system": "Betriebssystem",
+    "links": "{n} Verbindungen",
+    "waiting": "wartet",
+    "start": "Starten",
+    "on": "Weitermachen",
+    "called": "Gerufen werden",
+    "free": "frei",
+    "stuck": "steht und wartet"
+  }
+}

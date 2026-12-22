@@ -1,0 +1,53 @@
+{
+  "question": "Machen wir jede Soße selbst oder nehmen wir eine fertige?",
+  "code": [
+    "Unsere, eingebaut und von npm"
+  ],
+  "chapters": [
+    "Jede Soße von Hand",
+    "Gläser und Pakete",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Die Chefin will jede Soße ganz allein machen: Tomate, Pesto, Mayonnaise.",
+    "slow": "Es ist Abend. Das Pesto ist nicht fertig, und niemand hat eine Pizza gemacht.",
+    "market": "Dabei gibt es einen Markt und ein gutes Pesto, das schon viele Küchen benutzen.",
+    "jars": "Jede eigene Soße kommt in ein eigenes Glas, mit einem Namen darauf.",
+    "parcel": "Wir bestellen ein Pesto. Es kommen drei Pakete, denn Pesto braucht Öl und Nüsse.",
+    "list": "Wir schreiben genau auf, was gekommen ist. So bringt die nächste Bestellung wieder dasselbe.",
+    "module": "Ein Glas ist ein Module: eine Datei, die nur das teilt, was sie teilen will.",
+    "package": "Ein Paket ist ein Package. npm bringt es mitsamt seinen Dependencies: den Packages, die es braucht.",
+    "range": "Du kannst ungefähr bestellen, zum Beispiel irgendeine Version 2. Das Lock File merkt sich die genaue.",
+    "trust": "Ein Glas Pesto kann deine Kasse nicht öffnen. Ein Package kann alles, was dein eigener Code auch kann.",
+    "recap": "Modules und npm in einem Satz: kleine Teile mit Namen, selbst gemacht oder gut ausgesucht."
+  },
+  "words": {
+    "tomato": "Tomate",
+    "pesto": "Pesto",
+    "mayo": "Mayo",
+    "garlic": "Knoblauch",
+    "oil": "Öl",
+    "nuts": "Nüsse",
+    "pizzas": "Pizzen",
+    "market": "Markt",
+    "shop": "Unser Laden",
+    "ordered": "Bestellt",
+    "came": "Gekommen",
+    "list": "Liste",
+    "again": "Nächstes Mal",
+    "recipe": "Rezept",
+    "sauce": "Soße",
+    "stays": "bleibt drin",
+    "shared": "geteilt",
+    "any": "irgendeine Version 2",
+    "lock": "Lock File",
+    "own": "Dein Code",
+    "pack": "Ein Package",
+    "files": "Dateien",
+    "network": "Netzwerk",
+    "keys": "Schlüssel",
+    "ours": "unsere",
+    "chosen": "ausgesucht"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "question": "Was, wenn ein Kellner nicht reicht?",
+  "code": [
+    "Ein Hauptprozess, viele Kellner"
+  ],
+  "chapters": [
+    "Vier Räume, ein Kellner",
+    "Vier Kellner, eine Tür",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Der Laden ist gewachsen und hat jetzt vier Räume. Aber es gibt immer noch nur einen Kellner.",
+    "dark": "Ein Raum ist voll. In den anderen drei ist das Licht aus.",
+    "line": "Draußen wird die Schlange immer länger.",
+    "four": "Geben wir jedem Raum einen eigenen Kellner, mit eigenem Notizblock.",
+    "door": "Es gibt immer noch nur eine Tür. Die Chefin schickt jeden neuen Gast in den nächsten Raum.",
+    "replace": "Wird ein Kellner krank, steht nur dieser Raum still. Die Chefin ruft einen neuen.",
+    "name": "In Node.js ist das ein Cluster: Dasselbe Programm läuft mehrmals, als getrennte Prozesse.",
+    "own": "Jeder Prozess hat seine eigene Event Loop und seinen eigenen Speicher. Den Port, die Tür eines Servers, teilen sie sich.",
+    "threads": "Worker Threads sind Helfer in einem Programm. Ein Cluster, das sind mehrere ganze Programme.",
+    "memory": "Kellner können in den Block der anderen schauen. Prozesse nicht, also kommt Gemeinsames in eine Datenbank.",
+    "recap": "Cluster in einem Satz: dasselbe Programm mehrmals, hinter einer Tür."
+  },
+  "words": {
+    "room": "Raum",
+    "full": "voll",
+    "dark": "dunkel",
+    "outside": "Draußen",
+    "guest": "Gast",
+    "ill": "krank",
+    "fresh": "neu",
+    "door": "Tür",
+    "helper": "Helfer",
+    "memory": "Speicher",
+    "data": "Datenbank",
+    "one": "Ein Programm",
+    "many": "Mehrere Programme"
+  }
+}

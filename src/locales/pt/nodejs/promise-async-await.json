@@ -1,0 +1,50 @@
+{
+  "question": "Como a gente cumpre a promessa “eu te aviso”?",
+  "code": [
+    "O mesmo jantar, três vezes"
+  ],
+  "chapters": [
+    "Um recado num recado num recado",
+    "Um bipe que acende",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "O garçom deixa um recado na cozinha: “Quando a pizza ficar pronta, me chame”.",
+    "nested": "Depois da pizza vem o café, e depois a conta. Então a gente prende um recado num recado num recado.",
+    "burnt": "E se alguma coisa queima? Aí cada recado precisa de mais um recado.",
+    "buzzer": "Vamos mudar isso. A cozinha dá logo um bipe para a gente: “Eu te aviso”.",
+    "lights": "Primeiro ele só espera. Depois mostra um visto se está pronta, ou um X se queimou.",
+    "list": "Agora todos os passos cabem numa lista só. No “espere”, só esta lista faz uma pausa.",
+    "callback": "O recado na cozinha é um callback: uma função que você entrega para ser chamada depois.",
+    "promise": "O bipe é uma Promise. Primeiro ela está pending, depois fulfilled ou rejected.",
+    "await": "Numa função async, await quer dizer: faça uma pausa aqui até o bipe acender.",
+    "others": "Só aquela função faz uma pausa. A thread continua com outro trabalho.",
+    "once": "Nosso bipe é usado de novo toda noite. Uma Promise se decide uma vez só, e fica assim.",
+    "recap": "Os três em uma frase: diga o que vem depois, sem ficar parado."
+  },
+  "words": {
+    "ready": "Pronta?",
+    "call": "Me chame!",
+    "then": "depois",
+    "burnt": "Queimou?",
+    "waits": "espera",
+    "done": "pronta",
+    "bad": "queimada",
+    "order": "Peça a pizza",
+    "wait": "Espere o bipe",
+    "serve": "Leve a pizza",
+    "bill": "Leve a conta",
+    "list": "Esta lista",
+    "pauses": "em pausa",
+    "waiter": "Garçom",
+    "on": "continua",
+    "fn": "Função",
+    "kitchen": "Cozinha",
+    "later": "chamada depois",
+    "buzzer": "Bipe",
+    "evening": "Noite {n}",
+    "thread": "Thread",
+    "stays": "fica assim"
+  }
+}

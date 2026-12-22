@@ -1,0 +1,40 @@
+{
+  "question": "Et si une seule serveuse ne suffit pas ?",
+  "code": [
+    "Un process principal, plusieurs serveuses"
+  ],
+  "chapters": [
+    "Quatre salles, une serveuse",
+    "Quatre serveuses, une porte",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "La pizzeria s’est agrandie : elle a quatre salles. Mais toujours une seule serveuse.",
+    "dark": "Une salle est pleine. Dans les trois autres, la lumière est éteinte.",
+    "line": "Dehors, la file devient de plus en plus longue.",
+    "four": "Donnons à chaque salle sa propre serveuse, avec son propre carnet.",
+    "door": "Il n’y a toujours qu’une porte. Le patron envoie chaque nouveau client dans la salle suivante.",
+    "replace": "Si une serveuse tombe malade, seule sa salle s’arrête. Le patron en appelle une nouvelle.",
+    "name": "Dans Node.js, c’est un cluster : le même programme tourne plusieurs fois, dans des process séparés.",
+    "own": "Chaque process a son event loop et sa mémoire. Ils partagent le port, la porte d’entrée d’un serveur.",
+    "threads": "Les worker threads sont des aides dans un seul programme. Un cluster, c’est plusieurs programmes entiers.",
+    "memory": "Les serveuses peuvent lire le carnet des autres. Pas les process, alors les notes communes vont dans une database.",
+    "recap": "Cluster en une phrase : le même programme plusieurs fois, derrière une seule porte."
+  },
+  "words": {
+    "room": "Salle",
+    "full": "pleine",
+    "dark": "éteinte",
+    "outside": "Dehors",
+    "guest": "Client",
+    "ill": "malade",
+    "fresh": "nouvelle",
+    "door": "porte",
+    "helper": "aide",
+    "memory": "mémoire",
+    "data": "Database",
+    "one": "Un programme",
+    "many": "Plusieurs programmes"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "question": "Porter la soupe dans une marmite, ou la laisser couler ?",
+  "code": [
+    "Trois streams reliés ensemble"
+  ],
+  "chapters": [
+    "Une marmite géante",
+    "Laisse couler",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Cent clients veulent de la soupe. Le chef la prépare toute dans une marmite géante.",
+    "wait": "Personne n’a de bol tant que la marmite n’est pas pleine à ras bord. Les clients ont faim.",
+    "heavy": "Et maintenant, elle est si grosse et si lourde que la serveuse ne peut pas la soulever.",
+    "pipe": "Prenons une petite casserole et un tuyau. La soupe coule jusqu’à la table pendant qu’on la prépare.",
+    "first": "Le premier client mange déjà pendant que le chef cuisine encore pour le dernier.",
+    "parsley": "En chemin, on peut même ajouter du persil. La soupe n’a pas besoin de s’arrêter pour ça.",
+    "name": "C’est un stream. Les données arrivent en petits morceaux, les chunks, l’un après l’autre.",
+    "memory": "Un programme peut donc lire un fichier de 10 gigabytes en n’en gardant qu’une petite partie en mémoire.",
+    "pipeline": "Tu peux relier des streams avec pipeline : lire, compresser, enregistrer. C’est notre tuyau avec le persil.",
+    "cut": "La soupe n’a pas de mots, mais un texte, si. Un chunk peut s’arrêter au milieu d’un mot.",
+    "recap": "Les streams en une phrase : utilise le premier morceau avant que le dernier soit là."
+  },
+  "words": {
+    "cooked": "Cuisiné",
+    "eaten": "Servi",
+    "memory": "En mémoire",
+    "file": "Fichier",
+    "read": "Lire",
+    "press": "Compresser",
+    "save": "Enregistrer",
+    "half": "deux piz",
+    "rest": "zas, merci",
+    "heavy": "Trop lourd !"
+  }
+}

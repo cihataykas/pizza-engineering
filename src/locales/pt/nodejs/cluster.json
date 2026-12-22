@@ -1,0 +1,40 @@
+{
+  "question": "E se um garçom só não dá conta?",
+  "code": [
+    "Um processo principal, muitos garçons"
+  ],
+  "chapters": [
+    "Quatro salas, um garçom",
+    "Quatro garçons, uma porta",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "A pizzaria cresceu e agora tem quatro salas. Mas ainda tem um garçom só.",
+    "dark": "Uma sala está cheia. Nas outras três, a luz está apagada.",
+    "line": "Lá fora, a fila fica cada vez maior.",
+    "four": "Vamos dar a cada sala o seu próprio garçom, com o seu próprio bloquinho.",
+    "door": "Ainda existe uma porta só. O dono manda cada cliente novo para a próxima sala.",
+    "replace": "Se um garçom fica doente, só aquela sala para. O dono chama outro.",
+    "name": "No Node.js, isso é um cluster: o mesmo programa roda várias vezes, em processos separados.",
+    "own": "Cada processo tem seu próprio event loop e sua memória. Eles dividem o port, a porta de um servidor.",
+    "threads": "Worker threads são ajudantes dentro de um programa. Um cluster são vários programas inteiros.",
+    "memory": "Um garçom pode olhar o bloquinho do outro. Processos não podem, então o que é de todos vai para um database.",
+    "recap": "Cluster em uma frase: o mesmo programa várias vezes, atrás de uma porta só."
+  },
+  "words": {
+    "room": "Sala",
+    "full": "cheia",
+    "dark": "escura",
+    "outside": "Lá fora",
+    "guest": "Cliente",
+    "ill": "doente",
+    "fresh": "novo",
+    "door": "porta",
+    "helper": "ajudante",
+    "memory": "memória",
+    "data": "Database",
+    "one": "Um programa",
+    "many": "Vários programas"
+  }
+}

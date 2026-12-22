@@ -1,0 +1,44 @@
+{
+  "question": "Como mandar o trabalho pesado para a sala dos fundos?",
+  "code": [
+    "A soma é feita na sala dos fundos"
+  ],
+  "chapters": [
+    "Um ano de recibos",
+    "Uma mesa na sala dos fundos",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "O dono quer o total de todos os recibos do ano. É uma montanha de papel.",
+    "alone": "Se o garçom somar tudo, as mesas ficam sem nada.",
+    "between": "E um recibo por vez, entre uma mesa e outra, levaria até a semana que vem.",
+    "desk": "Vamos pôr um ajudante na sala dos fundos, com uma mesa e uma calculadora.",
+    "copy": "O garçom passa uma cópia dos recibos pela janelinha e volta para as mesas.",
+    "both": "Os dois trabalham ao mesmo tempo. Depois volta um recado com o total.",
+    "name": "Isso é uma worker thread: uma segunda thread no mesmo programa, de verdade ao mesmo tempo.",
+    "message": "As duas trocam mensagens. Normalmente os dados são copiados, então cada uma tem os seus.",
+    "waiting": "Para esperar, você não precisa de uma. A rede e os arquivos já esperam lá fora.",
+    "cost": "Uma thread nova gasta tempo e memória para começar. Uma soma bem pequena, faça você mesmo.",
+    "recap": "Worker threads em uma frase: calcule lá atrás, para a frente ficar livre."
+  },
+  "words": {
+    "receipts": "Recibos",
+    "total": "Total",
+    "waiter": "Garçom",
+    "helper": "Ajudante",
+    "adding": "somando",
+    "waiting": "Esperam",
+    "done": "Feitos",
+    "week": "semana que vem",
+    "copy": "cópia",
+    "main": "Principal",
+    "worker": "Worker",
+    "network": "Rede",
+    "files": "Arquivos",
+    "sums": "Cálculos",
+    "outside": "lá fora",
+    "start": "começa",
+    "self": "Você"
+  }
+}

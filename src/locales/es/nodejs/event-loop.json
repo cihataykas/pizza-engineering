@@ -1,0 +1,42 @@
+{
+  "question": "¿Cómo atiende una sola camarera todas las mesas?",
+  "code": [
+    "¿Qué va primero?"
+  ],
+  "chapters": [
+    "Tres mesas, una camarera",
+    "Una tarea pequeña a la vez",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Tres mesas, una camarera. Todos quieren algo en el mismo momento.",
+    "stay": "La camarera se queda en la mesa 1 hasta que terminan de comer. Los demás solo esperan.",
+    "leave": "La mesa 3 esperó tanto que el cliente se va a casa.",
+    "small": "Cortemos el trabajo en tareas pequeñas: tomar un pedido, llevar una pizza, llevar la cuenta.",
+    "shelf": "La cocina hace la parte lenta. Cuando algo está listo, pone una nota en el estante.",
+    "next": "La camarera toma la nota siguiente, hace esa tarea y vuelve por otra.",
+    "name": "En Node.js, tu JavaScript normalmente corre en un solo thread: una camarera, una tarea a la vez.",
+    "callback": "La tarea de una nota es un callback: una función que se ejecuta cuando algo está listo.",
+    "loop": "Toma el siguiente callback, ejecútalo hasta el final, mira otra vez. Esa ronda es el event loop.",
+    "shelves": "Nosotros tenemos un estante. Node.js tiene varios, como timers y red, y los visita por turnos.",
+    "recap": "Event loop en una frase: una sola camarera que siempre toma la siguiente tarea pequeña que está lista."
+  },
+  "words": {
+    "table": "Mesa",
+    "waits": "espera",
+    "gone": "se fue",
+    "served": "come",
+    "order": "Tomar un pedido",
+    "pizza": "Llevar una pizza",
+    "bill": "Llevar la cuenta",
+    "ready": "Listo",
+    "now": "Ahora",
+    "take": "Toma el siguiente",
+    "run": "Hazlo hasta el final",
+    "look": "Mira otra vez",
+    "timers": "Timers",
+    "network": "Red, archivos",
+    "one": "Un solo thread"
+  }
+}

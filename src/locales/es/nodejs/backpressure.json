@@ -1,0 +1,43 @@
+{
+  "question": "¿Y si los platos llegan más rápido de lo que los lavamos?",
+  "code": [
+    "Para cuando la mesa está llena"
+  ],
+  "chapters": [
+    "Demasiados platos",
+    "Espera, por favor",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "La camarera trae platos sucios, muy rápido. El lavaplatos los lava bien, pero despacio.",
+    "pile": "Los platos esperan en una mesita entre los dos. Se llena cada vez más.",
+    "fall": "Ya no queda sitio. Los siguientes platos caen al suelo.",
+    "stop": "Acordemos una señal. Cuando la mesa está llena, el lavaplatos muestra: espera.",
+    "drain": "La camarera para. El lavaplatos sigue lavando hasta que la mesa queda vacía.",
+    "go": "Entonces la señal dice: sigue. Los platos vuelven a llegar, y nada se rompe.",
+    "name": "Esto se llama backpressure: el lado lento le dice al rápido que espere.",
+    "buffer": "La mesita es el buffer: un poco de memoria entre un stream rápido y uno lento.",
+    "signs": "En Node.js, write devuelve false cuando el buffer está lleno. Más tarde, drain dice: sigue.",
+    "pipeline": "Si unes streams con pipeline, él hace esto por ti.",
+    "ignore": "Nuestra mesa tiene un borde. Si ignoras la señal, Node.js sigue amontonando cosas en la memoria.",
+    "recap": "Backpressure en una frase: el lado lento decide cuándo sigue el rápido."
+  },
+  "words": {
+    "table": "En la mesa",
+    "broken": "Rotos",
+    "sign": "Señal",
+    "wait": "Espera",
+    "go": "Sigue",
+    "waiter": "Camarera",
+    "washer": "Lavaplatos",
+    "fast": "Rápido",
+    "slow": "Lento",
+    "full": "lleno",
+    "empty": "vacío",
+    "read": "Leer",
+    "write": "Escribir",
+    "memory": "Memoria",
+    "self": "por sí solo"
+  }
+}

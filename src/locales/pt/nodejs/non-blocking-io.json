@@ -1,0 +1,49 @@
+{
+  "question": "Por que ficar parado enquanto o forno assa?",
+  "code": [
+    "Comece a ler e siga em frente"
+  ],
+  "chapters": [
+    "De olho no forno",
+    "Toca quando fica pronto",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "O garçom põe uma pizza no forno. Ela precisa de oito minutos.",
+    "stand": "O garçom fica ali parado, olhando. O telefone toca, e ninguém atende.",
+    "idle": "Oito minutos depois tem uma pizza, e mais nada foi feito.",
+    "start": "Vamos ligar o forno, armar a campainha e sair dali.",
+    "go": "Enquanto a pizza assa, o garçom atende o telefone e anota um pedido.",
+    "ring": "A campainha toca. Só agora o garçom volta e tira a pizza.",
+    "name": "Isso se chama non-blocking I/O. I/O é entrada e saída: ler um arquivo, perguntar a um servidor.",
+    "os": "Na rede, quem espera é o sistema operacional. Ele consegue vigiar milhares de conexões.",
+    "pool": "O trabalho com arquivos vai para uma pequena equipe lá atrás, o thread pool. Normalmente são quatro threads.",
+    "sync": "Mas nem toda chamada segue em frente. As que terminam em Sync, como readFileSync, ficam paradas esperando.",
+    "recap": "Non-blocking I/O em uma frase: comece, siga em frente e receba um aviso quando ficar pronto."
+  },
+  "words": {
+    "oven": "Forno",
+    "waiter": "Garçom",
+    "phone": "Telefone",
+    "bakes": "assando",
+    "watches": "olha",
+    "call": "telefone",
+    "order": "pedido",
+    "drinks": "café",
+    "takes": "tira",
+    "program": "Programa",
+    "input": "Entrada",
+    "output": "Saída",
+    "file": "Arquivo",
+    "server": "Servidor",
+    "system": "Sistema operacional",
+    "links": "{n} conexões",
+    "waiting": "espera",
+    "start": "Comece",
+    "on": "Siga",
+    "called": "Receba o aviso",
+    "free": "livre",
+    "stuck": "parado, esperando"
+  }
+}

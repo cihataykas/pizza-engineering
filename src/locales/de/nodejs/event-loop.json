@@ -1,0 +1,42 @@
+{
+  "question": "Wie bedient ein einziger Kellner alle Tische?",
+  "code": [
+    "Was kommt zuerst?"
+  ],
+  "chapters": [
+    "Drei Tische, ein Kellner",
+    "Immer eine kleine Aufgabe",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Drei Tische, ein Kellner. Alle wollen im selben Moment etwas.",
+    "stay": "Der Kellner bleibt an Tisch 1, bis dort alle fertig gegessen haben. Die anderen warten nur.",
+    "leave": "Tisch 3 hat so lange gewartet, dass der Gast nach Hause geht.",
+    "small": "Teilen wir die Arbeit in kleine Aufgaben: Bestellung aufnehmen, Pizza bringen, Rechnung bringen.",
+    "shelf": "Den langsamen Teil macht die Küche. Ist etwas fertig, legt sie einen Zettel ins Regal.",
+    "next": "Der Kellner nimmt den nächsten Zettel, erledigt genau diese Aufgabe und holt sich dann den nächsten.",
+    "name": "In Node.js läuft dein JavaScript normalerweise auf einem Thread: ein Kellner, immer eine Aufgabe.",
+    "callback": "Die Aufgabe auf einem Zettel ist ein Callback: eine Funktion, die läuft, wenn etwas fertig ist.",
+    "loop": "Nimm den nächsten Callback, führ ihn ganz aus, schau wieder nach. Diese Runde ist die Event Loop.",
+    "shelves": "Wir haben ein Regal. Node.js hat mehrere, etwa für Timer und Netzwerk, und geht sie der Reihe nach ab.",
+    "recap": "Event Loop in einem Satz: ein Kellner, der immer die nächste kleine Aufgabe nimmt, die bereit ist."
+  },
+  "words": {
+    "table": "Tisch",
+    "waits": "wartet",
+    "gone": "ging heim",
+    "served": "isst",
+    "order": "Bestellung aufnehmen",
+    "pizza": "Pizza bringen",
+    "bill": "Rechnung bringen",
+    "ready": "Fertig",
+    "now": "Jetzt",
+    "take": "Nimm den nächsten",
+    "run": "Mach ihn ganz fertig",
+    "look": "Schau wieder nach",
+    "timers": "Timer",
+    "network": "Netzwerk, Dateien",
+    "one": "Ein Thread"
+  }
+}

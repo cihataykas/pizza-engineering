@@ -1,0 +1,37 @@
+{
+  "question": "Levar a sopa numa panela ou deixar correr?",
+  "code": [
+    "Três streams juntos"
+  ],
+  "chapters": [
+    "Uma panela gigante",
+    "Deixe correr",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Cem clientes querem sopa. O chef faz tudo numa panela gigante.",
+    "wait": "Ninguém ganha uma tigela até a panela encher até a borda. Os clientes estão com fome.",
+    "heavy": "E agora ela está tão grande e pesada que o garçom não consegue levantar.",
+    "pipe": "Vamos usar uma panela pequena e um cano. A sopa corre até a mesa enquanto é feita.",
+    "first": "O primeiro cliente já está comendo enquanto o chef ainda cozinha para o último.",
+    "parsley": "No caminho dá até para pôr salsinha. A sopa não precisa parar para isso.",
+    "name": "Isso é um stream. Os dados chegam em pedaços pequenos, chamados chunks, um depois do outro.",
+    "memory": "Assim, um programa pode ler um arquivo de 10 gigabytes com só uma pequena parte na memória.",
+    "pipeline": "Dá para juntar streams com pipeline: ler, comprimir, salvar. É o nosso cano com salsinha.",
+    "cut": "Sopa não tem palavras, mas um texto tem. Um chunk pode acabar no meio de uma palavra.",
+    "recap": "Streams em uma frase: use o primeiro pedaço antes de o último chegar."
+  },
+  "words": {
+    "cooked": "Cozida",
+    "eaten": "Servida",
+    "memory": "Na memória",
+    "file": "Arquivo",
+    "read": "Ler",
+    "press": "Comprimir",
+    "save": "Salvar",
+    "half": "duas piz",
+    "rest": "zas, por favor",
+    "heavy": "Muito pesada!"
+  }
+}

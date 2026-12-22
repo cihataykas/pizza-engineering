@@ -1,0 +1,43 @@
+{
+  "question": "Et si les assiettes arrivent plus vite qu’on ne les lave ?",
+  "code": [
+    "Arrête-toi quand la table est pleine"
+  ],
+  "chapters": [
+    "Trop d’assiettes",
+    "Attends, s’il te plaît",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "La serveuse apporte vite les assiettes sales. Le plongeur les lave bien, mais lentement.",
+    "pile": "Les assiettes attendent sur une petite table entre les deux. Elle se remplit de plus en plus.",
+    "fall": "Il n’y a plus de place. Les assiettes suivantes tombent par terre.",
+    "stop": "Mettons-nous d’accord sur un signal. Quand la table est pleine, le plongeur montre : attends.",
+    "drain": "La serveuse s’arrête. Le plongeur continue de laver, jusqu’à ce que la table soit vide.",
+    "go": "Alors le signal dit : vas-y. Les assiettes reviennent, et rien ne se casse.",
+    "name": "Ça s’appelle la backpressure : le côté lent dit au côté rapide d’attendre.",
+    "buffer": "La petite table, c’est le buffer : un peu de mémoire entre un stream rapide et un stream lent.",
+    "signs": "Dans Node.js, write renvoie false quand le buffer est plein. Plus tard, drain dit : continue.",
+    "pipeline": "Si tu relies des streams avec pipeline, il fait tout ça pour toi.",
+    "ignore": "Notre table a un bord. Si tu ignores le signal, Node.js continue d’empiler dans la mémoire.",
+    "recap": "Backpressure en une phrase : c’est le côté lent qui décide quand le côté rapide continue."
+  },
+  "words": {
+    "table": "Sur la table",
+    "broken": "Cassées",
+    "sign": "Signal",
+    "wait": "Attends",
+    "go": "Vas-y",
+    "waiter": "Serveuse",
+    "washer": "Plongeur",
+    "fast": "Rapide",
+    "slow": "Lent",
+    "full": "plein",
+    "empty": "vide",
+    "read": "Lire",
+    "write": "Écrire",
+    "memory": "Mémoire",
+    "self": "tout seul"
+  }
+}

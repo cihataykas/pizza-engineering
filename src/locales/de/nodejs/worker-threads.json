@@ -1,0 +1,44 @@
+{
+  "question": "Wie schicken wir schwere Arbeit ins Hinterzimmer?",
+  "code": [
+    "Gerechnet wird im Hinterzimmer"
+  ],
+  "chapters": [
+    "Kassenzettel aus einem Jahr",
+    "Ein Schreibtisch im Hinterzimmer",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Die Chefin will die Summe aller Kassenzettel vom ganzen Jahr. Das ist ein Berg aus Papier.",
+    "alone": "Zählt der Kellner sie zusammen, bekommen die Tische nichts.",
+    "between": "Und immer nur ein Zettel zwischen zwei Tischen? Das würde bis nächste Woche dauern.",
+    "desk": "Setzen wir einen Helfer ins Hinterzimmer, mit Schreibtisch und Taschenrechner.",
+    "copy": "Der Kellner reicht eine Kopie der Zettel durch die Klappe und geht zurück zu den Tischen.",
+    "both": "Beide arbeiten im selben Moment. Dann kommt ein Zettel mit der Summe zurück.",
+    "name": "Das ist ein Worker Thread: ein zweiter Thread im selben Programm, wirklich gleichzeitig.",
+    "message": "Die zwei schicken sich Nachrichten. Normalerweise werden die Daten kopiert, also hat jeder seine eigenen.",
+    "waiting": "Zum Warten brauchst du keinen. Netzwerk und Dateien warten sowieso schon draußen.",
+    "cost": "Ein neuer Thread braucht beim Start Zeit und Speicher. Eine winzige Rechnung machst du lieber selbst.",
+    "recap": "Worker Threads in einem Satz: hinten rechnen, damit vorne alles frei bleibt."
+  },
+  "words": {
+    "receipts": "Kassenzettel",
+    "total": "Summe",
+    "waiter": "Kellner",
+    "helper": "Helfer",
+    "adding": "zählt zusammen",
+    "waiting": "Warten",
+    "done": "Erledigt",
+    "week": "nächste Woche",
+    "copy": "Kopie",
+    "main": "Main Thread",
+    "worker": "Worker",
+    "network": "Netzwerk",
+    "files": "Dateien",
+    "sums": "Rechnen",
+    "outside": "draußen",
+    "start": "Start",
+    "self": "Selbst"
+  }
+}

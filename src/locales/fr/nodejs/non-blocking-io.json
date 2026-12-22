@@ -1,0 +1,49 @@
+{
+  "question": "Pourquoi rester planté là pendant que le four cuit ?",
+  "code": [
+    "Lance la lecture, et continue"
+  ],
+  "chapters": [
+    "Surveiller le four",
+    "Sonne quand c’est prêt",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "La serveuse met une pizza au four. Il lui faut huit minutes.",
+    "stand": "La serveuse reste là et regarde. Le téléphone sonne, et personne ne décroche.",
+    "idle": "Huit minutes plus tard, il y a une pizza, et rien d’autre n’a été fait.",
+    "start": "Allumons le four, réglons sa sonnerie, et allons-nous-en.",
+    "go": "Pendant que ça cuit, la serveuse répond au téléphone et note une commande.",
+    "ring": "Ça sonne. C’est seulement là que la serveuse revient et sort la pizza.",
+    "name": "Ça s’appelle le non-blocking I/O. I/O, c’est input et output : lire un fichier, interroger un serveur.",
+    "os": "Pour le réseau, c’est le système d’exploitation qui attend. Il peut surveiller des milliers de connexions.",
+    "pool": "Les fichiers vont à une petite équipe à l’arrière, le thread pool. Par défaut, elle a quatre threads.",
+    "sync": "Mais tous les appels ne s’en vont pas. Ceux qui finissent par Sync, comme readFileSync, restent plantés là.",
+    "recap": "Non-blocking I/O en une phrase : lance, continue, et on t’appelle quand c’est prêt."
+  },
+  "words": {
+    "oven": "Four",
+    "waiter": "Serveuse",
+    "phone": "Téléphone",
+    "bakes": "cuit",
+    "watches": "regarde",
+    "call": "appel",
+    "order": "commande",
+    "drinks": "café",
+    "takes": "sort",
+    "program": "Programme",
+    "input": "Entrée",
+    "output": "Sortie",
+    "file": "Fichier",
+    "server": "Serveur",
+    "system": "Système d’exploitation",
+    "links": "{n} connexions",
+    "waiting": "attend",
+    "start": "Lance",
+    "on": "Continue",
+    "called": "On t’appelle",
+    "free": "libre",
+    "stuck": "reste et attend"
+  }
+}

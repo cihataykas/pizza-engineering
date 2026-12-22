@@ -73,6 +73,16 @@ import { offlineFirst } from './mobile/offline-first'
 import { permissions } from './mobile/permissions'
 import { pushNotification } from './mobile/push-notification'
 import { viewRecycling } from './mobile/view-recycling'
+import { backpressure } from './nodejs/backpressure'
+import { blockingEventLoop } from './nodejs/blocking-event-loop'
+import { cluster } from './nodejs/cluster'
+import { eventLoop } from './nodejs/event-loop'
+import { middleware } from './nodejs/middleware'
+import { modulesNpm } from './nodejs/modules-npm'
+import { nonBlockingIo } from './nodejs/non-blocking-io'
+import { promiseAsyncAwait } from './nodejs/promise-async-await'
+import { streams } from './nodejs/streams'
+import { workerThreads } from './nodejs/worker-threads'
 import { context } from './react/context'
 import { hooks } from './react/hooks'
 import { jsx } from './react/jsx'
@@ -230,6 +240,22 @@ export const catalog: Category[] = [
       { slug: 'webhook', title: 'Webhook', question: { en: 'Why keep asking if it is ready?', tr: 'Neden durmadan “Hazır mı?” diye soralım?' }, episode: webhook },
       { slug: 'websocket', title: 'WebSocket', question: { en: 'What if we never hang up the phone?', tr: 'Telefonu hiç kapatmasak ne olur?' }, episode: websocket },
       { slug: 'microservices', title: 'Microservices', question: { en: 'One big kitchen or many small ones?', tr: 'Tek büyük mutfak mı, birkaç küçük mutfak mı?' }, episode: microservices },
+    ],
+  },
+  {
+    slug: 'nodejs',
+    title: 'Node.js',
+    concepts: [
+      { slug: 'event-loop', title: 'Event loop', question: { en: 'How does one waiter serve every table?', tr: 'Tek garson bütün masalara nasıl yetişir?' }, episode: eventLoop },
+      { slug: 'non-blocking-io', title: 'Non-blocking I/O', question: { en: 'Why stand still while the oven bakes?', tr: 'Fırın pişirirken neden boş duralım?' }, episode: nonBlockingIo },
+      { slug: 'promise-async-await', title: 'Callback, promise & async/await', question: { en: 'How do we keep the promise “I will call you”?', tr: '“Hazır olunca haber veririm” sözü nasıl tutulur?' }, episode: promiseAsyncAwait },
+      { slug: 'blocking-event-loop', title: 'Blocking the event loop', question: { en: 'What if the waiter starts kneading dough?', tr: 'Garson hamur yoğurmaya başlarsa ne olur?' }, episode: blockingEventLoop },
+      { slug: 'modules-npm', title: 'Modules & npm', question: { en: 'Do we make every sauce, or take a ready one?', tr: 'Her sosu kendimiz mi yapalım, hazır mı alalım?' }, episode: modulesNpm },
+      { slug: 'middleware', title: 'Middleware', question: { en: 'Whose hands does an order pass before the kitchen?', tr: 'Sipariş mutfağa varmadan kimlerin elinden geçer?' }, episode: middleware },
+      { slug: 'streams', title: 'Streams', question: { en: 'Carry the soup in a pot, or let it flow?', tr: 'Çorbayı kazanla mı taşıyalım, borudan mı akıtalım?' }, episode: streams },
+      { slug: 'backpressure', title: 'Backpressure', question: { en: 'What if plates arrive faster than we can wash them?', tr: 'Tabaklar yıkadığımızdan hızlı gelirse ne olur?' }, episode: backpressure },
+      { slug: 'worker-threads', title: 'Worker threads', question: { en: 'How do we send heavy work to the back room?', tr: 'Ağır işi arka odaya nasıl veririz?' }, episode: workerThreads },
+      { slug: 'cluster', title: 'Cluster', question: { en: 'What if one waiter is not enough?', tr: 'Tek garson yetmeyince ne yaparız?' }, episode: cluster },
     ],
   },
   {
