@@ -1,0 +1,60 @@
+{
+  "question": "Welche Pizza schmeckt so ähnlich?",
+  "code": [
+    "Finde, was fast dasselbe bedeutet"
+  ],
+  "chapters": [
+    "Noch so eine, bitte",
+    "Eine Landkarte für den Geschmack",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Ada liebt den Vulkan, aber der ist heute leider weg. Welche Pizza schmeckt so ähnlich?",
+    "names": "Die Namen helfen nicht. Vulkan und Drache klingen verschieden, aber beide sind scharf wie Feuer.",
+    "taste": "Also probieren wir jede Pizza und schreiben zwei Zahlen auf: Wie scharf ist sie, und wie viel Käse ist drauf?",
+    "place": "Vulkan bekommt 8 und 3. Diese zwei Zahlen sind auch ein Ort auf einer Landkarte.",
+    "near": "Ähnliche Pizzen liegen nah beieinander. Wir messen nach, und Drache ist am nächsten dran. Ada mag sie!",
+    "name": "Das heißt Embedding: eine Liste von Zahlen, die einen Ort auf einer Landkarte zeigt.",
+    "meaning": "Das klappt auch mit Bedeutung. „Hab Hunger“ liegt nah bei „Lass uns essen“, obwohl kein Wort gleich ist.",
+    "model": "Ein trainiertes Modell macht diese Zahlen. Nicht zwei, sondern Hunderte oder Tausende für jeden Text.",
+    "nameless": "Unsere Zahlen haben Namen, zum Beispiel Schärfe. In einem echten Embedding hat eine einzelne Zahl keinen einfachen Namen.",
+    "similar": "Und nah heißt nur ähnlich, nicht richtig. „Der Ofen ist an“ liegt nah bei „Der Ofen ist aus“.",
+    "recap": "Embedding in einem Satz: Mach aus der Bedeutung einen Ort und schau, wer nebenan wohnt."
+  },
+  "words": {
+    "volcano": "Vulkan",
+    "dragon": "Drache",
+    "sunny": "Sonne",
+    "garden": "Garten",
+    "cloud": "Wolke",
+    "more": "Noch so eine,\nbitte!",
+    "soldOut": "leider weg",
+    "name": "Name",
+    "taste": "Aroma",
+    "hot": "Feuer",
+    "spicy": "Schärfe",
+    "cheesy": "Käse",
+    "yum": "Die mag ich!",
+    "away": "Abstand",
+    "hungry": "Hab Hunger",
+    "eat": "Lass uns essen",
+    "rain": "Es regnet",
+    "bike": "Mein Rad ist rot",
+    "shared": "Gleiche Wörter: 0",
+    "near": "Nah",
+    "text": "Text",
+    "model": "Modell",
+    "ours": "Unsere Zahlen",
+    "real": "Echtes Modell",
+    "example": "zum Beispiel",
+    "numbers": "Zahlen",
+    "on": "Der Ofen ist an",
+    "off": "Der Ofen ist aus",
+    "similar": "Ähnlich",
+    "same": "Dasselbe",
+    "meaning": "Bedeutung",
+    "place": "Ort",
+    "neighbors": "Nachbarn"
+  }
+}

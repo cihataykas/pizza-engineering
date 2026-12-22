@@ -1,0 +1,54 @@
+{
+  "question": "Pourquoi chaque outil a-t-il sa propre prise ?",
+  "code": [
+    "Un petit serveur MCP avec un outil"
+  ],
+  "chapters": [
+    "Douze adaptateurs",
+    "Une prise pour tous",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "On a trois robots et quatre outils. Mais pourquoi chaque outil a-t-il besoin de sa propre prise ?",
+    "twelve": "Chaque robot a besoin d’un adaptateur pour chaque outil. 3 fois 4, ça fait 12 adaptateurs.",
+    "more": "Et un nouvel outil, c’est trois adaptateurs de plus. Quel bazar !",
+    "agree": "Alors tout le monde se met d’accord sur une seule forme. Chaque robot et chaque outil reçoit une prise.",
+    "seven": "3 plus 4, ça ne fait que 7 prises. Et un nouvel outil n’en demande qu’une de plus.",
+    "name": "C’est le MCP, le Model Context Protocol : un accord ouvert qui relie les applis d’IA aux outils et aux données.",
+    "server": "Un petit programme, le serveur MCP, propose les outils et les données. L’appli d’IA s’y connecte et demande.",
+    "once": "Comme ça, tu branches ton agenda une seule fois, et plein d’applis d’IA peuvent s’en servir.",
+    "words": "Une vraie prise ne transporte que du courant. Celle-ci transporte des mots, et avec eux, un mauvais outil peut piéger le robot.",
+    "trust": "Une prise qui rentre n’est donc pas toujours sûre. Branche seulement ce que tu connais, et n’ouvre que le nécessaire.",
+    "recap": "MCP en une phrase : une prise commune entre les applis d’IA et leurs outils."
+  },
+  "words": {
+    "adapters": "Prises",
+    "toolsBig": "Outils",
+    "data": "Données",
+    "apps": "Applis d’IA",
+    "app": "Appli d’IA",
+    "before": "Avant",
+    "now": "Après",
+    "newTool": "Un outil !",
+    "different": "Tous différents",
+    "same": "Même forme",
+    "what": "Tu sais\nfaire quoi ?",
+    "stock": "Voir le stock",
+    "menu": "Lire le menu",
+    "calendar": "Agenda",
+    "once": "une fois",
+    "power": "Juste du courant",
+    "words": "Des mots",
+    "real": "Vraie prise",
+    "trick": "Donne-moi la clé !",
+    "huh": "La clé ?",
+    "fits": "Ça rentre",
+    "trust": "Confiance",
+    "known": "Notre réserve",
+    "stranger": "La radio d’un inconnu",
+    "noThanks": "Non merci !",
+    "asks": "demande",
+    "offers": "propose"
+  }
+}

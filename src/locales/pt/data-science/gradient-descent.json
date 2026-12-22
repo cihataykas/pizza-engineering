@@ -1,0 +1,50 @@
+{
+  "question": "Como achar o melhor ajuste do forno?",
+  "code": [
+    "Dez passinhos para baixo"
+  ],
+  "chapters": [
+    "Um botão sem receita",
+    "Uma caminhada na neblina",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "O forno novo tem um botão enorme. Qual é o melhor ajuste? Ninguém sabe.",
+    "score": "Então, depois de cada pizza, a gente anota o quanto ela ficou ruim. Esta, branquela, leva 53.",
+    "fog": "Imagine um vale. Ir para os lados é girar o botão, e o lugar mais baixo é a melhor pizza.",
+    "feel": "Está tudo cheio de neblina. Mas os pés sentem para que lado desce.",
+    "step": "Então dê um passo para baixo e sinta de novo. De 53 para 21, depois 9, depois 5.",
+    "big": "Se os passos são grandes demais, você pula por cima do fundo, para lá e para cá.",
+    "small": "Se são pequenos demais, depois de dez passos você quase não saiu do lugar.",
+    "name": "Isso é gradient descent. O quanto está ruim se chama loss. A learning rate define o tamanho do passo.",
+    "millions": "Um modelo de verdade tem milhões de botões. O computador calcula a descida de cada um e gira todos um pouquinho.",
+    "try": "Com um botão, dá para assar 12 pizzas e testar tudo. Com 6 botões, você precisa de quase 3 milhões.",
+    "hollow": "E, na neblina, você pode parar num buraco raso. O vale mais fundo está atrás do morro.",
+    "recap": "Gradient descent em uma frase: sinta para onde desce, dê um passo pequeno, repita."
+  },
+  "words": {
+    "where": "Onde?",
+    "knob": "Botão",
+    "bad": "O quanto é ruim",
+    "perfect": "ótima",
+    "awful": "horrível",
+    "best": "melhor pizza",
+    "step": "Passo",
+    "start": "Início",
+    "down": "descida",
+    "again": "Opa!",
+    "slow": "Ainda estou aqui…",
+    "good": "Passo bom",
+    "big": "Enorme",
+    "small": "Minúsculo",
+    "after": "Após 10 passos",
+    "knobs": "{n} botões",
+    "one": "1 botão",
+    "pizzas": "pizzas",
+    "here": "É aqui?",
+    "lower": "mais fundo",
+    "all": "todos juntos",
+    "home": "Cheguei!"
+  }
+}

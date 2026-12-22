@@ -1,0 +1,56 @@
+{
+  "question": "C’est quoi, une bonne alarme ?",
+  "code": [
+    "Deux nombres pour une alarme"
+  ],
+  "chapters": [
+    "Une caméra devant le four",
+    "Compte les alarmes",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Une caméra surveille le four. Quand elle croit qu’une pizza brûle, une cloche sonne.",
+    "hundred": "Aujourd’hui, on cuit 100 pizzas, et 10 d’entre elles brûlent vraiment.",
+    "first": "L’alarme 1 sonne 20 fois et trouve 9 des 10 pizzas brûlées. Super !",
+    "ignore": "Mais 11 fois, rien ne brûlait. Au bout d’un moment, le chef n’écoute plus.",
+    "second": "L’alarme 2 est plus prudente. Elle sonne 5 fois, toujours avec raison, mais elle rate 5 pizzas brûlées.",
+    "never": "Et une alarme qui ne sonne jamais ? Elle a raison pour 90 pizzas sur 100, et pourtant elle ne sert à rien !",
+    "recall": "Combien de pizzas brûlées a-t-elle trouvées ? C’est le recall. Pour l’alarme 1 : 90 %.",
+    "precision": "Combien d’alarmes étaient vraies ? C’est la precision. Pour l’alarme 1 : seulement 45 %.",
+    "level": "Les deux sont la même caméra, avec un autre niveau d’alarme. Bouge-le : en général, l’un monte et l’autre baisse.",
+    "cost": "Une pizza brûlée, ce n’est pas grave. Un incendie raté, si. Une alarme incendie peut donc sonner trop souvent.",
+    "spam": "Un filtre à spam ne doit pas jeter une vraie lettre. Il doit donc être très sûr de lui.",
+    "recap": "Precision et recall en une phrase : les alarmes étaient-elles vraies, et a-t-on tout trouvé ?"
+  },
+  "words": {
+    "pizzas": "Pizzas",
+    "burnt": "Brûlées",
+    "rings": "Sonne",
+    "found": "Trouve",
+    "nothing": "Pour rien",
+    "missed": "Rate",
+    "right": "Juste",
+    "of": "{a} sur {b}",
+    "again": "Encore ?!",
+    "caught": "Je l’ai !",
+    "silent": "Et la cloche ?",
+    "zzz": "Zzz…",
+    "alarm": "Alarme {n}",
+    "all": "A-t-elle tout trouvé ?",
+    "real": "Les alarmes sont vraies ?",
+    "fine": "semble bonne",
+    "dark": "semble brûlée",
+    "level": "Niveau d’alarme",
+    "toast": "Un toast !",
+    "safe": "Mieux vaut trop !",
+    "inbox": "Boîte mail",
+    "phew": "Ouf !",
+    "fireNothing": "Sonne pour rien",
+    "fireMissed": "Rate un incendie",
+    "spamIn": "Un spam passe",
+    "spamLost": "Lettre perdue",
+    "small": "agaçant",
+    "big": "très grave"
+  }
+}

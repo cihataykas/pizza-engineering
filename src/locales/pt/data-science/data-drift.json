@@ -1,0 +1,54 @@
+{
+  "question": "Por que o palpite bom piorou?",
+  "code": [
+    "Acompanhe os erros e troque com cuidado"
+  ],
+  "chapters": [
+    "Um palpite bom fica ruim",
+    "Vigie e conserte",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Um modelo dá um palpite de quanta massa a gente precisa: 30 quilos por dia. O verão inteiro, ele é quase perfeito.",
+    "school": "Aí abre uma escola ao lado. Na hora do almoço, muitas crianças querem pizza pequena.",
+    "out": "Agora a massa acaba cedo demais. Ninguém mexeu no modelo, mas o palpite piorou.",
+    "watch": "Então, toda semana, a gente anota o erro: 4 quilos, 8, 11. Mais de 5 duas vezes seguidas? Toca um sino.",
+    "train": "A gente junta semanas novas, já com a escola, e treina o modelo de novo.",
+    "test": "Antes, um teste, com uma semana que ele nunca viu. O modelo antigo erra por 11, o novo por 1. Pode trocar!",
+    "name": "Isso se chama data drift. O modelo continuou igual, mas o mundo mudou.",
+    "real": "Acontece com muitos modelos. O spam inventa truques novos, e as pessoas compram coisas novas.",
+    "unseen": "A gente vê a escola pela janela. Um computador só vê números que mudam devagar.",
+    "rain": "E nem toda semana ruim é drift. Pode ser uma semana de chuva, e depois tudo volta ao normal.",
+    "broken": "Então não treine de novo sem olhar. Se a balança está quebrada, o modelo aprende bobagem.",
+    "recap": "Data drift em uma frase: o mundo muda, então um modelo precisa de cuidado, como um forno."
+  },
+  "words": {
+    "kilos": "{n} kg",
+    "perfect": "Na medida!",
+    "school": "Escola",
+    "gone": "Acabou?!",
+    "hungry": "E a gente?",
+    "needed": "precisa",
+    "guess": "palpite",
+    "week": "Semana {n}",
+    "weeks": "Semana",
+    "miss": "Erro",
+    "limit": "Limite: {n} kg",
+    "twice": "Duas seguidas!",
+    "old": "Antigo",
+    "fresh": "Novo",
+    "same": "modelo: igual",
+    "changed": "mundo: novo",
+    "caught": "spam",
+    "trick": "truque novo",
+    "before": "ano passado",
+    "now": "este ano",
+    "see": "Uma escola!",
+    "numbers": "Só números",
+    "rain": "É só chuva",
+    "nothing": "Sem sino",
+    "broken": "Balança ruim",
+    "learned": "aprende"
+  }
+}

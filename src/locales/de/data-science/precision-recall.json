@@ -1,0 +1,56 @@
+{
+  "question": "Wann ist ein Alarm ein guter Alarm?",
+  "code": [
+    "Zwei Zahlen für einen Alarm"
+  ],
+  "chapters": [
+    "Eine Kamera am Ofen",
+    "Zähl die Alarme",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Eine Kamera passt auf den Ofen auf. Glaubt sie, dass eine Pizza verbrennt, läutet eine Glocke.",
+    "hundred": "Heute backen wir 100 Pizzen, und 10 davon verbrennen wirklich.",
+    "first": "Alarm eins läutet 20-mal und findet 9 von den 10 verbrannten Pizzen. Super!",
+    "ignore": "Aber 11-mal ist gar nichts verbrannt. Irgendwann hört der Koch nicht mehr hin.",
+    "second": "Alarm zwei ist vorsichtiger. Er läutet 5-mal, immer zu Recht, aber er verpasst 5 verbrannte Pizzen.",
+    "never": "Und ein Alarm, der nie läutet? Er liegt bei 90 von 100 Pizzen richtig und ist trotzdem nutzlos!",
+    "recall": "Wie viele von den verbrannten Pizzen hat er gefunden? Das ist der Recall. Bei Alarm eins: 90 Prozent.",
+    "precision": "Wie viele von den Alarmen waren echt? Das ist die Precision. Bei Alarm eins: nur 45 Prozent.",
+    "level": "Beide sind dieselbe Kamera, nur mit anderer Alarmgrenze. Verschiebst du sie, steigt meistens das eine, und das andere sinkt.",
+    "cost": "Eine verbrannte Pizza ist nicht schlimm, ein verpasstes Feuer schon. Ein Feueralarm darf also ruhig zu oft läuten.",
+    "spam": "Ein Spamfilter darf keinen echten Brief wegwerfen. Er muss sich also sehr sicher sein.",
+    "recap": "Precision und Recall in einem Satz: Waren die Alarme echt, und haben wir alles gefunden?"
+  },
+  "words": {
+    "pizzas": "Pizzen",
+    "burnt": "Schwarz",
+    "rings": "Läutet",
+    "found": "Findet",
+    "nothing": "Umsonst",
+    "missed": "Verpasst",
+    "right": "Richtig",
+    "of": "{a} von {b}",
+    "again": "Wieder?!",
+    "caught": "Erwischt!",
+    "silent": "Keine Glocke?",
+    "zzz": "Zzz…",
+    "alarm": "Alarm {n}",
+    "all": "Hat er alle gefunden?",
+    "real": "Waren die Alarme echt?",
+    "fine": "sieht gut aus",
+    "dark": "sieht schwarz aus",
+    "level": "Alarmgrenze",
+    "toast": "Nur Toast!",
+    "safe": "Lieber zu oft!",
+    "inbox": "Posteingang",
+    "phew": "Puh!",
+    "fireNothing": "Läutet umsonst",
+    "fireMissed": "Verpasst Feuer",
+    "spamIn": "Spam kommt durch",
+    "spamLost": "Echter Brief weg",
+    "small": "nervig",
+    "big": "schlimm"
+  }
+}

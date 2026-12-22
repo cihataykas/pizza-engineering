@@ -1,0 +1,48 @@
+{
+  "question": "Que tipos de cliente a gente tem?",
+  "code": [
+    "Três grupos sem respostas"
+  ],
+  "chapters": [
+    "Quem vem à pizzaria?",
+    "Três bandeiras",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Muita gente vem à pizzaria. O dono fica curioso: que tipos de cliente a gente tem?",
+    "nobody": "Ninguém sabe. Nenhum cliente anda com uma placa dizendo “eu sou deste tipo”.",
+    "dots": "Então a gente põe cada cliente num mapa: quantas vezes ele vem e quantas pizzas leva.",
+    "flags": "A gente finca três bandeiras em qualquer lugar. Cada cliente vai para a bandeira mais próxima.",
+    "move": "Depois cada bandeira vai para o meio do seu grupo. Agora alguns clientes têm outra bandeira mais perto e mudam de grupo.",
+    "repeat": "A gente faz isso de novo e de novo. Na rodada 4, ninguém muda. Os grupos estão prontos.",
+    "name": "Isso se chama clustering: achar grupos. O nosso jeito, com as bandeiras, se chama k-means.",
+    "unsupervised": "Ninguém deu as respostas certas. Aprender sem elas é unsupervised learning.",
+    "people": "O computador acha os grupos, mas não dá nome a eles. Quem dá são as pessoas, tipo “famílias de domingo”.",
+    "number": "Você também escolhe quantas bandeiras usar. Com duas bandeiras, os grupos são outros.",
+    "truth": "E um grupo não é a verdade sobre uma pessoa. No mês que vem, Ada pode cair em outro.",
+    "recap": "Clustering em uma frase: ninguém tem as respostas, então junte quem é parecido."
+  },
+  "words": {
+    "kinds": "Que tipos\nde cliente?",
+    "visits": "Visitas por mês",
+    "pizzas": "Pizzas",
+    "kind": "Tipo",
+    "round": "Rodada {n}",
+    "changed": "mudaram",
+    "nearest": "Clientes: à bandeira mais perto",
+    "middle": "Bandeiras: ao meio",
+    "again": "de novo",
+    "with": "Com respostas",
+    "without": "Sem respostas",
+    "regular": "Sempre vêm",
+    "family": "Famílias de domingo?",
+    "small": "De vez em quando",
+    "flags": "{n} grupos",
+    "now": "Este mês",
+    "next": "Mês que vem",
+    "group": "Grupo {n}",
+    "guests": "{n} clientes",
+    "done": "Pronto!"
+  }
+}

@@ -42,6 +42,8 @@ nav [data-category='frontend'] { --hue: light-dark(#b0301f, #ff9b85); }
 nav [data-category='mobile'] { --hue: light-dark(#8a5a00, #ffd66b); }
 nav [data-category='backend'] { --hue: light-dark(#1f7044, #8fd9ab); }
 nav [data-category='devops'] { --hue: light-dark(#1f5f85, #93cdf0); }
+nav [data-category='data-science'] { --hue: light-dark(#94306a, #f3a6cf); }
+nav [data-category='ai-engineering'] { --hue: light-dark(#0f6b6b, #86dcd6); }
 nav h2 { font-size: 1.2rem; line-height: 1.2; }
 nav h2 button {
   display: grid; grid-template-columns: 2.4rem 1fr auto 1.5rem; align-items: center; gap: 0.65rem; width: 100%; text-align: start;

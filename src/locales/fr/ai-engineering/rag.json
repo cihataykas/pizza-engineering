@@ -1,0 +1,58 @@
+{
+  "question": "Et s’il cherchait d’abord ?",
+  "code": [
+    "Chercher, puis répondre"
+  ],
+  "chapters": [
+    "La réponse de l’an passé",
+    "Cherche d’abord",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Leo ne doit pas manger de noix. « Il y a des noix dans le pesto, ce soir ? »",
+    "stale": "Le robot a tout appris l’an passé. La recette a changé, mais le robot dit encore : aucune noix !",
+    "find": "Et s’il cherchait d’abord ? Un assistant cherche les bonnes pages dans le classeur de la pizzeria.",
+    "put": "Il trouve deux bonnes pages et les pose sur le comptoir, à côté de la question.",
+    "answer": "Le robot les lit d’abord. « Oui, il y a des noix dedans. C’est à la page 12. »",
+    "name": "C’est le RAG : retrieval-augmented generation. Retrieval veut dire trouver. Ensuite, le modèle écrit.",
+    "pieces": "Un ordinateur coupe les longs documents en morceaux. Il les retrouve par mots-clés ou avec des embeddings.",
+    "prompt": "Les morceaux partent vers le modèle avec la question. Le modèle, lui, n’apprend rien de nouveau.",
+    "wrong": "Mais si l’assistant apporte la mauvaise page, la réponse est fausse aussi. Et elle a toujours l’air sûre.",
+    "source": "Alors montre toujours la source. Leo peut ouvrir la page, vérifier, et demander à quelqu’un si c’est important.",
+    "recap": "RAG en une phrase : cherche d’abord, réponds ensuite, et dis où tu l’as lu."
+  },
+  "words": {
+    "ask": "Des noix dans\nle pesto ?",
+    "no": "Aucune !",
+    "yes": "Oui, des noix !",
+    "page": "Page {n}",
+    "short": "p. {n}",
+    "source": "Source",
+    "sourceShort": "C’est vrai !",
+    "thanks": "Ouf, merci !",
+    "last": "L’an passé",
+    "today": "Ce soir",
+    "none": "sans noix",
+    "walnuts": "avec noix",
+    "learned": "Robot formé",
+    "newRecipe": "Pesto changé",
+    "question": "Question",
+    "answer": "Réponse",
+    "hours": "Horaires",
+    "recipe": "Pesto",
+    "drinks": "Boissons",
+    "allergy": "Allergies",
+    "courier": "Livreur",
+    "match": "Mots communs",
+    "find": "Trouve",
+    "write": "Écrit",
+    "model": "Modèle",
+    "search": "par mots-clés",
+    "pieces": "Morceaux",
+    "same": "Le modèle ne change pas",
+    "wrong": "Mauvaise page",
+    "wrongAnswer": "Réponse fausse",
+    "look": "Cherche"
+  }
+}

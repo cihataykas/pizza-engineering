@@ -1,0 +1,50 @@
+{
+  "question": "Comment trouver le meilleur réglage du four ?",
+  "code": [
+    "Dix petits pas vers le bas"
+  ],
+  "chapters": [
+    "Un bouton sans recette",
+    "Marcher dans le brouillard",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Le nouveau four a un gros bouton. Où est le meilleur réglage ? Personne ne le sait.",
+    "score": "Alors, après chaque pizza, on note à quel point elle est ratée. Celle-ci, toute pâle, reçoit 53.",
+    "fog": "Imagine une vallée. De gauche à droite, c’est le bouton. L’endroit le plus bas, c’est la meilleure pizza.",
+    "feel": "Elle est pleine de brouillard. Mais tes pieds sentent de quel côté ça descend.",
+    "step": "Alors fais un pas vers le bas, et sens encore. De 53 à 21, puis 9, puis 5.",
+    "big": "Si les pas sont trop grands, tu sautes par-dessus le fond, d’un côté puis de l’autre.",
+    "small": "S’ils sont trop petits, tu as à peine bougé après dix pas.",
+    "name": "C’est la gradient descent. À quel point c’est raté, c’est la loss. Le learning rate règle la taille des pas.",
+    "millions": "Un vrai modèle a des millions de boutons. L’ordinateur calcule la pente de chacun, et les tourne tous un petit peu.",
+    "try": "Avec un bouton, tu pourrais juste cuire 12 pizzas et tout essayer. Avec 6 boutons, il en faut presque 3 millions.",
+    "hollow": "Et dans le brouillard, tu t’arrêtes peut-être dans un petit creux. La vallée plus profonde est derrière la colline.",
+    "recap": "Gradient descent en une phrase : sens où ça descend, fais un petit pas, recommence."
+  },
+  "words": {
+    "where": "Où ça ?",
+    "knob": "Bouton",
+    "bad": "C’est raté ?",
+    "perfect": "super",
+    "awful": "horrible",
+    "best": "la meilleure",
+    "step": "Pas",
+    "start": "Départ",
+    "down": "descend",
+    "again": "Oups !",
+    "slow": "Toujours là…",
+    "good": "Bon pas",
+    "big": "Trop grand",
+    "small": "Trop petit",
+    "after": "Après 10 pas",
+    "knobs": "{n} boutons",
+    "one": "1 bouton",
+    "pizzas": "pizzas",
+    "here": "C’est ici ?",
+    "lower": "encore plus bas",
+    "all": "tous ensemble",
+    "home": "C’est là !"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "question": "Wie lernt ein Lehrling, wann eine Pizza fertig ist?",
+  "code": [
+    "Hinweise rein, Antworten rein, Modell raus"
+  ],
+  "chapters": [
+    "Ist sie fertig?",
+    "Fotos mit Antworten",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Ein neuer Lehrling steht am Ofen. Ist diese Pizza fertig? Schwer zu sagen.",
+    "rule": "Der Koch sieht das einfach, aber genau erklären kann er es nicht. Wie soll der Lehrling es dann lernen?",
+    "photo": "Wir machen Fotos von alten Pizzen. Auf der Vorderseite sind Hinweise: der Rand, die Minuten, die Blasen.",
+    "back": "Auf die Rückseite schreibt der Koch die richtige Antwort: fertig oder noch nicht.",
+    "guess": "Der Lehrling schaut sich viele Fotos an. Dann kommt eine neue Pizza, ohne Antwort. 9 Minuten, goldbraun: fertig!",
+    "name": "Die Hinweise heißen Features. Die richtige Antwort heißt Label.",
+    "supervised": "Aus Beispielen mit Antworten zu lernen heißt Supervised Learning. Ein Computer kann Tausende davon benutzen.",
+    "plate": "Ein nutzloser Hinweis kann ihn täuschen. Lag jede fertige Pizza auf einem blauen Teller, lernt er vielleicht: Blau heißt fertig.",
+    "wrong": "Aus falschen Labels lernt er Falsches. Schreib bei einer rohen Pizza „fertig“ hin, und die ganze Regel verschiebt sich.",
+    "blind": "Und er kennt nur die Hinweise, die du ihm gibst. Dass der Ofen heute besonders heiß ist, hat keiner aufgeschrieben.",
+    "recap": "Features und Labels in einem Satz: Zeig die Hinweise und die Antworten und lass ihn die Regel finden."
+  },
+  "words": {
+    "trainee": "Lehrling",
+    "now": "Jetzt…?",
+    "see": "Das seh\nich doch!",
+    "ready": "fertig",
+    "not": "noch nicht",
+    "rule": "Die Regel",
+    "often": "nicht immer",
+    "crust": "Rand",
+    "minutes": "Minuten",
+    "bubbles": "Blasen",
+    "answer": "Antwort",
+    "pale": "blass",
+    "golden": "goldbraun",
+    "min": "{n} min",
+    "say": "Fertig!",
+    "examples": "Beispiele",
+    "rows": "mit Antworten",
+    "model": "Modell",
+    "learning": "Lernen",
+    "fresh": "Neue Pizza",
+    "heat": "Ofenhitze",
+    "blue": "Teller blau",
+    "practice": "Fotos",
+    "raw": "roh",
+    "right": "{n} von {all}",
+    "from": "Fertig nach {n} min",
+    "clues": "Hinweise",
+    "answers": "Antworten",
+    "burnt": "schwarz!"
+  }
+}

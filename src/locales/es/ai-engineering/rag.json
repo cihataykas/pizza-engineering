@@ -1,0 +1,58 @@
+{
+  "question": "¿Y si primero lo busca?",
+  "code": [
+    "Búscalo y luego responde"
+  ],
+  "chapters": [
+    "La respuesta del año pasado",
+    "Primero búscalo",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Leo no puede comer nueces. “¿El pesto de hoy lleva nueces?”",
+    "stale": "El robot lo aprendió todo el año pasado. La receta es nueva, pero el robot sigue diciendo: ¡sin nueces!",
+    "find": "¿Y si primero lo busca? Un ayudante busca las páginas correctas en la carpeta de la pizzería.",
+    "put": "Encuentra dos páginas buenas y las pone en el mostrador, junto a la pregunta.",
+    "answer": "El robot las lee primero. “Sí, lleva nueces. Está en la página 12.”",
+    "name": "Esto es RAG: retrieval-augmented generation. Retrieve significa buscar y traer. Luego el modelo escribe.",
+    "pieces": "Una computadora corta los documentos largos en trozos. Los encuentra por palabras o con embeddings.",
+    "prompt": "Los trozos viajan al modelo junto con la pregunta. El modelo en sí no aprende nada nuevo.",
+    "wrong": "Pero si el ayudante trae la página equivocada, la respuesta también está mal. Y suena igual de segura.",
+    "source": "Por eso, muestra siempre la fuente. Así Leo puede comprobarlo y, si es importante, preguntar a una persona.",
+    "recap": "RAG en una frase: primero búscalo, luego responde y di dónde lo leíste."
+  },
+  "words": {
+    "ask": "¿El pesto lleva\nnueces?",
+    "no": "¡Sin nueces!",
+    "yes": "¡Sí, con nueces!",
+    "page": "Página {n}",
+    "short": "p. {n}",
+    "source": "Fuente",
+    "sourceShort": "¡Es verdad!",
+    "thanks": "¡Uf, gracias!",
+    "last": "Año pasado",
+    "today": "Hoy",
+    "none": "sin nueces",
+    "walnuts": "con nueces",
+    "learned": "Lo que aprendió",
+    "newRecipe": "Receta nueva",
+    "question": "Pregunta",
+    "answer": "Responde",
+    "hours": "Horario",
+    "recipe": "Pesto",
+    "drinks": "Bebidas",
+    "allergy": "Alergias",
+    "courier": "Reparto",
+    "match": "Coinciden",
+    "find": "Busca",
+    "write": "Escribe",
+    "model": "Modelo",
+    "search": "por palabras",
+    "pieces": "Trozos",
+    "same": "El modelo sigue igual",
+    "wrong": "Página errónea",
+    "wrongAnswer": "Mala respuesta",
+    "look": "Búscalo"
+  }
+}

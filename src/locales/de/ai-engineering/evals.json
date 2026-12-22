@@ -1,0 +1,58 @@
+{
+  "question": "Ist das neue Rezept wirklich besser?",
+  "code": [
+    "Dieselben Bestellungen für jedes Rezept"
+  ],
+  "chapters": [
+    "Eine Pizza mit Glück",
+    "Dieselben 20 Bestellungen",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Der Roboterkoch bekommt ein neues Rezept. Die erste Pizza ist super, und alle jubeln!",
+    "luck": "Aber ist das Rezept wirklich besser? Eine gute Pizza kann auch Glück sein.",
+    "same": "Also schreiben wir 20 Testbestellungen. Jedes Rezept muss genau dieselben 20 backen.",
+    "count": "Das alte Rezept schafft 14 von 20, das neue 17. Jetzt zählen wir, statt zu raten.",
+    "worse": "Schau genau hin: 5 Bestellungen wurden besser, aber 2 schlechter. Die zwei müssen wir uns ansehen.",
+    "name": "Solche Tests heißen Evals. Sie messen, wie gut ein Modell seine Arbeit macht.",
+    "graders": "Wer sagt, was richtig ist? Eine feste Regel, ein Mensch oder ein anderes Modell. Aber das muss man auch prüfen.",
+    "rate": "Ein Modell kann auf dieselbe Frage jedes Mal anders antworten. Also fragen wir mehrmals und zählen, wie oft es stimmt.",
+    "real": "Testbestellungen müssen wie echte aussehen, und ein paar müssen schwer sein, etwa halb Salami, halb Gemüse.",
+    "grow": "Findet ein Gast einen Fehler, wird daraus eine neue Testbestellung. Die Liste wächst.",
+    "few": "20 Bestellungen sind noch wenig. Auch 14 gegen 17 kann Glück sein. Mehr Bestellungen verraten dir mehr.",
+    "recap": "Evals in einem Satz: Stell jeder Version dieselben Fragen und zähl die richtigen Antworten."
+  },
+  "words": {
+    "wow": "Die beste\nüberhaupt!",
+    "sure": "Oder nur\nGlück?",
+    "recipe": "Neues\nRezept",
+    "old": "Alt",
+    "fresh": "Neu",
+    "tasted": "Probiert",
+    "same": "dieselben 20",
+    "better": "besser",
+    "worse": "schwächer",
+    "version": "Neue Version",
+    "questions": "20 Fragen",
+    "of": "{n} von {all}",
+    "rule": "Feste Regel",
+    "person": "Mensch",
+    "model": "Ein Modell",
+    "checks": "prüft",
+    "normal": "Normaler Test",
+    "evals": "Evals",
+    "once": "1 Antwort",
+    "half": "Halb Salami,\nhalb Gemüse!",
+    "real": "Echt",
+    "tests": "Im Test",
+    "easy": "leicht",
+    "hard": "schwer",
+    "burnt": "Alles\nschwarz!",
+    "list": "Testbestellungen",
+    "maybe": "nur Glück?",
+    "clear": "klarer",
+    "count": "{n} Zettel",
+    "size": "30 cm"
+  }
+}

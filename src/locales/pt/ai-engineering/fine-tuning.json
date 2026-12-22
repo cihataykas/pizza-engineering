@@ -1,0 +1,62 @@
+{
+  "question": "Dá para ensinar o nosso estilo a ele?",
+  "code": [
+    "Dois dos 200 exemplos"
+  ],
+  "chapters": [
+    "Não é o nosso estilo",
+    "Treino",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Nosso chef robô é bom, mas fala como uma carta formal. Já a nossa pizzaria fala pouco e com carinho.",
+    "note": "A gente pode explicar nosso estilo toda vez. Funciona, mas o recado vai ficando cada vez mais comprido.",
+    "practice": "Então o robô treina com 200 exemplos de como a nossa pizzaria responde aos clientes.",
+    "after": "Agora ele já responde no nosso estilo sozinho. Não precisa mais explicar toda vez.",
+    "name": "Isso se chama fine-tuning: treinar um modelo pronto mais um pouco, com os seus próprios exemplos.",
+    "computer": "Um modelo é cheio de números. Os exemplos mudam esses números um pouquinho, e isso vira um hábito.",
+    "facts": "É bom para hábitos, não para o menu de hoje. Para fatos que mudam, use RAG: procure primeiro, depois responda.",
+    "compare": "Sempre tente primeiro um prompt melhor. Faltam fatos? RAG. O estilo ainda está errado? Aí sim, fine-tuning.",
+    "bad": "Exemplos ruins ensinam hábitos ruins. Se os exemplos são rudes, o robô também fica rude.",
+    "worse": "E ele pode piorar em outras coisas. Então meça antes e depois, com evals.",
+    "recap": "Fine-tuning em uma frase: treinar com exemplos até virar hábito."
+  },
+  "words": {
+    "stiff": "Prezado cliente,\nsua pizza encontra-se\ndisponível.",
+    "ours": "Pizza pronta!\nVem buscar!",
+    "robot": "Robô",
+    "shop": "Nossa pizzaria",
+    "note": "Estilo",
+    "noteWord": "recado",
+    "question": "pergunta",
+    "again": "Minha pizza\nestá pronta?",
+    "examples": "Exemplos",
+    "of": "{n} de {all}",
+    "ask": "Pergunta",
+    "model": "Modelo",
+    "hundred": "{n} exemplos",
+    "ready": "Modelo pronto",
+    "mine": "Nosso modelo",
+    "numbers": "Números dentro do modelo",
+    "today": "Hoje",
+    "look": "Deixa eu ver\no menu!",
+    "habit": "Hábito, estilo",
+    "menu": "Menu de hoje",
+    "tell": "Explicar\ntoda vez",
+    "find": "Procurar\nprimeiro",
+    "train": "Treinar\num hábito",
+    "first": "tente isto antes",
+    "facts": "faltam fatos",
+    "style": "estilo errado",
+    "rude": "O que\nvocê quer?!",
+    "rudeCards": "Exemplos rudes",
+    "rudeRobot": "Robô rude",
+    "before": "antes",
+    "after": "depois",
+    "ourStyle": "Nosso estilo",
+    "other": "Outras coisas",
+    "practice": "Treino",
+    "becomes": "Hábito"
+  }
+}

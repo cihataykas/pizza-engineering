@@ -1,0 +1,54 @@
+{
+  "question": "Pourquoi l’estimation est-elle devenue mauvaise ?",
+  "code": [
+    "Surveiller les écarts, puis remplacer avec soin"
+  ],
+  "chapters": [
+    "Une bonne estimation se gâte",
+    "Surveille et répare",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Un modèle devine la pâte qu’il nous faut : 30 kilos par jour. Tout l’été, c’est presque parfait.",
+    "school": "Puis une école ouvre juste à côté. À midi, plein d’enfants veulent de petites pizzas.",
+    "out": "Maintenant, la pâte est finie bien trop tôt. Personne n’a touché au modèle, mais il devine moins bien.",
+    "watch": "Alors, chaque semaine, on note l’écart : 4 kilos, 8, 11. Plus de 5 deux fois de suite ? Une cloche sonne.",
+    "train": "On rassemble de nouvelles semaines, avec l’école dedans, et on entraîne à nouveau le modèle.",
+    "test": "D’abord un test, sur une semaine jamais vue. L’ancien modèle se trompe de 11, le nouveau de 1. On remplace !",
+    "name": "Ça s’appelle le data drift. Le modèle est resté le même, mais le monde a changé.",
+    "real": "Ça arrive à beaucoup de modèles. Le spam trouve de nouvelles ruses, et les gens achètent d’autres choses.",
+    "unseen": "Nous, on voit l’école par la fenêtre. Un ordinateur ne voit que des nombres qui bougent lentement.",
+    "rain": "Et une mauvaise semaine, ce n’est pas toujours du drift. Parfois il pleut une semaine, et puis tout va bien.",
+    "broken": "Alors ne réentraîne pas les yeux fermés. Si la balance est cassée, le modèle apprend n’importe quoi.",
+    "recap": "Data drift en une phrase : le monde change, alors un modèle a besoin de soin, comme un four."
+  },
+  "words": {
+    "kilos": "{n} kg",
+    "perfect": "Pile assez !",
+    "school": "École",
+    "gone": "Plus rien ?!",
+    "hungry": "Et nous ?",
+    "needed": "besoin",
+    "guess": "deviné",
+    "week": "Semaine {n}",
+    "weeks": "Semaine",
+    "miss": "Écart",
+    "limit": "Limite : {n} kg",
+    "twice": "Deux fois !",
+    "old": "Ancien",
+    "fresh": "Récent",
+    "same": "même modèle",
+    "changed": "monde changé",
+    "caught": "spam",
+    "trick": "autre ruse",
+    "before": "l’an passé",
+    "now": "cette année",
+    "see": "Une école !",
+    "numbers": "Que des nombres",
+    "rain": "Juste la pluie",
+    "nothing": "Silence",
+    "broken": "Balance cassée",
+    "learned": "apprend"
+  }
+}

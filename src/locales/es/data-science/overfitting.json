@@ -1,0 +1,50 @@
+{
+  "question": "¿Se puede aprender demasiado al detalle?",
+  "code": [
+    "Compara la práctica y el examen"
+  ],
+  "chapters": [
+    "Dos aprendices",
+    "Llegan pizzas nuevas",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Leo y Mia aprenden cuánto tiempo se hornea una pizza. Practican con siete pizzas.",
+    "leo": "Leo recuerda todo de cada pizza, hasta la raya del plato.",
+    "mia": "Mia busca una regla sencilla: una pizza más grande necesita más tiempo.",
+    "practice": "Con las pizzas de práctica, Leo es perfecto. Mia falla por más o menos medio minuto.",
+    "fresh": "Pero con pizzas nuevas, Leo falla por casi 2 minutos. Mia sigue cerca: medio minuto.",
+    "curve": "Aquí ves por qué. La línea de Leo se tuerce para tocar cada punto. Los nuevos están más cerca de la línea tranquila de Mia.",
+    "name": "Esto se llama overfitting: aprender los ejemplos demasiado al detalle, hasta las casualidades.",
+    "under": "Lo contrario es underfitting: una regla demasiado simple. “Cada pizza: 7 minutos.”",
+    "notice": "¿Cómo lo notas? Con overfitting, la práctica sale bien y el examen sale mal.",
+    "fix": "¿Qué ayuda? Más ejemplos y más variados, un modelo más simple, o parar antes el entrenamiento.",
+    "limit": "Una persona se cansa de memorizar. Un modelo grande no, así que pruébalo siempre con ejemplos nuevos.",
+    "recap": "Overfitting en una frase: perfecto con los ejemplos viejos, perdido con los nuevos."
+  },
+  "words": {
+    "cm": "{n} cm",
+    "min": "{n} min",
+    "size": "Tamaño",
+    "time": "Minutos",
+    "scratch": "raya",
+    "bigger": "¿Más grande?\n¡Más tiempo!",
+    "wrong": "falla por",
+    "practice": "Práctica",
+    "fresh": "Pizzas nuevas",
+    "test": "Examen",
+    "dot": "práctica",
+    "newDot": "nueva",
+    "every": "Cada pizza:\n¡7 minutos!",
+    "good": "Buena regla",
+    "more": "Más ejemplos",
+    "simple": "Modelo más simple",
+    "stop": "Parar antes",
+    "room": "Sitio para cada ejemplo",
+    "tired": "¡Uf!",
+    "big": "Modelo grande",
+    "all": "¡Me las sé\ntodas!",
+    "huh": "¿Eh?"
+  }
+}

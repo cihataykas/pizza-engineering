@@ -1,0 +1,56 @@
+{
+  "question": "Kann der Ofen ein Gedicht lesen?",
+  "code": [
+    "Ein Formular, und die Werte werden geprüft"
+  ],
+  "chapters": [
+    "Ein wunderschöner Brief",
+    "Ein Formular mit Kästchen",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Ada möchte zwei große Pizzen. Der Roboter schreibt dem Ofen einen wunderschönen Brief.",
+    "poem": "Kann der Ofen ein Gedicht lesen? Nein! Er braucht drei Dinge: Pizza, Größe und Anzahl.",
+    "differ": "Und jeder Brief ist anders. Der Ofen weiß also nie, wo er suchen soll.",
+    "form": "Also bekommt der Roboter ein Formular mit drei Kästchen: Füll die aus und sonst nichts.",
+    "read": "Margherita, groß, 2. Der Ofen liest die Kästchen und fängt an zu backen.",
+    "name": "Das ist Structured Output: Das Modell antwortet in einer Form, die ein Programm lesen kann.",
+    "schema": "Das leere Formular heißt Schema. Da steht, wie jedes Kästchen heißt und was hineinpasst: Wort, Zahl oder Auswahl.",
+    "strict": "Viele KI-Dienste können dafür sorgen, dass sich das Modell beim Schreiben an das Formular hält.",
+    "thousand": "Aber auch ein perfektes Formular kann falsch sein. 1.000 Pizzen passen ins Kästchen. Nur wollte die keiner!",
+    "check": "Also prüft das Programm auch die Werte. Mehr als 20 Pizzen? Dann stopp, und frag den Gast noch mal.",
+    "recap": "Structured Output in einem Satz: Gib ihm ein Formular und prüf dann, was in den Kästchen steht."
+  },
+  "words": {
+    "want": "Zwei große,\nbitte!",
+    "letterA": "Lieber Ofen,\nzwei Sonnen, so groß,\nso golden, so warm,\nbitte leuchte für\nMargherita…",
+    "letterB": "Hallo, mein Freund!\nMargherita träumt,\nsie wäre groß.\nUnd diesen Traum\nhat sie zweimal…",
+    "letterC": "O Ofen! Groß ist\nmein Wunsch, und er\nhat einen Zwilling.\nSein Name ist\nMargherita…",
+    "form": "Formular",
+    "pizza": "Pizza",
+    "size": "Größe",
+    "number": "Anzahl",
+    "margherita": "Margherita",
+    "large": "groß",
+    "small": "klein",
+    "huge": "riesig",
+    "letter": "Brief",
+    "model": "Modell",
+    "program": "Programm",
+    "formWord": "Form",
+    "choice": "eine von der Karte",
+    "sizes": "klein oder groß",
+    "whole": "eine ganze Zahl",
+    "next": "Nächstes Wort?",
+    "shape": "Form",
+    "value": "Wert",
+    "sure": "Wirklich\n1.000?",
+    "two": "Oh nein, 2!",
+    "most": "höchstens {n}",
+    "thousand": "1.000",
+    "check": "Prüfen",
+    "bake": "Backen",
+    "help": "Hilfe!"
+  }
+}

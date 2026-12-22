@@ -1,0 +1,50 @@
+{
+  "question": "Kann man etwas zu genau lernen?",
+  "code": [
+    "Vergleich das Üben mit dem Test"
+  ],
+  "chapters": [
+    "Zwei Lehrlinge",
+    "Dann kommen neue Pizzen",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Leo und Mia lernen, wie lange eine Pizza backen muss. Sie üben mit sieben Pizzen.",
+    "leo": "Leo merkt sich von jeder Pizza alles, sogar den Kratzer auf dem Teller.",
+    "mia": "Mia sucht eine einfache Regel: Eine größere Pizza braucht mehr Zeit.",
+    "practice": "Beim Üben ist Leo perfekt. Mia liegt etwa eine halbe Minute daneben.",
+    "fresh": "Aber bei neuen Pizzen liegt Leo fast 2 Minuten daneben. Mia bleibt nah dran: eine halbe Minute.",
+    "curve": "Hier siehst du, warum. Leos Linie verbiegt sich, um jeden Punkt zu berühren. Die neuen Punkte liegen näher an Mias ruhiger Linie.",
+    "name": "Das heißt Overfitting: die Beispiele zu genau lernen, mit allen Zufällen darin.",
+    "under": "Das Gegenteil ist Underfitting: eine Regel, die zu einfach ist. „Jede Pizza: 7 Minuten.“",
+    "notice": "Woran merkst du das? Bei Overfitting läuft das Üben gut und der Test schlecht.",
+    "fix": "Was hilft? Mehr und andere Beispiele, ein einfacheres Modell oder das Training früher stoppen.",
+    "limit": "Ein Mensch wird irgendwann müde vom Merken. Ein großes Modell nicht. Teste es also immer mit neuen Beispielen.",
+    "recap": "Overfitting in einem Satz: perfekt bei alten Beispielen, ratlos bei neuen."
+  },
+  "words": {
+    "cm": "{n} cm",
+    "min": "{n} min",
+    "size": "Größe",
+    "time": "Minuten",
+    "scratch": "Kratzer",
+    "bigger": "Größer?\nLänger!",
+    "wrong": "daneben",
+    "practice": "Üben",
+    "fresh": "Neue Pizzen",
+    "test": "Test",
+    "dot": "geübt",
+    "newDot": "neu",
+    "every": "Jede Pizza:\n7 Minuten!",
+    "good": "Gute Regel",
+    "more": "Mehr Beispiele",
+    "simple": "Einfacheres Modell",
+    "stop": "Früher stoppen",
+    "room": "Platz für jedes Beispiel",
+    "tired": "Puh…",
+    "big": "Großes Modell",
+    "all": "Ich kenne\nsie alle!",
+    "huh": "Hä?"
+  }
+}

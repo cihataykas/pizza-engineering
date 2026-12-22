@@ -1,0 +1,58 @@
+{
+  "question": "Verkaufen wir durch Eis mehr Pizza?",
+  "code": [
+    "Wie eng hängen zwei Dinge zusammen?"
+  ],
+  "chapters": [
+    "Zwei Dinge steigen",
+    "Ein Laster voller Eis",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Jeden Abend schreiben wir auf, wie viel Eis und wie viele Pizzen wir verkaufen.",
+    "dots": "Jeder Punkt ist ein Abend. An Tagen mit mehr Eis verkaufen wir auch mehr Pizza.",
+    "idea": "Also denkt die Chefin: Wenn ich mehr Eis verkaufe, verkaufe ich auch mehr Pizza!",
+    "truck": "Ein ganzer Laster voller Eis kommt an, fast umsonst. Aber es ist ein kalter Tag.",
+    "nothing": "Das Eis ist weg, aber Pizza verkaufen wir kaum. Der Plan hat nicht geklappt.",
+    "hidden": "Was haben wir übersehen? Das Wetter! An warmen Abenden gehen mehr Leute raus, und sie kaufen beides.",
+    "name": "Zwei Dinge ändern sich zusammen: Das ist Correlation. Das eine löst das andere aus: Das ist Causation.",
+    "computer": "Ein Computer findet Correlations in Millionen Zahlen. Aber die Zahlen allein sagen ihm nicht, warum.",
+    "test": "Um das herauszufinden, ändere mit Absicht nur eine Sache, lass den Rest gleich und vergleiche.",
+    "useful": "Correlation ist trotzdem nützlich. 30-mal Eis verkauft? Dann erwarte etwa 45 Pizzen.",
+    "reasons": "Aber im echten Leben gibt es viele Gründe auf einmal, und manche bleiben verdeckt. Manchmal ist es nur Zufall.",
+    "recap": "Correlation und Causation in einem Satz: Steigen zwei Dinge zusammen, muss das eine nicht der Grund fürs andere sein."
+  },
+  "words": {
+    "ice": "Eis",
+    "pizza": "Pizza",
+    "icesSold": "Eis verkauft",
+    "pizzasSold": "Pizzen verkauft",
+    "evening": "Abend {n}",
+    "sellMore": "Mehr\nEis!",
+    "free": "Fast umsonst!",
+    "brr": "Brrr!",
+    "hoped": "erhofft",
+    "real": "echt",
+    "why": "Aber warum?",
+    "cold": "Kalter Abend",
+    "warm": "Warmer Abend",
+    "together": "steigen zusammen",
+    "leads": "löst es aus",
+    "guests": "Mehr Gäste",
+    "withIce": "Mit Eis",
+    "without": "Ohne Eis",
+    "same": "am selben Abend",
+    "almost": "fast gleich",
+    "computer": "Computer",
+    "moves": "Was steigt zusammen?",
+    "reason": "Warum?",
+    "expect": "erwarte",
+    "roughly": "etwa {n}",
+    "weather": "Wetter",
+    "holiday": "Feiertag",
+    "match": "Fußball",
+    "luck": "Zufall",
+    "hidden": "Verdeckt"
+  }
+}

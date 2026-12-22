@@ -1,0 +1,55 @@
+{
+  "question": "Wie lösen einfache Köche etwas Schweres?",
+  "code": [
+    "Dasselbe kleine Netz in PyTorch"
+  ],
+  "chapters": [
+    "Ist das eine Pizza?",
+    "Köche in Reihen",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Ist auf diesem Foto eine Pizza? Du siehst es sofort. Aber wie machst du das?",
+    "dots": "Für einen Computer besteht ein Foto nur aus winzigen Punkten. Ein einfacher Koch ist da ratlos.",
+    "first": "Also brauchen wir mehr Köche. Die erste Reihe bemerkt winzige Dinge: einen Bogen, einen roten Fleck, etwas Gelbes.",
+    "middle": "Die nächste Reihe setzt sie zusammen: ein Kreis, eine Scheibe Tomate, geschmolzener Käse.",
+    "last": "Der letzte Koch hört ihnen zu und sagt: Pizza, zu 92 Prozent sicher!",
+    "add": "Keiner hier ist besonders schlau. Jeder Koch zählt nur zusammen, was er hört, und manche Stimmen sind lauter.",
+    "wrong": "Am Anfang waren sie schlecht. Ein roter Ball? 86 Prozent Pizza! Nach jedem Fehler haben wir die Stimmen ein bisschen verändert.",
+    "name": "Das ist ein Neural Network. Jeder Koch ist ein Neuron, die Lautstärke einer Stimme ist ein Weight, und jede Reihe ist ein Layer.",
+    "deep": "Viele Layer, und es heißt Deep Learning. Gradient Descent sagt dabei, wie sich jedes Weight ändern soll.",
+    "clues": "Jeder Koch bekam von uns eine klare Aufgabe. Echte Layer finden ihre Hinweise selbst, und die haben oft keinen Namen.",
+    "brain": "Die Idee kommt vom Gehirn, aber es ist kein Gehirn. Dir reichen ein paar Pizzen, ein Network braucht oft Tausende.",
+    "recap": "Neural Network in einem Satz: Viele einfache Helfer lösen Reihe für Reihe etwas Schweres."
+  },
+  "words": {
+    "pizza": "Pizza!",
+    "how": "Aber wie?",
+    "lost": "Keine Ahnung…",
+    "clues": [
+      "Bogen",
+      "rot",
+      "gelb"
+    ],
+    "parts": [
+      "Kreis",
+      "Tomate",
+      "Käse"
+    ],
+    "sign": "Pizza?",
+    "sure": "Pizza?",
+    "voice": "Lautstärke",
+    "practice": "Nach dem Üben",
+    "cook": "Koch",
+    "loud": "Lautstärke",
+    "row": "Reihe",
+    "you": "Du",
+    "it": "Network",
+    "few": "ein paar",
+    "many": "Tausende",
+    "less": "immer besser",
+    "dots": "rot, grün, blau",
+    "clue": "Hinweis {n}"
+  }
+}

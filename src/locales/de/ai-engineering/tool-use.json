@@ -1,0 +1,56 @@
+{
+  "question": "Kann er nur reden?",
+  "code": [
+    "Das Modell bittet, das Programm entscheidet"
+  ],
+  "chapters": [
+    "Er kann nur reden",
+    "Ein kleiner Zettel",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Mia fragt: Sind noch Pilze da? Der Roboter kann richtig gut reden.",
+    "blind": "Aber er kann nicht ins Lager schauen und nicht mal auf die Uhr. Er kann nur raten.",
+    "list": "Also geben wir ihm eine Liste mit Werkzeugen: Vorrat prüfen, Uhr ablesen, Boten rufen.",
+    "slip": "Der Roboter sucht eins aus und schreibt einen Zettel: Vorrat prüfen, Pilze.",
+    "run": "Ein Helfer aus dem Laden nimmt den Zettel, geht ins Lager und zählt: 3 Kisten.",
+    "answer": "Das Ergebnis geht zurück zum Roboter. Jetzt kann er sagen: Ja, 3 Kisten!",
+    "name": "Das ist Tool Use. Das Modell bittet um etwas. Dein Programm macht es und schickt das Ergebnis zurück.",
+    "loop": "Das kann viele Runden gehen: ein Zettel, ein Ergebnis, der nächste Zettel, bis die Antwort fertig ist.",
+    "decide": "Das Modell öffnet nie selbst eine Tür, und es kann auch um das Falsche bitten. Dein Programm darf Nein sagen.",
+    "risky": "Manche Werkzeuge sind riskant, denn sie kosten Geld oder löschen etwas. Da muss erst ein Mensch Ja sagen.",
+    "recap": "Tool Use in einem Satz: Das Modell bittet, dein Programm entscheidet und macht es."
+  },
+  "words": {
+    "ask": "Sind noch\nPilze da?",
+    "hello": "Hallo! Wie kann\nich helfen?",
+    "guess": "Ähm… 7?",
+    "yes": "Ja, 3 Kisten!",
+    "store": "Lager",
+    "talk": "Reden",
+    "stock": "Vorrat prüfen",
+    "clock": "Uhr ablesen",
+    "courier": "Boten rufen",
+    "tools": "Werkzeuge",
+    "mushrooms": "Pilze",
+    "result": "Ergebnis",
+    "boxes": "3 Kisten",
+    "model": "Modell",
+    "program": "Dein Programm",
+    "asks": "bittet",
+    "does": "macht es",
+    "slip": "Zettel",
+    "answer": "Antwort",
+    "safe": "Tresor auf",
+    "no": "Nein!",
+    "risky": "kostet Geld",
+    "free": "schaut nur",
+    "person": "Mensch",
+    "may": "Darf ich?",
+    "go": "Ja, mach!",
+    "both": "entscheidet, macht es",
+    "act": "Macht es",
+    "time": "19:30"
+  }
+}

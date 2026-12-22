@@ -1,0 +1,58 @@
+{
+  "question": "La nouvelle recette est-elle vraiment meilleure ?",
+  "code": [
+    "Les mêmes commandes pour chaque recette"
+  ],
+  "chapters": [
+    "Un coup de chance",
+    "Les mêmes 20 commandes",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Le chef robot reçoit une nouvelle recette. La première pizza est géniale, et tout le monde applaudit !",
+    "luck": "Mais la recette est-elle vraiment meilleure ? Une bonne pizza, c’est peut-être de la chance.",
+    "same": "Alors on écrit 20 commandes de test. Chaque recette doit faire exactement les mêmes 20.",
+    "count": "L’ancienne recette en réussit 14 sur 20, la nouvelle 17. Maintenant, on compte au lieu de deviner.",
+    "worse": "Regarde de près : 5 commandes sont plus réussies, mais 2 le sont moins. Ces deux-là, il faut les examiner.",
+    "name": "Ces tests s’appellent des evals. Ils mesurent si un modèle fait bien son travail.",
+    "graders": "Qui dit ce qui est juste ? Une règle fixe, un humain, ou un autre modèle. Mais lui aussi, il faut le vérifier.",
+    "rate": "À la même question, un modèle peut répondre autrement à chaque fois. On demande donc plusieurs fois et on mesure un taux.",
+    "real": "Les commandes de test doivent ressembler aux vraies. Et il en faut des dures : moitié salami, moitié légumes.",
+    "grow": "Quand un client trouve une erreur, elle devient une nouvelle commande de test. La liste grandit.",
+    "few": "20 commandes, c’est encore peu. Même 14 contre 17, ça peut être la chance. Avec plus, c’est plus clair.",
+    "recap": "Evals en une phrase : pose les mêmes questions à chaque version, et compte."
+  },
+  "words": {
+    "wow": "Trop\nbonne !",
+    "sure": "Ou la\nchance ?",
+    "recipe": "Nouvelle\nrecette",
+    "old": "Avant",
+    "fresh": "Après",
+    "tasted": "Goûtées",
+    "same": "les mêmes 20",
+    "better": "mieux",
+    "worse": "pires",
+    "version": "Version 2",
+    "questions": "20 questions",
+    "of": "{n} sur {all}",
+    "rule": "Règle fixe",
+    "person": "Humain",
+    "model": "Autre modèle",
+    "checks": "vérifie",
+    "normal": "Test normal",
+    "evals": "Evals",
+    "once": "1 réponse",
+    "half": "Moitié salami,\nmoitié légumes !",
+    "real": "Vraies commandes",
+    "tests": "Pour le test",
+    "easy": "facile",
+    "hard": "dur",
+    "burnt": "Elle est\nbrûlée !",
+    "list": "Commandes de test",
+    "maybe": "chance ?",
+    "clear": "plus clair",
+    "count": "{n} commandes",
+    "size": "30 cm"
+  }
+}

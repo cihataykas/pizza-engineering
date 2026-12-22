@@ -1,0 +1,50 @@
+{
+  "question": "Dá para aprender certinho demais?",
+  "code": [
+    "Compare o treino e o teste"
+  ],
+  "chapters": [
+    "Dois aprendizes",
+    "Aí chegam pizzas novas",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Leo e Mia aprendem quanto tempo uma pizza fica no forno. Eles treinam com sete pizzas.",
+    "leo": "Leo decora tudo sobre cada pizza, até o arranhão no prato.",
+    "mia": "Mia procura uma regra simples: pizza maior precisa de mais tempo.",
+    "practice": "Nas pizzas do treino, Leo é perfeito. Mia erra por mais ou menos meio minuto.",
+    "fresh": "Mas nas pizzas novas, Leo erra por quase 2 minutos. Mia continua perto: meio minuto.",
+    "curve": "Aqui dá para ver por quê. A linha do Leo se entorta para tocar cada ponto. Os pontos novos ficam mais perto da linha calma da Mia.",
+    "name": "Isso se chama overfitting: aprender os exemplos certinho demais, até o que foi só acaso.",
+    "under": "O contrário é underfitting: uma regra simples demais. “Toda pizza: 7 minutos.”",
+    "notice": "Como perceber? Com overfitting, ele vai bem no treino e mal no teste.",
+    "fix": "O que ajuda? Mais exemplos, e mais variados. Um modelo mais simples. Ou parar o treino antes.",
+    "limit": "Uma pessoa cansa de decorar. Um modelo grande, não. Então teste sempre com exemplos novos.",
+    "recap": "Overfitting em uma frase: perfeito com os exemplos antigos, perdido com os novos."
+  },
+  "words": {
+    "cm": "{n} cm",
+    "min": "{n} min",
+    "size": "Medida",
+    "time": "Minutos",
+    "scratch": "arranhão",
+    "bigger": "É maior?\nMais tempo!",
+    "wrong": "erra por",
+    "practice": "Treino",
+    "fresh": "Pizzas novas",
+    "test": "Teste",
+    "dot": "treino",
+    "newDot": "novo",
+    "every": "Toda pizza:\n7 minutos!",
+    "good": "Boa regra",
+    "more": "Mais exemplos",
+    "simple": "Modelo mais simples",
+    "stop": "Parar antes",
+    "room": "Cabe cada exemplo",
+    "tired": "Ufa…",
+    "big": "Modelo grande",
+    "all": "Já sei\ntodas!",
+    "huh": "Hã?"
+  }
+}

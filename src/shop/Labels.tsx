@@ -2,7 +2,6 @@ import { STAGE } from './Kitchen'
 import { fitSize, textWidth } from './measure'
 import { color } from './palette'
 
-export { textWidth } from './measure'
 
 interface PlateProps {
   x: number

@@ -1,0 +1,52 @@
+{
+  "question": "De que tamanho é um pedido normal?",
+  "code": [
+    "Dividir igual ou pegar o do meio"
+  ],
+  "chapters": [
+    "Uma festa grande",
+    "O do meio",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Sete pedidos hoje. Seis são pequenos, e uma festa quer 50 pizzas.",
+    "question": "O dono pergunta: quantas pizzas tem um pedido normal?",
+    "mean": "Primeira ideia: dividir todas as pizzas por igual. 63 pizzas, 7 pedidos. Dá 9 para cada um.",
+    "nobody": "Mas olhe: ninguém pediu 9! Uma festa grande puxou o número para cima.",
+    "line": "Segunda ideia: pôr os pedidos em ordem, do menor para o maior.",
+    "middle": "Agora pegue o do meio. Três antes, três depois. É o 2.",
+    "name": "O primeiro número, 9, se chama mean, a média. O do meio, 2, é a median, a mediana.",
+    "both": "Nenhum está errado. A mean diz de quanta massa a gente precisa: 9 vezes 7 dá 63. A median diz o que um cliente típico quer.",
+    "computer": "Um site também pode medir isso. Uma página bem lenta puxa a mean para cima, mas não a median.",
+    "shape": "Aqui estão dois dias diferentes. Eles têm a mesma mean e a mesma median!",
+    "picture": "Um número só sempre esconde alguma coisa. Então olhe também o desenho de todos os pedidos.",
+    "recap": "Mean e median em uma frase: a mean divide tudo por igual, a median fica no meio."
+  },
+  "words": {
+    "party": "É uma\nfesta!",
+    "normal": "O que é\nnormal?",
+    "pizzas": "pizzas",
+    "orders": "pedidos",
+    "each": "para cada",
+    "nobody": "Ninguém\nquer 9!",
+    "small": "pequeno",
+    "big": "grande",
+    "middle": "no meio",
+    "dough": "massa para todo mundo",
+    "typical": "um cliente típico",
+    "two": "2 pizzas,\npor favor!",
+    "page": "Página",
+    "sec": "s",
+    "slow": "que lenta!",
+    "day": "Dia {n}",
+    "same": "São\niguais?",
+    "different": "Olha, que\ndiferença!",
+    "left": "3 antes",
+    "right": "3 depois",
+    "perOrder": "Pizzas por pedido",
+    "seconds": "Segundos por página",
+    "share": "dividir igual",
+    "stand": "ficar no meio"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "question": "E se ele procurar antes de responder?",
+  "code": [
+    "Procure primeiro, depois responda"
+  ],
+  "chapters": [
+    "A resposta do ano passado",
+    "Procure primeiro",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Leo não pode comer nozes. “Tem nozes no pesto de hoje?”",
+    "stale": "O robô aprendeu tudo no ano passado. A receita é nova, mas ele continua dizendo: sem nozes!",
+    "find": "E se ele procurar antes? Um ajudante busca as páginas certas no fichário da pizzaria.",
+    "put": "Ele acha duas páginas boas e põe no balcão, do lado da pergunta.",
+    "answer": "O robô lê as páginas primeiro. “Sim, tem nozes. Está na página 12.”",
+    "name": "Isso é RAG: retrieval-augmented generation. Retrieval quer dizer buscar. Depois o modelo escreve.",
+    "pieces": "O computador corta documentos longos em pedaços. Ele acha os certos buscando palavras ou usando embeddings.",
+    "prompt": "Os pedaços vão para o modelo junto com a pergunta. O modelo em si não aprende nada novo.",
+    "wrong": "Mas se o ajudante traz a página errada, a resposta também sai errada. E com a mesma certeza de sempre.",
+    "source": "Então mostre sempre a fonte. Assim Leo pode abrir a página e conferir. E, se for sério, perguntar a uma pessoa de verdade.",
+    "recap": "RAG em uma frase: procure primeiro, depois responda e diga onde leu."
+  },
+  "words": {
+    "ask": "Tem nozes\nno pesto?",
+    "no": "Sem nozes!",
+    "yes": "Sim, tem nozes!",
+    "page": "Página {n}",
+    "short": "p. {n}",
+    "source": "Fonte",
+    "sourceShort": "É verdade!",
+    "thanks": "Ufa, valeu!",
+    "last": "Ano passado",
+    "today": "Hoje",
+    "none": "sem nozes",
+    "walnuts": "com nozes",
+    "learned": "Robô aprendeu",
+    "newRecipe": "Receita nova",
+    "question": "Pergunta",
+    "answer": "Resposta",
+    "hours": "Horários",
+    "recipe": "Pesto",
+    "drinks": "Bebidas",
+    "allergy": "Alergias",
+    "courier": "Entrega",
+    "match": "Mesma palavra",
+    "find": "Busca",
+    "write": "Escreve",
+    "model": "Modelo",
+    "search": "busca palavras",
+    "pieces": "Pedaços",
+    "same": "O modelo continua igual",
+    "wrong": "Página errada",
+    "wrongAnswer": "Resposta ruim",
+    "look": "Procurar"
+  }
+}

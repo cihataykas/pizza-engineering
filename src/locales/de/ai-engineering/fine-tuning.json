@@ -1,0 +1,62 @@
+{
+  "question": "Können wir ihm unseren Stil beibringen?",
+  "code": [
+    "Zwei von 200 Beispielen"
+  ],
+  "chapters": [
+    "Nicht unser Stil",
+    "Üben",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Unser Roboterkoch ist gut, aber er redet wie ein steifer Brief. Bei uns im Laden redet man kurz und herzlich.",
+    "note": "Wir können ihm unseren Stil jedes Mal erklären. Das klappt, aber der Zettel wird immer länger.",
+    "practice": "Also übt der Roboter mit 200 Beispielen, wie unser Laden den Gästen antwortet.",
+    "after": "Jetzt antwortet er ganz von selbst in unserem Stil. Wir müssen es ihm nicht mehr jedes Mal sagen.",
+    "name": "Das heißt Fine-Tuning: Du trainierst ein fertiges Modell mit deinen eigenen Beispielen noch ein bisschen weiter.",
+    "computer": "Ein Modell ist voller Zahlen. Die Beispiele ändern sie ein winziges bisschen, und daraus wird eine Gewohnheit.",
+    "facts": "Das hilft bei Gewohnheiten, nicht bei der Karte von heute. Für alles, was sich ändert, nimm RAG: erst nachschlagen, dann antworten.",
+    "compare": "Versuch immer zuerst einen besseren Prompt. Es fehlt Wissen? Dann RAG. Der Stil passt immer noch nicht? Dann Fine-Tuning.",
+    "bad": "Aus schlechten Beispielen lernt er schlechte Gewohnheiten. Sind die Beispiele frech, wird auch der Roboter frech.",
+    "worse": "Und bei anderen Aufgaben kann er schlechter werden. Miss also vorher und nachher, mit Evals.",
+    "recap": "Fine-Tuning in einem Satz: mit Beispielen üben, bis es zur Gewohnheit wird."
+  },
+  "words": {
+    "stiff": "Sehr geehrter Gast,\nIhre Pizza ist nun\nabholbereit.",
+    "ours": "Pizza ist fertig!\nKomm und hol sie!",
+    "robot": "Roboter",
+    "shop": "Unser Laden",
+    "note": "Unser Stil",
+    "noteWord": "Zettel",
+    "question": "Frage",
+    "again": "Ist meine\nPizza fertig?",
+    "examples": "Beispiele",
+    "of": "{n} / {all}",
+    "ask": "Frage",
+    "model": "Modell",
+    "hundred": "{n} Beispiele",
+    "ready": "Basismodell",
+    "mine": "Unser Modell",
+    "numbers": "Zahlen im Modell",
+    "today": "Heute",
+    "look": "Ich schau kurz\nin die Karte!",
+    "habit": "Gewohnheit, Stil",
+    "menu": "Karte von heute",
+    "tell": "Jedes Mal\nsagen",
+    "find": "Erst\nnachschlagen",
+    "train": "Gewohnheit\nüben",
+    "first": "zuerst versuchen",
+    "facts": "Wissen fehlt",
+    "style": "Stil passt nicht",
+    "rude": "Was willst\ndu?!",
+    "rudeCards": "Freche Vorlage",
+    "rudeRobot": "Frecher Robo",
+    "before": "vorher",
+    "after": "nachher",
+    "ourStyle": "Unser Stil",
+    "other": "Anderes",
+    "practice": "Üben",
+    "becomes": "Gewohnheit"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "question": "¿Cómo sabe cuál es la siguiente palabra?",
+  "code": [
+    "Una palabra cada vez"
+  ],
+  "chapters": [
+    "El robot chef",
+    "¿Qué viene después?",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Nuestro nuevo robot chef termina tus frases. Pon la pizza en el… ¡horno!",
+    "how": "Nadie le dio esa respuesta. Entonces, ¿cómo sabe cuál es la siguiente palabra?",
+    "read": "Primero leyó millones de recetas. Así aprendió qué palabras suelen venir después de otras.",
+    "chance": "Ahora le da una probabilidad a cada palabra que conoce. Horno tiene un 78 por ciento; plato, solo un 14.",
+    "pick": "Luego elige una. Casi siempre es una palabra probable, pero no todas las veces.",
+    "again": "Ahora la frase es más larga, así que vuelve a empezar. Una palabra, y luego otra más.",
+    "name": "Esto es un LLM, un large language model: un gran modelo de lenguaje. Dentro tiene miles de millones de números.",
+    "train": "Cuando entrena, adivina la siguiente palabra una y otra vez. Cada error cambia un poquito los números.",
+    "inside": "Así que no busca la respuesta en un libro. La calcula con esos números.",
+    "likely": "Pero probable no es lo mismo que cierto. Casi todos los clientes quieren una Margherita. Ada no.",
+    "taste": "Y un chef de verdad ha probado la pizza. Nuestro robot solo ha leído sobre ella.",
+    "recap": "LLM en una frase: adivina el siguiente trocito de texto, una y otra vez."
+  },
+  "words": {
+    "start": "Pon la pizza en el",
+    "next": [
+      "horno",
+      "plato",
+      "refri",
+      "por",
+      "y",
+      "ya",
+      "diez",
+      "cinco",
+      "veinte",
+      "minutos.",
+      "segundos.",
+      "horas."
+    ],
+    "others": "las demás",
+    "tries": "10 intentos",
+    "nobody": "Nadie se lo dijo",
+    "full": "Large language model",
+    "round": "Intento",
+    "right": "la correcta",
+    "book": "Recetario",
+    "numbers": "Números",
+    "mine": "Mi pizza\nfavorita es…",
+    "guess": "¡Margherita!",
+    "no": "¡No, Funghi!",
+    "likely": "probable",
+    "truth": "cierto",
+    "cook": "Chef",
+    "robot": "Robot",
+    "tasted": "huele, prueba y se quema un dedo",
+    "read": "lee palabras",
+    "chances": "Opciones",
+    "pick": "Elige una",
+    "longer": "Texto más largo"
+  }
+}

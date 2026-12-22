@@ -1,0 +1,50 @@
+{
+  "question": "Peut-on apprendre trop exactement ?",
+  "code": [
+    "Comparer l’exercice et le test"
+  ],
+  "chapters": [
+    "Deux apprentis",
+    "Puis arrivent d’autres pizzas",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Leo et Mia apprennent combien de temps doit cuire une pizza. Pour l’exercice, il y a sept pizzas.",
+    "leo": "Leo retient tout de chaque pizza, même la rayure sur l’assiette.",
+    "mia": "Mia cherche une règle simple : une pizza plus grande cuit plus longtemps.",
+    "practice": "Sur les pizzas de l’exercice, Leo fait zéro faute. Mia se trompe d’environ une demi-minute.",
+    "fresh": "Mais sur de nouvelles pizzas, Leo se trompe de presque 2 minutes. Mia reste tout près : une demi-minute.",
+    "curve": "Ici, tu vois pourquoi. La ligne de Leo se tord pour toucher chaque point. Les nouveaux sont plus près de la ligne calme de Mia.",
+    "name": "Ça s’appelle l’overfitting : apprendre les exemples trop exactement, même leurs petits hasards.",
+    "under": "Le contraire, c’est l’underfitting : une règle trop simple. « Chaque pizza : 7 minutes. »",
+    "notice": "Comment le remarquer ? L’overfitting, c’est bon à l’exercice et mauvais au test.",
+    "fix": "Qu’est-ce qui aide ? Des exemples plus nombreux et variés, un modèle plus simple, ou arrêter l’entraînement plus tôt.",
+    "limit": "Un humain se fatigue de tout retenir. Un grand modèle, non. Teste-le donc toujours avec de nouveaux exemples.",
+    "recap": "Overfitting en une phrase : parfait avec les anciens exemples, perdu avec les nouveaux."
+  },
+  "words": {
+    "cm": "{n} cm",
+    "min": "{n} min",
+    "size": "Taille",
+    "time": "Minutes",
+    "scratch": "rayure",
+    "bigger": "Plus grand ?\nPlus long !",
+    "wrong": "erreur",
+    "practice": "Exercice",
+    "fresh": "Autres pizzas",
+    "test": "Test",
+    "dot": "exercice",
+    "newDot": "test",
+    "every": "Chaque pizza :\n7 minutes !",
+    "good": "Bonne règle",
+    "more": "Exemples en plus",
+    "simple": "Modèle plus simple",
+    "stop": "S’arrêter tôt",
+    "room": "Place pour chaque exemple",
+    "tired": "Pfff…",
+    "big": "Grand modèle",
+    "all": "Je sais\ntout !",
+    "huh": "Hein ?"
+  }
+}

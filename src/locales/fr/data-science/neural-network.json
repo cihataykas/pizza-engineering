@@ -1,0 +1,55 @@
+{
+  "question": "Comment de simples chefs résolvent-ils un truc difficile ?",
+  "code": [
+    "Le même petit réseau dans PyTorch"
+  ],
+  "chapters": [
+    "C’est une pizza ?",
+    "Des rangées de chefs",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Est-ce la photo d’une pizza ? Tu le vois tout de suite. Mais comment fais-tu ?",
+    "dots": "Pour un ordinateur, une photo, ce sont juste des petits points. Un seul chef est perdu ici.",
+    "first": "Il faut donc plus de chefs. La première rangée remarque de petites choses : une courbe, une tache rouge, du jaune.",
+    "middle": "La rangée suivante les assemble : un cercle, une tranche de tomate, du fromage fondu.",
+    "last": "Le dernier chef les écoute et dit : pizza, j’en suis sûr à 92 % !",
+    "add": "Ici, personne n’est un génie. Chaque chef additionne ce qu’il entend, et certaines voix sont plus fortes.",
+    "wrong": "Au début, ils étaient mauvais. Un ballon rouge ? Pizza à 86 % ! Après chaque erreur, on a changé un peu les voix.",
+    "name": "C’est un neural network. Chaque chef est un neuron, le volume d’une voix est un weight, et chaque rangée est un layer.",
+    "deep": "Avec beaucoup de layers, c’est du deep learning. Et la gradient descent dit comment changer chaque weight.",
+    "clues": "On a donné à chaque chef un travail clair. De vrais layers trouvent leurs propres indices, souvent durs à nommer.",
+    "brain": "L’idée vient du cerveau, mais ce n’est pas un cerveau. Il te faut quelques pizzas, à lui souvent des milliers.",
+    "recap": "Neural network en une phrase : plein d’assistants simples, rangée après rangée, résolvent un truc difficile."
+  },
+  "words": {
+    "pizza": "Pizza !",
+    "how": "Comment ?",
+    "lost": "Aucune idée…",
+    "clues": [
+      "courbe",
+      "rouge",
+      "jaune"
+    ],
+    "parts": [
+      "cercle",
+      "tomate",
+      "fromage"
+    ],
+    "sign": "pizza ?",
+    "sure": "Pizza ?",
+    "voice": "Volume",
+    "practice": "Après exercice",
+    "cook": "chef",
+    "loud": "volume",
+    "row": "rangée",
+    "you": "Toi",
+    "it": "Network",
+    "few": "très peu",
+    "many": "milliers",
+    "less": "de mieux en mieux",
+    "dots": "rouge, vert, bleu",
+    "clue": "Indice {n}"
+  }
+}

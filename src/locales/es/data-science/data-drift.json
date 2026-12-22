@@ -1,0 +1,54 @@
+{
+  "question": "¿Por qué empeoró un buen cálculo?",
+  "code": [
+    "Vigila los fallos y cambia con cuidado"
+  ],
+  "chapters": [
+    "Un buen cálculo se estropea",
+    "Vigila y repara",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Un modelo calcula cuánta masa necesitamos: 30 kilos al día. Todo el verano acierta casi perfecto.",
+    "school": "Luego abren una escuela al lado. A mediodía, muchos niños quieren pizzas pequeñas.",
+    "out": "Ahora la masa se acaba demasiado pronto. Nadie tocó el modelo, pero su cálculo empeoró.",
+    "watch": "Así que cada semana anotamos el fallo: 4 kilos, 8, 11. ¿Más de 5 dos veces seguidas? Suena una campana.",
+    "train": "Juntamos semanas nuevas, ya con la escuela, y entrenamos el modelo otra vez.",
+    "test": "Primero, una prueba con una semana que nunca vio. El modelo viejo falla por 11, y el nuevo, por 1. ¡Cambio!",
+    "name": "Esto se llama data drift. El modelo siguió igual, pero el mundo cambió.",
+    "real": "Les pasa a muchos modelos. El spam inventa trucos nuevos, y la gente compra cosas nuevas.",
+    "unseen": "Nosotros vemos la escuela por la ventana. Una computadora solo ve números que se mueven despacio.",
+    "rain": "Y no toda mala semana es drift. Puede ser una semana de lluvia, y luego todo va bien.",
+    "broken": "Así que no vuelvas a entrenar a ciegas. Si la balanza está rota, el modelo aprende tonterías.",
+    "recap": "Data drift en una frase: el mundo cambia, así que un modelo necesita cuidados, igual que un horno."
+  },
+  "words": {
+    "kilos": "{n} kg",
+    "perfect": "¡Justo!",
+    "school": "Escuela",
+    "gone": "¿Ya no hay?",
+    "hungry": "¿Y para mí?",
+    "needed": "necesaria",
+    "guess": "cálculo",
+    "week": "Semana {n}",
+    "weeks": "Semana",
+    "miss": "Fallo",
+    "limit": "Límite: {n} kg",
+    "twice": "¡Dos seguidas!",
+    "old": "Viejo",
+    "fresh": "Nuevo",
+    "same": "modelo: igual",
+    "changed": "mundo: nuevo",
+    "caught": "spam",
+    "trick": "truco nuevo",
+    "before": "año pasado",
+    "now": "este año",
+    "see": "¡Escuela!",
+    "numbers": "Solo números",
+    "rain": "Solo es lluvia",
+    "nothing": "No suena",
+    "broken": "Balanza rota",
+    "learned": "aprende"
+  }
+}

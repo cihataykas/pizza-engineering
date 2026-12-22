@@ -1,0 +1,62 @@
+{
+  "question": "Quanto cabe no balcão?",
+  "code": [
+    "O que vai para o balcão?"
+  ],
+  "chapters": [
+    "Uma noite comprida",
+    "Guarde o que importa",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Ada diz ao robô: a minha é sem nozes, por favor! O robô põe um bilhete no balcão.",
+    "fill": "A noite continua. Cada pedido novo é mais um papel no balcão.",
+    "fall": "Só cabem seis papéis. Quando chega um novo, o mais antigo cai.",
+    "oops": "Ada pede de novo, e o robô põe nozes! Ele só sabe o que está no balcão.",
+    "short": "Um jeito: transformar os papéis antigos num resumo curto. “Sem nozes” continua lá.",
+    "fetch": "Outro jeito: guardar os papéis antigos numa gaveta e trazer de volta só o que você precisa.",
+    "name": "O balcão é a context window: todo o texto que um modelo consegue ver de uma vez, junto com a própria resposta.",
+    "memory": "Entre uma visita e outra, ele não lembra de nada. O app tem que pôr os papéis de volta no balcão toda vez.",
+    "tokens": "Na vida real, a gente conta tokens, não papéis. Se vierem demais, o app precisa tirar alguns, senão dá erro.",
+    "bigger": "Um balcão maior ajuda, mas custa mais. E mesmo assim o robô pode não ver um papel lá no meio.",
+    "recap": "Context window em uma frase: o que não está no balcão, o modelo não sabe."
+  },
+  "words": {
+    "notes": [
+      "Ada:\nsem nozes",
+      "Leo:\nazeitona",
+      "Mia:\n2 pizzas",
+      "Efe:\nsuco",
+      "Ben:\nmanjericão",
+      "Zoe:\n1 grande",
+      "Can:\nqueijo",
+      "Ali:\nviagem"
+    ],
+    "ask": "Sem nozes,\nviu?",
+    "said": "Eu falei\nsem nozes!",
+    "again": "Uma pizza,\npor favor!",
+    "who": "Quem é\nvocê?",
+    "counter": "No balcão",
+    "floor": "No chão",
+    "summary": "Resumo:\nsem nozes",
+    "short": "Resumo",
+    "drawer": "Na gaveta",
+    "rules": "Regras",
+    "notesWord": "Papéis",
+    "question": "Pergunta",
+    "answer": "Resposta",
+    "visit": "Visita",
+    "app": "App",
+    "nothing": "nada",
+    "window": "Janela",
+    "drop": "O app tira os mais antigos",
+    "error": "Erro: longo demais",
+    "cost": "Custo",
+    "seen": "Visto",
+    "knows": "o modelo sabe",
+    "unknown": "o modelo não sabe",
+    "on": "No balcão",
+    "off": "Fora do balcão"
+  }
+}

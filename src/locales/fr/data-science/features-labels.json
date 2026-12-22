@@ -1,0 +1,56 @@
+{
+  "question": "Comment apprendre à voir ce qui est prêt ?",
+  "code": [
+    "Des indices et des réponses, puis un modèle"
+  ],
+  "chapters": [
+    "C’est prêt ?",
+    "Des photos avec réponses",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Un nouvel apprenti est devant le four. Cette pizza est-elle prête ? Difficile à dire.",
+    "rule": "Le chef le voit, tout simplement, mais ne sait pas bien l’expliquer. Alors, comment l’apprendre ?",
+    "photo": "On prend des photos d’anciennes pizzas. Devant, il y a des indices : la croûte, les minutes, les bulles.",
+    "back": "Au dos, le chef écrit la bonne réponse : prête ou pas prête.",
+    "guess": "L’apprenti étudie plein de photos. Puis une nouvelle pizza arrive, sans réponse. 9 minutes, dorée : prête !",
+    "name": "Les indices s’appellent des features. La bonne réponse s’appelle le label.",
+    "supervised": "Apprendre avec des exemples et leurs réponses, c’est le supervised learning. Un ordinateur peut en utiliser des milliers.",
+    "plate": "Un indice inutile peut le tromper. Si chaque pizza prête est sur un plat bleu, il croit peut-être que bleu veut dire prête.",
+    "wrong": "Avec de faux labels, il apprend des choses fausses. Marque une seule pizza crue comme prête, et toute la règle bouge.",
+    "blind": "Et il ne connaît que les indices que tu lui donnes. Personne n’a noté que le four est très chaud aujourd’hui.",
+    "recap": "Features et labels en une phrase : montre les indices et les réponses, et laisse-le trouver la règle."
+  },
+  "words": {
+    "trainee": "Apprenti",
+    "now": "Et là… ?",
+    "see": "Ça se\nvoit !",
+    "ready": "prête",
+    "not": "pas prête",
+    "rule": "La règle",
+    "often": "pas toujours",
+    "crust": "Croûte",
+    "minutes": "Minutes",
+    "bubbles": "Bulles",
+    "answer": "Réponse",
+    "pale": "pâle",
+    "golden": "dorée",
+    "min": "{n} min",
+    "say": "Prête !",
+    "examples": "Exemples",
+    "rows": "avec réponses",
+    "model": "Modèle",
+    "learning": "Apprendre",
+    "fresh": "Autre pizza",
+    "heat": "Chaleur",
+    "blue": "plat bleu",
+    "practice": "Photos",
+    "raw": "crue",
+    "right": "{n} sur {all}",
+    "from": "Prête après {n} min",
+    "clues": "Indices",
+    "answers": "Réponses",
+    "burnt": "brûlée !"
+  }
+}

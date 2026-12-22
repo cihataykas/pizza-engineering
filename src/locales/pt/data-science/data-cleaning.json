@@ -1,0 +1,62 @@
+{
+  "question": "Dá para confiar nestas comandas?",
+  "code": [
+    "Limpe as comandas, guarde as originais"
+  ],
+  "chapters": [
+    "Uma pilha de comandas",
+    "Uma por uma",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Quantas pizzas a gente vendeu no mês passado? A resposta está nestas comandas.",
+    "count": "A gente soma tudo: 309 pizzas, em só oito comandas? Não pode estar certo.",
+    "twice": "Então a gente confere uma por uma. A comanda número 2 aparece duas vezes. A gente tira a cópia.",
+    "spelling": "Estas três são a mesma pizza, mas o nome está escrito de três jeitos. A gente deixa um só.",
+    "strange": "300 pizzas numa comanda só? A gente não chuta. Pergunta ao garçom, e eram só 3.",
+    "missing": "Um número não dá para ler, e falta uma data. A gente marca como desconhecido. Inventar, nunca.",
+    "name": "Isso se chama data cleaning. Agora são 11 pizzas, mais uma comanda que não dá para ler.",
+    "log": "A gente anota cada mudança e guarda as comandas antigas. Assim qualquer um pode conferir.",
+    "computer": "Um computador acha cópias e buracos em milhões de linhas. Mas quem decide o que é erro são as pessoas.",
+    "party": "Um número estranho nem sempre é um erro. Vai ver teve mesmo uma festa enorme!",
+    "work": "E dados reais são bem mais bagunçados que oito comandas. Limpar costuma ser boa parte do trabalho.",
+    "recap": "Data cleaning em uma frase: olhe bem os seus dados antes de confiar neles."
+  },
+  "words": {
+    "no": "Nº",
+    "amount": "Quantas",
+    "day": "Dia",
+    "pizzas": "Pizzas",
+    "slips": "8 pedidos",
+    "howMany": "Quantas\nsão?",
+    "never": "Tudo isso?",
+    "ask": "300?",
+    "was": "Eram só 3!",
+    "before": "Antes",
+    "after": "Depois",
+    "logCopy": "cópia retirada",
+    "logName": "nome: Napoli",
+    "logAsk": "300 → 3, conferido",
+    "logCount": "número ilegível",
+    "logDay": "dia desconhecido",
+    "changes": "Mudanças",
+    "old": "Originais",
+    "rows": "{n} linhas",
+    "finds": "acha",
+    "decides": "decide",
+    "computer": "Computador",
+    "person": "Pessoa",
+    "twice": "repetido",
+    "gap": "vazio",
+    "huge": "enorme",
+    "order": "300 pizzas,\npor favor!",
+    "mistake": "um erro",
+    "party": "uma festa",
+    "askFirst": "perguntar",
+    "cleaning": "Limpeza",
+    "adding": "Soma",
+    "phew": "Ufa…",
+    "good": "Agora eu\nconfio!"
+  }
+}

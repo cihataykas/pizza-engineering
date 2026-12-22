@@ -1,0 +1,63 @@
+{
+  "question": "Como ele sabe a próxima palavra?",
+  "code": [
+    "Uma palavra de cada vez"
+  ],
+  "chapters": [
+    "O chef robô",
+    "O que vem depois?",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Nosso novo chef robô completa as suas frases. Coloque a pizza… no forno!",
+    "how": "Ninguém contou essa resposta para ele. Então como ele sabe a próxima palavra?",
+    "read": "Primeiro ele leu milhões de receitas. E aprendeu quais palavras costumam vir depois de quais.",
+    "chance": "Agora ele dá uma chance a cada palavra que conhece. “No forno” ganha 78%, “na caixa” só 14%.",
+    "pick": "Depois ele escolhe uma. Em geral uma bem provável, mas não toda vez.",
+    "again": "Agora a frase ficou maior, e ele faz tudo de novo. Uma palavra, depois mais uma.",
+    "name": "Isso é um LLM, um large language model: um modelo de linguagem enorme. Dentro dele tem bilhões de números.",
+    "train": "No treino, ele tenta adivinhar a próxima palavra sem parar. Cada erro muda um pouquinho os números.",
+    "inside": "Então ele não procura a resposta num livro. Ele calcula a resposta com esses números.",
+    "likely": "Mas provável não é o mesmo que verdade. A maioria dos clientes quer Margherita. Ada não quer.",
+    "taste": "E um chef de verdade já provou pizza. Nosso robô só leu sobre ela.",
+    "recap": "LLM em uma frase: ele adivinha o próximo pedaço de texto, de novo e de novo."
+  },
+  "words": {
+    "start": "Coloque a pizza",
+    "next": [
+      "no forno",
+      "na caixa",
+      "na mesa",
+      "por",
+      "e",
+      "já",
+      "dez",
+      "cinco",
+      "vinte",
+      "minutos.",
+      "segundos.",
+      "horas."
+    ],
+    "others": "as outras",
+    "tries": "10 vezes",
+    "nobody": "Ninguém contou",
+    "full": "Large language model",
+    "round": "Rodada",
+    "right": "palavra certa",
+    "book": "Receitas",
+    "numbers": "Números",
+    "mine": "Minha pizza\nfavorita é…",
+    "guess": "Margherita!",
+    "no": "Não, Funghi!",
+    "likely": "provável",
+    "truth": "verdade",
+    "cook": "Chef",
+    "robot": "Robô",
+    "tasted": "cheira, prova, queima o dedo",
+    "read": "lê palavras",
+    "chances": "Chances",
+    "pick": "Escolher uma",
+    "longer": "Texto mais longo"
+  }
+}

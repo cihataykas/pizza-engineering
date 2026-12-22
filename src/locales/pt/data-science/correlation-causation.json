@@ -1,0 +1,58 @@
+{
+  "question": "Sorvete faz vender pizza?",
+  "code": [
+    "O quanto duas coisas andam juntas?"
+  ],
+  "chapters": [
+    "Duas coisas sobem",
+    "Um caminhão de sorvete",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Toda noite a gente anota quantos sorvetes e quantas pizzas vendeu.",
+    "dots": "Cada ponto é uma noite. Nos dias com mais sorvete, a gente também vende mais pizza.",
+    "idea": "Então o dono pensa: se eu vender mais sorvete, vou vender mais pizza!",
+    "truck": "Chega um caminhão cheio de sorvete, quase de graça. Mas o dia está frio.",
+    "nothing": "O sorvete acaba, mas quase não sai pizza. O plano não funcionou.",
+    "hidden": "O que a gente não viu? O clima! Em noites quentes, mais gente sai de casa e compra os dois.",
+    "name": "Duas coisas que mudam juntas: isso é correlation. Uma coisa que faz a outra acontecer: isso é causation.",
+    "computer": "Um computador acha correlations em milhões de números. Mas os números sozinhos não dizem o porquê.",
+    "test": "Para descobrir, mude uma coisa de propósito, deixe o resto igual e compare.",
+    "useful": "Correlation ainda é útil. Vendeu 30 sorvetes? Então espere umas 45 pizzas.",
+    "reasons": "Mas a vida real tem muitas causas ao mesmo tempo, e algumas ficam escondidas. Às vezes é puro acaso.",
+    "recap": "Correlation e causation em uma frase: subir junto não prova que uma coisa causa a outra."
+  },
+  "words": {
+    "ice": "Sorvete",
+    "pizza": "Pizza",
+    "icesSold": "Sorvetes vendidos",
+    "pizzasSold": "Pizzas vendidas",
+    "evening": "Noite {n}",
+    "sellMore": "Mais\nsorvete!",
+    "free": "Quase grátis!",
+    "brr": "Brrr!",
+    "hoped": "esperado",
+    "real": "real",
+    "why": "Mas por quê?",
+    "cold": "Noite fria",
+    "warm": "Noite quente",
+    "together": "sobem juntos",
+    "leads": "faz acontecer",
+    "guests": "Mais clientes",
+    "withIce": "Com sorvete",
+    "without": "Sem sorvete",
+    "same": "a mesma noite",
+    "almost": "quase igual",
+    "computer": "Computador",
+    "moves": "O que anda junto?",
+    "reason": "Por quê?",
+    "expect": "espere",
+    "roughly": "umas {n}",
+    "weather": "Clima",
+    "holiday": "Feriado",
+    "match": "Futebol",
+    "luck": "Acaso",
+    "hidden": "Oculto"
+  }
+}

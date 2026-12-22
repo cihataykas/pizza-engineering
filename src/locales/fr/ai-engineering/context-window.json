@@ -1,0 +1,62 @@
+{
+  "question": "Qu’est-ce qui tient sur le comptoir ?",
+  "code": [
+    "Que met-on sur le comptoir ?"
+  ],
+  "chapters": [
+    "Une longue soirée",
+    "Garde l’important",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Ada dit au robot : pas de noix pour moi, s’il te plaît ! Le robot pose une note sur le comptoir.",
+    "fill": "La soirée avance. Chaque nouvelle commande, c’est un papier de plus sur le comptoir.",
+    "fall": "Il n’y a de la place que pour six papiers. Quand un nouveau arrive, le plus ancien tombe.",
+    "oops": "Ada commande encore, et le robot met des noix ! Il ne connaît que ce qui est sur le comptoir.",
+    "short": "Une solution : résumer les vieux papiers en un seul, tout court. « Sans noix » reste dessus.",
+    "fetch": "Une autre : garder les vieux papiers dans un tiroir, et ne ressortir que celui qu’il te faut.",
+    "name": "Le comptoir, c’est la context window : tout le texte qu’un modèle peut voir d’un coup, sa réponse comprise.",
+    "memory": "Entre deux visites, il n’a aucune mémoire. L’appli doit reposer les notes sur le comptoir à chaque fois.",
+    "tokens": "Une vraie context window se compte en tokens, pas en papiers. S’il y en a trop, l’appli doit en enlever, sinon c’est l’erreur.",
+    "bigger": "Un comptoir plus grand aide, mais il coûte plus cher. Et le robot peut quand même rater un papier au milieu.",
+    "recap": "Context window en une phrase : ce qui n’est pas sur le comptoir, le modèle ne le sait pas."
+  },
+  "words": {
+    "notes": [
+      "Ada :\nsans noix",
+      "Leo :\nolives",
+      "Mia :\n2 pizzas",
+      "Efe :\ncola",
+      "Ben :\nbasilic",
+      "Zoe :\n1 grande",
+      "Can :\nfromage",
+      "Ali :\n1 menu"
+    ],
+    "ask": "Sans noix,\nmerci !",
+    "said": "J’avais dit\nsans noix !",
+    "again": "Une pizza,\nmerci !",
+    "who": "Vous êtes\nqui ?",
+    "counter": "Sur le comptoir",
+    "floor": "Par terre",
+    "summary": "Résumé :\nsans noix",
+    "short": "Résumé",
+    "drawer": "Dans le tiroir",
+    "rules": "Règles",
+    "notesWord": "Notes",
+    "question": "Question",
+    "answer": "Réponse",
+    "visit": "Visite",
+    "app": "Appli",
+    "nothing": "rien",
+    "window": "Fenêtre",
+    "drop": "L’appli enlève les anciens",
+    "error": "Erreur : trop long",
+    "cost": "Coût",
+    "seen": "Vu",
+    "knows": "le modèle le sait",
+    "unknown": "le modèle ne le sait pas",
+    "on": "Sur le comptoir",
+    "off": "Pas dessus"
+  }
+}

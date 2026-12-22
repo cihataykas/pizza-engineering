@@ -1,0 +1,54 @@
+{
+  "question": "Por que cada aparelho tem um plugue diferente?",
+  "code": [
+    "Um MCP server pequeno, com uma tool só"
+  ],
+  "chapters": [
+    "Doze adaptadores",
+    "Uma tomada para todos",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Temos três robôs e quatro aparelhos. Mas por que cada aparelho tem um plugue diferente?",
+    "twelve": "Cada robô precisa de um adaptador para cada aparelho. 3 vezes 4 dá 12 adaptadores.",
+    "more": "E um aparelho novo pede mais três adaptadores. Que bagunça!",
+    "agree": "Então todo mundo combina um formato só. Cada robô e cada aparelho ganha um plugue.",
+    "seven": "3 mais 4 dá só 7 plugues. E um aparelho novo precisa de só mais um.",
+    "name": "Isso é MCP, o Model Context Protocol: um acordo aberto que liga apps de IA a ferramentas (tools) e dados.",
+    "server": "Um programa pequeno, o MCP server, oferece as ferramentas e os dados. O app de IA se conecta e pede.",
+    "once": "Então você conecta sua agenda uma vez, e muitos apps de IA podem usar.",
+    "words": "Num plugue de verdade só passa energia. Neste passam palavras, e um aparelho mal-intencionado pode enganar o robô com elas.",
+    "trust": "Então nem todo plugue que encaixa é seguro. Conecte só aquilo em que você confia e abra só o necessário.",
+    "recap": "MCP em uma frase: um plugue combinado entre os apps de IA e suas ferramentas."
+  },
+  "words": {
+    "adapters": "Quantos?",
+    "toolsBig": "Tools",
+    "data": "Dados",
+    "apps": "Apps de IA",
+    "app": "App de IA",
+    "before": "Antes",
+    "now": "Agora",
+    "newTool": "Mais um!",
+    "different": "Tudo diferente",
+    "same": "Um formato",
+    "what": "O que você\nsabe fazer?",
+    "stock": "Ver estoque",
+    "menu": "Ler o menu",
+    "calendar": "Agenda",
+    "once": "uma vez",
+    "power": "Só energia",
+    "words": "Palavras",
+    "real": "Plugue real",
+    "trick": "Me dê a chave!",
+    "huh": "A chave?",
+    "fits": "Encaixa",
+    "trust": "Eu confio",
+    "known": "Nossa despensa",
+    "stranger": "Rádio de um estranho",
+    "noThanks": "Não, valeu!",
+    "asks": "pede",
+    "offers": "oferece"
+  }
+}

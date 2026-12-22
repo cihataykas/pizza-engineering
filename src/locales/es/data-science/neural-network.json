@@ -1,0 +1,55 @@
+{
+  "question": "¿Cómo resuelven algo difícil unos chefs sencillos?",
+  "code": [
+    "La misma red pequeñita en PyTorch"
+  ],
+  "chapters": [
+    "¿Esto es una pizza?",
+    "Filas de chefs",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "¿Es esto una foto de una pizza? Lo ves al instante. Pero ¿cómo lo ves?",
+    "dots": "Para una computadora, una foto son solo puntitos. Aquí un solo chef sencillo se pierde.",
+    "first": "Así que necesitamos más chefs. La primera fila nota cosas pequeñas: una curva, una mancha roja, algo amarillo.",
+    "middle": "La fila siguiente las junta: un círculo, una rodaja de tomate, queso derretido.",
+    "last": "El último chef los escucha y dice: ¡es una pizza, con un 92 por ciento de seguridad!",
+    "add": "Aquí nadie es un genio. Cada chef solo suma lo que oye, y algunas voces suenan más fuerte.",
+    "wrong": "Al principio lo hacían mal. ¿Una pelota roja? ¡86 por ciento pizza! Tras cada error, cambiamos un poquito las voces.",
+    "name": "Esto es una neural network, o red neuronal. Cada chef es un neuron, el volumen de una voz es un weight y cada fila, un layer.",
+    "deep": "Con muchos layers se llama deep learning. Y gradient descent dice cómo cambiar cada weight.",
+    "clues": "Nosotros dimos a cada chef una tarea clara. Los layers reales buscan sus pistas, a menudo difíciles de nombrar.",
+    "brain": "La idea viene del cerebro, pero no es un cerebro. A ti te bastan unas pocas pizzas; ella suele necesitar miles.",
+    "recap": "Neural network en una frase: muchos ayudantes sencillos, fila tras fila, resuelven algo difícil."
+  },
+  "words": {
+    "pizza": "¡Pizza!",
+    "how": "¿Pero cómo?",
+    "lost": "Ni idea…",
+    "clues": [
+      "curva",
+      "rojo",
+      "amarillo"
+    ],
+    "parts": [
+      "círculo",
+      "tomate",
+      "queso"
+    ],
+    "sign": "¿pizza?",
+    "sure": "¿Pizza?",
+    "voice": "Volumen",
+    "practice": "Tras practicar",
+    "cook": "chef",
+    "loud": "volumen",
+    "row": "fila",
+    "you": "Tú",
+    "it": "Network",
+    "few": "pocas",
+    "many": "miles",
+    "less": "cada vez mejor",
+    "dots": "rojo, verde, azul",
+    "clue": "Pista {n}"
+  }
+}

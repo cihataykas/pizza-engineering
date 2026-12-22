@@ -1,0 +1,62 @@
+{
+  "question": "¿Podemos confiar en estas notas?",
+  "code": [
+    "Limpia las notas y guarda las originales"
+  ],
+  "chapters": [
+    "Un montón de notas",
+    "Una por una",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "¿Cuántas pizzas vendimos el mes pasado? La respuesta está en estas notas de pedido.",
+    "count": "Las sumamos todas: 309 pizzas, ¿y con solo ocho notas? Eso no puede ser.",
+    "twice": "Así que las revisamos una por una. La nota número 2 está dos veces. Quitamos la copia.",
+    "spelling": "Estas tres son la misma pizza, pero el nombre está escrito de tres maneras. Dejamos una sola.",
+    "strange": "¿300 pizzas en una nota? No adivinamos. Le preguntamos a la camarera, y eran solo 3.",
+    "missing": "Un número no se puede leer y falta una fecha. Los marcamos como desconocidos. Nunca nos los inventamos.",
+    "name": "Esto se llama data cleaning. Ahora contamos 11 pizzas, más una nota que no se lee.",
+    "log": "Anotamos cada cambio y guardamos las notas viejas. Así cualquiera puede revisar el trabajo.",
+    "computer": "Una computadora encuentra copias y huecos en millones de filas. Pero qué es un error lo deciden las personas.",
+    "party": "Un número raro no siempre es un error. ¡A lo mejor hubo una fiesta enorme!",
+    "work": "Y los datos reales son mucho más desordenados que ocho notas. Limpiarlos suele ser gran parte del trabajo.",
+    "recap": "Data cleaning en una frase: mira bien tus datos antes de confiar en ellos."
+  },
+  "words": {
+    "no": "Nota",
+    "amount": "Cantidad",
+    "day": "Día",
+    "pizzas": "Pizzas",
+    "slips": "8 notas",
+    "howMany": "¿Y el\ntotal?",
+    "never": "¿Tantas?",
+    "ask": "¿300?",
+    "was": "¡Eran\n3!",
+    "before": "Antes",
+    "after": "Después",
+    "logCopy": "copia apartada",
+    "logName": "nombre: Napoli",
+    "logAsk": "300 → 3, preguntado",
+    "logCount": "sin cantidad",
+    "logDay": "sin día",
+    "changes": "Cambios",
+    "old": "Notas viejas",
+    "rows": "{n} filas",
+    "finds": "detecta",
+    "decides": "decide",
+    "computer": "Computadora",
+    "person": "Persona",
+    "twice": "repetida",
+    "gap": "vacía",
+    "huge": "muy grande",
+    "order": "¡300 pizzas,\npor favor!",
+    "mistake": "¿error",
+    "party": "¿fiesta",
+    "askFirst": "Pregunta",
+    "cleaning": "Limpiar",
+    "adding": "Sumar",
+    "phew": "¡Uf!",
+    "good": "¡Ahora sí\nconfío!"
+  }
+}

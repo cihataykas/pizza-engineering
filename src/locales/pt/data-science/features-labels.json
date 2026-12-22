@@ -1,0 +1,56 @@
+{
+  "question": "Como um aprendiz descobre o que está pronto?",
+  "code": [
+    "Entram pistas e respostas, sai um modelo"
+  ],
+  "chapters": [
+    "Está pronta?",
+    "Fotos com respostas",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Um aprendiz novo está na frente do forno. Esta pizza está pronta? Difícil dizer.",
+    "rule": "O chef bate o olho e sabe, mas não consegue explicar direito. Então como o aprendiz vai aprender?",
+    "photo": "A gente tira fotos de pizzas antigas. Na frente ficam as pistas: a borda, os minutos, as bolhas.",
+    "back": "Atrás, o chef escreve a resposta certa: pronta ou não pronta.",
+    "guess": "O aprendiz estuda muitas fotos. Aí chega uma pizza nova, sem resposta. 9 minutos, dourada: pronta!",
+    "name": "As pistas se chamam features. A resposta certa se chama label.",
+    "supervised": "Aprender com exemplos que têm resposta é supervised learning. Um computador pode usar milhares deles.",
+    "plate": "Uma pista inútil pode enganar. Se toda pizza pronta estava num prato azul, ele pode achar que azul quer dizer pronta.",
+    "wrong": "Labels errados ensinam coisas erradas. Marque uma pizza crua como pronta, e a regra inteira muda de lugar.",
+    "blind": "E ele só conhece as pistas que você dá. Ninguém anotou que hoje o forno está mais quente que o normal.",
+    "recap": "Features e labels em uma frase: mostre as pistas e as respostas, e deixe que ele ache a regra."
+  },
+  "words": {
+    "trainee": "Aprendiz",
+    "now": "Agora…?",
+    "see": "É só\nolhar!",
+    "ready": "pronta",
+    "not": "não pronta",
+    "rule": "A regra",
+    "often": "nem sempre",
+    "crust": "Borda",
+    "minutes": "Minutos",
+    "bubbles": "Bolhas",
+    "answer": "Resposta",
+    "pale": "clara",
+    "golden": "dourada",
+    "min": "{n} min",
+    "say": "Pronta!",
+    "examples": "Exemplos",
+    "rows": "com respostas",
+    "model": "Modelo",
+    "learning": "Aprender",
+    "fresh": "Pizza nova",
+    "heat": "Calor hoje",
+    "blue": "prato azul",
+    "practice": "Fotos",
+    "raw": "crua",
+    "right": "{n} de {all}",
+    "from": "Pronta a partir de {n} min",
+    "clues": "Pistas",
+    "answers": "Respostas",
+    "burnt": "queimou!"
+  }
+}

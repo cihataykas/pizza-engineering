@@ -1,0 +1,63 @@
+{
+  "question": "Woher weiß er das nächste Wort?",
+  "code": [
+    "Ein Wort nach dem anderen"
+  ],
+  "chapters": [
+    "Der Roboterkoch",
+    "Was kommt als Nächstes?",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Unser neuer Roboterkoch beendet deine Sätze. Schieb die Pizza in den … Ofen!",
+    "how": "Diese Antwort hat ihm keiner verraten. Woher weiß er also das nächste Wort?",
+    "read": "Zuerst hat er Millionen Rezepte gelesen. Dabei hat er gelernt, welche Wörter oft aufeinander folgen.",
+    "chance": "Jetzt gibt er jedem Wort, das er kennt, eine Chance. Ofen bekommt 78 Prozent, Karton nur 14.",
+    "pick": "Dann sucht er eins aus. Meistens ein wahrscheinliches, aber nicht jedes Mal.",
+    "again": "Jetzt ist der Satz länger, und alles geht von vorn los. Ein Wort, und dann noch eins.",
+    "name": "Das ist ein LLM, ein Large Language Model, also ein großes Sprachmodell. In ihm stecken Milliarden Zahlen.",
+    "train": "Im Training rät es immer wieder das nächste Wort. Jeder Fehler verändert die Zahlen ein kleines bisschen.",
+    "inside": "Es schlägt die Antwort also nicht in einem Buch nach. Es rechnet sie mit diesen Zahlen aus.",
+    "likely": "Aber wahrscheinlich heißt nicht wahr. Die meisten Gäste wollen eine Margherita. Ada nicht.",
+    "taste": "Und ein echter Koch hat schon mal Pizza probiert. Unser Roboter hat nur davon gelesen.",
+    "recap": "LLM in einem Satz: Es errät das nächste Stück Text, immer und immer wieder."
+  },
+  "words": {
+    "start": "Schieb die Pizza in den",
+    "next": [
+      "Ofen",
+      "Karton",
+      "Schrank",
+      "und",
+      "für",
+      "zum",
+      "warte",
+      "hol",
+      "iss",
+      "kurz.",
+      "hier.",
+      "lange."
+    ],
+    "others": "alle anderen",
+    "tries": "10 Versuche",
+    "nobody": "Keiner sagte es",
+    "full": "Large Language Model",
+    "round": "Versuch",
+    "right": "richtiges Wort",
+    "book": "Rezeptbuch",
+    "numbers": "Zahlen",
+    "mine": "Meine liebste\nPizza ist …",
+    "guess": "Margherita!",
+    "no": "Nein, Funghi!",
+    "likely": "vermutet",
+    "truth": "wahr",
+    "cook": "Koch",
+    "robot": "Roboter",
+    "tasted": "riecht, schmeckt, verbrennt sich",
+    "read": "liest Wörter",
+    "chances": "Chancen",
+    "pick": "Eins wählen",
+    "longer": "Längerer Text"
+  }
+}
