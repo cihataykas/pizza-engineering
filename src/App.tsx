@@ -88,6 +88,7 @@ export function App({ startLang, start }: { startLang: Lang; start: string }) {
           entry={entry}
           lang={lang}
           autoplay={moved}
+          next={next}
           onPrevious={previous && onPrevious}
           onNext={next && onNext}
         />

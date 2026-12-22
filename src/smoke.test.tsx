@@ -11,6 +11,7 @@ import { catalog, playlist } from './episodes/catalog'
 import { categoryIcons, icons } from './nav/icons'
 import { makePages } from './pages'
 import voice from './player/voice.json'
+import { sound } from './sound/kit'
 
 // A busy computer is no reason to fail.
 vi.setConfig({ testTimeout: 30_000 })
@@ -38,6 +39,15 @@ it('can draw every episode', () => {
   for (const { path, episode } of playlist) {
     const picture = renderToStaticMarkup(<svg><episode.Scene time={episode.script.duration / 2} lang="en" /></svg>)
     expect(picture, path).not.toMatch(/NaN|undefined|Infinity/)
+  }
+})
+
+it('has every sound effect inside its episode', () => {
+  for (const { path, episode } of playlist) {
+    for (const { at, name } of episode.sounds ?? []) {
+      expect(at >= 0 && at < episode.script.duration, `${path} ${name} ${at}`).toBe(true)
+      expect(sound(name).every(Number.isFinite), name).toBe(true)
+    }
   }
 })
 

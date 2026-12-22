@@ -82,6 +82,7 @@ src/episodes/   one folder per concept, plus the catalog
 src/locales/    the other eight languages, one file per episode
 src/nav/        the topic list and its icons
 src/player/     play, pause, seek, captions, voice
+src/sound/      the sound effects, made in code
 public/voice/   one English sound file per episode
 tools/voice/    makes those files from the scripts
 worker/         sends the sound files on Cloudflare

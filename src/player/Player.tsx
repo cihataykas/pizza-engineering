@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { count } from '../count'
 import { inLang, type Lang } from '../engine/language'
 import { activeAt, clamp } from '../engine/timeline'
@@ -8,30 +8,43 @@ import { highlight } from './highlight'
 import { Defs } from '../shop/Defs'
 import { STAGE } from '../shop/Kitchen'
 import { textUnits } from '../shop/measure'
+import { useEffects } from '../sound/useEffects'
 import { Icon } from './Icon'
+import { CARD, cardSounds, TitleCard } from './TitleCard'
 import { useClock } from './useClock'
 
 const SPEEDS = [0.75, 1, 1.25, 1.5]
+/** The code examples are hidden until they are good enough. */
+const SHOW_CODE = false as boolean
+/** How long the button for the next topic waits before it goes on by itself, in seconds. */
+const WAIT = 6
 const clockText = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`
 
 interface Props {
   entry: Entry
   lang: Lang
   autoplay: boolean
+  /** The topic after this one. */
+  next?: Entry
   onPrevious?: () => void
   onNext?: () => void
 }
 
-export function Player({ entry, lang, autoplay, onPrevious, onNext }: Props) {
+export function Player({ entry, lang, autoplay, next, onPrevious, onNext }: Props) {
   const { script, Scene, code } = entry.episode
   const t = ui[lang]
   const [sound, setSound] = useState(() => localStorage.getItem('sound') !== 'off')
   // The voice is English in every language. The captions are in the chosen one.
   const voice = sound ? `${import.meta.env.BASE_URL}voice/${entry.path}.mp3` : undefined
-  const clock = useClock(script.duration, { autoplay, voice })
-  const { time, playing, ended, toggle, skip, seek } = clock
+  const clock = useClock(script.duration, { autoplay, voice, lead: CARD })
+  const { playing, ended, toggle, skip, seek } = clock
+  const time = Math.max(0, clock.time)
+  const [effects, setEffects] = useState(() => localStorage.getItem('effects') !== 'off')
+  const sounds = useMemo(() => [...cardSounds, ...(entry.episode.sounds ?? [])], [entry])
+  // The narrator comes first: next to the voice, the effects are quieter.
+  useEffects(sounds, { time: clock.time, playing, speed: clock.speed, volume: effects ? (sound ? 0.55 : 0.9) : 0 })
   const frame = useRef<HTMLDivElement>(null)
-  const [full, setFull] = useState(false)
+  const [full, setFull] = useState(() => document.fullscreenElement !== null)
   // On a phone the full text would push the episode list far down the page.
   const [wide] = useState(() => matchMedia('(min-width: 901px)').matches)
   /** The moment under the mouse on the progress bar. */
@@ -52,11 +65,13 @@ export function Player({ entry, lang, autoplay, onPrevious, onNext }: Props) {
   }, [playing, ended, lang, entry])
 
   useEffect(() => {
-    if (ended && onNext) onNext()
+    if (!ended || !onNext) return
+    const timer = setTimeout(onNext, WAIT * 1000)
+    return () => clearTimeout(timer)
   }, [ended, onNext])
 
   useEffect(() => {
-    const onChange = () => setFull(document.fullscreenElement === frame.current)
+    const onChange = () => setFull(document.fullscreenElement !== null)
     document.addEventListener('fullscreenchange', onChange)
     return () => document.removeEventListener('fullscreenchange', onChange)
   }, [])
@@ -81,9 +96,15 @@ export function Player({ entry, lang, autoplay, onPrevious, onNext }: Props) {
     setSound(!sound)
   }
 
+  const toggleEffects = () => {
+    localStorage.setItem('effects', effects ? 'off' : 'on')
+    setEffects(!effects)
+  }
+
   const toggleFull = () => {
     if (document.fullscreenElement) void document.exitFullscreen()
-    else void frame.current?.requestFullscreen()
+    // Not the player itself: it is a new one for every topic, and full screen would end with it.
+    else void frame.current?.parentElement?.requestFullscreen()
   }
 
   return (
@@ -93,15 +114,30 @@ export function Player({ entry, lang, autoplay, onPrevious, onNext }: Props) {
           <svg viewBox={`0 0 ${STAGE.width} ${STAGE.height}`} role="img" aria-label={inLang(cue.text, lang)}>
             <Defs />
             <Scene time={time} lang={lang} />
+            {clock.time < 0 && <TitleCard time={clock.time + CARD} category={entry.category.title} title={entry.concept.title} />}
           </svg>
-          {!playing && time === 0 && (
+          {!playing && clock.time === -CARD && (
             <button className="big-play" aria-label={t.play}>
               <Icon name="play" />
             </button>
           )}
+          {ended && next && onNext && (
+            <button
+              className="up-next"
+              style={{ '--wait': `${WAIT}s` } as React.CSSProperties}
+              onClick={(event) => {
+                event.stopPropagation()
+                onNext()
+              }}
+            >
+              <Icon name="play" />
+              <span>{t.upNext}</span>
+              <b><bdi>{next.concept.title}</bdi></b>
+            </button>
+          )}
         </div>
 
-        <p className="caption" dir="auto">{inLang(cue.text, lang)}</p>
+        <p className="caption" dir="auto">{clock.time < 0 && playing ? '' : inLang(cue.text, lang)}</p>
 
         <div className="scrubber">
           <input
@@ -155,6 +191,9 @@ export function Player({ entry, lang, autoplay, onPrevious, onNext }: Props) {
           <button onClick={toggleSound} aria-label={sound ? t.mute : t.unmute} title={sound ? t.mute : t.unmute}>
             <Icon name={sound ? 'sound' : 'muted'} />
           </button>
+          <button onClick={toggleEffects} aria-label={effects ? t.effectsOff : t.effectsOn} title={effects ? t.effectsOff : t.effectsOn}>
+            <Icon name={effects ? 'effects' : 'noEffects'} />
+          </button>
           <select
             value={clock.speed}
             aria-label={t.speed}
@@ -182,7 +221,7 @@ export function Player({ entry, lang, autoplay, onPrevious, onNext }: Props) {
         <p>{inLang(entry.concept.question, lang)}</p>
       </header>
 
-      <div className="notes">
+      <div className={SHOW_CODE ? 'notes' : 'notes single'}>
         <details open={wide}>
           <summary>{t.transcript}</summary>
           {script.chapters.map((c) => (
@@ -197,7 +236,7 @@ export function Player({ entry, lang, autoplay, onPrevious, onNext }: Props) {
             </div>
           ))}
         </details>
-        <section>
+        {SHOW_CODE && <section>
           <h2>{t.code}</h2>
           {code.map((block) => (
             <figure key={block.source}>
@@ -216,7 +255,7 @@ export function Player({ entry, lang, autoplay, onPrevious, onNext }: Props) {
               </pre>
             </figure>
           ))}
-        </section>
+        </section>}
       </div>
     </>
   )
