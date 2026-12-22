@@ -1,4 +1,847 @@
 {
+ "software-engineering/algorithm": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Two guests order the same pizza. Two cooks start at the same time."
+  },
+  {
+   "id": "differ",
+   "start": 6.5,
+   "text": "But each cook works from memory. One pizza is pale. The other one is burnt."
+  },
+  {
+   "id": "recipe",
+   "start": 14.0,
+   "text": "So we write a recipe: small steps, one after the other."
+  },
+  {
+   "id": "same",
+   "start": 20.0,
+   "text": "Now both cooks follow the same five steps. And both pizzas come out the same."
+  },
+  {
+   "id": "name",
+   "start": 28.5,
+   "text": "A recipe like this is called an algorithm: clear steps to a result."
+  },
+  {
+   "id": "exact",
+   "start": 35.0,
+   "text": "Every step must be exact. “Bake it a little” is a guess. “Bake it for 8 minutes” is a step."
+  },
+  {
+   "id": "order",
+   "start": 43.0,
+   "text": "The order matters too. Bake first and add the cheese later, and it never melts."
+  },
+  {
+   "id": "biggest",
+   "start": 50.5,
+   "text": "A computer works like this too. Which of these numbers is the biggest?"
+  },
+  {
+   "id": "compare",
+   "start": 57.0,
+   "text": "It takes the first one, then looks at the next. It keeps the bigger one, and goes on until the end."
+  },
+  {
+   "id": "guess",
+   "start": 66.5,
+   "text": "A cook can guess when a step is missing. A computer cannot. It does only what the steps say."
+  },
+  {
+   "id": "choice",
+   "start": 74.5,
+   "text": "And one job can have many algorithms. All give the same result, but some need fewer steps."
+  },
+  {
+   "id": "recap",
+   "start": 82.5,
+   "text": "Algorithm in one line: clear steps, in order, that end with a result."
+  }
+ ],
+ "software-engineering/big-o": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "10 guests are easy. But what if 1,000 come? Which jobs stay small, and which ones explode?"
+  },
+  {
+   "id": "bell",
+   "start": 8.0,
+   "text": "Job one: ring the bell. One ring is enough for 10 guests, and for 1,000."
+  },
+  {
+   "id": "book",
+   "start": 14.5,
+   "text": "Job two: find a name in a sorted book. Open the middle, drop one half, repeat. 1,000 names, only 10 looks."
+  },
+  {
+   "id": "slice",
+   "start": 23.0,
+   "text": "Job three: give each guest a slice. 1,000 guests, 1,000 slices."
+  },
+  {
+   "id": "shake",
+   "start": 29.0,
+   "text": "Job four: everyone shakes hands with everyone. 10 guests make 45 handshakes. 1,000 make almost half a million!"
+  },
+  {
+   "id": "chart",
+   "start": 38.0,
+   "text": "Now let the crowd grow. One line shoots up, one climbs with the crowd, and two stay near the floor."
+  },
+  {
+   "id": "name",
+   "start": 46.5,
+   "text": "This is called Big O. It tells how the work grows when the crowd grows."
+  },
+  {
+   "id": "words",
+   "start": 53.5,
+   "text": "The n is the number of guests. The work can stay the same, hardly grow, grow along, or explode."
+  },
+  {
+   "id": "sort",
+   "start": 62.0,
+   "text": "A simple way to sort a list compares each name with all the others. It is the handshake again."
+  },
+  {
+   "id": "seconds",
+   "start": 70.0,
+   "text": "Big O is about growth, not seconds. Even a computer that is 10 times faster hits the wall."
+  },
+  {
+   "id": "few",
+   "start": 77.5,
+   "text": "But with few guests, all four are small. A simple, slow way is just fine."
+  },
+  {
+   "id": "recap",
+   "start": 84.5,
+   "text": "Big O in one line: when there is more, how much more work is it?"
+  }
+ ],
+ "software-engineering/array-linked-list": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "We have six jars of toppings. How do we keep them so that we find them fast?"
+  },
+  {
+   "id": "shelf",
+   "start": 6.5,
+   "text": "Way one: a shelf with numbers, starting at 0. Jar number 4? We go straight to it."
+  },
+  {
+   "id": "push",
+   "start": 14.5,
+   "text": "But a new jar has to go in place 2. Now four jars must move over to make room."
+  },
+  {
+   "id": "chain",
+   "start": 23.0,
+   "text": "Way two: boxes anywhere in the room. A note on each box tells where the next one is."
+  },
+  {
+   "id": "insert",
+   "start": 31.5,
+   "text": "Adding a box is easy. We write two notes, and no other box has to move."
+  },
+  {
+   "id": "walk",
+   "start": 39.0,
+   "text": "But where is number 4? We start at 0 and follow the notes. We open five boxes."
+  },
+  {
+   "id": "name",
+   "start": 47.0,
+   "text": "The shelf with numbers is an array. The boxes with notes are a linked list."
+  },
+  {
+   "id": "memory",
+   "start": 54.5,
+   "text": "In a computer, an array sits side by side in memory. So any number is one jump away."
+  },
+  {
+   "id": "pointer",
+   "start": 62.5,
+   "text": "A linked list is spread out. Each item keeps the address of the next one: a pointer."
+  },
+  {
+   "id": "limits",
+   "start": 70.5,
+   "text": "A computer reads neighbors together, in one go. So in real life, an array is often faster anyway."
+  },
+  {
+   "id": "recap",
+   "start": 79.5,
+   "text": "In one line: an array finds by number at once, a linked list adds without moving the rest."
+  }
+ ],
+ "software-engineering/stack-queue": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Clean plates go on a pile. Each new plate is put on top."
+  },
+  {
+   "id": "pile",
+   "start": 6.5,
+   "text": "The cook takes the top plate. So the last one in is the first one out."
+  },
+  {
+   "id": "line",
+   "start": 14.0,
+   "text": "Guests are different. They stand in a line. The first one in is the first one out."
+  },
+  {
+   "id": "unfair",
+   "start": 22.0,
+   "text": "What if we served guests like plates? The first guest would wait all night."
+  },
+  {
+   "id": "name",
+   "start": 29.5,
+   "text": "The pile is called a stack. The line is called a queue."
+  },
+  {
+   "id": "ends",
+   "start": 35.5,
+   "text": "Both do two things: one goes in, one comes out. The only question is at which end."
+  },
+  {
+   "id": "undo",
+   "start": 43.5,
+   "text": "Undo is a stack. Each change goes on top, and undo takes back the last one. The back button does it too."
+  },
+  {
+   "id": "print",
+   "start": 52.0,
+   "text": "A printer keeps a queue. The page you send first is printed first."
+  },
+  {
+   "id": "leave",
+   "start": 59.5,
+   "text": "A guest can get tired and leave the line. In a simple queue, nobody leaves from the middle."
+  },
+  {
+   "id": "full",
+   "start": 67.5,
+   "text": "And if more comes in than goes out, both keep growing until the memory is full."
+  },
+  {
+   "id": "recap",
+   "start": 75.5,
+   "text": "In one line: a stack gives back the newest first, a queue gives back the oldest first."
+  }
+ ],
+ "software-engineering/hash-map": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "500 coats hang by the door. Ada wants hers back, so we check them one by one."
+  },
+  {
+   "id": "idea",
+   "start": 7.5,
+   "text": "What if the name itself could tell us the hook?"
+  },
+  {
+   "id": "sum",
+   "start": 13.0,
+   "text": "Give each letter a number and add them up. Ada is 1, 4 and 1. That makes 6: hook 6."
+  },
+  {
+   "id": "digit",
+   "start": 21.0,
+   "text": "Leo makes 32. We only have ten hooks, so we keep the last digit: hook 2."
+  },
+  {
+   "id": "find",
+   "start": 28.5,
+   "text": "Ada comes back. We do the same sum, get 6 again, and go straight to her coat."
+  },
+  {
+   "id": "crash",
+   "start": 36.0,
+   "text": "Now Efe arrives. 5, 6 and 5 make 16. That is hook 6 again, and it is taken!"
+  },
+  {
+   "id": "share",
+   "start": 43.5,
+   "text": "No problem: both hang there, with name tags. We check two coats, not 500."
+  },
+  {
+   "id": "name",
+   "start": 51.0,
+   "text": "This is a hash map. The name is the key, the coat is the value, and our rule is the hash function."
+  },
+  {
+   "id": "computer",
+   "start": 59.5,
+   "text": "Computers use it all day. A user name goes in, and the right profile comes out, without a search."
+  },
+  {
+   "id": "grow",
+   "start": 67.5,
+   "text": "When too many share a hook, it gets slow. So a hash map adds hooks and gives everyone a new place."
+  },
+  {
+   "id": "sorted",
+   "start": 76.5,
+   "text": "And the hooks are not in alphabetical order. For that, you need a sorted list."
+  },
+  {
+   "id": "recap",
+   "start": 83.0,
+   "text": "Hash map in one line: the name tells you where to look, so you never search."
+  }
+ ],
+ "software-engineering/binary-search": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Party night! The guest book holds 1,000 names, from A to Z. Is Mia B. in it?"
+  },
+  {
+   "id": "slow",
+   "start": 7.0,
+   "text": "Reading from the first name could take a thousand looks."
+  },
+  {
+   "id": "middle",
+   "start": 13.0,
+   "text": "So we open the book in the middle. It says Leo. Mia comes after Leo."
+  },
+  {
+   "id": "half",
+   "start": 20.0,
+   "text": "So Mia cannot be in the front half. One look, and 500 names are gone."
+  },
+  {
+   "id": "again",
+   "start": 27.0,
+   "text": "Now we open the middle of what is left. And again. Each look drops half."
+  },
+  {
+   "id": "found",
+   "start": 35.0,
+   "text": "Ten looks at most, and only one name is left. Here it is: Mia B."
+  },
+  {
+   "id": "name",
+   "start": 42.0,
+   "text": "This is called binary search: look in the middle, drop half, repeat."
+  },
+  {
+   "id": "million",
+   "start": 49.0,
+   "text": "Long lists are no problem. A million names need only 20 looks."
+  },
+  {
+   "id": "index",
+   "start": 57.0,
+   "text": "A database does something similar. It keeps a sorted index, so it can skip almost everything."
+  },
+  {
+   "id": "sorted",
+   "start": 65.0,
+   "text": "It only works when the names are sorted. In a mixed-up book, the middle tells you nothing."
+  },
+  {
+   "id": "guess",
+   "start": 73.0,
+   "text": "You would open the book near M right away. The computer does not guess. It takes the exact middle."
+  },
+  {
+   "id": "recap",
+   "start": 81.0,
+   "text": "Binary search in one line: ask the middle, throw away half."
+  }
+ ],
+ "software-engineering/recursion": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "A present for the owner! How many boxes are in it?"
+  },
+  {
+   "id": "inside",
+   "start": 6.0,
+   "text": "They open it. Inside there is a smaller box. And another one in that."
+  },
+  {
+   "id": "same",
+   "start": 12.0,
+   "text": "The job never changes. Only the box gets smaller: open it and look inside."
+  },
+  {
+   "id": "stop",
+   "start": 19.0,
+   "text": "The last box has a coin in it and no more boxes. So here we stop."
+  },
+  {
+   "id": "back",
+   "start": 26.0,
+   "text": "Now the answer travels back. The last box says one. Each bigger box adds one. Four!"
+  },
+  {
+   "id": "name",
+   "start": 35.0,
+   "text": "This is called recursion: a job that uses a smaller copy of itself."
+  },
+  {
+   "id": "base",
+   "start": 42.0,
+   "text": "And the rule that says “stop here” is called the base case."
+  },
+  {
+   "id": "folders",
+   "start": 48.0,
+   "text": "Computers do this with folders. To count the files, count each folder inside in the same way."
+  },
+  {
+   "id": "endless",
+   "start": 57.0,
+   "text": "With no stop rule, it never ends. The computer must remember every open box."
+  },
+  {
+   "id": "overflow",
+   "start": 65.0,
+   "text": "Soon that memory is full and the program crashes. This is a stack overflow."
+  },
+  {
+   "id": "limits",
+   "start": 72.0,
+   "text": "Real boxes must get smaller, so they always end. In a program, you must write the stop yourself."
+  },
+  {
+   "id": "recap",
+   "start": 80.0,
+   "text": "Recursion in one line: do the same on something smaller, and know when to stop."
+  }
+ ],
+ "software-engineering/abstraction": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "To heat the oven, the cook opens the gas, lets in air, lights the flame and watches it."
+  },
+  {
+   "id": "hard",
+   "start": 8.0,
+   "text": "Forget one step and the pizza burns. And it is the same work every single time."
+  },
+  {
+   "id": "knob",
+   "start": 15.0,
+   "text": "So we hide all of it behind a panel. Outside there is only one knob."
+  },
+  {
+   "id": "turn",
+   "start": 22.0,
+   "text": "Now the cook only says 250 degrees. How it gets hot is the oven’s job."
+  },
+  {
+   "id": "swap",
+   "start": 29.0,
+   "text": "One day we swap the gas for electricity. Inside, everything is new. The knob stays the same."
+  },
+  {
+   "id": "name",
+   "start": 37.0,
+   "text": "This is called abstraction: show what it does, hide how it does it."
+  },
+  {
+   "id": "save",
+   "start": 44.0,
+   "text": "Your phone does this too. You press Save. You never think about how a disk works."
+  },
+  {
+   "id": "layers",
+   "start": 52.0,
+   "text": "An oven has one panel. A computer has many layers, and each one hides the one below."
+  },
+  {
+   "id": "leak",
+   "start": 60.0,
+   "text": "Sometimes the inside leaks out. The electric oven heats up slowly, so the cook must still wait."
+  },
+  {
+   "id": "much",
+   "start": 68.0,
+   "text": "And one knob can hide too much. Now nobody can heat only the top of the pizza."
+  },
+  {
+   "id": "recap",
+   "start": 76.0,
+   "text": "Abstraction in one line: an easy outside for a hard inside."
+  }
+ ],
+ "software-engineering/coupling-cohesion": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The cook needs one spoon. They pull one drawer, and all four fly open."
+  },
+  {
+   "id": "strings",
+   "start": 7.0,
+   "text": "The drawers are tied together. Touch one, and you shake the rest."
+  },
+  {
+   "id": "mixed",
+   "start": 13.0,
+   "text": "And each one holds a bit of everything: spoons, spices, receipts, towels."
+  },
+  {
+   "id": "cut",
+   "start": 20.0,
+   "text": "First we cut the strings. Now each drawer opens on its own."
+  },
+  {
+   "id": "sort",
+   "start": 26.0,
+   "text": "Then we sort. Spoons with spoons, spices with spices, paper with paper."
+  },
+  {
+   "id": "coupling",
+   "start": 33.0,
+   "text": "How tightly the parts are tied together is called coupling. Keep it low."
+  },
+  {
+   "id": "cohesion",
+   "start": 40.0,
+   "text": "How well the things in one part belong together is called cohesion. Keep it high."
+  },
+  {
+   "id": "code",
+   "start": 48.0,
+   "text": "Code has drawers too. If everything is tied, a small change in payments can break the menu."
+  },
+  {
+   "id": "few",
+   "start": 57.0,
+   "text": "But code needs some strings. Payments must ask orders for the price. Keep them few and easy to see."
+  },
+  {
+   "id": "tiny",
+   "start": 65.0,
+   "text": "And do not build a drawer for every spoon. Too many parts are hard to follow too."
+  },
+  {
+   "id": "recap",
+   "start": 72.0,
+   "text": "In one line: keep together what changes together, and keep the rest apart."
+  }
+ ],
+ "software-engineering/dependency-injection": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "This cook builds a brick oven first, right into the counter. Always the same one."
+  },
+  {
+   "id": "stuck",
+   "start": 7.0,
+   "text": "Now we buy an electric oven. But to use it, we must break the whole counter."
+  },
+  {
+   "id": "hand",
+   "start": 14.0,
+   "text": "So we turn it around. The cook only says: I need an oven. Someone brings one."
+  },
+  {
+   "id": "swap",
+   "start": 21.0,
+   "text": "Brick today, electric tomorrow. The cook works in exactly the same way."
+  },
+  {
+   "id": "toy",
+   "start": 28.0,
+   "text": "And for practice, we bring a toy oven. It is safe, and ready at once."
+  },
+  {
+   "id": "name",
+   "start": 35.0,
+   "text": "This is called dependency injection. The oven is the dependency. Handing it over is the injection."
+  },
+  {
+   "id": "test",
+   "start": 44.0,
+   "text": "Programmers love this for tests. A fake bank goes in, so no real money moves."
+  },
+  {
+   "id": "who",
+   "start": 52.0,
+   "text": "In a shop, people carry the oven. In a program, one place at the start hands out all the parts."
+  },
+  {
+   "id": "shape",
+   "start": 60.0,
+   "text": "Every part must fit: the same door, the same knob. In code, that shape is an interface."
+  },
+  {
+   "id": "real",
+   "start": 68.0,
+   "text": "And a toy oven cannot prove everything. Bake one real pizza before you open."
+  },
+  {
+   "id": "recap",
+   "start": 76.0,
+   "text": "Dependency injection in one line: do not build what you need, let it be handed to you."
+  }
+ ],
+ "software-engineering/testing": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "A guest takes one bite and pulls a face. This pizza is wrong."
+  },
+  {
+   "id": "which",
+   "start": 6.5,
+   "text": "Is it the dough, the sauce, the cheese? Nobody tasted anything before."
+  },
+  {
+   "id": "small",
+   "start": 13.5,
+   "text": "So taste each small part alone. It takes seconds. The sauce is sour!"
+  },
+  {
+   "id": "swap",
+   "start": 21.0,
+   "text": "Now we know exactly what to replace. The rest can stay."
+  },
+  {
+   "id": "pair",
+   "start": 27.5,
+   "text": "Good parts can still fail together. This sauce is tasty, but it soaks the dough."
+  },
+  {
+   "id": "whole",
+   "start": 35.5,
+   "text": "Last, bake one whole pizza and eat it like a guest. Slow, but real."
+  },
+  {
+   "id": "name",
+   "start": 43.0,
+   "text": "This is testing. The three sizes are called unit, integration and end-to-end."
+  },
+  {
+   "id": "many",
+   "start": 51.0,
+   "text": "Have many small ones: 12 take 2 minutes. Have few big ones: 1 takes 15."
+  },
+  {
+   "id": "computer",
+   "start": 59.0,
+   "text": "On a computer, a test runs one piece of the app and compares the answer."
+  },
+  {
+   "id": "repeat",
+   "start": 67.0,
+   "text": "A pizza you taste is gone. A computer can run the same test after every change."
+  },
+  {
+   "id": "proof",
+   "start": 75.0,
+   "text": "And all green is not proof. Nobody tested for olive stones, so nobody knew."
+  },
+  {
+   "id": "recap",
+   "start": 83.0,
+   "text": "Testing in one line: check small parts often, and the whole thing sometimes."
+  }
+ ],
+ "software-engineering/version-control": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Mia and Leo both improve the same recipe. Each writes a new card."
+  },
+  {
+   "id": "lost",
+   "start": 7.0,
+   "text": "Mia pins hers on the wall. Leo pins his over it. Mia’s change is lost."
+  },
+  {
+   "id": "copy",
+   "start": 14.5,
+   "text": "New rule: the main card stays. Each cook works on their own copy."
+  },
+  {
+   "id": "save",
+   "start": 21.5,
+   "text": "After every good step they save it, with a short note about what changed."
+  },
+  {
+   "id": "join",
+   "start": 29.0,
+   "text": "Then the copies are joined, line by line. Now both changes are there."
+  },
+  {
+   "id": "clash",
+   "start": 36.5,
+   "text": "What if both changed the same line? Then a person has to choose."
+  },
+  {
+   "id": "name",
+   "start": 44.5,
+   "text": "This idea is version control. The best-known tool for it is Git."
+  },
+  {
+   "id": "words",
+   "start": 51.5,
+   "text": "A copy is a branch, a saved step is a commit, joining is a merge. A clash is a conflict."
+  },
+  {
+   "id": "history",
+   "start": 60.0,
+   "text": "No commit is thrown away. If today’s recipe is bad, go back to yesterday’s."
+  },
+  {
+   "id": "files",
+   "start": 67.5,
+   "text": "Git looks after a whole folder, and every computer keeps the full history."
+  },
+  {
+   "id": "taste",
+   "start": 75.0,
+   "text": "But it compares lines, not taste. Two good changes can still be bad together."
+  },
+  {
+   "id": "recap",
+   "start": 82.5,
+   "text": "Version control in one line: work on copies, save each step, then join them."
+  }
+ ],
+ "software-engineering/debugging": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The pizza is burnt again! The cook wants to fix it, fast."
+  },
+  {
+   "id": "all",
+   "start": 6.0,
+   "text": "New flour, less heat, a higher shelf, all at once. It works, but nobody knows why."
+  },
+  {
+   "id": "repeat",
+   "start": 14.0,
+   "text": "So put it all back. First, make it happen again: same steps, same burnt pizza."
+  },
+  {
+   "id": "clues",
+   "start": 21.5,
+   "text": "Then look for clues. It went in fine and came out black."
+  },
+  {
+   "id": "halve",
+   "start": 28.0,
+   "text": "We have 8 suspects. In the other oven it bakes well, so only 4 are left."
+  },
+  {
+   "id": "again",
+   "start": 36.0,
+   "text": "The heat is right too. But the timer says 5 minutes and my watch says 9!"
+  },
+  {
+   "id": "fix",
+   "start": 44.0,
+   "text": "Change only that one thing, then bake the same pizza again. Golden!"
+  },
+  {
+   "id": "name",
+   "start": 51.5,
+   "text": "A mistake in a program is a bug. Finding and fixing it is debugging."
+  },
+  {
+   "id": "logs",
+   "start": 58.5,
+   "text": "Programs leave clues too. A log is a diary of everything they did."
+  },
+  {
+   "id": "thousand",
+   "start": 65.5,
+   "text": "And halving is powerful: 1,000 suspects need only 10 checks."
+  },
+  {
+   "id": "rare",
+   "start": 73.0,
+   "text": "This oven burns every pizza. Some bugs appear only once in a while, and hide."
+  },
+  {
+   "id": "recap",
+   "start": 80.5,
+   "text": "Debugging in one line: repeat it, halve the suspects, change one thing."
+  }
+ ],
+ "software-engineering/technical-debt": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The shop is full tonight. Leave the dishes, and everybody cooks!"
+  },
+  {
+   "id": "win",
+   "start": 6.5,
+   "text": "It works! We serve 24 orders an hour instead of 20."
+  },
+  {
+   "id": "morning",
+   "start": 13.5,
+   "text": "Next morning the sink is full. Now every order starts with washing a plate."
+  },
+  {
+   "id": "grow",
+   "start": 21.0,
+   "text": "There is no time to clean up, so we skip it again. The pile gets taller."
+  },
+  {
+   "id": "slow",
+   "start": 28.5,
+   "text": "On Tuesday we serve 15 orders an hour. On Thursday only 10, with the same cooks."
+  },
+  {
+   "id": "name",
+   "start": 36.5,
+   "text": "In software this is technical debt: a shortcut today that costs you later."
+  },
+  {
+   "id": "interest",
+   "start": 44.0,
+   "text": "Debt has interest. Here it is the extra time that every single order pays."
+  },
+  {
+   "id": "program",
+   "start": 51.5,
+   "text": "In a program it is copied code, missing tests, or a quick fix that stayed."
+  },
+  {
+   "id": "fair",
+   "start": 59.5,
+   "text": "Sometimes it is a fair choice. A full shop is worth one sink of dishes."
+  },
+  {
+   "id": "pay",
+   "start": 67.0,
+   "text": "But plan the day you pay it back. Wash up, and the speed returns."
+  },
+  {
+   "id": "hidden",
+   "start": 74.5,
+   "text": "Everyone sees dirty dishes. Debt in a program is hidden, so write it down."
+  },
+  {
+   "id": "recap",
+   "start": 82.5,
+   "text": "Technical debt in one line: a shortcut is fine if you pay it back soon."
+  }
+ ],
  "frontend/component": [
   {
    "id": "open",
