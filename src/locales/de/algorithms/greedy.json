@@ -1,0 +1,44 @@
+{
+  "question": "Ist die größte Münze immer der beste Anfang?",
+  "code": [
+    "Die größte Münze, die passt"
+  ],
+  "chapters": [
+    "18 in Münzen",
+    "Die größte Münze zuerst",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Ein Gast bekommt 18 zurück. Der Kellner will so wenige Münzen wie möglich geben.",
+    "drawer": "In der Kasse liegen Münzen zu 10, 5, 2 und 1. Damit gibt es 31 Wege, 18 zu legen.",
+    "line": "Aber die Gäste warten. Niemand hat Zeit, das alles auszuprobieren.",
+    "rule": "Also hat der Kellner eine einfache Regel: Nimm immer die größte Münze, die noch passt.",
+    "go": "10, dann 5, dann 2, dann 1. Vier Münzen, fertig! Und mit weniger geht es hier nicht.",
+    "name": "Das ist ein Greedy Algorithm, ein gieriger. Er nimmt, was gerade am besten aussieht, und nimmt nie etwas zurück.",
+    "fair": "Auf dem Jahrmarkt gibt es Münzen zu 1, 3 und 4. Für 6 nimmt Greedy eine 4. Dann eine 1 und noch eine 1.",
+    "better": "Das sind drei Münzen. Aber 3 und 3 sind nur zwei! Der beste erste Schritt war nicht die größte.",
+    "table": "Bei manchen Aufgaben stimmt es immer. Für möglichst viele Reservierungen nimm die, die zuerst endet.",
+    "proof": "Echte Münzen sind meist so gemacht, dass Greedy klappt. Bei anderen Aufgaben muss man es erst beweisen.",
+    "recap": "Greedy in einem Satz: Nimm jetzt das beste Stück und schau nie zurück."
+  },
+  "words": {
+    "back": "18 zurück",
+    "few": "Nur wenige!",
+    "ways": "{n} Wege",
+    "coins": "Münzen",
+    "left": "Rest",
+    "fits": "passt",
+    "fair": "Jahrmarkt",
+    "greedy": "Greedy",
+    "best": "Am besten",
+    "wait": "Schnell!",
+    "bookings": "Reservierungen",
+    "longest": "Längste zuerst",
+    "earliest": "Frühestes Ende",
+    "shop": "Unsere Münzen",
+    "proof": "Beweis?",
+    "other": "andere Aufgaben",
+    "never": "kein Zurück"
+  }
+}

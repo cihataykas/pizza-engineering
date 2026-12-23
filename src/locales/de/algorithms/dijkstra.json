@@ -1,0 +1,42 @@
+{
+  "question": "Auf welchem Weg ist die Pizza am schnellsten da?",
+  "code": [
+    "Die kürzeste Zeit zu jedem Haus"
+  ],
+  "chapters": [
+    "Die Pizza wird kalt",
+    "Das nächste Haus steht fest",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Eine Pizza soll zu Haus G. Die direkte Straße dauert 10 Minuten. Das ist lang.",
+    "map": "Es gibt auch andere Straßen. Auf der Karte steht, wie viele Minuten jede dauert.",
+    "all": "Wir könnten jeden Weg ausprobieren. Aber in einer großen Stadt gibt es viel zu viele.",
+    "start": "Wir schreiben auf, was wir wissen: B dauert 1 Minute, A 4, G 10. B ist am nächsten, also steht B fest.",
+    "better": "Über B sind wir in 3 Minuten bei A, nicht in 4. Also schreiben wir die bessere Zeit auf.",
+    "go": "Wieder nehmen wir das nächste: A, dann C. Jedes hilft seinen Nachbarn. G fällt von 10 auf 7.",
+    "name": "Das ist Dijkstra’s Algorithm, benannt nach Edsger Dijkstra, der ihn 1956 gefunden hat.",
+    "certain": "Warum stand B fest? Jeder andere Weg beginnt mit einer Straße von 4 Minuten oder mehr.",
+    "streets": "Der schnellste Weg hat vier Straßen: 1, 2, 2 und 2 Minuten. Der direkte hat nur eine.",
+    "maps": "Karten-Apps bauen auf dieser Idee auf und nutzen noch Tricks, denn ein Land hat Millionen Kreuzungen.",
+    "minus": "Keine Straße dauert weniger als null Minuten. Mit negativen Zahlen kann dieser Weg falsch sein.",
+    "recap": "Dijkstra in einem Satz: Das nächste Haus steht fest, und es hilft seinen Nachbarn."
+  },
+  "words": {
+    "min": "min",
+    "cold": "Kalt!",
+    "minutes": "Minuten",
+    "via": "über",
+    "certain": "steht fest",
+    "many": "zu viele",
+    "direct": "direkt",
+    "quick": "schnellster",
+    "crossings": "Kreuzungen",
+    "country": "Ein Land",
+    "millions": "Millionen",
+    "map": "Diese Karte",
+    "wrong": "falsch!",
+    "streets": "Straßen"
+  }
+}

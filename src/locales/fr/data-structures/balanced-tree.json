@@ -1,0 +1,46 @@
+{
+  "question": "Et si toutes les lanternes pendent du même côté ?",
+  "code": [
+    "Une rotation vers la gauche"
+  ],
+  "chapters": [
+    "Une longue chaîne",
+    "Un petit tour",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Chaque table a une lanterne avec son numéro. Les plus petits pendent à gauche, les plus grands à droite.",
+    "chain": "Les tables ouvrent dans l’ordre, de 1 à 7. Chaque numéro est plus grand, donc il pend plus bas et plus à droite.",
+    "slow": "Maintenant, pour aller à la lanterne 7, on passe devant toutes les autres. Ça fait sept coups d’œil.",
+    "turn": "On recommence. Avec trois lanternes, la 2 monte, et la 1 descend à sa gauche.",
+    "rule": "La règle tient toujours : 1 est à gauche de 2, et 3 est à sa droite. Mais le chemin est plus court.",
+    "more": "On fait ça chaque fois qu’un côté devient trop long. Sept lanternes, mais seulement trois niveaux.",
+    "name": "Ça s’appelle un balanced tree. Le petit tour est une rotation. Elle garde l’arbre bas.",
+    "tall": "Une chaîne d’un million de nombres a un million de niveaux. Réparée à notre façon, elle en a moins de 30.",
+    "wide": "Pour un index, beaucoup de databases prennent une sorte large : le B-tree. Beaucoup de nombres par boîte, peu de niveaux.",
+    "links": "Dans un ordinateur, rien ne se balance. Quelques liens changent. Mais chaque changement coûte un peu de travail en plus.",
+    "recap": "Balanced tree en une phrase : un arbre de recherche qui tourne un peu pour ne jamais devenir trop haut."
+  },
+  "words": {
+    "smaller": "plus petit",
+    "larger": "plus grand",
+    "levels": "Niveaux",
+    "looks": "Coups d’œil",
+    "chain": "Chaîne",
+    "ours": "Tourné",
+    "low": "Arbre bas",
+    "before": "Avant",
+    "after": "Après",
+    "many": "{n} niveaux",
+    "few": "moins de {n} niveaux",
+    "numbers": "{n} nombres",
+    "two": "Binary tree",
+    "link": "Lien",
+    "first": "En haut",
+    "left": "{n}, gauche",
+    "right": "{n}, droite",
+    "none": "aucun",
+    "changed": "{n} liens changent"
+  }
+}

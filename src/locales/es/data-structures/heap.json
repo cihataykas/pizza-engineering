@@ -1,0 +1,40 @@
+{
+  "question": "¿Qué pizza entra ahora al horno?",
+  "code": [
+    "Una nota nueva sube a su lugar"
+  ],
+  "chapters": [
+    "¿Qué pedido sigue?",
+    "El más urgente arriba",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Cada nota dice en cuántos minutos debe estar lista la pizza. El número menor es el más urgente.",
+    "look": "El horno está libre. ¿Cuál sigue? El chef mira todas las notas.",
+    "again": "Llega una nota nueva, y el chef vuelve a mirarlas todas.",
+    "rule": "Así que las colgamos como una pirámide. Ninguna nota cuelga encima de una más urgente.",
+    "add": "La nota 10 entra por abajo. Es más urgente que la 25, así que se cambian. Debajo del 5 se detiene.",
+    "take": "El horno toma la de arriba: 5. La última nota, 25, salta al lugar vacío.",
+    "sink": "Pero la 25 puede esperar. Se cambia con la más urgente de abajo, una y otra vez, hasta que encaja.",
+    "name": "“Lo más urgente sale primero.” Esta promesa se llama priority queue.",
+    "heap": "La pirámide es un heap. Es una forma de cumplir esa promesa, y una muy común.",
+    "steps": "Una nota se mueve por un solo camino. Hasta con un millón de notas, son menos de 20 cambios.",
+    "rest": "Solo la de arriba es segura. El resto no está ordenado. Si dos son igual de urgentes, cualquiera puede ir primero.",
+    "recap": "Heap en una frase: lo más urgente siempre está arriba, y el resto solo está más o menos en orden."
+  },
+  "words": {
+    "minutes": "Minutos",
+    "looks": "Miradas",
+    "place": "Lugar",
+    "swaps": "Cambios",
+    "promise": "La promesa",
+    "how": "Una forma de cumplirla",
+    "slips": "Notas",
+    "levels": "Niveles",
+    "most": "Cambios, máximo",
+    "order": "¿En orden?",
+    "same": "¿Iguales?",
+    "path": "un solo camino"
+  }
+}

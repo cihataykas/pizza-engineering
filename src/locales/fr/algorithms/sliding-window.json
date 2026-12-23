@@ -1,0 +1,41 @@
+{
+  "question": "Quelles heures de suite sont les plus chargées ?",
+  "code": [
+    "L’un entre, l’autre sort"
+  ],
+  "chapters": [
+    "Les trois heures les plus chargées",
+    "Un cadre qui glisse",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "On peut payer quelqu’un pour nous aider trois heures de suite. Quelles sont les trois heures les plus chargées ?",
+    "list": "La serveuse a compté les clients de chaque heure, de midi jusqu’au soir.",
+    "again": "On additionne trois heures, puis les trois suivantes, et ainsi de suite. Mais la plupart, on les a déjà comptées !",
+    "frame": "Alors on prend un cadre large de trois heures. Dedans, il y a 2, 5 et 3. Ça fait 10.",
+    "slide": "Un pas à droite : 4 entre, 2 sort. 10 plus 4 moins 2, ça fait 12.",
+    "best": "On glisse jusqu’au bout et on retient le record : 20 clients, de 16 h à 19 h.",
+    "name": "Ça s’appelle une sliding window. Elle avance sur une liste, un pas à la fois.",
+    "big": "Avec trois heures, on gagne peu. Avec 100 jours, chaque pas demande 2 nombres au lieu de 100.",
+    "real": "Les programmes s’en servent pour la moyenne des 7 derniers jours : une courbe en zigzag devient lisse.",
+    "undo": "Une somme, c’est facile : on enlève la vieille heure. Pour le plus grand nombre, c’est plus dur.",
+    "recap": "Sliding window en une phrase : ajoute ce qui entre, enlève ce qui sort."
+  },
+  "words": {
+    "which": "Lesquelles ?",
+    "hour": "Heure",
+    "guests": "Clients",
+    "sum": "Somme",
+    "best": "Record",
+    "comes": "entre",
+    "goes": "sort",
+    "again": "déjà comptés",
+    "all": "Tout ajouter",
+    "slide": "Glisser",
+    "numbers": "nombres",
+    "average": "7 derniers jours",
+    "largest": "Plus grand",
+    "search": "rechercher"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "question": "Quel bocal retourne à la cave ?",
+  "code": [
+    "De la place pour trois bocaux"
+  ],
+  "chapters": [
+    "De la place pour trois",
+    "Le plus longtemps inutilisé s’en va",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Tous nos bocaux sont en bas, à la cave. Sur le comptoir de la cuisine, il y a de la place pour trois.",
+    "stairs": "Un bocal sur le comptoir, c’est rapide. Pour tous les autres, la serveuse doit prendre l’escalier.",
+    "full": "Bientôt, le chef aura besoin de thon. Mais le comptoir est plein. Quel bocal doit partir ?",
+    "front": "Un bocal qu’on utilise passe devant. Celui du fond est donc inutilisé depuis le plus longtemps.",
+    "out": "Maintenant, il faut du thon. Le bocal du fond descend à la cave, et le thon passe devant.",
+    "again": "Encore des olives ? Elles sont toujours là. Pas d’escalier cette fois.",
+    "name": "C’est un LRU cache. LRU veut dire « least recently used » : inutilisé depuis le plus longtemps.",
+    "how": "Deux choses travaillent ensemble. Une hash map trouve le bocal tout de suite. Une doubly linked list garde l’ordre.",
+    "links": "Dans cette liste, chacun connaît ses deux voisins. Pour en déplacer un, seuls quelques liens changent.",
+    "real": "Les navigateurs et les databases s’en servent, ou de quelque chose de proche, pour garder les choses sous la main.",
+    "fail": "Une fois par mois, on goûte chaque bocal une fois. Alors ceux qui servent à peine poussent les bons dehors.",
+    "recap": "LRU cache en une phrase : peu de place, et ce qui n’a pas servi depuis le plus longtemps doit partir."
+  },
+  "words": {
+    "basil": "Basilic",
+    "corn": "Maïs",
+    "olives": "Olives",
+    "tuna": "Thon",
+    "capers": "Câpres",
+    "honey": "Miel",
+    "salt": "Sel",
+    "counter": "Comptoir",
+    "cellar": "Cave",
+    "once": "tout de suite",
+    "stairs": "Escalier",
+    "newest": "vient de servir",
+    "oldest": "inutilisé depuis longtemps",
+    "askTuna": "Du thon ?",
+    "askOlives": "Des olives ?",
+    "again": "Pas d’escalier",
+    "which": "Lequel ?",
+    "least": "le moins",
+    "recently": "récemment",
+    "used": "utilisé",
+    "find": "le trouve",
+    "order": "garde l’ordre",
+    "before": "Avant",
+    "after": "Après",
+    "browser": "Navigateur",
+    "near": "Sous la main",
+    "far": "Loin",
+    "net": "Internet",
+    "disk": "Disque",
+    "pictures": "images",
+    "pages": "bouts de données"
+  }
+}

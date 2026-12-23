@@ -1,0 +1,62 @@
+{
+  "question": "怎么看三次就找到柠檬水？",
+  "code": [
+    "一份 tree 形状的菜单"
+  ],
+  "chapters": [
+    "乱糟糟的菜单",
+    "牌子下面挂牌子",
+    "它真正的名字",
+    "披萨比喻不灵的地方"
+  ],
+  "lines": {
+    "open": "我们的菜单是一张长长的列表，里面什么都混在一起。",
+    "want": "客人想要柠檬水，只好一行一行地读：披萨、蛋糕、茶。",
+    "slow": "原来在最后一行。为了一杯柠檬水，看了七次。",
+    "root": "所以，我们挂起牌子。最上面只有一块：菜单。",
+    "groups": "它下面挂着披萨、饮料和甜点。每一块下面，再挂上属于它的东西。",
+    "path": "现在，客人一路往下看：菜单、饮料、柠檬水。三块牌子，其余的都跳过了。",
+    "name": "这就叫 tree，也叫树。它往下长：root 是根，在最上面。leaf 是叶子，在最末端。",
+    "parent": "root 下面的每样东西，都正好挂在一个 parent（父节点）上。一个 parent 可以有很多 child（子节点）。",
+    "use": "电脑里的文件夹就是一棵 tree。网页也是：盒子里面套着盒子。",
+    "two": "Affogato 是加了冰淇淋的咖啡，又是饮料，又是甜点。两边都挂上，它就不再是 tree 了。",
+    "recap": "一句话总结 tree：只有一个起点，其他每样东西都正好挂在一样东西上。"
+  },
+  "words": {
+    "menu": "菜单",
+    "pizza": "披萨",
+    "drinks": "饮料",
+    "sweets": "甜点",
+    "margherita": "Margherita",
+    "funghi": "Funghi",
+    "water": "水",
+    "lemonade": "柠檬水",
+    "tea": "茶",
+    "cake": "蛋糕",
+    "ice": "冰淇淋",
+    "affogato": "Affogato",
+    "want": "柠檬水！",
+    "looks": "次数",
+    "list": "列表",
+    "signs": "牌子",
+    "real": "真的树",
+    "ours": "我们的 tree",
+    "root": "Root",
+    "leaf": "Leaf",
+    "leaves": "Leaf",
+    "parent": "Parent",
+    "child": "Child",
+    "folders": "文件夹",
+    "page": "网页",
+    "photos": "照片",
+    "school": "学校",
+    "trip": "旅行",
+    "dog": "小狗",
+    "math": "数学",
+    "top": "顶部",
+    "left": "侧边",
+    "text": "文字",
+    "one": "1 parent",
+    "two": "2 parent"
+  }
+}

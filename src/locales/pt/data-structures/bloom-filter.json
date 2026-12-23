@@ -1,0 +1,45 @@
+{
+  "question": "Este cliente já esteve aqui?",
+  "code": [
+    "Doze lâmpadas e três nomes"
+  ],
+  "chapters": [
+    "É a primeira vez?",
+    "Três lâmpadas para cada nome",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Na primeira visita, o cliente ganha uma limonada grátis. Então: este cliente já esteve aqui?",
+    "book": "A resposta está no grosso livro de visitas. Procurar leva minutos, e a fila cresce.",
+    "want": "A maioria dos clientes é nova. Dava para ver isso já na porta, sem o livro?",
+    "light": "A gente pendura doze lâmpadas. Cada nome acende três delas, e sempre as mesmas três.",
+    "no": "Lá vem a Eva. Uma das lâmpadas da Eva está apagada. Então, com certeza, a Eva nunca esteve aqui.",
+    "maybe": "Lá vem o Tim. As três lâmpadas estão acesas. Então talvez o Tim já tenha vindo. Agora a gente abre o livro.",
+    "name": "Isso se chama Bloom filter, por causa de Burton Bloom. Ele diz “com certeza não” ou “talvez”.",
+    "hash": "O computador tem bits em vez de lâmpadas. As hash functions transformam um nome nos números dos seus bits.",
+    "wrong": "O Tim não está no livro: Leo, Mia e Ada acenderam essas lâmpadas. O “talvez” pode errar, o “não” nunca.",
+    "real": "Alguns databases perguntam a ele primeiro. Se ele diz não, eles não precisam ler o disco lento.",
+    "remove": "Você pode riscar a Ada do livro. Mas as lâmpadas dela têm que ficar acesas: a Mia também precisa de uma.",
+    "recap": "Bloom filter em uma frase: uma pequena fileira de lâmpadas que diz “com certeza não” ou “talvez”."
+  },
+  "words": {
+    "first": "Primeira visita",
+    "before": "Já esteve aqui",
+    "which": "Primeira vez?",
+    "minutes": "Minutos",
+    "line": "Fila",
+    "fresh": "novo",
+    "known": "já veio",
+    "no": "Com certeza não",
+    "maybe": "Talvez",
+    "one": "Primeira letra",
+    "two": "Segunda letra",
+    "all": "Todas as letras",
+    "skip": "Não ler",
+    "read": "Ler o disco",
+    "disk": "Disco lento",
+    "stay": "continua acesa",
+    "only": "não está no livro"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "question": "Quelles deux choses coûtent exactement ça ?",
+  "code": [
+    "Deux prix qui font le total voulu"
+  ],
+  "chapters": [
+    "Exactement 20",
+    "Un doigt à chaque bout",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Un client a une carte cadeau de 20 et veut tout dépenser pour exactement deux choses.",
+    "many": "Il y a huit choses dans la vitrine. Ça fait 28 paires. Faut-il toutes les essayer ?",
+    "sorted": "Par chance, elles sont dans l’ordre : la moins chère à gauche, la plus chère à droite.",
+    "ends": "Un doigt montre le bout gauche, l’autre le bout droit. 1 et 18 font 19. Trop peu !",
+    "drop": "18 est le plus grand, et même avec lui, 1 est trop petit. Donc 1 est éliminé, et le doigt gauche avance.",
+    "found": "C’est trop ? Alors le doigt droit recule. Quelques pas plus tard : 7 et 13, exactement 20 !",
+    "name": "Ça s’appelle two pointers. Un pointer est un nombre qui dit quelle place on regarde.",
+    "work": "Chaque pas élimine une chose. Pour 8 choses, il faut au plus 7 coups d’œil, et pour 1 000, 999.",
+    "word": "On peut aussi vérifier si un mot se lit pareil par les deux bouts, comme « kayak ».",
+    "order": "Ça ne marche que parce que les prix sont triés. Dans une rangée mélangée, un pas peut rater la réponse.",
+    "recap": "Two pointers en une phrase : pars des deux bouts, et élimine une chose à chaque pas."
+  },
+  "words": {
+    "card": "20 pile !",
+    "all": "Toutes les paires",
+    "cheap": "pas cher",
+    "dear": "cher",
+    "little": "trop peu",
+    "much": "trop",
+    "exact": "pile !",
+    "looks": "Coups d’œil",
+    "left": "gauche",
+    "right": "droite",
+    "things": "choses",
+    "word": "KAYAK",
+    "lost": "raté !",
+    "gift": "Carte cadeau"
+  }
+}

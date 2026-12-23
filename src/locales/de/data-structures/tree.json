@@ -1,0 +1,62 @@
+{
+  "question": "Wie findest du die Limo mit drei Blicken?",
+  "code": [
+    "Eine Karte, die ein Tree ist"
+  ],
+  "chapters": [
+    "Eine Karte voller Durcheinander",
+    "Schilder, die an Schildern hängen",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Unsere Karte ist eine einzige lange Liste, und alles darin ist durcheinander.",
+    "want": "Ein Gast will eine Limo und liest Zeile für Zeile: Pizza, Kuchen, Tee.",
+    "slow": "Sie steht in der allerletzten Zeile. Sieben Blicke für eine Limo.",
+    "root": "Also hängen wir Schilder auf. Ganz oben gibt es nur eins: die Karte.",
+    "groups": "Daran hängen Pizza, Getränke und Süßes. Und an jedem davon hängt, was dazugehört.",
+    "path": "Jetzt geht der Gast nach unten: Karte, Getränke, Limo. Drei Schilder, und der Rest fällt weg.",
+    "name": "Das heißt Tree, also Baum. Er wächst nach unten: oben die Root (Wurzel), an den Enden die Leaves (Blätter).",
+    "parent": "Alles unter der Root hängt an genau einem Parent. Ein Parent kann viele Children haben.",
+    "use": "Ordner auf einem Computer sind ein Tree. Eine Webseite auch: Kästen in Kästen.",
+    "two": "Affogato ist Kaffee mit Eis: ein Getränk und etwas Süßes. Häng es an beide, und es ist kein Tree mehr.",
+    "recap": "Tree in einem Satz: ein Anfang, und alles andere hängt an genau einem Ding."
+  },
+  "words": {
+    "menu": "Karte",
+    "pizza": "Pizza",
+    "drinks": "Getränke",
+    "sweets": "Süßes",
+    "margherita": "Margherita",
+    "funghi": "Funghi",
+    "water": "Wasser",
+    "lemonade": "Limo",
+    "tea": "Tee",
+    "cake": "Kuchen",
+    "ice": "Eis",
+    "affogato": "Affogato",
+    "want": "Eine Limo!",
+    "looks": "Blicke",
+    "list": "Liste",
+    "signs": "Schilder",
+    "real": "Echter Baum",
+    "ours": "Unser Baum",
+    "root": "Root",
+    "leaf": "Leaf",
+    "leaves": "Leaves",
+    "parent": "Parent",
+    "child": "Child",
+    "folders": "Ordner",
+    "page": "Webseite",
+    "photos": "Fotos",
+    "school": "Schule",
+    "trip": "Ausflug",
+    "dog": "Hund",
+    "math": "Mathe",
+    "top": "Oben",
+    "left": "Rand",
+    "text": "Text",
+    "one": "1 Parent",
+    "two": "2 Parents"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "question": "Comment ne plus jamais acheter le fromage deux fois ?",
+  "code": [
+    "Une liste de courses sans doublons"
+  ],
+  "chapters": [
+    "Une liste, plusieurs mains",
+    "Une place pour chacun",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Il manque quelque chose en cuisine ? Tout le monde l’écrit sur la liste de courses.",
+    "twice": "Le chef écrit fromage. Une heure plus tard, la serveuse écrit fromage aussi.",
+    "waste": "Alors le patron en achète deux fois. Et le deuxième fromage s’abîme.",
+    "tray": "Faisons une meilleure liste : un plateau où chaque garniture a une seule place à elle.",
+    "again": "Le fromage y est déjà. Si quelqu’un en rapporte, rien ne change.",
+    "ask": "Il y a des olives ? On regarde une seule place, pas toute la liste. Non.",
+    "name": "Ça s’appelle un set. Chaque chose y est une fois, ou pas du tout.",
+    "how": "Il est souvent construit comme une hash map : le nom donne la place. Mais il n’y a pas de value avec.",
+    "use": "Les programmes s’en servent pour enlever les doublons. Cinq visites sur une page, mais seulement trois personnes.",
+    "order": "Sur le papier, tu peux écrire « trois fromages », dans l’ordre. Un set ne compte pas, et beaucoup ne gardent pas l’ordre.",
+    "recap": "Set en une phrase : tout une seule fois, et une réponse rapide à « c’est dedans ? »"
+  },
+  "words": {
+    "list": "Liste de courses",
+    "basil": "Basilic",
+    "corn": "Maïs",
+    "tomato": "Tomate",
+    "cheese": "Fromage",
+    "olive": "Olives",
+    "mushroom": "Champignon",
+    "twice": "deux fois",
+    "again": "Fromage !",
+    "olives": "Olives ?",
+    "same": "Rien ne change",
+    "inside": "{n} choses",
+    "looks": "Coups d’œil",
+    "paper": "Liste",
+    "once": "une fois",
+    "none": "pas dedans",
+    "key": "Key",
+    "value": "Value",
+    "nothing": "pas de value",
+    "visits": "5 visites",
+    "people": "3 personnes",
+    "equal": "le même set",
+    "three": "3 × fromage"
+  }
+}

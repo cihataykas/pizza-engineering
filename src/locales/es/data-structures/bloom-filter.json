@@ -1,0 +1,45 @@
+{
+  "question": "¿Este cliente ya estuvo aquí?",
+  "code": [
+    "Doce lámparas y tres nombres"
+  ],
+  "chapters": [
+    "¿Es su primera vez?",
+    "Tres lámparas por nombre",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "En la primera visita, cada cliente recibe una limonada gratis. Entonces, ¿este cliente ya estuvo aquí?",
+    "book": "La respuesta está en el grueso libro de visitas. Buscar lleva minutos, y la fila crece.",
+    "want": "La mayoría de los clientes son nuevos. ¿Podríamos verlo ya en la puerta, sin el libro?",
+    "light": "Colgamos doce lámparas. Cada nombre enciende tres, y siempre las mismas tres.",
+    "no": "Aquí viene Eva. Una de las lámparas de Eva está apagada. Así que seguro que Eva nunca estuvo aquí.",
+    "maybe": "Aquí viene Tim. Sus tres lámparas están encendidas. Tal vez Tim ya estuvo aquí. Ahora sí abrimos el libro.",
+    "name": "Esto se llama Bloom filter, por Burton Bloom. Dice “seguro que no” o “tal vez”.",
+    "hash": "Una computadora tiene bits en vez de lámparas. Las hash functions convierten un nombre en los números de sus bits.",
+    "wrong": "Tim no está en el libro: Leo, Mia y Ada encendieron esas lámparas. “Tal vez” puede fallar, “no” nunca.",
+    "real": "Algunas databases le preguntan primero. Si dice que no, no tienen que leer el disco lento.",
+    "remove": "Puedes tachar a Ada del libro. Pero sus lámparas deben seguir encendidas: Mia también necesita una.",
+    "recap": "Bloom filter en una frase: una pequeña fila de lámparas que dice “seguro que no” o “tal vez”."
+  },
+  "words": {
+    "first": "Primera visita",
+    "before": "Ya estuvo aquí",
+    "which": "¿Primera vez?",
+    "minutes": "Minutos",
+    "line": "Fila",
+    "fresh": "nuevo",
+    "known": "ya vino",
+    "no": "Seguro que no",
+    "maybe": "Tal vez",
+    "one": "Primera letra",
+    "two": "Segunda letra",
+    "all": "Todas las letras",
+    "skip": "No leer",
+    "read": "Leer el disco",
+    "disk": "Disco lento",
+    "stay": "sigue encendida",
+    "only": "no está en el libro"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "question": "Warum dieselbe Frage zweimal beantworten?",
+  "code": [
+    "Jeder Betrag einmal, von klein nach groß"
+  ],
+  "chapters": [
+    "Schon wieder dieselbe Frage",
+    "Eine Zeile im Heft",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Auf dem Jahrmarkt gibt es nur Münzen zu 1, 3 und 4. Ein Gast bekommt 6. Wie wenige Münzen reichen?",
+    "ask": "Kommt zuletzt eine 1, was ist dann das Beste für 5? Bei einer 3, für 3? Bei einer 4, für 2?",
+    "tree": "Jede Frage bringt neue mit. Das macht 24 Fragen, und nach der 2 fragen wir viermal!",
+    "small": "Also nehmen wir ein Heft und fangen klein an. 1 braucht eine Münze, 2 braucht zwei, 3 braucht eine.",
+    "next": "Bei 4 und 5 probieren wir jede Münze und schauen den Rest nach. Die beste Antwort schreiben wir auf.",
+    "six": "Für 6 ist eine 3er-Münze am besten: eine mehr als die Antwort für 3. Das macht zwei Münzen.",
+    "name": "Das heißt Dynamic Programming: Löse jeden kleinen Teil einmal und heb die Antwort auf.",
+    "memo": "Du kannst auch bei 6 anfangen und jede Antwort beim ersten Mal notieren. Das heißt Memoization.",
+    "grow": "Bei 30 werden es durch ständiges Fragen 2.550.408 Fragen. Das Heft braucht 30 Zeilen.",
+    "limits": "Ein Heft braucht Platz im Speicher. Und es hilft nur, wenn dieselben kleinen Fragen wiederkommen.",
+    "recap": "Dynamic Programming in einem Satz: Beantworte jede kleine Frage einmal und bau darauf auf."
+  },
+  "words": {
+    "fair": "Jahrmarkt",
+    "six": "6, bitte!",
+    "last": "letzte Münze",
+    "best": "Am besten",
+    "least": "die kleinste",
+    "amount": "Betrag",
+    "asked": "Gefragt",
+    "total": "Fragen",
+    "coins": "Münzen",
+    "notebook": "Heft",
+    "again": "Neu fragen",
+    "lines": "Zeilen",
+    "solved": "gelöst",
+    "looked": "nachgeschaut",
+    "same": "wieder gleich",
+    "other": "alle anders",
+    "memory": "Speicher"
+  }
+}

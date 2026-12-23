@@ -1,0 +1,50 @@
+{
+  "question": "Como nunca comprar queijo duas vezes?",
+  "code": [
+    "Uma lista de compras sem repetidos"
+  ],
+  "chapters": [
+    "Uma lista, muitas mãos",
+    "Um lugar para cada coisa",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Falta alguma coisa na cozinha? Todo mundo escreve na lista de compras.",
+    "twice": "O chef escreve queijo. Uma hora depois, o garçom também escreve queijo.",
+    "waste": "Então o dono compra duas vezes. E o segundo queijo estraga.",
+    "tray": "Vamos fazer uma lista melhor: um quadro onde cada ingrediente tem um lugar só dele.",
+    "again": "O queijo já está lá. Se alguém traz de novo, nada muda.",
+    "ask": "Tem azeitona? A gente olha um lugar só, não a lista toda. Não tem.",
+    "name": "Isso se chama set. Cada coisa está nele uma vez, ou não está.",
+    "how": "Ele costuma ser feito como um hash map: o nome diz o lugar. Só não tem nenhum value junto.",
+    "use": "Os programas usam isso para tirar repetidos. Cinco visitas a uma página, mas só três pessoas diferentes.",
+    "order": "No papel você pode escrever “três queijos”, em ordem. Um set não conta, e muitos não guardam ordem.",
+    "recap": "Set em uma frase: tudo uma vez só, e uma resposta rápida para “está aí dentro?”"
+  },
+  "words": {
+    "list": "Lista de compras",
+    "basil": "Manjericão",
+    "corn": "Milho",
+    "tomato": "Tomate",
+    "cheese": "Queijo",
+    "olive": "Azeitona",
+    "mushroom": "Cogumelo",
+    "twice": "duas vezes",
+    "again": "Queijo!",
+    "olives": "Azeitona?",
+    "same": "Nada muda",
+    "inside": "{n} coisas",
+    "looks": "Olhadas",
+    "paper": "Lista",
+    "once": "uma vez",
+    "none": "não está",
+    "key": "Key",
+    "value": "Value",
+    "nothing": "sem value",
+    "visits": "5 visitas",
+    "people": "3 pessoas",
+    "equal": "o mesmo set",
+    "three": "3 × queijo"
+  }
+}

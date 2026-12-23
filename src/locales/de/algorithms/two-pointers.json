@@ -1,0 +1,41 @@
+{
+  "question": "Welche zwei Sachen kosten genau so viel?",
+  "code": [
+    "Zwei Preise, die das Ziel ergeben"
+  ],
+  "chapters": [
+    "Genau 20",
+    "Ein Finger an jedem Ende",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Ein Gast hat einen Gutschein über 20 und will alles für genau zwei Sachen ausgeben.",
+    "many": "Acht Sachen stehen in der Vitrine. Das macht 28 Paare. Müssen wir alle ausprobieren?",
+    "sorted": "Zum Glück stehen sie der Reihe nach: das Günstigste links, das Teuerste rechts.",
+    "ends": "Ein Finger zeigt auf das linke Ende, einer auf das rechte. 1 und 18 machen 19. Zu wenig!",
+    "drop": "18 ist das Größte, und selbst damit reicht die 1 nicht. Also fällt die 1 weg, und der linke Finger rückt weiter.",
+    "found": "Zu viel? Dann rückt der rechte Finger nach innen. Ein paar Schritte später: 7 und 13, genau 20!",
+    "name": "Das heißt Two Pointers. Ein Pointer ist eine Zahl, die sagt, auf welchen Platz wir schauen.",
+    "work": "Mit jedem Schritt fällt eine Sache weg. 8 Sachen brauchen also höchstens 7 Blicke, 1.000 brauchen 999.",
+    "word": "So lässt sich auch prüfen, ob sich ein Wort von beiden Seiten gleich liest, wie „Kajak“.",
+    "order": "Das klappt nur, weil die Preise sortiert sind. In einer gemischten Reihe kann ein Schritt die Lösung verpassen.",
+    "recap": "Two Pointers in einem Satz: Fang an beiden Enden an und streich mit jedem Schritt eins weg."
+  },
+  "words": {
+    "card": "Genau 20!",
+    "all": "Alle Paare",
+    "cheap": "günstig",
+    "dear": "teuer",
+    "little": "zu wenig",
+    "much": "zu viel",
+    "exact": "genau!",
+    "looks": "Blicke",
+    "left": "links",
+    "right": "rechts",
+    "things": "Sachen",
+    "word": "KAJAK",
+    "lost": "verpasst!",
+    "gift": "Gutschein"
+  }
+}

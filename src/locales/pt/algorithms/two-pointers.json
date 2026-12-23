@@ -1,0 +1,41 @@
+{
+  "question": "Quais duas coisas custam exatamente isso?",
+  "code": [
+    "Dois preços que somam a meta"
+  ],
+  "chapters": [
+    "Exatamente 20",
+    "Um dedo em cada ponta",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Um cliente tem um vale-presente de 20 e quer gastar tudo em exatamente duas coisas.",
+    "many": "Tem oito coisas na vitrine. Isso dá 28 pares. A gente precisa testar todos?",
+    "sorted": "Por sorte, elas estão em ordem: a mais barata à esquerda, a mais cara à direita.",
+    "ends": "Um dedo aponta para a ponta esquerda, outro para a direita. 1 e 18 dão 19. Pouco!",
+    "drop": "18 é o maior, e mesmo com ele o 1 não chega lá. Então o 1 está fora, e o dedo esquerdo anda.",
+    "found": "Passou? Então o dedo direito vem para dentro. Alguns passos depois: 7 e 13, exatamente 20!",
+    "name": "Isso se chama two pointers. Um pointer é um número que diz para qual lugar a gente olha.",
+    "work": "Cada passo descarta uma coisa. Então 8 coisas precisam de 7 olhadas no máximo, e 1.000 precisam de 999.",
+    "word": "Também dá para ver se uma palavra se lê igual pelas duas pontas, como “arara”.",
+    "order": "Só funciona porque os preços estão em ordem. Numa fileira misturada, um passo pode perder a resposta.",
+    "recap": "Two pointers em uma frase: comece nas duas pontas e descarte um a cada passo."
+  },
+  "words": {
+    "card": "20 certinho!",
+    "all": "Todos os pares",
+    "cheap": "barato",
+    "dear": "caro",
+    "little": "pouco",
+    "much": "demais",
+    "exact": "exato!",
+    "looks": "Olhadas",
+    "left": "esq.",
+    "right": "dir.",
+    "things": "coisas",
+    "word": "ARARA",
+    "lost": "escapou!",
+    "gift": "Vale-presente"
+  }
+}

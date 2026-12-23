@@ -1,0 +1,41 @@
+{
+  "question": "In welchen Stunden am Stück ist am meisten los?",
+  "code": [
+    "Eins kommt rein, eins geht raus"
+  ],
+  "chapters": [
+    "Die vollsten drei Stunden",
+    "Ein Rahmen, der wandert",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Wir können eine Hilfe für drei Stunden am Stück bezahlen. In welchen drei Stunden ist am meisten los?",
+    "list": "Der Kellner hat die Gäste in jeder Stunde gezählt, von mittags bis abends.",
+    "again": "Wir addieren drei Stunden, dann die nächsten drei und so weiter. Aber die meisten hatten wir schon!",
+    "frame": "Also nehmen wir einen Rahmen, der drei Stunden breit ist. Darin sind 2, 5 und 3. Das macht 10.",
+    "slide": "Einen Schritt nach rechts: 4 kommt rein, 2 geht raus. 10 plus 4 minus 2 ist 12.",
+    "best": "Wir schieben bis zum Ende und merken uns das Beste: 20 Gäste, von 16 bis 19 Uhr.",
+    "name": "Das heißt Sliding Window. Es wandert über eine Liste, immer einen Schritt weiter.",
+    "big": "Bei drei Stunden sparen wir wenig. Bei 100 Tagen braucht jeder Schritt 2 Zahlen statt 100.",
+    "real": "Programme nehmen es für den Durchschnitt der letzten 7 Tage. Der macht eine zackige Linie glatt.",
+    "undo": "Eine Summe ist leicht: Wir ziehen die alte Stunde ab. Suchst du die größte Zahl, wird es schwerer.",
+    "recap": "Sliding Window in einem Satz: Zähl dazu, was reinkommt, und zieh ab, was rausgeht."
+  },
+  "words": {
+    "which": "Welche drei?",
+    "hour": "Stunde",
+    "guests": "Gäste",
+    "sum": "Summe",
+    "best": "Rekord",
+    "comes": "rein",
+    "goes": "raus",
+    "again": "schon addiert",
+    "all": "Alle addieren",
+    "slide": "Schieben",
+    "numbers": "Zahlen",
+    "average": "Letzte 7 Tage",
+    "largest": "Größte",
+    "search": "neu suchen"
+  }
+}

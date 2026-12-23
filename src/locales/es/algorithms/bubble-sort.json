@@ -1,0 +1,41 @@
+{
+  "question": "¿Se ordena una fila mirando de dos en dos?",
+  "code": [
+    "Cambia vecinas, para si nada se movió"
+  ],
+  "chapters": [
+    "Una fila desordenada",
+    "Siempre dos vecinas",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Las pizzas deben estar en la ventana de la más pequeña a la más grande. Pero la fila está desordenada.",
+    "hands": "La camarera tiene dos manos, así que solo puede comparar dos pizzas a la vez.",
+    "ask": "¿Se puede ordenar toda la fila si solo miramos dos cada vez?",
+    "compare": "Empezamos por la izquierda y comparamos dos vecinas. Si la de la izquierda es más grande, se cambian.",
+    "walk": "Un paso a la derecha, y otra vez lo mismo. Así la pizza más grande camina hasta el final.",
+    "rounds": "En la ronda siguiente, el final ya está listo. ¿Una ronda sin cambios? Entonces todo está en orden.",
+    "name": "Esto se llama bubble sort. Las grandes suben hasta el final, como burbujas en el agua.",
+    "list": "Un programa hace lo mismo con nombres, fechas o precios. Compara, cambia, un paso más.",
+    "cost": "10 pizzas necesitan hasta 45 miradas, y 20, hasta 190. El doble de pizzas, unas cuatro veces más trabajo.",
+    "limits": "Tú ves de un vistazo cómo van cinco pizzas. Para listas largas, los programas usan formas más rápidas.",
+    "recap": "Bubble sort en una frase: cambia vecinas hasta que no quede nada que cambiar."
+  },
+  "words": {
+    "mixed": "¡Qué desorden!",
+    "two": "Solo dos…",
+    "looks": "Miradas",
+    "round": "Ronda {n}",
+    "swap": "cambiar",
+    "stay": "dejar",
+    "none": "sin cambios",
+    "done": "¡En orden!",
+    "small": "pequeña",
+    "large": "grande",
+    "names": "Nombres",
+    "pizzas": "{n} pizzas",
+    "glance": "¡Ya lo veo!",
+    "slow": "1.000 números"
+  }
+}

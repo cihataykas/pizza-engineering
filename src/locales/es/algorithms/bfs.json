@@ -1,0 +1,45 @@
+{
+  "question": "¿Cómo visitas primero las casas más cercanas?",
+  "code": [
+    "Menos calles hasta una casa"
+  ],
+  "chapters": [
+    "Volantes para el pueblo",
+    "Anillo por anillo",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Tenemos volantes para todo el pueblo. Las casas más cercanas a la pizzería deben recibirlos primero.",
+    "far": "Si la camarera solo sigue caminando, una casa lejana recibe uno, y B, aquí al lado, espera.",
+    "twice": "Y sin un plan, la camarera puede tocar dos veces en la misma puerta.",
+    "one": "Primero van todas las casas que están a una calle: A y B. A cada una le ponemos una marca.",
+    "two": "Luego, todas las que están a dos calles. D está junto a A y a B, pero recibe un solo volante.",
+    "line": "Cada casa nueva va al final de una fila. Sigue la del frente, así que lo cercano va antes que lo lejano.",
+    "name": "Esto es BFS, breadth-first search: primero a lo ancho, luego más lejos. La fila se llama queue.",
+    "path": "Como avanza anillo por anillo, también encuentra un camino con el menor número de calles.",
+    "real": "Los programas lo usan para hallar amigos de amigos, o cómo resolver un puzle en menos jugadas.",
+    "jump": "Una camarera correría de un lado a otro. Un programa solo salta. Y cuenta calles, no minutos.",
+    "recap": "BFS en una frase: primero todo lo cercano, luego un paso más allá."
+  },
+  "words": {
+    "near": "cerca",
+    "far": "lejos",
+    "waits": "B espera",
+    "order": "Orden",
+    "twice": "¡dos veces!",
+    "line": "Fila",
+    "front": "frente",
+    "streets": "Calles",
+    "street": "calles",
+    "marked": "ya marcada",
+    "you": "tú",
+    "friends": "amigos",
+    "theirs": "sus amigos",
+    "moves": "jugadas",
+    "puzzle": "Puzle",
+    "min": "min",
+    "fewest": "menos calles",
+    "fastest": "más rápido"
+  }
+}

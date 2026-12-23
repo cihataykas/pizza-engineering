@@ -1,0 +1,62 @@
+{
+  "question": "Comment trouver la limonade en trois coups d’œil ?",
+  "code": [
+    "Un menu qui est un tree"
+  ],
+  "chapters": [
+    "Un menu en désordre",
+    "Des panneaux sous des panneaux",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Notre menu est une seule longue liste, et tout y est mélangé.",
+    "want": "Un client veut une limonade et lit ligne après ligne : pizza, gâteau, thé.",
+    "slow": "C’est la toute dernière ligne. Sept coups d’œil pour une limonade.",
+    "root": "Alors on accroche des panneaux. Tout en haut, il n’y en a qu’un : le menu.",
+    "groups": "Pizza, boissons et desserts y pendent. Et à chacun d’eux pend ce qui va avec.",
+    "path": "Maintenant, le client descend : menu, boissons, limonade. Trois panneaux, et le reste est sauté.",
+    "name": "Ça s’appelle un tree, un arbre. Il pousse vers le bas : en haut la root (racine), aux bouts les leaves (feuilles).",
+    "parent": "Tout ce qui est sous la root pend à un seul parent. Un parent peut avoir beaucoup de children.",
+    "use": "Les dossiers d’un ordinateur sont un tree. Une page web aussi : des boîtes dans des boîtes.",
+    "two": "L’affogato, c’est du café avec de la glace : boisson et dessert. Accroche-le aux deux, et ce n’est plus un tree.",
+    "recap": "Tree en une phrase : un seul début, et tout le reste pend à une seule chose."
+  },
+  "words": {
+    "menu": "Menu",
+    "pizza": "Pizza",
+    "drinks": "Boissons",
+    "sweets": "Desserts",
+    "margherita": "Margherita",
+    "funghi": "Funghi",
+    "water": "Eau",
+    "lemonade": "Limonade",
+    "tea": "Thé",
+    "cake": "Gâteau",
+    "ice": "Glace",
+    "affogato": "Affogato",
+    "want": "Limonade !",
+    "looks": "Coups d’œil",
+    "list": "Liste",
+    "signs": "Panneaux",
+    "real": "Un vrai arbre",
+    "ours": "Notre arbre",
+    "root": "Root",
+    "leaf": "Leaf",
+    "leaves": "Leaves",
+    "parent": "Parent",
+    "child": "Child",
+    "folders": "Dossiers",
+    "page": "Page web",
+    "photos": "Photos",
+    "school": "École",
+    "trip": "Voyage",
+    "dog": "Chien",
+    "math": "Maths",
+    "top": "Haut",
+    "left": "Côté",
+    "text": "Texte",
+    "one": "1 parent",
+    "two": "2 parents"
+  }
+}

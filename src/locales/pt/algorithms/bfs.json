@@ -1,0 +1,45 @@
+{
+  "question": "Como visitar primeiro as casas mais perto?",
+  "code": [
+    "O menor número de ruas até uma casa"
+  ],
+  "chapters": [
+    "Folhetos para a cidade",
+    "Anel por anel",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Temos folhetos para a cidade toda. As casas mais perto da pizzaria devem receber primeiro.",
+    "far": "Se o garçom só continua andando, uma casa longe recebe, e a B, bem do nosso lado, espera.",
+    "twice": "E, sem um plano, o garçom pode tocar a mesma campainha duas vezes.",
+    "one": "Primeiro vêm todas as casas que ficam a uma rua: A e B. Cada uma ganha uma marca.",
+    "two": "Depois, todas que ficam a duas ruas. A D é vizinha da A e da B, mas só ganha um folheto.",
+    "line": "Cada casa nova vai para o fim de uma fila. A da frente é a próxima, então perto vem antes de longe.",
+    "name": "Isso é BFS, breadth-first search: primeiro para os lados, depois para longe. A fila se chama queue.",
+    "path": "Como avança anel por anel, ele também acha um caminho com o menor número de ruas.",
+    "real": "Os programas usam isso para achar amigos de amigos, ou o menor número de jogadas num puzzle.",
+    "jump": "Um garçom correria de um lado para o outro. Um programa só pula. E ele conta ruas, não minutos.",
+    "recap": "BFS em uma frase: primeiro tudo que está perto, depois um passo além."
+  },
+  "words": {
+    "near": "perto",
+    "far": "longe",
+    "waits": "B espera",
+    "order": "Ordem",
+    "twice": "duas vezes!",
+    "line": "Fila",
+    "front": "frente",
+    "streets": "Ruas",
+    "street": "ruas",
+    "marked": "já marcada",
+    "you": "você",
+    "friends": "amigos",
+    "theirs": "amigos deles",
+    "moves": "jogadas",
+    "puzzle": "Puzzle",
+    "min": "min",
+    "fewest": "menos ruas",
+    "fastest": "mais rápido"
+  }
+}

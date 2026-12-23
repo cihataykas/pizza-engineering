@@ -1,0 +1,41 @@
+{
+  "question": "¿Qué horas seguidas tienen más clientes?",
+  "code": [
+    "Uno entra, uno sale"
+  ],
+  "chapters": [
+    "Las tres horas más llenas",
+    "Un marco que se desliza",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Podemos pagar a un ayudante por tres horas seguidas. ¿Cuáles son las tres horas con más clientes?",
+    "list": "La camarera contó los clientes de cada hora, desde el mediodía hasta la noche.",
+    "again": "Sumamos tres horas, luego las tres siguientes, y así. ¡Pero la mayoría ya las habíamos sumado!",
+    "frame": "Así que tomamos un marco de tres horas de ancho. Dentro hay 2, 5 y 3. Son 10.",
+    "slide": "Un paso a la derecha: entra el 4, sale el 2. 10 más 4 menos 2 son 12.",
+    "best": "Deslizamos hasta el final y recordamos lo mejor: 20 clientes, de las 16 a las 19 horas.",
+    "name": "Esto se llama sliding window. Es una ventana que avanza por una lista, paso a paso.",
+    "big": "Con tres horas ahorramos poco. Con 100 días, cada paso necesita 2 números en vez de 100.",
+    "real": "Los programas lo usan para el promedio de los últimos 7 días. Así, una línea con saltos se vuelve suave.",
+    "undo": "Una suma es fácil: quitamos la hora vieja. Si buscas el número mayor, es más difícil.",
+    "recap": "Sliding window en una frase: suma lo que entra, quita lo que sale."
+  },
+  "words": {
+    "which": "¿Qué tres?",
+    "hour": "Hora",
+    "guests": "Clientes",
+    "sum": "Suma",
+    "best": "Mejor",
+    "comes": "entra",
+    "goes": "sale",
+    "again": "ya sumados",
+    "all": "Sumar todo",
+    "slide": "Deslizar",
+    "numbers": "números",
+    "average": "Últimos 7 días",
+    "largest": "Mayor",
+    "search": "mirar otra vez"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "question": "Combien de chemins mènent chez Zoe ?",
+  "code": [
+    "Les rues entre les maisons"
+  ],
+  "chapters": [
+    "Qui habite à côté de qui ?",
+    "Des ronds et des lignes",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Le livreur a des pizzas pour cinq maisons. Voici la liste des noms.",
+    "list": "Mais la liste ne dit pas comment aller d’une maison à la suivante.",
+    "lost": "De chez Leo tout droit chez Zoe ? Cette rue n’existe pas. Le livreur doit faire demi-tour.",
+    "draw": "Alors on dessine : un rond pour chaque lieu, et une ligne pour chaque rue.",
+    "ways": "Maintenant, on le voit : quatre chemins mènent de la pizzeria chez Zoe. Tu pourrais même tourner en rond.",
+    "more": "Une rue est à sens unique : elle reçoit une flèche. Et chaque ligne peut porter ses minutes.",
+    "name": "Ça s’appelle un graph. Les ronds sont des nodes. Les lignes sont des edges.",
+    "kinds": "Avec des lignes à sens unique, c’est un directed graph. Avec des nombres sur les lignes, c’est un weighted graph.",
+    "use": "Les amis dans une app sont un graph. Les pages web aussi : chaque lien mène à une autre page.",
+    "place": "Un plan sait où est une maison. Un graph sait seulement ce qui est relié. Déplace un rond : c’est le même graph.",
+    "recap": "Graph en une phrase : des choses, et les lignes qui les relient."
+  },
+  "words": {
+    "shop": "Pizzeria",
+    "list": "Commandes",
+    "ways": "{n} chemins",
+    "oneway": "Sens unique",
+    "minutes": "{n} minutes",
+    "nodes": "Nodes",
+    "edges": "Edges",
+    "friends": "Amis",
+    "pages": "Pages web",
+    "person": "une personne",
+    "page": "une page",
+    "friendship": "ils sont amis",
+    "link": "un lien",
+    "next": "À côté de",
+    "none": "pas de rue"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "question": "¿Qué dos cosas cuestan justo esto?",
+  "code": [
+    "Dos precios que suman la meta"
+  ],
+  "chapters": [
+    "Exactamente 20",
+    "Un dedo en cada punta",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Un cliente tiene una tarjeta de regalo de 20 y quiere gastarla toda en exactamente dos cosas.",
+    "many": "En la vitrina hay ocho cosas. Son 28 pares. ¿Tenemos que probarlos todos?",
+    "sorted": "Por suerte están en orden: lo más barato a la izquierda, lo más caro a la derecha.",
+    "ends": "Un dedo señala la punta izquierda y otro la derecha. 1 y 18 son 19. ¡Muy poco!",
+    "drop": "18 es el mayor, y ni con él alcanza el 1. Así que el 1 queda fuera, y el dedo izquierdo avanza.",
+    "found": "¿Demasiado? Entonces el dedo derecho se mueve hacia dentro. Unos pasos después: 7 y 13, ¡justo 20!",
+    "name": "Esto se llama two pointers. Un pointer es un número que dice qué lugar miramos.",
+    "work": "Cada paso descarta una cosa. Así, 8 cosas necesitan 7 miradas como mucho, y 1.000 necesitan 999.",
+    "word": "También puede ver si una palabra se lee igual desde las dos puntas, como “radar”.",
+    "order": "Solo funciona porque los precios están en orden. En una fila mezclada, un paso puede perder la respuesta.",
+    "recap": "Two pointers en una frase: empieza en las dos puntas y descarta uno en cada paso."
+  },
+  "words": {
+    "card": "¡Justo 20!",
+    "all": "Todos los pares",
+    "cheap": "barato",
+    "dear": "caro",
+    "little": "muy poco",
+    "much": "demasiado",
+    "exact": "¡justo!",
+    "looks": "Miradas",
+    "left": "izq.",
+    "right": "der.",
+    "things": "cosas",
+    "word": "RADAR",
+    "lost": "¡se escapó!",
+    "gift": "Tarjeta de regalo"
+  }
+}

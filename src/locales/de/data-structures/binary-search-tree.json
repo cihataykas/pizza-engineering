@@ -1,0 +1,41 @@
+{
+  "question": "Links oder rechts: Wo hängt Bestellung 60?",
+  "code": [
+    "Kleiner nach links, größer nach rechts"
+  ],
+  "chapters": [
+    "Wo ist Bestellung 60?",
+    "Kleiner links, größer rechts",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Sieben Bestellzettel hängen an der Wand, ganz ohne Ordnung.",
+    "ask": "Ein Gast kommt wegen Bestellung 60. Der Kellner liest einen Zettel nach dem anderen.",
+    "slow": "Es ist der letzte. Sieben Zettel, sieben Blicke.",
+    "rule": "Eine neue Regel. Jeder Zettel fängt oben an. Kleiner geht nach links, größer nach rechts.",
+    "build": "Zettel 40 ist kleiner als 50: links. Er ist größer als 30: rechts. Da ist sein Platz.",
+    "find": "Jetzt suchen wir die 60. Größer als 50, kleiner als 70, und da ist sie. Drei Blicke.",
+    "name": "Das ist ein Binary Search Tree. Binary heißt: Von jedem Zettel führen höchstens zwei Wege nach unten.",
+    "levels": "Pro Ebene brauchen wir einen Blick. Sind alle Ebenen voll, passen in 20 davon eine Million Zettel.",
+    "sorted": "Und es gibt ein Geschenk dazu: Lies von links nach rechts, und alle Zettel sind sortiert.",
+    "chain": "Kommen die Zettel aber der Reihe nach, geht jeder nach rechts. Der Baum wird zur Kette: wieder sieben Blicke.",
+    "recap": "Binary Search Tree in einem Satz: Geh bei jedem Zettel nach links oder rechts und lass den Rest aus."
+  },
+  "words": {
+    "want": "Nummer 60?",
+    "looks": "Blicke",
+    "smaller": "kleiner",
+    "larger": "größer",
+    "left": "links",
+    "right": "rechts",
+    "found": "gefunden",
+    "ways": "Wege nach unten",
+    "level": "Ebene",
+    "slips": "Zettel",
+    "sorted": "Sortiert",
+    "chain": "Kette",
+    "low": "Flacher Baum",
+    "full": "wenn alle Ebenen voll sind"
+  }
+}

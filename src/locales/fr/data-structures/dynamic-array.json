@@ -1,0 +1,36 @@
+{
+  "question": "Et si le comptoir est plein ?",
+  "code": [
+    "Une rangée qui double ses places quand elle est pleine"
+  ],
+  "chapters": [
+    "Le comptoir est plein",
+    "Deux fois plus long",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Les pizzas prêtes attendent sur ce comptoir, côte à côte, dans l’ordre. Il a quatre places.",
+    "full": "Voilà que la pizza numéro cinq est prête, et il n’y a plus de place libre.",
+    "wall": "On ne peut pas rallonger le comptoir. Le frigo est juste à côté.",
+    "move": "Alors on installe un comptoir deux fois plus long, et on y porte les quatre pizzas.",
+    "easy": "C’était du travail. Mais maintenant, il y a de la place, et chaque nouvelle pizza se pose en un geste.",
+    "why": "Avec une seule place de plus à chaque fois, il faudrait tout reporter pour chaque pizza.",
+    "name": "C’est un dynamic array. Il garde ses éléments dans un seul morceau de mémoire, côte à côte.",
+    "grow": "Quand il est plein, il prend un morceau souvent 1,5 ou 2 fois plus long, et copie tout dedans.",
+    "rare": "Un ajout peut être lent. Mais les copies sont rares, donc en moyenne, un ajout reste bon marché.",
+    "empty": "Sur un comptoir, tu vois les places vides. Dans un ordinateur, personne ne les voit, mais elles prennent de la mémoire.",
+    "recap": "Dynamic array en une phrase : une rangée qui déménage dans plus grand quand elle est pleine."
+  },
+  "words": {
+    "places": "{n} places",
+    "carried": "Portées : {n}",
+    "one": "+ 1 place",
+    "twice": "2 fois plus long",
+    "memory": "Mémoire",
+    "other": "autre chose",
+    "work": "Gestes par nouvelle pizza",
+    "average": "En moyenne : {n}",
+    "empty": "Vide, mais prend de la mémoire"
+  }
+}

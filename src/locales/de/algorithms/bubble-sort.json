@@ -1,0 +1,41 @@
+{
+  "question": "Kannst du mit je zwei Pizzen eine Reihe sortieren?",
+  "code": [
+    "Nachbarn tauschen, Schluss ohne Tausch"
+  ],
+  "chapters": [
+    "Eine Reihe durcheinander",
+    "Immer zwei Nachbarn",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Die Pizzen sollen von klein nach groß im Fenster stehen. Aber die Reihe ist durcheinander.",
+    "hands": "Der Kellner hat zwei Hände. Also kann er immer nur zwei Pizzen vergleichen.",
+    "ask": "Wird die ganze Reihe sortiert, wenn wir immer nur auf zwei schauen?",
+    "compare": "Wir fangen links an und vergleichen zwei Nachbarn. Ist die linke größer, tauschen sie.",
+    "walk": "Einen Schritt nach rechts, und das Gleiche noch mal. So wandert die größte Pizza bis ans Ende.",
+    "rounds": "In der nächsten Runde ist das Ende schon fertig. Eine Runde ohne Tausch? Dann ist alles sortiert.",
+    "name": "Das heißt Bubble Sort. Die großen steigen ans Ende, wie Blasen im Wasser.",
+    "list": "Ein Programm macht das mit Namen, Daten oder Preisen. Vergleichen, tauschen, einen Schritt weiter.",
+    "cost": "10 Pizzen brauchen bis zu 45 Blicke, 20 bis zu 190. Doppelt so viele, etwa viermal so viel Arbeit.",
+    "limits": "Bei fünf Pizzen siehst du sofort, wie sie stehen sollen. Für lange Listen gibt es schnellere Wege.",
+    "recap": "Bubble Sort in einem Satz: Tausch Nachbarn, bis es nichts mehr zu tauschen gibt."
+  },
+  "words": {
+    "mixed": "Gemischt!",
+    "two": "Nur zwei…",
+    "looks": "Blicke",
+    "round": "Runde {n}",
+    "swap": "tauschen",
+    "stay": "bleiben",
+    "none": "kein Tausch",
+    "done": "Sortiert!",
+    "small": "klein",
+    "large": "groß",
+    "names": "Namen",
+    "pizzas": "{n} Pizzen",
+    "glance": "Seh ich!",
+    "slow": "1.000 Zahlen"
+  }
+}

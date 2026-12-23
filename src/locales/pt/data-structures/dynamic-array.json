@@ -1,0 +1,36 @@
+{
+  "question": "E se o balcão estiver cheio?",
+  "code": [
+    "Uma fileira que dobra os lugares quando enche"
+  ],
+  "chapters": [
+    "O balcão está cheio",
+    "O dobro do tamanho",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "As pizzas prontas esperam neste balcão, lado a lado, em ordem. Ele tem quatro lugares.",
+    "full": "Agora a pizza número cinco está pronta, e não tem lugar livre.",
+    "wall": "Não dá para aumentar o balcão. A geladeira fica bem do lado.",
+    "move": "Então a gente monta um balcão com o dobro do tamanho e leva as quatro pizzas para lá.",
+    "easy": "Isso deu trabalho. Mas agora tem espaço, e cada uma das próximas vai para o lugar num movimento só.",
+    "why": "Com só um lugar novo por vez, a gente teria que carregar tudo de novo a cada pizza.",
+    "name": "Isso é um dynamic array. Ele guarda seus itens num só pedaço de memória, lado a lado.",
+    "grow": "Quando enche, ele pega um pedaço que costuma ser 1,5 ou 2 vezes maior, e copia tudo.",
+    "rare": "Pôr um item pode ser lento às vezes. Mas as cópias são raras, então na média continua barato.",
+    "empty": "Num balcão você vê os lugares vazios. No computador ninguém vê, mas eles gastam memória.",
+    "recap": "Dynamic array em uma frase: uma fileira que se muda para um lugar maior quando enche."
+  },
+  "words": {
+    "places": "{n} lugares",
+    "carried": "Levadas: {n}",
+    "one": "+ 1 lugar",
+    "twice": "O dobro",
+    "memory": "Memória",
+    "other": "outras coisas",
+    "work": "Movimentos por pizza nova",
+    "average": "Em média: {n}",
+    "empty": "Vazio, mas ocupa memória"
+  }
+}

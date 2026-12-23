@@ -1,0 +1,39 @@
+{
+  "question": "Et si une bouteille séparait toutes les autres ?",
+  "code": [
+    "Petites à gauche, grandes à droite, puis chaque côté"
+  ],
+  "chapters": [
+    "Sept bouteilles",
+    "Plus petite ou plus grande ?",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Sept bouteilles d’huile sont arrivées. En bas, elles doivent aller de la plus petite à la plus grande.",
+    "slow": "La serveuse pourrait comparer chaque bouteille à toutes les autres. Ça fait 21 coups d’œil.",
+    "ask": "Y a-t-il une seule question qui mette un peu d’ordre dans tout ça ?",
+    "pick": "Choisis une bouteille : la numéro 4. Les plus petites vont à sa gauche, les plus grandes à sa droite.",
+    "place": "La 4 est maintenant à sa place finale. Trois sont plus petites, trois plus grandes. Elle ne bougera plus jamais.",
+    "again": "Puis pareil du côté gauche, avec la 2. Et pareil du côté droit, avec la 6. Fini !",
+    "name": "Ça s’appelle le quicksort. La bouteille qu’on choisit s’appelle le pivot.",
+    "fast": "Un bon pivot coupe la rangée à peu près en deux. Il a fallu 10 coups d’œil, pas 21. C’est souvent aussi rapide.",
+    "bad": "Mais si le pivot est toujours la plus petite, chaque tour ne place qu’une bouteille. C’est lent.",
+    "random": "Toi, tu vois quelle bouteille est moyenne. Un programme, non : souvent, il en prend une au hasard.",
+    "recap": "Quicksort en une phrase : petites à gauche, grandes à droite, et pareil de chaque côté."
+  },
+  "words": {
+    "small": "petite",
+    "large": "grande",
+    "all": "Toutes les paires",
+    "looks": "Coups d’œil",
+    "smaller": "plus petite",
+    "larger": "plus grande",
+    "good": "Bon pivot",
+    "bad": "Mauvais pivot",
+    "which": "Une question ?",
+    "lucky": "au hasard",
+    "guess": "?",
+    "place": "place finale"
+  }
+}

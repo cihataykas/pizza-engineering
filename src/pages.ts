@@ -1,6 +1,6 @@
 /** The ready-made pages for search engines and link previews. tools/site/pages.mjs writes them into dist/. */
 import { AUTHOR_X, REPO } from './about'
-import { address } from './address'
+import { address, moved } from './address'
 import { direction, inLang, languages, type Lang } from './engine/language'
 import { catalog, playlist, type Entry } from './episodes/catalog'
 import { pageDescription, pageTitle } from './head'
@@ -97,5 +97,8 @@ export async function makePages(shell: string): Promise<Map<string, string>> {
     '</urlset>\n',
   ].join('\n'))
   files.set('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`)
+  // Read by Cloudflare: old addresses of topics that moved.
+  files.set('_redirects', languages.flatMap(({ code }) =>
+    Object.entries(moved).map(([from, to]) => `${address(code, from)} ${address(code, to)} 301\n`)).join(''))
   return files
 }

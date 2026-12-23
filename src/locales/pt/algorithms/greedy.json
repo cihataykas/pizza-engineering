@@ -1,0 +1,44 @@
+{
+  "question": "Começar pela maior moeda é sempre melhor?",
+  "code": [
+    "A maior moeda que cabe"
+  ],
+  "chapters": [
+    "18 em moedas",
+    "A maior moeda primeiro",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Um cliente recebe 18 de troco. O garçom quer dar o mínimo de moedas possível.",
+    "drawer": "Na gaveta tem moedas de 10, 5, 2 e 1. Com elas, existem 31 jeitos de formar 18.",
+    "line": "Mas os clientes estão esperando. Ninguém tem tempo de testar tudo isso.",
+    "rule": "Então o garçom tem uma regra simples: pegar sempre a maior moeda que ainda cabe.",
+    "go": "10, depois 5, depois 2, depois 1. Quatro moedas, pronto! E aqui nenhum jeito usa menos.",
+    "name": "Isso é um greedy algorithm, um algoritmo guloso. Ele pega o que parece melhor agora e nunca devolve.",
+    "fair": "Na quermesse, as moedas são de 1, 3 e 4. Para 6, o greedy pega um 4. Depois um 1, e outro 1.",
+    "better": "São três moedas. Mas 3 e 3 são só duas! O melhor primeiro passo não era a maior.",
+    "table": "Para algumas tarefas, ele sempre acerta. Para caber mais reservas, pegue a que termina primeiro.",
+    "proof": "Quase todas as moedas reais são feitas para o greedy funcionar. Em outras tarefas, alguém tem que provar antes.",
+    "recap": "Greedy em uma frase: pegue a melhor peça agora e nunca olhe para trás."
+  },
+  "words": {
+    "back": "18 de troco",
+    "few": "Poucas moedas!",
+    "ways": "{n} jeitos",
+    "coins": "moedas",
+    "left": "Falta",
+    "fits": "cabe",
+    "fair": "Quermesse",
+    "greedy": "Greedy",
+    "best": "Melhor",
+    "wait": "Rápido!",
+    "bookings": "reservas",
+    "longest": "A longa primeiro",
+    "earliest": "Termina antes",
+    "shop": "Nossas moedas",
+    "proof": "prova?",
+    "other": "outras tarefas",
+    "never": "sem volta"
+  }
+}

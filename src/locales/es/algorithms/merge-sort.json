@@ -1,0 +1,42 @@
+{
+  "question": "¿Cómo se unen dos filas ordenadas?",
+  "code": [
+    "Divide, ordena las mitades y júntalas"
+  ],
+  "chapters": [
+    "Ocho notas mezcladas",
+    "Divide y luego junta",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Hora de cerrar. En el tablero cuelgan ocho notas de pedidos, todas mezcladas. Las queremos en orden.",
+    "hard": "Para encontrar la menor, miramos todas las notas. Para la siguiente, empezamos de nuevo.",
+    "easy": "Pero hay un tipo de montón que es fácil. ¡Una sola nota siempre está en orden!",
+    "split": "Así que dividimos el montón por la mitad, y otra vez, y otra, hasta que cada nota esté sola.",
+    "merge": "Ahora juntamos dos montones. Solo comparamos sus primeras notas y tomamos la menor.",
+    "last": "Los montones de dos pasan a ser de cuatro, y esos, un solo montón de ocho, en orden.",
+    "name": "Esto se llama merge sort. Merge significa juntar dos listas ordenadas en una.",
+    "levels": "Puedes partir 1.000 notas por la mitad unas diez veces. En cada nivel, cada nota se mueve una vez.",
+    "grow": "Así que el doble de notas es solo un poco más del doble de trabajo, hasta en un mal día.",
+    "space": "En nuestro tablero cabe todo. En una computadora, juntar suele necesitar memoria extra.",
+    "recap": "Merge sort en una frase: divide hasta que sea fácil, y luego junta los montones ordenados."
+  },
+  "words": {
+    "mixed": "¡Mezcladas!",
+    "again": "Y otra vez…",
+    "easy": "¡Fácil!",
+    "looks": "Miradas",
+    "simple": "Una por una",
+    "merge": "Juntando",
+    "first": "Primeras notas",
+    "split": "Divide",
+    "join": "Junta",
+    "slips": "notas",
+    "levels": "niveles",
+    "moves": "movidas",
+    "list": "Lista",
+    "extra": "Memoria extra",
+    "alone": "sola = en orden"
+  }
+}

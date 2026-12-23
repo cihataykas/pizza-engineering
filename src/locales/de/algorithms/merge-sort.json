@@ -1,0 +1,42 @@
+{
+  "question": "Wie wird aus zwei sortierten Reihen eine?",
+  "code": [
+    "Teilen, beide Hälften sortieren, zusammenlegen"
+  ],
+  "chapters": [
+    "Acht gemischte Zettel",
+    "Erst teilen, dann zusammenlegen",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Feierabend. Acht Bestellzettel hängen an der Tafel, alle durcheinander. Wir wollen sie sortieren.",
+    "hard": "Um den kleinsten zu finden, schauen wir alle Zettel an. Für den nächsten fangen wir von vorn an.",
+    "easy": "Aber eine Art Stapel ist einfach. Ein einzelner Zettel ist immer sortiert!",
+    "split": "Also teilen wir den Stapel in zwei Hälften, und wieder, und wieder, bis jeder Zettel allein ist.",
+    "merge": "Jetzt legen wir zwei Stapel zusammen. Wir vergleichen nur die ersten Zettel und nehmen den kleineren.",
+    "last": "Aus Zweierstapeln werden Viererstapel, und aus denen wird ein sortierter Stapel mit acht.",
+    "name": "Das heißt Merge Sort. Merge bedeutet: zwei sortierte Listen zu einer zusammenlegen.",
+    "levels": "1.000 Zettel kannst du etwa zehnmal halbieren. Auf jeder Ebene wandert jeder Zettel einmal.",
+    "grow": "Doppelt so viele Zettel machen also nur etwas mehr als doppelt so viel Arbeit, auch an einem schlechten Tag.",
+    "space": "Auf unserer Tafel ist Platz für alles. Im Computer braucht das Zusammenlegen meist extra Speicher.",
+    "recap": "Merge Sort in einem Satz: Teile, bis es einfach ist, dann leg die sortierten Stapel zusammen."
+  },
+  "words": {
+    "mixed": "Gemischt!",
+    "again": "Noch mal…",
+    "easy": "Einfach!",
+    "looks": "Blicke",
+    "simple": "Einzeln",
+    "merge": "Zusammenlegen",
+    "first": "Erste Zettel",
+    "split": "Teilen",
+    "join": "Zusammenlegen",
+    "slips": "Zettel",
+    "levels": "Ebenen",
+    "moves": "Griffe",
+    "list": "Liste",
+    "extra": "Extra Speicher",
+    "alone": "allein = sortiert"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "question": "Wie kaufen wir Käse nie wieder doppelt?",
+  "code": [
+    "Ein Einkaufszettel ohne Doppeltes"
+  ],
+  "chapters": [
+    "Eine Liste, viele Hände",
+    "Ein Platz für jedes",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "In der Küche fehlt etwas? Alle schreiben es auf die Einkaufsliste.",
+    "twice": "Der Koch schreibt Käse auf. Eine Stunde später schreibt auch der Kellner Käse auf.",
+    "waste": "Also kauft die Chefin ihn zweimal. Und der zweite Käse wird schlecht.",
+    "tray": "Machen wir eine bessere Liste: ein Brett, auf dem jeder Belag genau einen eigenen Platz hat.",
+    "again": "Käse ist schon drin. Bringt ihn jemand noch mal, ändert sich nichts.",
+    "ask": "Sind Oliven drin? Wir schauen auf einen Platz, nicht auf die ganze Liste. Nein.",
+    "name": "Das heißt Set. Jedes Ding ist einmal drin oder gar nicht.",
+    "how": "Meist ist es wie eine Hash Map gebaut: Der Name verrät den Platz. Nur gibt es keinen Value dazu.",
+    "use": "Programme sortieren damit Doppeltes aus. Fünf Besuche auf einer Seite, aber nur drei verschiedene Leute.",
+    "order": "Auf Papier kannst du „drei Käse“ schreiben, der Reihe nach. Ein Set zählt nicht, und viele merken sich keine Reihenfolge.",
+    "recap": "Set in einem Satz: alles einmal, und eine schnelle Antwort auf „Ist es drin?“"
+  },
+  "words": {
+    "list": "Einkaufsliste",
+    "basil": "Basilikum",
+    "corn": "Mais",
+    "tomato": "Tomate",
+    "cheese": "Käse",
+    "olive": "Oliven",
+    "mushroom": "Pilze",
+    "twice": "zweimal",
+    "again": "Käse!",
+    "olives": "Oliven?",
+    "same": "Nichts ändert sich",
+    "inside": "{n} Dinge",
+    "looks": "Blicke",
+    "paper": "Liste",
+    "once": "einmal",
+    "none": "nicht drin",
+    "key": "Key",
+    "value": "Value",
+    "nothing": "kein Value",
+    "visits": "5 Besuche",
+    "people": "3 Leute",
+    "equal": "dasselbe Set",
+    "three": "3 × Käse"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "question": "Wie errät das Handy den Namen aus drei Buchstaben?",
+  "code": [
+    "Namen mit demselben Anfang"
+  ],
+  "chapters": [
+    "Ein Buchstabe nach dem anderen",
+    "Ein Weg aus Buchstaben",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Ein Gast sucht auf dem Handy eine Pizza und tippt den ersten Buchstaben: M.",
+    "show": "Das Handy soll sofort zeigen, welche Namen passen, und nach jedem neuen Buchstaben wieder.",
+    "slow": "Bei vier Namen kann es jedes Mal die ganze Karte lesen. Bei Tausenden dauert das zu lange.",
+    "share": "Schau: Margherita und Marinara fangen beide mit M, A, R an. Diesen Teil legen wir nur einmal hin.",
+    "split": "So wird jeder Name zu einem Weg. Wo Namen verschieden sind, teilt sich der Weg.",
+    "type": "Tipp M: ein Schritt, drei Namen passen. Dann A und R: noch zwei Schritte, zwei Namen passen.",
+    "name": "Das heißt Trie: ein Baum, in dem jeder Schritt ein Buchstabe ist. Die meisten sagen „trai“, wie das englische „try“.",
+    "steps": "Du machst einen Schritt pro getipptem Buchstaben. Egal, wie lang die Karte ist.",
+    "end": "Ein Zeichen bedeutet: Hier endet ein Name. MAR hat kein Zeichen. Es ist ein Anfang, kein Name.",
+    "use": "Suchfelder und Tastaturen können damit das Wort beenden, das du angefangen hast.",
+    "typo": "Ein Kellner versteht „Magherita“. Hier hört der Weg einfach auf. Und all die Kästchen brauchen Speicher.",
+    "recap": "Trie in einem Satz: Wörter, die gleich anfangen, teilen sich denselben Weg."
+  },
+  "words": {
+    "search": "Suchen",
+    "menu": "Karte",
+    "typed": "Getippt",
+    "fit": "Passende Namen",
+    "looks": "Blicke",
+    "names": "Namen",
+    "letters": "Buchstaben",
+    "boxes": "Kästchen",
+    "steps": "Schritte",
+    "say": "sag „trai“",
+    "name": "ein Name",
+    "start": "nur ein Anfang",
+    "wrong": "Magherita!",
+    "right": "Margherita?",
+    "memory": "Speicher",
+    "many": "{n} Namen",
+    "keyboard": "Tastatur",
+    "ends": "Der Weg endet"
+  }
+}

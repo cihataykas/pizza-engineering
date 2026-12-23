@@ -1,0 +1,42 @@
+{
+  "question": "¿Cuántos caminos llevan a Zoe?",
+  "code": [
+    "Las calles entre las casas"
+  ],
+  "chapters": [
+    "¿Quién vive al lado de quién?",
+    "Círculos y líneas",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "El repartidor tiene pizzas para cinco casas. Aquí está la lista de nombres.",
+    "list": "Pero la lista no dice cómo ir de una casa a la siguiente.",
+    "lost": "¿De Leo directo a Zoe? No hay ninguna calle así. El repartidor tiene que dar la vuelta.",
+    "draw": "Así que lo dibujamos: un círculo por cada lugar y una línea por cada calle.",
+    "ways": "Ahora se ve: cuatro caminos llevan del local a Zoe. Hasta podrías dar vueltas en círculo.",
+    "more": "Una calle es de sentido único: lleva una flecha. Y cada línea puede llevar sus minutos.",
+    "name": "Esto se llama graph. Los círculos son nodes. Las líneas son edges.",
+    "kinds": "Con líneas de sentido único es un directed graph. Con números en las líneas es un weighted graph.",
+    "use": "Los amigos en una app son un graph. Las páginas web también: cada enlace apunta a otra página.",
+    "place": "Un mapa sabe dónde está una casa. Un graph solo sabe qué está conectado. Mueve un círculo: el mismo graph.",
+    "recap": "Graph en una frase: cosas, y las líneas que las conectan."
+  },
+  "words": {
+    "shop": "Local",
+    "list": "Pedidos",
+    "ways": "{n} caminos",
+    "oneway": "Sentido único",
+    "minutes": "{n} minutos",
+    "nodes": "Nodes",
+    "edges": "Edges",
+    "friends": "Amigos",
+    "pages": "Páginas web",
+    "person": "una persona",
+    "page": "una página",
+    "friendship": "son amigos",
+    "link": "un enlace",
+    "next": "Vecinos",
+    "none": "no hay calle"
+  }
+}

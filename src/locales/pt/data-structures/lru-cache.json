@@ -1,0 +1,59 @@
+{
+  "question": "Qual pote volta para o porão?",
+  "code": [
+    "Lugar para três potes"
+  ],
+  "chapters": [
+    "Lugar para três",
+    "Sai o que está há mais tempo sem uso",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Todos os nossos potes ficam lá embaixo, no porão. No balcão da cozinha tem lugar para três.",
+    "stairs": "Um pote no balcão é rápido. Para qualquer outro, o garçom tem que ir pela escada.",
+    "full": "Logo o chef vai precisar de atum. Mas o balcão está cheio. Qual pote deve sair?",
+    "front": "Um pote que a gente usa vai para a frente. Então o de trás é o que está há mais tempo sem uso.",
+    "out": "Agora a gente precisa de atum. O de trás desce para o porão, e o atum vem para a frente.",
+    "again": "Azeitona de novo? Ainda está aqui. Desta vez, sem escada.",
+    "name": "Isso é um LRU cache. LRU vem de “least recently used”: o que está há mais tempo sem uso.",
+    "how": "Duas coisas trabalham juntas. Um hash map acha o pote na hora. Uma doubly linked list guarda a ordem.",
+    "links": "Nessa lista, cada um conhece os seus dois vizinhos. Para mudar um de lugar, só mudam umas ligações.",
+    "real": "Navegadores e databases usam isso, ou algo parecido, para deixar as coisas à mão.",
+    "fail": "Uma vez por mês, a gente prova todos os potes. Aí os que quase ninguém usa empurram os bons para fora.",
+    "recap": "LRU cache em uma frase: pouco espaço, e sai o que está há mais tempo sem uso."
+  },
+  "words": {
+    "basil": "Manjericão",
+    "corn": "Milho",
+    "olives": "Azeitona",
+    "tuna": "Atum",
+    "capers": "Alcaparra",
+    "honey": "Mel",
+    "salt": "Sal",
+    "counter": "Balcão",
+    "cellar": "Porão",
+    "once": "na hora",
+    "stairs": "Escada",
+    "newest": "recém-usado",
+    "oldest": "há mais tempo sem uso",
+    "askTuna": "Atum?",
+    "askOlives": "Azeitona?",
+    "again": "Sem escada",
+    "which": "Qual?",
+    "least": "menos",
+    "recently": "recentemente",
+    "used": "usado",
+    "find": "acha o pote",
+    "order": "guarda a ordem",
+    "before": "Antes",
+    "after": "Depois",
+    "browser": "Navegador",
+    "near": "À mão",
+    "far": "Longe",
+    "net": "Internet",
+    "disk": "Disco",
+    "pictures": "imagens",
+    "pages": "pedaços de dados"
+  }
+}

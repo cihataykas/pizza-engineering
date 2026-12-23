@@ -1,0 +1,47 @@
+{
+  "question": "Comment fouiller une cave sombre sans se perdre ?",
+  "code": [
+    "D’abord au fond, demi-tour à l’impasse"
+  ],
+  "chapters": [
+    "Perdue dans la cave",
+    "Un fil et de la craie",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "La vieille poêle en cuivre est quelque part à la cave. Il fait noir, et il y a plein de couloirs.",
+    "light": "Il n’y a pas de plan, et la lampe n’éclaire que le prochain croisement.",
+    "loop": "La serveuse marche au hasard et se retrouve encore au croisement 1.",
+    "thread": "Maintenant, avec méthode : attache un fil à la porte, et suis un chemin aussi loin qu’il va.",
+    "back": "Une impasse ! On suit le fil jusqu’au dernier croisement et on essaie le couloir suivant.",
+    "found": "Les marques à la craie disent où on est déjà passé. Encore une impasse, et voilà la poêle !",
+    "name": "C’est le DFS, depth-first search : d’abord au fond, puis retour. Le fil s’appelle une stack.",
+    "call": "Une stack rend d’abord le dernier endroit. Une fonction qui s’appelle elle-même fait pareil.",
+    "real": "Les programmes s’en servent pour parcourir des dossiers, ou pour voir si deux choses s’attendent l’une l’autre.",
+    "longer": "Il trouve un chemin, mais pas toujours le plus court. Notre fil fait 6 couloirs. 4 suffiraient.",
+    "recap": "DFS en une phrase : va aussi loin que tu peux, puis reviens au dernier croisement."
+  },
+  "words": {
+    "where": "Où ?",
+    "again": "Encore le 1 !",
+    "thread": "Fil",
+    "door": "Porte",
+    "dead": "Impasse !",
+    "back": "retour",
+    "got": "Trouvée !",
+    "deep": "profond",
+    "shop": "pizzeria",
+    "recipes": "recettes",
+    "pizza": "pizza",
+    "bread": "pain",
+    "photos": "photos",
+    "bills": "factures",
+    "oven": "Four",
+    "dough": "Pâte",
+    "waits": "attend",
+    "found": "Trouvé",
+    "shortest": "Plus court",
+    "corridors": "couloirs"
+  }
+}

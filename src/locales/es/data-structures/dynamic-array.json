@@ -1,0 +1,36 @@
+{
+  "question": "¿Y si el mostrador está lleno?",
+  "code": [
+    "Una fila que duplica sus lugares al llenarse"
+  ],
+  "chapters": [
+    "El mostrador está lleno",
+    "El doble de largo",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Las pizzas listas esperan en este mostrador, una junto a otra, en orden. Tiene cuatro lugares.",
+    "full": "Ahora está lista la pizza número cinco, y no queda ningún lugar libre.",
+    "wall": "No podemos alargar el mostrador. El refrigerador está justo al lado.",
+    "move": "Así que ponemos un mostrador el doble de largo y llevamos allí las cuatro pizzas.",
+    "easy": "Eso dio trabajo. Pero ahora hay sitio, y cada una de las siguientes se pone en un solo movimiento.",
+    "why": "Con solo un lugar nuevo cada vez, tendríamos que llevarlo todo otra vez con cada pizza.",
+    "name": "Esto es un dynamic array. Guarda sus elementos en un solo trozo de memoria, uno junto a otro.",
+    "grow": "Cuando se llena, toma un trozo que suele ser 1,5 o 2 veces más largo, y lo copia todo.",
+    "rare": "Añadir algo puede ser lento una vez. Pero se copia poco, así que en promedio añadir sale barato.",
+    "empty": "En un mostrador ves los lugares vacíos. En una computadora nadie los ve, pero ocupan memoria.",
+    "recap": "Dynamic array en una frase: una fila que se muda a un lugar más grande cuando se llena."
+  },
+  "words": {
+    "places": "{n} lugares",
+    "carried": "Llevadas: {n}",
+    "one": "+ 1 lugar",
+    "twice": "Doble de largo",
+    "memory": "Memoria",
+    "other": "otras cosas",
+    "work": "Movimientos por pizza nueva",
+    "average": "En promedio: {n}",
+    "empty": "Vacío, pero ocupa memoria"
+  }
+}

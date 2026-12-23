@@ -1,0 +1,44 @@
+{
+  "question": "Por que responder duas vezes a mesma coisa?",
+  "code": [
+    "Cada valor uma vez, do menor ao maior"
+  ],
+  "chapters": [
+    "A mesma pergunta de novo",
+    "Uma linha no caderno",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Na quermesse só tem moedas de 1, 3 e 4. A gente deve 6 a um cliente. Quantas moedas bastam?",
+    "ask": "Se a última é de 1, qual é o melhor para 5? Se é de 3, para 3? Se é de 4, para 2?",
+    "tree": "Cada pergunta puxa outras. Dá 24 perguntas, e a gente pergunta do 2 quatro vezes!",
+    "small": "Então a gente pega um caderno e começa pequeno. Para 1, uma moeda. Para 2, duas. Para 3, uma.",
+    "next": "Para 4 e 5, a gente testa cada moeda e consulta o resto. A melhor resposta vai para o caderno.",
+    "six": "Para 6, o melhor é uma moeda de 3: uma a mais que a resposta para 3. São duas moedas.",
+    "name": "Isso se chama dynamic programming: resolva cada parte pequena uma vez e guarde a resposta.",
+    "memo": "Você também pode começar no 6 e anotar cada resposta na primeira vez. Isso se chama memoization.",
+    "grow": "Para 30, perguntar tudo de novo dá 2.550.408 perguntas. O caderno precisa de 30 linhas.",
+    "limits": "Um caderno ocupa memória. E ele só ajuda quando as mesmas perguntas pequenas voltam.",
+    "recap": "Dynamic programming em uma frase: responda cada pergunta pequena uma vez e construa em cima dela."
+  },
+  "words": {
+    "fair": "Quermesse",
+    "six": "6, por favor!",
+    "last": "última moeda",
+    "best": "Melhor",
+    "least": "o menor",
+    "amount": "Valor",
+    "asked": "Vezes",
+    "total": "perguntas",
+    "coins": "Moedas",
+    "notebook": "Caderno",
+    "again": "De novo",
+    "lines": "linhas",
+    "solved": "resolvidas",
+    "looked": "consultadas",
+    "same": "se repetem",
+    "other": "todas diferentes",
+    "memory": "Memória"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "question": "Und wenn die Theke voll ist?",
+  "code": [
+    "Eine Reihe, die ihre Plätze verdoppelt, wenn sie voll ist"
+  ],
+  "chapters": [
+    "Die Theke ist voll",
+    "Doppelt so lang",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Fertige Pizzen warten auf dieser Theke, nebeneinander und der Reihe nach. Sie hat vier Plätze.",
+    "full": "Jetzt ist Pizza Nummer fünf fertig, und es ist kein Platz mehr frei.",
+    "wall": "Länger machen können wir die Theke nicht. Gleich daneben steht der Kühlschrank.",
+    "move": "Also stellen wir eine doppelt so lange Theke auf und tragen alle vier Pizzen hinüber.",
+    "easy": "Das war Arbeit. Aber jetzt ist Platz, und die nächsten stehen mit je einem Griff da.",
+    "why": "Mit nur einem neuen Platz pro Mal müssten wir bei jeder Pizza wieder alles tragen.",
+    "name": "Das ist ein Dynamic Array. Es hält seine Einträge in einem Stück Speicher, dicht nebeneinander.",
+    "grow": "Ist es voll, nimmt es ein Stück, das oft 1,5- oder 2-mal so lang ist, und kopiert alles hinein.",
+    "rare": "Einmal Hinzufügen kann langsam sein. Aber kopiert wird selten, also bleibt es im Schnitt billig.",
+    "empty": "Auf einer Theke siehst du die leeren Plätze. Im Computer sieht sie niemand, aber sie kosten Speicher.",
+    "recap": "Dynamic Array in einem Satz: eine Reihe, die an einen größeren Platz umzieht, wenn sie voll ist."
+  },
+  "words": {
+    "places": "{n} Plätze",
+    "carried": "Getragen: {n}",
+    "one": "+ 1 Platz",
+    "twice": "Doppelt so lang",
+    "memory": "Speicher",
+    "other": "andere Dinge",
+    "work": "Griffe für jede neue Pizza",
+    "average": "Im Schnitt: {n}",
+    "empty": "Leer, braucht aber Speicher"
+  }
+}

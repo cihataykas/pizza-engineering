@@ -1,0 +1,59 @@
+{
+  "question": "Welches Glas kommt zurück in den Keller?",
+  "code": [
+    "Platz für drei Gläser"
+  ],
+  "chapters": [
+    "Platz für drei",
+    "Was am längsten herumsteht, geht",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Alle unsere Gläser stehen unten im Keller. Auf der Küchentheke ist Platz für drei.",
+    "stairs": "Ein Glas auf der Theke ist schnell da. Für jedes andere muss der Kellner die Treppe nehmen.",
+    "full": "Bald braucht der Koch Thunfisch. Aber die Theke ist voll. Welches Glas soll weg?",
+    "front": "Ein Glas, das wir benutzen, kommt nach vorn. Also ist das hinterste am längsten unbenutzt.",
+    "out": "Jetzt brauchen wir Thunfisch. Das hinterste Glas kommt in den Keller, und der Thunfisch kommt nach vorn.",
+    "again": "Wieder Oliven? Die sind noch da. Diesmal keine Treppe.",
+    "name": "Das ist ein LRU Cache. LRU steht für „least recently used“: am längsten nicht benutzt.",
+    "how": "Zwei Dinge arbeiten zusammen. Eine Hash Map findet das Glas sofort. Eine Doubly Linked List hält die Reihenfolge.",
+    "links": "In dieser Liste kennt jedes Glas seine zwei Nachbarn. Rückt eins, ändern sich nur ein paar Verbindungen.",
+    "real": "Browser und Datenbanken nutzen das oder etwas Ähnliches, um Dinge griffbereit zu haben.",
+    "fail": "Einmal im Monat probieren wir jedes Glas einmal. Dann verdrängen Gläser, die wir kaum brauchen, die guten.",
+    "recap": "LRU Cache in einem Satz: wenig Platz, und was am längsten unbenutzt war, muss gehen."
+  },
+  "words": {
+    "basil": "Basilikum",
+    "corn": "Mais",
+    "olives": "Oliven",
+    "tuna": "Thunfisch",
+    "capers": "Kapern",
+    "honey": "Honig",
+    "salt": "Salz",
+    "counter": "Theke",
+    "cellar": "Keller",
+    "once": "sofort",
+    "stairs": "Treppe",
+    "newest": "gerade benutzt",
+    "oldest": "längste Zeit unbenutzt",
+    "askTuna": "Thunfisch?",
+    "askOlives": "Oliven?",
+    "again": "Keine Treppe",
+    "which": "Welches?",
+    "least": "am wenigsten",
+    "recently": "vor Kurzem",
+    "used": "benutzt",
+    "find": "findet es",
+    "order": "hält die Reihenfolge",
+    "before": "Vorher",
+    "after": "Nachher",
+    "browser": "Browser",
+    "near": "Griffbereit",
+    "far": "Weit weg",
+    "net": "Internet",
+    "disk": "Festplatte",
+    "pictures": "Bilder",
+    "pages": "Datenstücke"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "Como procurar num porão escuro sem se perder?",
+  "code": [
+    "Primeiro até o fundo, volta se não há saída"
+  ],
+  "chapters": [
+    "Perdido no porão",
+    "Um fio e um pouco de giz",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "A velha frigideira de cobre está em algum canto do porão. Está escuro, e há muitos corredores.",
+    "light": "Não tem mapa, e a lanterna só mostra o próximo cruzamento.",
+    "loop": "O garçom anda sem um plano e acaba de novo no cruzamento 1.",
+    "thread": "Agora com um plano: amarre um fio na porta e siga um caminho até onde ele for.",
+    "back": "Sem saída! A gente segue o fio de volta até o último cruzamento e tenta o próximo corredor.",
+    "found": "As marcas de giz mostram onde a gente já esteve. Mais um beco sem saída, e lá está a frigideira!",
+    "name": "Isso é DFS, depth-first search: primeiro até o fundo, depois de volta. O fio se chama stack.",
+    "call": "Uma stack devolve primeiro o último lugar. Uma função que chama a si mesma faz o mesmo.",
+    "real": "Os programas usam isso para percorrer pastas, ou para descobrir se duas coisas esperam uma pela outra.",
+    "longer": "Ele acha um caminho, mas nem sempre o mais curto. Nosso fio tem 6 corredores. Bastavam 4.",
+    "recap": "DFS em uma frase: vá o mais fundo que puder, depois volte ao último cruzamento."
+  },
+  "words": {
+    "where": "Cadê?",
+    "again": "1 de novo!",
+    "thread": "Fio",
+    "door": "Porta",
+    "dead": "Sem saída!",
+    "back": "volta",
+    "got": "Achei!",
+    "deep": "fundo",
+    "shop": "pizzaria",
+    "recipes": "receitas",
+    "pizza": "pizza",
+    "bread": "pão",
+    "photos": "fotos",
+    "bills": "contas",
+    "oven": "Forno",
+    "dough": "Massa",
+    "waits": "espera",
+    "found": "Achado",
+    "shortest": "Mais curto",
+    "corridors": "corredores"
+  }
+}

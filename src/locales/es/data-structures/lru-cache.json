@@ -1,0 +1,59 @@
+{
+  "question": "¿Qué frasco vuelve al sótano?",
+  "code": [
+    "Lugar para tres frascos"
+  ],
+  "chapters": [
+    "Lugar para tres",
+    "Se va el que lleva más tiempo sin usarse",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Todos nuestros frascos están abajo, en el sótano. En el mostrador de la cocina hay lugar para tres.",
+    "stairs": "Un frasco del mostrador es rápido. Para cualquier otro, la camarera tiene que usar la escalera.",
+    "full": "Pronto el chef necesitará atún. Pero el mostrador está lleno. ¿Qué frasco debe irse?",
+    "front": "Un frasco que usamos pasa al frente. Así que el de atrás es el que lleva más tiempo sin usarse.",
+    "out": "Ahora necesitamos atún. El de atrás baja al sótano, y el atún pasa al frente.",
+    "again": "¿Olivas otra vez? Todavía están aquí. Esta vez, sin escalera.",
+    "name": "Esto es un LRU cache. LRU viene de “least recently used”: lo que lleva más tiempo sin usarse.",
+    "how": "Dos cosas trabajan juntas. Un hash map encuentra el frasco al instante. Una doubly linked list guarda el orden.",
+    "links": "En esa lista, cada uno conoce a sus dos vecinos. Para mover uno, solo cambian unos pocos enlaces.",
+    "real": "Los navegadores y las databases usan esto, o algo parecido, para tener las cosas a mano.",
+    "fail": "Una vez al mes probamos todos los frascos. Entonces los que casi no usamos echan fuera a los buenos.",
+    "recap": "LRU cache en una frase: hay poco lugar, y se va lo que lleva más tiempo sin usarse."
+  },
+  "words": {
+    "basil": "Albahaca",
+    "corn": "Maíz",
+    "olives": "Olivas",
+    "tuna": "Atún",
+    "capers": "Alcaparras",
+    "honey": "Miel",
+    "salt": "Sal",
+    "counter": "Mostrador",
+    "cellar": "Sótano",
+    "once": "al instante",
+    "stairs": "Escalera",
+    "newest": "recién usado",
+    "oldest": "más tiempo sin usarse",
+    "askTuna": "¿Atún?",
+    "askOlives": "¿Olivas?",
+    "again": "Sin escalera",
+    "which": "¿Cuál?",
+    "least": "menos",
+    "recently": "recientemente",
+    "used": "usado",
+    "find": "lo encuentra",
+    "order": "guarda el orden",
+    "before": "Antes",
+    "after": "Después",
+    "browser": "Navegador",
+    "near": "A mano",
+    "far": "Lejos",
+    "net": "Internet",
+    "disk": "Disco",
+    "pictures": "imágenes",
+    "pages": "trozos de datos"
+  }
+}
