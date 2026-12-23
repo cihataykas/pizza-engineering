@@ -1,0 +1,41 @@
+{
+  "question": "¿Izquierda o derecha: dónde cuelga el pedido 60?",
+  "code": [
+    "Menor a la izquierda, mayor a la derecha"
+  ],
+  "chapters": [
+    "¿Dónde está el pedido 60?",
+    "Menor a la izquierda, mayor a la derecha",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "En la pared cuelgan siete notas de pedidos, sin ningún orden.",
+    "ask": "Un cliente viene por el pedido 60. La camarera lee una nota tras otra.",
+    "slow": "Es la última. Siete notas, siete miradas.",
+    "rule": "Una regla nueva. Cada nota empieza arriba. La menor va a la izquierda, la mayor a la derecha.",
+    "build": "La nota 40 es menor que 50: izquierda. Es mayor que 30: derecha. Ese es su lugar.",
+    "find": "Ahora buscamos la 60. Mayor que 50, menor que 70, y ahí está. Tres miradas.",
+    "name": "Esto es un binary search tree. Binary significa que de cada nota bajan como mucho dos caminos.",
+    "levels": "Damos una mirada por nivel. Si todos los niveles están llenos, en 20 cabe un millón de notas.",
+    "sorted": "Y viene con un regalo: léelo de izquierda a derecha, y todas las notas están en orden.",
+    "chain": "Pero si las notas llegan en orden, todas van a la derecha. El tree se vuelve una cadena: otra vez siete miradas.",
+    "recap": "Binary search tree en una frase: en cada nota, ve a la izquierda o a la derecha, y sáltate el resto."
+  },
+  "words": {
+    "want": "¿El 60?",
+    "looks": "Miradas",
+    "smaller": "menor",
+    "larger": "mayor",
+    "left": "izquierda",
+    "right": "derecha",
+    "found": "¡aquí!",
+    "ways": "Bajadas",
+    "level": "Nivel",
+    "slips": "Notas",
+    "sorted": "En orden",
+    "chain": "Cadena",
+    "low": "Tree bajo",
+    "full": "si todos los niveles están llenos"
+  }
+}

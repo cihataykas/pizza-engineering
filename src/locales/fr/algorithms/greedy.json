@@ -1,0 +1,44 @@
+{
+  "question": "Faut-il toujours commencer par la plus grosse pièce ?",
+  "code": [
+    "La plus grosse pièce qui passe"
+  ],
+  "chapters": [
+    "18 en pièces",
+    "La plus grosse d’abord",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "On doit rendre 18 à un client. La serveuse veut donner le moins de pièces possible.",
+    "drawer": "Dans le tiroir, il y a des pièces de 10, 5, 2 et 1. Avec ça, il y a 31 façons de faire 18.",
+    "line": "Mais les clients attendent. Personne n’a le temps de tout essayer.",
+    "rule": "Alors la serveuse a une règle simple : toujours prendre la plus grosse pièce qui passe encore.",
+    "go": "10, puis 5, puis 2, puis 1. Quatre pièces, fini ! Et ici, on ne peut pas faire moins.",
+    "name": "C’est un greedy algorithm, un glouton. Il prend ce qui paraît le mieux maintenant et ne revient jamais dessus.",
+    "fair": "À la foire, les pièces sont 1, 3 et 4. Pour 6, greedy prend un 4. Puis un 1, et encore un 1.",
+    "better": "Ça fait trois pièces. Mais 3 et 3, ça n’en fait que deux ! Le meilleur début n’était pas la plus grosse.",
+    "table": "Pour certaines tâches, ça marche toujours. Pour caser le plus de réservations, prends celle qui finit d’abord.",
+    "proof": "La plupart des vraies pièces sont faites pour que greedy marche. Pour d’autres tâches, il faut d’abord le prouver.",
+    "recap": "Greedy en une phrase : prends le meilleur morceau maintenant, et ne regarde jamais en arrière."
+  },
+  "words": {
+    "back": "18 à rendre",
+    "few": "Très peu !",
+    "ways": "{n} façons",
+    "coins": "pièces",
+    "left": "Reste",
+    "fits": "ça passe",
+    "fair": "Foire",
+    "greedy": "Greedy",
+    "best": "Le mieux",
+    "wait": "Vite !",
+    "bookings": "réservations",
+    "longest": "Longues d’abord",
+    "earliest": "Finit d’abord",
+    "shop": "Nos pièces",
+    "proof": "preuve ?",
+    "other": "autres tâches",
+    "never": "pas de retour"
+  }
+}

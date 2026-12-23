@@ -1,0 +1,40 @@
+{
+  "question": "Qual pizza vai para o forno agora?",
+  "code": [
+    "Uma comanda nova sobe até o seu lugar"
+  ],
+  "chapters": [
+    "Qual é o próximo pedido?",
+    "O mais urgente no topo",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Cada comanda diz em quantos minutos a pizza tem que ficar pronta. O menor número é o mais urgente.",
+    "look": "O forno está livre. Qual é a próxima? O chef olha todas as comandas.",
+    "again": "Chega uma comanda nova, e o chef olha todas de novo.",
+    "rule": "Então a gente pendura as comandas em pirâmide. Nenhuma fica acima de uma mais urgente.",
+    "add": "A comanda 10 entra por baixo. É mais urgente que a 25, então elas trocam. Embaixo do 5, ela para.",
+    "take": "O forno pega a do topo: 5. A última comanda, 25, pula para o lugar vazio.",
+    "sink": "Mas a 25 pode esperar. Ela troca com a mais urgente logo abaixo, de novo e de novo, até encaixar.",
+    "name": "“O mais urgente sai primeiro.” Essa promessa se chama priority queue.",
+    "heap": "A pirâmide é um heap. É um jeito de cumprir essa promessa, e um jeito muito comum.",
+    "steps": "Uma comanda anda por um caminho só. Até com um milhão de comandas, são menos de 20 trocas.",
+    "rest": "Só o topo é garantido. O resto não está em ordem. Se duas são igualmente urgentes, qualquer uma pode ir antes.",
+    "recap": "Heap em uma frase: o mais urgente está sempre no topo, e o resto só está mais ou menos em ordem."
+  },
+  "words": {
+    "minutes": "Minutos",
+    "looks": "Olhadas",
+    "place": "Lugar",
+    "swaps": "Trocas",
+    "promise": "A promessa",
+    "how": "Um jeito de cumprir",
+    "slips": "Comandas",
+    "levels": "Níveis",
+    "most": "Trocas, no máximo",
+    "order": "Em ordem?",
+    "same": "Iguais?",
+    "path": "um caminho só"
+  }
+}

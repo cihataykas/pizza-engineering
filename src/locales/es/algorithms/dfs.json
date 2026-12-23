@@ -1,0 +1,47 @@
+{
+  "question": "¿Cómo buscas en un sótano oscuro sin perderte?",
+  "code": [
+    "Primero a fondo, y atrás si no hay salida"
+  ],
+  "chapters": [
+    "Perdida en el sótano",
+    "Un hilo y algo de tiza",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "La vieja sartén de cobre está en algún lugar del sótano. Está oscuro y hay muchos pasillos.",
+    "light": "No hay mapa, y la lámpara solo muestra el próximo cruce.",
+    "loop": "La camarera camina sin un plan y termina otra vez en el cruce 1.",
+    "thread": "Ahora con un plan: ata un hilo a la puerta y sigue un camino hasta donde llegue.",
+    "back": "¡Sin salida! Seguimos el hilo hasta el último cruce y probamos el siguiente pasillo.",
+    "found": "Las marcas de tiza nos dicen dónde ya estuvimos. Otro pasillo sin salida, ¡y ahí está la sartén!",
+    "name": "Esto es DFS, depth-first search: primero a fondo, luego atrás. El hilo se llama stack.",
+    "call": "Un stack devuelve primero el último lugar. Una función que se llama a sí misma hace lo mismo.",
+    "real": "Los programas lo usan para recorrer carpetas, o para saber si dos cosas se esperan una a la otra.",
+    "longer": "Encuentra un camino, pero no siempre el más corto. Nuestro hilo mide 6 pasillos. Bastaban 4.",
+    "recap": "DFS en una frase: ve tan a fondo como puedas, y luego vuelve al último cruce."
+  },
+  "words": {
+    "where": "¿Dónde?",
+    "again": "¡Otra vez 1!",
+    "thread": "Hilo",
+    "door": "Puerta",
+    "dead": "¡Sin salida!",
+    "back": "atrás",
+    "got": "¡Aquí está!",
+    "deep": "a fondo",
+    "shop": "pizzería",
+    "recipes": "recetas",
+    "pizza": "pizza",
+    "bread": "pan",
+    "photos": "fotos",
+    "bills": "facturas",
+    "oven": "Horno",
+    "dough": "Masa",
+    "waits": "espera a",
+    "found": "Hallado",
+    "shortest": "Más corto",
+    "corridors": "pasillos"
+  }
+}

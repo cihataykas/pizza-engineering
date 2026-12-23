@@ -13,6 +13,20 @@ import { rag } from './ai-engineering/rag'
 import { structuredOutput } from './ai-engineering/structured-output'
 import { token } from './ai-engineering/token'
 import { toolUse } from './ai-engineering/tool-use'
+import { algorithm } from './algorithms/algorithm'
+import { bfs } from './algorithms/bfs'
+import { bigO } from './algorithms/big-o'
+import { binarySearch } from './algorithms/binary-search'
+import { bubbleSort } from './algorithms/bubble-sort'
+import { dfs } from './algorithms/dfs'
+import { dijkstra } from './algorithms/dijkstra'
+import { dynamicProgramming } from './algorithms/dynamic-programming'
+import { greedy } from './algorithms/greedy'
+import { mergeSort } from './algorithms/merge-sort'
+import { quicksort } from './algorithms/quicksort'
+import { recursion } from './algorithms/recursion'
+import { slidingWindow } from './algorithms/sliding-window'
+import { twoPointers } from './algorithms/two-pointers'
 import { activity } from './android/activity'
 import { appBundle } from './android/app-bundle'
 import { configurationChange } from './android/configuration-change'
@@ -51,6 +65,19 @@ import { overfitting } from './data-science/overfitting'
 import { precisionRecall } from './data-science/precision-recall'
 import { regression } from './data-science/regression'
 import { trainTestSplit } from './data-science/train-test-split'
+import { arrayLinkedList } from './data-structures/array-linked-list'
+import { balancedTree } from './data-structures/balanced-tree'
+import { binarySearchTree } from './data-structures/binary-search-tree'
+import { bloomFilter } from './data-structures/bloom-filter'
+import { dynamicArray } from './data-structures/dynamic-array'
+import { graph } from './data-structures/graph'
+import { hashMap } from './data-structures/hash-map'
+import { heap } from './data-structures/heap'
+import { lruCache } from './data-structures/lru-cache'
+import { set } from './data-structures/set'
+import { stackQueue } from './data-structures/stack-queue'
+import { tree } from './data-structures/tree'
+import { trie } from './data-structures/trie'
 import { autoscaling } from './devops/autoscaling'
 import { backup } from './devops/backup'
 import { canaryRollback } from './devops/canary-rollback'
@@ -124,16 +151,9 @@ import { serverComponents } from './react/server-components'
 import { useEffect } from './react/use-effect'
 import { virtualDom } from './react/virtual-dom'
 import { abstraction } from './software-engineering/abstraction'
-import { algorithm } from './software-engineering/algorithm'
-import { arrayLinkedList } from './software-engineering/array-linked-list'
-import { bigO } from './software-engineering/big-o'
-import { binarySearch } from './software-engineering/binary-search'
 import { couplingCohesion } from './software-engineering/coupling-cohesion'
 import { debugging } from './software-engineering/debugging'
 import { dependencyInjection } from './software-engineering/dependency-injection'
-import { hashMap } from './software-engineering/hash-map'
-import { recursion } from './software-engineering/recursion'
-import { stackQueue } from './software-engineering/stack-queue'
 import { technicalDebt } from './software-engineering/technical-debt'
 import { testing } from './software-engineering/testing'
 import { versionControl } from './software-engineering/version-control'
@@ -168,16 +188,48 @@ export interface Category {
 /** The order is the order people should watch them in. */
 export const catalog: Category[] = [
   {
-    slug: 'software-engineering',
-    title: 'Software Engineering',
+    slug: 'algorithms',
+    title: 'Algorithms',
     concepts: [
       { slug: 'algorithm', title: 'Algorithm', question: { en: 'How do two cooks bake the same pizza?', tr: 'İki aşçı aynı pizzayı nasıl yapar?' }, episode: algorithm },
       { slug: 'big-o', title: 'Big O', question: { en: 'What if 10 guests become 1,000?', tr: '10 müşteri 1.000 olursa ne olur?' }, episode: bigO },
+      { slug: 'binary-search', title: 'Binary search', question: { en: 'How do you find a name in ten looks?', tr: 'On bakışta bir isim nasıl bulunur?' }, episode: binarySearch },
+      { slug: 'recursion', title: 'Recursion', question: { en: 'What is inside the box in the box?', tr: 'Kutunun içindeki kutuda ne var?' }, episode: recursion },
+      { slug: 'bubble-sort', title: 'Bubble sort', question: { en: 'Can you sort a row two pizzas at a time?', tr: 'Hep iki pizzaya bakarak sıra düzelir mi?' }, episode: bubbleSort },
+      { slug: 'merge-sort', title: 'Merge sort', question: { en: 'How do two sorted rows become one?', tr: 'İki sıralı dizi nasıl tek olur?' }, episode: mergeSort },
+      { slug: 'quicksort', title: 'Quicksort', question: { en: 'What if one bottle splits all the others?', tr: 'Tek bir şişe ötekileri ikiye ayırsa?' }, episode: quicksort },
+      { slug: 'two-pointers', title: 'Two pointers', question: { en: 'Which two things cost exactly this much?', tr: 'Hangi ikisi tam bu kadar tutar?' }, episode: twoPointers },
+      { slug: 'sliding-window', title: 'Sliding window', question: { en: 'Which hours in a row are the busiest?', tr: 'Art arda en yoğun saatler hangileri?' }, episode: slidingWindow },
+      { slug: 'bfs', title: 'BFS', question: { en: 'How do you visit the nearest houses first?', tr: 'Önce en yakın evlere nasıl gidilir?' }, episode: bfs },
+      { slug: 'dfs', title: 'DFS', question: { en: 'How do you search a dark cellar without getting lost?', tr: 'Karanlık mahzen kaybolmadan nasıl aranır?' }, episode: dfs },
+      { slug: 'dijkstra', title: 'Dijkstra’s algorithm', question: { en: 'Which way brings the pizza there fastest?', tr: 'Pizza hangi yoldan en hızlı varır?' }, episode: dijkstra },
+      { slug: 'greedy', title: 'Greedy algorithm', question: { en: 'Is the largest coin always the best start?', tr: 'En büyük parayla başlamak hep en iyisi mi?' }, episode: greedy },
+      { slug: 'dynamic-programming', title: 'Dynamic programming', question: { en: 'Why answer the same question twice?', tr: 'Aynı soruyu neden iki kez cevaplayalım?' }, episode: dynamicProgramming },
+    ],
+  },
+  {
+    slug: 'data-structures',
+    title: 'Data Structures',
+    concepts: [
       { slug: 'array-linked-list', title: 'Array & linked list', question: { en: 'Numbered shelf or a chain of boxes?', tr: 'Numaralı raf mı, zincir gibi kutular mı?' }, episode: arrayLinkedList },
       { slug: 'stack-queue', title: 'Stack & queue', question: { en: 'Who goes first, the first or the last?', tr: 'Önce ilk gelen mi, son gelen mi?' }, episode: stackQueue },
       { slug: 'hash-map', title: 'Hash map', question: { en: 'How do you find one coat in 500?', tr: '500 palto içinden biri nasıl bulunur?' }, episode: hashMap },
-      { slug: 'binary-search', title: 'Binary search', question: { en: 'How do you find a name in ten looks?', tr: 'On bakışta bir isim nasıl bulunur?' }, episode: binarySearch },
-      { slug: 'recursion', title: 'Recursion', question: { en: 'What is inside the box in the box?', tr: 'Kutunun içindeki kutuda ne var?' }, episode: recursion },
+      { slug: 'dynamic-array', title: 'Dynamic array', question: { en: 'What if the counter is full?', tr: 'Tezgâh dolunca ne yaparız?' }, episode: dynamicArray },
+      { slug: 'set', title: 'Set', question: { en: 'How do we never buy cheese twice?', tr: 'Peyniri iki kez almamak için ne yapmalı?' }, episode: set },
+      { slug: 'tree', title: 'Tree', question: { en: 'How do you find the lemonade in three looks?', tr: 'Limonata üç bakışta nasıl bulunur?' }, episode: tree },
+      { slug: 'binary-search-tree', title: 'Binary search tree', question: { en: 'Left or right: where does order 60 hang?', tr: 'Sağda mı, solda mı: 60 numara nerede asılı?' }, episode: binarySearchTree },
+      { slug: 'balanced-tree', title: 'Balanced tree', question: { en: 'What if all the lanterns hang on one side?', tr: 'Bütün fenerler bir yana asılırsa ne olur?' }, episode: balancedTree },
+      { slug: 'heap', title: 'Heap & priority queue', question: { en: 'Which pizza goes into the oven next?', tr: 'Fırına sıradaki hangi pizza girer?' }, episode: heap },
+      { slug: 'trie', title: 'Trie', question: { en: 'How does the phone guess the name from three letters?', tr: 'Telefon üç harften ismi nasıl bulur?' }, episode: trie },
+      { slug: 'graph', title: 'Graph', question: { en: 'How many ways lead to Zoe?', tr: 'Zoe’ye kaç yol gider?' }, episode: graph },
+      { slug: 'lru-cache', title: 'LRU cache', question: { en: 'Which jar goes back to the cellar?', tr: 'Hangi kavanoz mahzene geri döner?' }, episode: lruCache },
+      { slug: 'bloom-filter', title: 'Bloom filter', question: { en: 'Was this guest here before?', tr: 'Bu müşteri daha önce geldi mi?' }, episode: bloomFilter },
+    ],
+  },
+  {
+    slug: 'software-engineering',
+    title: 'Software Engineering',
+    concepts: [
       { slug: 'abstraction', title: 'Abstraction', question: { en: 'Must you know how the oven works?', tr: 'Fırının içini bilmen gerekir mi?' }, episode: abstraction },
       { slug: 'coupling-cohesion', title: 'Coupling & cohesion', question: { en: 'Why does one drawer open them all?', tr: 'Neden bir çekmece hepsini açıyor?' }, episode: couplingCohesion },
       { slug: 'dependency-injection', title: 'Dependency injection', question: { en: 'Who brings the cook an oven?', tr: 'Aşçıya fırını kim getirir?' }, episode: dependencyInjection },

@@ -1,0 +1,42 @@
+{
+  "question": "Por onde a pizza chega mais rápido?",
+  "code": [
+    "O menor tempo até cada casa"
+  ],
+  "chapters": [
+    "A pizza esfria",
+    "A mais perto está garantida",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Uma pizza tem que ir para a casa G. A rua direta leva 10 minutos. É muito tempo.",
+    "map": "Também existem outras ruas. O mapa mostra quantos minutos cada uma leva.",
+    "all": "A gente poderia testar todos os caminhos. Mas numa cidade grande existem caminhos demais.",
+    "start": "A gente anota o que sabe: B leva 1 minuto, A 4, G 10. B é a mais perto, então B está garantida.",
+    "better": "Passando por B, a gente chega em A em 3 minutos, não 4. Então anota o tempo melhor.",
+    "go": "De novo a gente pega a mais perto: A, depois C. Cada uma ajuda as vizinhas. G cai de 10 para 7.",
+    "name": "Isso se chama Dijkstra’s algorithm, por causa de Edsger Dijkstra, que o descobriu em 1956.",
+    "certain": "Por que B estava garantida? Qualquer outro caminho começa com uma rua de 4 minutos ou mais.",
+    "streets": "O caminho mais rápido tem quatro ruas: 1, 2, 2 e 2 minutos. O direto é uma rua só.",
+    "maps": "Os apps de mapa partem dessa ideia e somam uns truques, porque um país tem milhões de cruzamentos.",
+    "minus": "Nenhuma rua leva menos de zero minutos. Com números negativos, esse jeito pode errar.",
+    "recap": "Dijkstra em uma frase: a mais perto está garantida, e ela ajuda as vizinhas."
+  },
+  "words": {
+    "min": "min",
+    "cold": "Vai esfriar!",
+    "minutes": "Minutos",
+    "via": "por",
+    "certain": "garantida",
+    "many": "demais",
+    "direct": "direto",
+    "quick": "mais rápido",
+    "crossings": "cruzamentos",
+    "country": "Um país",
+    "millions": "milhões",
+    "map": "Este mapa",
+    "wrong": "errado!",
+    "streets": "Ruas"
+  }
+}

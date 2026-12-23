@@ -1,0 +1,45 @@
+{
+  "question": "Wie kommst du zuerst zu den nächsten Häusern?",
+  "code": [
+    "Die wenigsten Straßen zu einem Haus"
+  ],
+  "chapters": [
+    "Zettel für die Stadt",
+    "Ring für Ring",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Wir haben Werbezettel für die ganze Stadt. Die Häuser ganz nah am Laden sollen sie zuerst bekommen.",
+    "far": "Läuft der Kellner immer weiter, bekommt ein fernes Haus einen, und B gleich nebenan wartet noch.",
+    "twice": "Und ohne Plan klingelt der Kellner vielleicht zweimal an derselben Tür.",
+    "one": "Zuerst kommen alle Häuser, die eine Straße entfernt sind: A und B. Jedes bekommt ein Zeichen.",
+    "two": "Dann alle, die zwei Straßen entfernt sind. D liegt neben A und B, bekommt aber nur einen Zettel.",
+    "line": "Jedes neue Haus stellt sich hinten in eine Schlange. Das vorderste ist dran, so kommt nah vor fern.",
+    "name": "Das ist BFS, Breadth-First Search: erst in die Breite, dann in die Ferne. Die Schlange heißt Queue.",
+    "path": "Weil es Ring für Ring nach außen geht, findet es auch einen Weg mit den wenigsten Straßen.",
+    "real": "Programme finden damit Freunde von Freunden oder die wenigsten Züge in einem Rätsel.",
+    "jump": "Ein Kellner würde hin und her rennen. Ein Programm springt einfach. Und es zählt Straßen, nicht Minuten.",
+    "recap": "BFS in einem Satz: erst alles in der Nähe, dann einen Schritt weiter."
+  },
+  "words": {
+    "near": "nah",
+    "far": "fern",
+    "waits": "B wartet",
+    "order": "Folge",
+    "twice": "zweimal!",
+    "line": "Schlange",
+    "front": "vorn",
+    "streets": "Straßen",
+    "street": "Straßen",
+    "marked": "markiert",
+    "you": "du",
+    "friends": "Freunde",
+    "theirs": "ihre Freunde",
+    "moves": "Züge",
+    "puzzle": "Rätsel",
+    "min": "min",
+    "fewest": "wenigste Straßen",
+    "fastest": "am schnellsten"
+  }
+}

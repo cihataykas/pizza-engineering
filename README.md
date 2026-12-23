@@ -12,30 +12,47 @@
 
 </div>
 
-Software engineering, data and AI concepts, explained in a pizza shop. Pick a topic from Software Engineering, Frontend, React, Mobile, Swift, iOS, Android, Backend, Node.js, .NET, DevOps, Data Science & ML or AI Engineering, press play, and watch a short episode that a 12-year-old can follow.
+Software engineering, data and AI concepts, explained in a pizza shop. Pick a topic from Algorithms, Data Structures, Software Engineering, Frontend, React, Mobile, Swift, iOS, Android, Backend, Node.js, .NET, DevOps, Data Science & ML or AI Engineering, press play, and watch a short episode that a 12-year-old can follow.
 
 There are no videos here. Every drawing and every movement is code. Every episode can be watched in ten languages: English, Chinese, Hindi, Spanish, Arabic, French, Portuguese, German, Japanese and Turkish. The voice is English in all of them, and can be turned off.
 
-**Türkçe:** Yazılım mühendisliği, veri ve yapay zekâ kavramlarını bir pizzacı üzerinden anlatan kısa bölümler. Software Engineering, Frontend, React, Mobile, Swift, iOS, Android, Backend, Node.js, .NET, DevOps, Data Science & ML veya AI Engineering kategorisinden bir konu seç, oynat ve izle. Bütün çizimler ve animasyonlar koddur. Bölümler Türkçe ve İngilizce dahil on dilde izlenebilir. Seslendirme her dilde İngilizcedir ve kapatılabilir.
+**Türkçe:** Yazılım mühendisliği, veri ve yapay zekâ kavramlarını bir pizzacı üzerinden anlatan kısa bölümler. Algorithms, Data Structures, Software Engineering, Frontend, React, Mobile, Swift, iOS, Android, Backend, Node.js, .NET, DevOps, Data Science & ML veya AI Engineering kategorisinden bir konu seç, oynat ve izle. Bütün çizimler ve animasyonlar koddur. Bölümler Türkçe ve İngilizce dahil on dilde izlenebilir. Seslendirme her dilde İngilizcedir ve kapatılabilir.
 
 ## Episodes
 
-| Software Engineering | Data Science & ML | AI Engineering |
+| Algorithms | Data Structures | Software Engineering |
 | --- | --- | --- |
-| Algorithm | Data cleaning | LLM |
-| Big O | Mean & median | Token |
-| Array & linked list | Correlation & causation | Context window |
-| Stack & queue | A/B testing | Prompt engineering |
-| Hash map | Regression | Hallucination |
-| Binary search | Features & labels | Embedding |
-| Recursion | Train & test split | RAG |
-| Abstraction | Overfitting | Structured output |
-| Coupling & cohesion | Decision tree | Tool use |
-| Dependency injection | Clustering | Agent |
-| Testing | Precision & recall | MCP |
-| Git & version control | Gradient descent | Evals |
-| Debugging | Neural network | Prompt injection |
-| Technical debt | Data drift | Fine-tuning |
+| Algorithm | Array & linked list | Abstraction |
+| Big O | Stack & queue | Coupling & cohesion |
+| Binary search | Hash map | Dependency injection |
+| Recursion | Dynamic array | Testing |
+| Bubble sort | Set | Git & version control |
+| Merge sort | Tree | Debugging |
+| Quicksort | Binary search tree | Technical debt |
+| Two pointers | Balanced tree |  |
+| Sliding window | Heap & priority queue |  |
+| BFS | Trie |  |
+| DFS | Graph |  |
+| Dijkstra’s algorithm | LRU cache |  |
+| Greedy algorithm | Bloom filter |  |
+| Dynamic programming |  |  |
+
+| Data Science & ML | AI Engineering |
+| --- | --- |
+| Data cleaning | LLM |
+| Mean & median | Token |
+| Correlation & causation | Context window |
+| A/B testing | Prompt engineering |
+| Regression | Hallucination |
+| Features & labels | Embedding |
+| Train & test split | RAG |
+| Overfitting | Structured output |
+| Decision tree | Tool use |
+| Clustering | Agent |
+| Precision & recall | MCP |
+| Gradient descent | Evals |
+| Neural network | Prompt injection |
+| Data drift | Fine-tuning |
 
 | Frontend | React | Mobile |
 | --- | --- | --- |

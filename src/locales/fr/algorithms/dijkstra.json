@@ -1,0 +1,42 @@
+{
+  "question": "Par où la pizza arrive-t-elle le plus vite ?",
+  "code": [
+    "Le temps le plus court vers chaque maison"
+  ],
+  "chapters": [
+    "La pizza refroidit",
+    "La plus proche, c’est sûr",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Une pizza doit aller à la maison G. La rue directe prend 10 minutes. C’est long.",
+    "map": "Il y a aussi d’autres rues. Le plan montre combien de minutes prend chacune.",
+    "all": "On pourrait essayer tous les chemins. Mais dans une grande ville, il y en a beaucoup trop.",
+    "start": "On note ce qu’on sait : B prend 1 minute, A 4, G 10. B est la plus proche, donc pour B, c’est sûr.",
+    "better": "En passant par B, on arrive à A en 3 minutes, pas 4. Alors on note le meilleur temps.",
+    "go": "On reprend la plus proche : A, puis C. Chacune aide ses voisines. G passe de 10 à 7.",
+    "name": "C’est le Dijkstra’s algorithm, du nom d’Edsger Dijkstra, qui l’a trouvé en 1956.",
+    "certain": "Pourquoi était-ce sûr pour B ? Tous les autres chemins commencent par une rue de 4 minutes ou plus.",
+    "streets": "Le chemin le plus rapide a quatre rues : 1, 2, 2 et 2 minutes. Le chemin direct n’en a qu’une.",
+    "maps": "Les apps de cartes partent de cette idée et ajoutent des astuces, car un pays a des millions de carrefours.",
+    "minus": "Aucune rue ne prend moins de zéro minute. Avec des nombres négatifs, cette méthode peut se tromper.",
+    "recap": "Dijkstra en une phrase : la plus proche, c’est sûr, et elle aide ses voisines."
+  },
+  "words": {
+    "min": "min",
+    "cold": "Froide !",
+    "minutes": "Minutes",
+    "via": "via",
+    "certain": "c’est sûr",
+    "many": "trop",
+    "direct": "direct",
+    "quick": "plus rapide",
+    "crossings": "carrefours",
+    "country": "Un pays",
+    "millions": "des millions",
+    "map": "Ce plan",
+    "wrong": "faux !",
+    "streets": "Rues"
+  }
+}

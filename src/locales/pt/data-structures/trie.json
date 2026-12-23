@@ -1,0 +1,46 @@
+{
+  "question": "Como o celular adivinha o nome com três letras?",
+  "code": [
+    "Nomes que dividem as primeiras letras"
+  ],
+  "chapters": [
+    "Uma letra por vez",
+    "Um caminho de letras",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Um cliente procura uma pizza no celular e digita a primeira letra: M.",
+    "show": "O celular deve mostrar na hora quais nomes combinam, e de novo depois de cada letra nova.",
+    "slow": "Com quatro nomes, dá para ler o menu inteiro toda vez. Com milhares, isso demora demais.",
+    "share": "Olhe: Margherita e Marinara começam com M, A, R. Essa parte a gente monta uma vez só.",
+    "split": "Então cada nome vira um caminho. Onde os nomes são diferentes, o caminho se divide.",
+    "type": "Digite M: um passo, três nomes combinam. Depois A e R: mais dois passos, dois nomes combinam.",
+    "name": "Isso se chama trie: uma tree em que cada passo é uma letra. Quase todo mundo fala “trai”.",
+    "steps": "Você dá um passo para cada letra que digitou. Não importa o tamanho do menu.",
+    "end": "Uma marca quer dizer: aqui termina um nome. MAR não tem marca. É um começo, não um nome.",
+    "use": "Campos de busca e teclados podem usar isso para terminar a palavra que você começou.",
+    "typo": "Um garçom entende “Magherita”. Aqui, o caminho simplesmente acaba. E todas essas caixinhas ocupam memória.",
+    "recap": "Trie em uma frase: palavras que começam igual dividem o mesmo caminho."
+  },
+  "words": {
+    "search": "Buscar",
+    "menu": "Menu",
+    "typed": "Digitado",
+    "fit": "Nomes possíveis",
+    "looks": "Olhadas",
+    "names": "Nomes",
+    "letters": "Letras",
+    "boxes": "Caixinhas",
+    "steps": "Passos",
+    "say": "fale “trai”",
+    "name": "um nome",
+    "start": "só um começo",
+    "wrong": "Magherita!",
+    "right": "Margherita?",
+    "memory": "Memória",
+    "many": "{n} nomes",
+    "keyboard": "Teclado",
+    "ends": "Fim do caminho"
+  }
+}

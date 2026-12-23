@@ -1,0 +1,50 @@
+{
+  "question": "¿Cómo no comprar queso dos veces?",
+  "code": [
+    "Una lista de compras sin repetidos"
+  ],
+  "chapters": [
+    "Una lista, muchas manos",
+    "Un lugar para cada cosa",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "¿Falta algo en la cocina? Todos lo escriben en la lista de compras.",
+    "twice": "El chef escribe queso. Una hora después, la camarera también escribe queso.",
+    "waste": "Así que el dueño lo compra dos veces. Y el segundo queso se echa a perder.",
+    "tray": "Hagamos una lista mejor: un tablero donde cada ingrediente tiene un solo lugar propio.",
+    "again": "El queso ya está. Si alguien lo trae otra vez, nada cambia.",
+    "ask": "¿Hay olivas? Miramos un solo lugar, no toda la lista. No.",
+    "name": "Esto se llama set. Cada cosa está una vez, o no está.",
+    "how": "Suele estar hecho como un hash map: el nombre dice el lugar. Solo que no lleva ningún value.",
+    "use": "Los programas lo usan para quitar repetidos. Cinco visitas a una página, pero solo tres personas distintas.",
+    "order": "En papel puedes escribir “tres quesos”, en orden. Un set no cuenta, y muchos no guardan el orden.",
+    "recap": "Set en una frase: todo una sola vez, y una respuesta rápida a “¿está ahí?”"
+  },
+  "words": {
+    "list": "Lista de compras",
+    "basil": "Albahaca",
+    "corn": "Maíz",
+    "tomato": "Tomate",
+    "cheese": "Queso",
+    "olive": "Olivas",
+    "mushroom": "Champiñón",
+    "twice": "dos veces",
+    "again": "¡Queso!",
+    "olives": "¿Olivas?",
+    "same": "Nada cambia",
+    "inside": "{n} cosas",
+    "looks": "Miradas",
+    "paper": "Lista",
+    "once": "una vez",
+    "none": "no está",
+    "key": "Key",
+    "value": "Value",
+    "nothing": "sin value",
+    "visits": "5 visitas",
+    "people": "3 personas",
+    "equal": "el mismo set",
+    "three": "3 × queso"
+  }
+}

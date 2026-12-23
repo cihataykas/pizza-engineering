@@ -1,0 +1,42 @@
+{
+  "question": "Como duas filas em ordem viram uma só?",
+  "code": [
+    "Divida, ordene as metades e junte"
+  ],
+  "chapters": [
+    "Oito comandas misturadas",
+    "Divida, depois junte",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Hora de fechar. Oito comandas estão penduradas no quadro, todas misturadas. A gente quer em ordem.",
+    "hard": "Para achar a menor, a gente olha todas as comandas. Para a próxima, começa de novo.",
+    "easy": "Mas um tipo de monte é fácil. Uma comanda sozinha está sempre em ordem!",
+    "split": "Então a gente divide o monte ao meio, e de novo, e de novo, até cada comanda ficar sozinha.",
+    "merge": "Agora a gente junta dois montes. É só comparar as primeiras comandas e pegar a menor.",
+    "last": "Montes de dois viram montes de quatro, e esses viram um monte só de oito, em ordem.",
+    "name": "Isso se chama merge sort. Merge quer dizer juntar duas listas em ordem numa só.",
+    "levels": "Dá para dividir 1.000 comandas ao meio umas dez vezes. Em cada nível, cada comanda se move uma vez.",
+    "grow": "Então o dobro de comandas é só um pouco mais que o dobro do trabalho, até num dia ruim.",
+    "space": "No nosso quadro cabe tudo. No computador, juntar costuma precisar de memória extra.",
+    "recap": "Merge sort em uma frase: divida até ficar fácil, depois junte os montes em ordem."
+  },
+  "words": {
+    "mixed": "Misturadas!",
+    "again": "E de novo…",
+    "easy": "Fácil!",
+    "looks": "Olhadas",
+    "simple": "Uma por uma",
+    "merge": "Juntando",
+    "first": "As primeiras",
+    "split": "Divida",
+    "join": "Junte",
+    "slips": "comandas",
+    "levels": "níveis",
+    "moves": "movidas",
+    "list": "Lista",
+    "extra": "Memória extra",
+    "alone": "sozinha = em ordem"
+  }
+}

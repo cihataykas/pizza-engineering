@@ -1,0 +1,39 @@
+{
+  "question": "¿Y si una botella separa a todas las demás?",
+  "code": [
+    "Menores a la izquierda, mayores a la derecha, y otra vez en cada lado"
+  ],
+  "chapters": [
+    "Siete botellas",
+    "¿Menor o mayor?",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Llegaron siete botellas de aceite. Abajo deben quedar de la más pequeña a la más grande.",
+    "slow": "La camarera podría comparar cada botella con todas las demás. Son 21 miradas.",
+    "ask": "¿Hay una sola pregunta que ponga algo de orden en todas?",
+    "pick": "Elige una botella: la número 4. Las menores van a su izquierda, las mayores a su derecha.",
+    "place": "Ahora la 4 está en su lugar final. Tres son menores, tres son mayores. Ya no se mueve más.",
+    "again": "Luego lo mismo en el lado izquierdo, con la 2. Y lo mismo en el lado derecho, con la 6. ¡Listo!",
+    "name": "Esto se llama quicksort. La botella que elegimos se llama pivot.",
+    "fast": "Un buen pivot parte la fila más o menos por la mitad. Fueron 10 miradas, no 21. Casi siempre es así de rápido.",
+    "bad": "Pero si el pivot es siempre la menor, cada ronda coloca una sola botella. Eso es lento.",
+    "random": "Tú ves qué botella es mediana. Un programa no puede, así que muchas veces elige una al azar.",
+    "recap": "Quicksort en una frase: menores a la izquierda, mayores a la derecha, y otra vez en cada lado."
+  },
+  "words": {
+    "small": "pequeña",
+    "large": "grande",
+    "all": "Todos los pares",
+    "looks": "Miradas",
+    "smaller": "menor",
+    "larger": "mayor",
+    "good": "Buen pivot",
+    "bad": "Mal pivot",
+    "which": "¿Una pregunta?",
+    "lucky": "al azar",
+    "guess": "?",
+    "place": "lugar final"
+  }
+}

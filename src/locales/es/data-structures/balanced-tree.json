@@ -1,0 +1,46 @@
+{
+  "question": "¿Y si todos los faroles cuelgan de un lado?",
+  "code": [
+    "Una rotation hacia la izquierda"
+  ],
+  "chapters": [
+    "Una cadena larga",
+    "Un pequeño giro",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Cada mesa tiene un farol con su número. El menor cuelga a la izquierda, el mayor a la derecha.",
+    "chain": "Las mesas abren en orden, de la 1 a la 7. Cada farol es mayor, así que cuelga más abajo y a la derecha.",
+    "slow": "Ahora el camino al farol 7 pasa por todos los demás. Son siete miradas.",
+    "turn": "Empezamos de nuevo. Con tres faroles, el 2 sube, y el 1 baja a su izquierda.",
+    "rule": "La regla se mantiene: el 1 está a la izquierda del 2, y el 3, a su derecha. Pero el camino es más corto.",
+    "more": "Hacemos esto cada vez que un lado se alarga demasiado. Siete faroles, pero solo tres niveles.",
+    "name": "Esto se llama balanced tree. El giro es una rotation. Mantiene bajo el árbol.",
+    "tall": "Una cadena de un millón de números tiene un millón de niveles. Arreglada a nuestro modo, menos de 30.",
+    "wide": "Para un index, muchas databases usan un tipo ancho: el B-tree. Muchos números por caja, pocos niveles.",
+    "links": "En una computadora nada se balancea. Cambian unos pocos enlaces. Aun así, cada cambio cuesta algo más de trabajo.",
+    "recap": "Balanced tree en una frase: un árbol de búsqueda que gira un poco para no crecer demasiado."
+  },
+  "words": {
+    "smaller": "menor",
+    "larger": "mayor",
+    "levels": "Niveles",
+    "looks": "Miradas",
+    "chain": "Cadena",
+    "ours": "Con giros",
+    "low": "Árbol bajo",
+    "before": "Antes",
+    "after": "Después",
+    "many": "{n} niveles",
+    "few": "menos de {n} niveles",
+    "numbers": "{n} números",
+    "two": "Binary tree",
+    "link": "Enlace",
+    "first": "Arriba",
+    "left": "{n}, izquierda",
+    "right": "{n}, derecha",
+    "none": "nada",
+    "changed": "cambian {n} enlaces"
+  }
+}

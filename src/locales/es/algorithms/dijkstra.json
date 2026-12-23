@@ -1,0 +1,42 @@
+{
+  "question": "¿Por dónde llega más rápido la pizza?",
+  "code": [
+    "El menor tiempo a cada casa"
+  ],
+  "chapters": [
+    "La pizza se enfría",
+    "La más cercana queda fija",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Una pizza tiene que llegar a la casa G. La calle directa tarda 10 minutos. Es mucho.",
+    "map": "También hay otras calles. El mapa muestra cuántos minutos lleva cada una.",
+    "all": "Podríamos probar todos los caminos. Pero en una ciudad grande hay demasiados.",
+    "start": "Anotamos lo que sabemos: B tarda 1 minuto, A 4, G 10. B es la más cercana, así que B queda fija.",
+    "better": "Pasando por B llegamos a A en 3 minutos, no en 4. Así que anotamos el tiempo mejor.",
+    "go": "Otra vez tomamos la más cercana: A, luego C. Cada una ayuda a sus vecinas. G baja de 10 a 7.",
+    "name": "Esto se llama Dijkstra’s algorithm, por Edsger Dijkstra, que lo encontró en 1956.",
+    "certain": "¿Por qué B quedó fija? Cualquier otro camino empieza con una calle de 4 minutos o más.",
+    "streets": "El camino más rápido tiene cuatro calles: 1, 2, 2 y 2 minutos. El directo es una sola calle.",
+    "maps": "Las apps de mapas parten de esta idea y le suman trucos, porque un país tiene millones de cruces.",
+    "minus": "Ninguna calle tarda menos de cero minutos. Con números negativos, esta forma puede fallar.",
+    "recap": "Dijkstra en una frase: la más cercana queda fija, y ayuda a sus vecinas."
+  },
+  "words": {
+    "min": "min",
+    "cold": "¡Se enfría!",
+    "minutes": "Minutos",
+    "via": "por",
+    "certain": "fija",
+    "many": "demasiados",
+    "direct": "directo",
+    "quick": "más rápido",
+    "crossings": "cruces",
+    "country": "Un país",
+    "millions": "millones",
+    "map": "Este mapa",
+    "wrong": "¡error!",
+    "streets": "Calles"
+  }
+}

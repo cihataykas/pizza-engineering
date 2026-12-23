@@ -1,0 +1,39 @@
+{
+  "question": "E se uma garrafa separar todas as outras?",
+  "code": [
+    "Menores à esquerda, maiores à direita, e de novo em cada lado"
+  ],
+  "chapters": [
+    "Sete garrafas",
+    "Menor ou maior?",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Chegaram sete garrafas de azeite. Embaixo, elas devem ficar da menor para a maior.",
+    "slow": "O garçom poderia comparar cada garrafa com todas as outras. Isso dá 21 olhadas.",
+    "ask": "Existe uma pergunta só que ponha um pouco de ordem em todas?",
+    "pick": "Escolha uma garrafa: a número 4. As menores vão para a esquerda dela, as maiores para a direita.",
+    "place": "Agora a 4 está no lugar final. Três são menores, três são maiores. Ela não sai mais dali.",
+    "again": "Depois, o mesmo no lado esquerdo, com a 2. E o mesmo no lado direito, com a 6. Pronto!",
+    "name": "Isso se chama quicksort. A garrafa que a gente escolhe se chama pivot.",
+    "fast": "Um bom pivot corta a fileira mais ou menos ao meio. Foram 10 olhadas, não 21. Quase sempre é rápido assim.",
+    "bad": "Mas se o pivot é sempre a menor, cada rodada põe só uma garrafa no lugar. Isso é lento.",
+    "random": "Você vê qual garrafa é a média. Um programa não vê, então muitas vezes ele sorteia uma.",
+    "recap": "Quicksort em uma frase: menores à esquerda, maiores à direita, e de novo em cada lado."
+  },
+  "words": {
+    "small": "pequena",
+    "large": "grande",
+    "all": "Todos os pares",
+    "looks": "Olhadas",
+    "smaller": "menor",
+    "larger": "maior",
+    "good": "Bom pivot",
+    "bad": "Pivot ruim",
+    "which": "Uma pergunta?",
+    "lucky": "por sorteio",
+    "guess": "?",
+    "place": "lugar final"
+  }
+}

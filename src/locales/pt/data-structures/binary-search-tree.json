@@ -1,0 +1,41 @@
+{
+  "question": "Esquerda ou direita: onde fica o pedido 60?",
+  "code": [
+    "Menor à esquerda, maior à direita"
+  ],
+  "chapters": [
+    "Cadê o pedido 60?",
+    "Menor à esquerda, maior à direita",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Sete comandas estão penduradas na parede, sem ordem nenhuma.",
+    "ask": "Um cliente vem buscar o pedido 60. O garçom lê uma comanda depois da outra.",
+    "slow": "É a última. Sete comandas, sete olhadas.",
+    "rule": "Uma regra nova. Toda comanda começa no topo. A menor vai para a esquerda, a maior para a direita.",
+    "build": "A comanda 40 é menor que 50: esquerda. É maior que 30: direita. Esse é o lugar dela.",
+    "find": "Agora a gente procura a 60. Maior que 50, menor que 70, e lá está ela. Três olhadas.",
+    "name": "Isso é uma binary search tree. Binary quer dizer: no máximo dois caminhos descem de cada comanda.",
+    "levels": "A gente dá uma olhada por nível. Com todos os níveis cheios, em 20 cabe um milhão de comandas.",
+    "sorted": "E ainda tem um presente: leia da esquerda para a direita, e todas as comandas estão em ordem.",
+    "chain": "Mas se as comandas chegam em ordem, todas vão para a direita. A tree vira uma corrente: sete olhadas de novo.",
+    "recap": "Binary search tree em uma frase: em cada comanda, vá para a esquerda ou a direita, e pule o resto."
+  },
+  "words": {
+    "want": "Pedido 60?",
+    "looks": "Olhadas",
+    "smaller": "menor",
+    "larger": "maior",
+    "left": "esquerda",
+    "right": "direita",
+    "found": "aqui!",
+    "ways": "Descidas",
+    "level": "Nível",
+    "slips": "Comandas",
+    "sorted": "Em ordem",
+    "chain": "Corrente",
+    "low": "Tree baixa",
+    "full": "com todos os níveis cheios"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "question": "Welche Pizza kommt als nächste in den Ofen?",
+  "code": [
+    "Ein neuer Zettel klettert an seinen Platz"
+  ],
+  "chapters": [
+    "Welche Bestellung ist dran?",
+    "Das Eiligste nach oben",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Auf jedem Zettel steht, in wie vielen Minuten die Pizza fertig sein muss. Die kleinste Zahl ist am eiligsten.",
+    "look": "Der Ofen ist frei. Welche ist dran? Der Koch schaut jeden Zettel an.",
+    "again": "Ein neuer Zettel kommt, und der Koch schaut wieder alle an.",
+    "rule": "Also hängen wir sie wie eine Pyramide auf. Kein Zettel hängt über einem, der eiliger ist.",
+    "add": "Zettel 10 kommt unten dazu. Er ist eiliger als 25, also tauschen sie. Unter der 5 bleibt er.",
+    "take": "Der Ofen nimmt den obersten: 5. Der letzte Zettel, die 25, springt auf den leeren Platz.",
+    "sink": "Aber die 25 kann warten. Sie tauscht mit dem eiligeren Zettel darunter, immer wieder, bis es passt.",
+    "name": "„Das Eiligste kommt zuerst raus.“ Dieses Versprechen heißt Priority Queue.",
+    "heap": "Die Pyramide ist ein Heap. Er ist ein Weg, dieses Versprechen zu halten, und ein sehr beliebter.",
+    "steps": "Ein Zettel wandert einen einzigen Weg entlang. Auch bei einer Million Zetteln tauscht er weniger als 20-mal.",
+    "rest": "Nur der oberste ist sicher. Der Rest ist nicht sortiert. Sind zwei gleich eilig, kann jeder zuerst drankommen.",
+    "recap": "Heap in einem Satz: Das Eiligste ist immer oben, und der Rest ist nur grob geordnet."
+  },
+  "words": {
+    "minutes": "Minuten",
+    "looks": "Blicke",
+    "place": "Platz",
+    "swaps": "Getauscht",
+    "promise": "Das Versprechen",
+    "how": "Ein Weg, es zu halten",
+    "slips": "Zettel",
+    "levels": "Ebenen",
+    "most": "Höchstens getauscht",
+    "order": "Sortiert?",
+    "same": "Gleich?",
+    "path": "ein Weg"
+  }
+}

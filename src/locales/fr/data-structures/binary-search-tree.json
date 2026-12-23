@@ -1,0 +1,41 @@
+{
+  "question": "Gauche ou droite : où pend la commande 60 ?",
+  "code": [
+    "Plus petit à gauche, plus grand à droite"
+  ],
+  "chapters": [
+    "Où est la commande 60 ?",
+    "Petit à gauche, grand à droite",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Sept tickets de commande pendent au mur, sans aucun ordre.",
+    "ask": "Un client vient pour la commande 60. La serveuse lit les tickets l’un après l’autre.",
+    "slow": "C’est le dernier. Sept tickets, sept coups d’œil.",
+    "rule": "Une nouvelle règle. Chaque ticket part du haut. Plus petit, il va à gauche. Plus grand, à droite.",
+    "build": "Le ticket 40 est plus petit que 50 : à gauche. Il est plus grand que 30 : à droite. Voilà sa place.",
+    "find": "Maintenant, on cherche le 60. Plus grand que 50, plus petit que 70, et le voilà. Trois coups d’œil.",
+    "name": "C’est un binary search tree. Binary veut dire : de chaque ticket partent au plus deux chemins vers le bas.",
+    "levels": "Il faut un coup d’œil par niveau. Quand tous sont pleins, 20 niveaux contiennent un million de tickets.",
+    "sorted": "Et il y a un cadeau : lis de gauche à droite, et tous les tickets sont triés.",
+    "chain": "Mais si les tickets arrivent dans l’ordre, chacun va à droite. L’arbre devient une chaîne : encore sept coups d’œil.",
+    "recap": "Binary search tree en une phrase : à chaque ticket, va à gauche ou à droite, et saute le reste."
+  },
+  "words": {
+    "want": "La 60 ?",
+    "looks": "Coups d’œil",
+    "smaller": "plus petit",
+    "larger": "plus grand",
+    "left": "gauche",
+    "right": "droite",
+    "found": "trouvé",
+    "ways": "Vers le bas",
+    "level": "Niveau",
+    "slips": "Tickets",
+    "sorted": "Triés",
+    "chain": "Chaîne",
+    "low": "Arbre bas",
+    "full": "si tous les niveaux sont pleins"
+  }
+}

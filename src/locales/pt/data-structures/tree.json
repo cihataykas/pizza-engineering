@@ -1,0 +1,62 @@
+{
+  "question": "Como achar a limonada em três olhadas?",
+  "code": [
+    "Um menu que é uma tree"
+  ],
+  "chapters": [
+    "Um menu bagunçado",
+    "Placas penduradas em placas",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Nosso menu é uma lista comprida só, e está tudo misturado nela.",
+    "want": "Um cliente quer uma limonada e lê linha por linha: pizza, bolo, chá.",
+    "slow": "Está bem na última linha. Sete olhadas para uma limonada.",
+    "root": "Então a gente pendura placas. Lá no topo tem uma só: o menu.",
+    "groups": "Nela ficam penduradas pizza, bebidas e doces. E em cada uma dessas fica o que é dela.",
+    "path": "Agora o cliente vai descendo: menu, bebidas, limonada. Três placas, e ele pula o resto.",
+    "name": "Isso se chama tree, ou árvore. Ela cresce para baixo: a raiz, root, fica no topo, e as folhas, leaves, nas pontas.",
+    "parent": "Tudo abaixo da root está pendurado em um parent só. Um parent pode ter muitos children.",
+    "use": "As pastas de um computador são uma tree. Uma página da web também: caixas dentro de caixas.",
+    "two": "Affogato é café com sorvete: bebida e doce. Pendure nos dois, e já não é mais uma tree.",
+    "recap": "Tree em uma frase: um começo só, e todo o resto está pendurado em uma coisa só."
+  },
+  "words": {
+    "menu": "Menu",
+    "pizza": "Pizza",
+    "drinks": "Bebidas",
+    "sweets": "Doces",
+    "margherita": "Margherita",
+    "funghi": "Funghi",
+    "water": "Água",
+    "lemonade": "Limonada",
+    "tea": "Chá",
+    "cake": "Bolo",
+    "ice": "Sorvete",
+    "affogato": "Affogato",
+    "want": "Limonada!",
+    "looks": "Olhadas",
+    "list": "Lista",
+    "signs": "Placas",
+    "real": "Árvore real",
+    "ours": "Nossa árvore",
+    "root": "Root",
+    "leaf": "Leaf",
+    "leaves": "Leaves",
+    "parent": "Parent",
+    "child": "Child",
+    "folders": "Pastas",
+    "page": "Página da web",
+    "photos": "Fotos",
+    "school": "Escola",
+    "trip": "Viagem",
+    "dog": "Cachorro",
+    "math": "Matemática",
+    "top": "Topo",
+    "left": "Lado",
+    "text": "Texto",
+    "one": "1 parent",
+    "two": "2 parents"
+  }
+}

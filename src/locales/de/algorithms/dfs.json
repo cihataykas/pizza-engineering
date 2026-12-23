@@ -1,0 +1,47 @@
+{
+  "question": "Wie suchst du im dunklen Keller, ohne dich zu verlaufen?",
+  "code": [
+    "Erst tief, bei einer Sackgasse zurück"
+  ],
+  "chapters": [
+    "Verlaufen im Keller",
+    "Ein Faden und etwas Kreide",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Die alte Kupferpfanne ist irgendwo im Keller. Es ist dunkel, und es gibt viele Gänge.",
+    "light": "Es gibt keinen Plan, und die Lampe zeigt nur die nächste Kreuzung.",
+    "loop": "Der Kellner läuft einfach drauflos und landet wieder bei Kreuzung 1.",
+    "thread": "Jetzt mit System: Binde einen Faden an die Tür und folge einem Weg, so weit er geht.",
+    "back": "Eine Sackgasse! Wir folgen dem Faden zurück zur letzten Kreuzung und nehmen den nächsten Gang.",
+    "found": "Kreidezeichen verraten uns, wo wir schon waren. Noch eine Sackgasse, und da ist die Pfanne!",
+    "name": "Das ist DFS, Depth-First Search: erst in die Tiefe, dann zurück. Der Faden heißt Stack.",
+    "call": "Ein Stack gibt den letzten Ort zuerst zurück. Eine Funktion, die sich selbst aufruft, macht es genauso.",
+    "real": "Programme gehen damit durch Ordner oder finden heraus, ob zwei Dinge aufeinander warten.",
+    "longer": "Es findet einen Weg, aber nicht immer den kürzesten. Unser Faden ist 6 Gänge lang. 4 würden reichen.",
+    "recap": "DFS in einem Satz: Geh so tief, wie du kannst, dann zurück zur letzten Kreuzung."
+  },
+  "words": {
+    "where": "Wo?",
+    "again": "Wieder 1!",
+    "thread": "Faden",
+    "door": "Tür",
+    "dead": "Sackgasse!",
+    "back": "zurück",
+    "got": "Hab sie!",
+    "deep": "tief",
+    "shop": "Laden",
+    "recipes": "Rezepte",
+    "pizza": "Pizza",
+    "bread": "Brot",
+    "photos": "Fotos",
+    "bills": "Rechnungen",
+    "oven": "Ofen",
+    "dough": "Teig",
+    "waits": "wartet auf",
+    "found": "Gefunden",
+    "shortest": "Kürzester",
+    "corridors": "Gänge"
+  }
+}

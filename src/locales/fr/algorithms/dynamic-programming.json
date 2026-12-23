@@ -1,0 +1,44 @@
+{
+  "question": "Pourquoi répondre deux fois à la même question ?",
+  "code": [
+    "Chaque montant une fois, du petit au grand"
+  ],
+  "chapters": [
+    "Encore la même question",
+    "Une ligne dans le cahier",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "À la foire, il n’y a que des pièces de 1, 3 et 4. On doit rendre 6 à un client. Combien de pièces au minimum ?",
+    "ask": "Si la dernière est un 1, quel est le mieux pour 5 ? Si c’est un 3, pour 3 ? Si c’est un 4, pour 2 ?",
+    "tree": "Chaque question en pose de nouvelles. Ça fait 24 questions, et on demande le 2 quatre fois !",
+    "small": "Alors on prend un cahier et on commence petit. 1 demande une pièce, 2 en demande deux, 3 en demande une.",
+    "next": "Pour 4 et 5, on essaie chaque pièce et on relit le reste dans le cahier. On note la meilleure réponse.",
+    "six": "Pour 6, une pièce de 3 est le mieux : une de plus que la réponse pour 3. Ça fait deux pièces.",
+    "name": "Ça s’appelle le dynamic programming : résous chaque petite partie une fois et garde la réponse.",
+    "memo": "Tu peux aussi partir de 6 et noter chaque réponse la première fois. Ça s’appelle la memoization.",
+    "grow": "Pour 30, redemander sans cesse fait 2 550 408 questions. Le cahier, lui, a besoin de 30 lignes.",
+    "limits": "Un cahier prend de la mémoire. Et il n’aide que si les mêmes petites questions reviennent.",
+    "recap": "Dynamic programming en une phrase : réponds une fois à chaque petite question, puis construis dessus."
+  },
+  "words": {
+    "fair": "Foire",
+    "six": "6, merci !",
+    "last": "dernière pièce",
+    "best": "Le mieux",
+    "least": "le plus petit",
+    "amount": "Montant",
+    "asked": "Demandé",
+    "total": "questions",
+    "coins": "Pièces",
+    "notebook": "Cahier",
+    "again": "Redemander",
+    "lines": "lignes",
+    "solved": "résolu",
+    "looked": "relu",
+    "same": "les mêmes",
+    "other": "toutes différentes",
+    "memory": "Mémoire"
+  }
+}

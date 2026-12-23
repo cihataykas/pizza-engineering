@@ -1,0 +1,45 @@
+{
+  "question": "War dieser Gast schon mal hier?",
+  "code": [
+    "Zwölf Lampen und drei Namen"
+  ],
+  "chapters": [
+    "Zum ersten Mal hier?",
+    "Drei Lampen für jeden Namen",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Beim ersten Besuch bekommt ein Gast eine Limo geschenkt. Also: War dieser Gast schon mal hier?",
+    "book": "Die Antwort steht im dicken Gästebuch. Nachsehen dauert Minuten, und die Schlange wächst.",
+    "want": "Die meisten Gäste sind neu. Könnten wir das gleich an der Tür sehen, ohne das Buch?",
+    "light": "Wir hängen zwölf Lampen auf. Jeder Name macht drei davon an, und immer dieselben drei.",
+    "no": "Da kommt Eva. Eine von Evas Lampen ist aus. Also war Eva sicher noch nie hier.",
+    "maybe": "Da kommt Tim. Alle drei Lampen sind an. Also war Tim vielleicht schon hier. Jetzt schlagen wir das Buch auf.",
+    "name": "Das heißt Bloom Filter, nach Burton Bloom. Er sagt „sicher nicht“ oder „vielleicht“.",
+    "hash": "Ein Computer hat Bits statt Lampen. Hash Functions machen aus einem Namen die Nummern seiner Bits.",
+    "wrong": "Tim steht nicht im Buch: Leo, Mia und Ada haben die Lampen angemacht. „Vielleicht“ kann falsch sein, „nein“ nie.",
+    "real": "Manche Datenbanken fragen ihn zuerst. Sagt er nein, müssen sie die langsame Festplatte nicht lesen.",
+    "remove": "Du kannst Ada aus dem Buch streichen. Aber Adas Lampen müssen an bleiben: Eine davon braucht auch Mia.",
+    "recap": "Bloom Filter in einem Satz: eine kleine Reihe Lampen, die „sicher nicht“ oder „vielleicht“ sagt."
+  },
+  "words": {
+    "first": "Erster Besuch",
+    "before": "War schon hier",
+    "which": "Erstes Mal?",
+    "minutes": "Minuten",
+    "line": "Schlange",
+    "fresh": "neu",
+    "known": "bekannt",
+    "no": "Sicher nicht",
+    "maybe": "Vielleicht",
+    "one": "1. Buchstabe",
+    "two": "2. Buchstabe",
+    "all": "Alle Buchstaben",
+    "skip": "Nicht lesen",
+    "read": "Platte lesen",
+    "disk": "Langsame Platte",
+    "stay": "bleibt an",
+    "only": "nicht im Buch"
+  }
+}

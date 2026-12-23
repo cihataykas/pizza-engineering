@@ -1,0 +1,42 @@
+{
+  "question": "Comment réunir deux rangées triées en une seule ?",
+  "code": [
+    "Couper, trier les deux moitiés, réunir"
+  ],
+  "chapters": [
+    "Huit tickets mélangés",
+    "Couper, puis réunir",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "C’est la fermeture. Huit tickets de commande pendent au tableau, tout mélangés. On veut les trier.",
+    "hard": "Pour trouver le plus petit, on regarde tous les tickets. Pour le suivant, on recommence.",
+    "easy": "Mais une sorte de pile est facile. Un ticket tout seul est toujours trié !",
+    "split": "Alors on coupe la pile en deux, et encore, et encore, jusqu’à ce que chaque ticket soit seul.",
+    "merge": "Maintenant, on réunit deux piles. On compare juste leurs premiers tickets et on prend le plus petit.",
+    "last": "Les piles de deux deviennent des piles de quatre, puis une seule pile de huit, bien triée.",
+    "name": "Ça s’appelle le merge sort. Merge veut dire réunir deux listes triées en une seule.",
+    "levels": "Tu peux couper 1 000 tickets en deux environ dix fois. À chaque niveau, chaque ticket bouge une fois.",
+    "grow": "Deux fois plus de tickets, c’est donc à peine plus de deux fois le travail, même un mauvais jour.",
+    "space": "Sur notre tableau, il y a de la place pour tout. Dans un ordinateur, réunir demande souvent de la mémoire en plus.",
+    "recap": "Merge sort en une phrase : coupe jusqu’à ce que ce soit facile, puis réunis les piles triées."
+  },
+  "words": {
+    "mixed": "Mélangés !",
+    "again": "Encore…",
+    "easy": "Facile !",
+    "looks": "Coups d’œil",
+    "simple": "Un par un",
+    "merge": "Réunir",
+    "first": "Premiers tickets",
+    "split": "Couper",
+    "join": "Réunir",
+    "slips": "tickets",
+    "levels": "niveaux",
+    "moves": "gestes",
+    "list": "Liste",
+    "extra": "Mémoire en plus",
+    "alone": "seul = trié"
+  }
+}

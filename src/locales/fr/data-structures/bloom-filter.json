@@ -1,0 +1,45 @@
+{
+  "question": "Ce client est-il déjà venu ?",
+  "code": [
+    "Douze lampes et trois noms"
+  ],
+  "chapters": [
+    "Ici pour la première fois ?",
+    "Trois lampes par nom",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "À sa première visite, un client reçoit une limonade gratuite. Alors, ce client est-il déjà venu ?",
+    "book": "La réponse est dans le gros livre des clients. Chercher prend des minutes, et la file s’allonge.",
+    "want": "La plupart des clients sont nouveaux. Pourrait-on le voir dès la porte, sans le livre ?",
+    "light": "On accroche douze lampes. Chaque nom en allume trois, et toujours les trois mêmes.",
+    "no": "Voilà Eva. Une des lampes d’Eva est éteinte. Donc Eva n’est jamais venue ici, c’est sûr.",
+    "maybe": "Voilà Tim. Les trois lampes sont allumées. Tim est donc peut-être déjà venu. Là, on ouvre le livre.",
+    "name": "Ça s’appelle un Bloom filter, d’après Burton Bloom. Il dit « sûrement pas » ou « peut-être ».",
+    "hash": "Un ordinateur a des bits au lieu de lampes. Des hash functions changent un nom en numéros de bits.",
+    "wrong": "Tim n’est pas dans le livre : Leo, Mia et Ada ont allumé ces lampes. « Peut-être » peut être faux, « non » jamais.",
+    "real": "Certaines databases lui demandent d’abord. S’il dit non, elles n’ont pas à lire le disque, qui est lent.",
+    "remove": "Tu peux rayer Ada du livre. Mais les lampes d’Ada doivent rester allumées : l’une d’elles sert aussi à Mia.",
+    "recap": "Bloom filter en une phrase : une petite rangée de lampes qui dit « sûrement pas » ou « peut-être »."
+  },
+  "words": {
+    "first": "Première visite",
+    "before": "Déjà venu",
+    "which": "1re fois ?",
+    "minutes": "Minutes",
+    "line": "File",
+    "fresh": "nouveau",
+    "known": "connu",
+    "no": "Sûrement pas",
+    "maybe": "Peut-être",
+    "one": "1re lettre",
+    "two": "2e lettre",
+    "all": "Toutes les lettres",
+    "skip": "Ne pas lire",
+    "read": "Lire le disque",
+    "disk": "Disque lent",
+    "stay": "reste allumée",
+    "only": "pas dans le livre"
+  }
+}

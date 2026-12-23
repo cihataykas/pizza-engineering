@@ -1,0 +1,45 @@
+{
+  "question": "Comment passer d’abord par les maisons les plus proches ?",
+  "code": [
+    "Le moins de rues jusqu’à une maison"
+  ],
+  "chapters": [
+    "Des prospectus pour la ville",
+    "Cercle après cercle",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "On a des prospectus pour toute la ville. Les maisons les plus proches doivent les recevoir d’abord.",
+    "far": "Si la serveuse marche toujours tout droit, une maison loin d’ici est servie, et B, juste à côté, attend.",
+    "twice": "Et sans plan, la serveuse risque de sonner deux fois à la même porte.",
+    "one": "D’abord, toutes les maisons à une rue d’ici : A et B. Chacune reçoit une marque.",
+    "two": "Puis toutes celles à deux rues. D est à côté de A et de B, mais elle ne reçoit qu’un prospectus.",
+    "line": "Chaque nouvelle maison va au bout d’une file. Celle de devant est la suivante : le proche passe avant le loin.",
+    "name": "C’est le BFS, breadth-first search : d’abord en largeur, puis plus loin. La file s’appelle une queue.",
+    "path": "Comme il avance cercle après cercle, il trouve aussi un chemin avec le moins de rues.",
+    "real": "Les programmes s’en servent pour trouver les amis de tes amis, ou le moins de coups dans un casse-tête.",
+    "jump": "Une serveuse courrait dans tous les sens. Un programme saute, tout simplement. Et il compte les rues, pas les minutes.",
+    "recap": "BFS en une phrase : d’abord tout ce qui est proche, puis un pas plus loin."
+  },
+  "words": {
+    "near": "proche",
+    "far": "loin",
+    "waits": "B attend",
+    "order": "Ordre",
+    "twice": "deux fois !",
+    "line": "File",
+    "front": "devant",
+    "streets": "Rues",
+    "street": "rues",
+    "marked": "déjà marquée",
+    "you": "toi",
+    "friends": "amis",
+    "theirs": "leurs amis",
+    "moves": "coups",
+    "puzzle": "Casse-tête",
+    "min": "min",
+    "fewest": "moins de rues",
+    "fastest": "plus rapide"
+  }
+}

@@ -21,7 +21,7 @@ const translations = Object.keys(import.meta.glob('./locales/*/*/*.json'))
 
 it('has every category, and every topic has an episode, an icon, a voice and its translations', () => {
   expect(catalog.map((category) => category.title)).toEqual([
-    'Software Engineering', 'Frontend', 'React', 'Mobile', 'Swift', 'iOS', 'Android', 'Backend', 'Node.js', '.NET', 'DevOps', 'Data Science & ML', 'AI Engineering',
+    'Algorithms', 'Data Structures', 'Software Engineering', 'Frontend', 'React', 'Mobile', 'Swift', 'iOS', 'Android', 'Backend', 'Node.js', '.NET', 'DevOps', 'Data Science & ML', 'AI Engineering',
   ])
   expect(new Set(playlist.map((entry) => entry.path)).size).toBe(catalog.flatMap((category) => category.concepts).length)
   for (const { path, category, concept, episode } of playlist) {
@@ -53,6 +53,7 @@ it('has every sound effect inside its episode', () => {
 
 it('makes a page for every topic in every language', async () => {
   const pages = await makePages(shell)
+  expect(pages.get('_redirects')).toContain('/tr/software-engineering/big-o /tr/algorithms/big-o 301\n')
   for (const { code } of languages) {
     for (const { path } of playlist) expect(pages.has(code === 'en' ? `${path}.html` : `${code}/${path}.html`)).toBe(true)
   }
@@ -85,12 +86,12 @@ it('shows the letter once, and then the episodes', async () => {
   await open('/')
   expect(page().querySelector('.intro')).not.toBeNull()
   await click(page().querySelector('.actions button'))
-  expect(showing()).toEqual(['/software-engineering/algorithm', 'Algorithm'])
-  expect(startPath('')).toBe('software-engineering/algorithm')
+  expect(showing()).toEqual(['/algorithms/algorithm', 'Algorithm'])
+  expect(startPath('')).toBe('algorithms/algorithm')
 })
 
 it('opens the topic that was clicked, in every category', async () => {
-  await open('/software-engineering/algorithm')
+  await open('/algorithms/algorithm')
   for (const category of catalog) {
     const section = page().querySelector(`section[data-category="${category.slug}"]`)!
     const title = section.querySelector('h2 button')!
@@ -108,4 +109,5 @@ it('opens a link to a topic in its language, also an old one, and goes on to the
   await click(page().querySelector('.controls button:nth-child(3)'))
   expect(showing()).toEqual(['/tr/backend/concurrency', 'Concurrency'])
   expect(readAddress({ pathname: '/', hash: '#/backend/cache' }).path).toBe('backend/cache')
+  expect(readAddress({ pathname: '/tr/software-engineering/big-o', hash: '' })).toEqual({ lang: 'tr', path: 'algorithms/big-o' })
 })

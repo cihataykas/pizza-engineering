@@ -1,0 +1,46 @@
+{
+  "question": "Und wenn alle Laternen auf einer Seite hängen?",
+  "code": [
+    "Eine Rotation nach links"
+  ],
+  "chapters": [
+    "Eine lange Kette",
+    "Eine kleine Drehung",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Jeder Tisch hat eine Laterne mit seiner Nummer. Kleinere hängen links, größere rechts.",
+    "chain": "Die Tische öffnen der Reihe nach, von 1 bis 7. Jede Laterne ist größer, also hängt sie tiefer und weiter rechts.",
+    "slow": "Jetzt führt der Weg zu Laterne 7 an allen anderen vorbei. Das sind sieben Blicke.",
+    "turn": "Noch mal von vorn. Bei drei Laternen geht die 2 nach oben, und die 1 kommt links darunter.",
+    "rule": "Die Regel gilt noch: 1 ist links von 2, und 3 ist rechts davon. Aber der Weg ist kürzer.",
+    "more": "Das machen wir jedes Mal, wenn eine Seite zu lang wird. Sieben Laternen, aber nur drei Ebenen.",
+    "name": "Das heißt Balanced Tree. Die Drehung ist eine Rotation. Sie hält den Baum niedrig.",
+    "tall": "Eine Kette aus einer Million Zahlen hat eine Million Ebenen. Auf unsere Art repariert, sind es weniger als 30.",
+    "wide": "Für einen Index nehmen viele Datenbanken eine breite Sorte: den B-Tree. Viele Zahlen in einem Kasten, wenige Ebenen.",
+    "links": "Im Computer schwingt nichts. Nur ein paar Verbindungen ändern sich. Trotzdem kostet jede Änderung etwas Extra-Arbeit.",
+    "recap": "Balanced Tree in einem Satz: ein Suchbaum, der sich ein bisschen dreht, damit er nie zu hoch wird."
+  },
+  "words": {
+    "smaller": "kleiner",
+    "larger": "größer",
+    "levels": "Ebenen",
+    "looks": "Blicke",
+    "chain": "Kette",
+    "ours": "Gedreht",
+    "low": "Flacher Baum",
+    "before": "Vorher",
+    "after": "Nachher",
+    "many": "{n} Ebenen",
+    "few": "weniger als {n} Ebenen",
+    "numbers": "{n} Zahlen",
+    "two": "Binary Tree",
+    "link": "Verbindung",
+    "first": "Oben",
+    "left": "{n}, links",
+    "right": "{n}, rechts",
+    "none": "keine",
+    "changed": "{n} Verbindungen neu"
+  }
+}

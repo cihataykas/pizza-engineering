@@ -1,0 +1,40 @@
+{
+  "question": "Quelle pizza va au four maintenant ?",
+  "code": [
+    "Un nouveau ticket grimpe à sa place"
+  ],
+  "chapters": [
+    "Quelle commande ensuite ?",
+    "Le plus urgent en haut",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Chaque ticket dit dans combien de minutes la pizza doit être prête. Le plus petit nombre est le plus urgent.",
+    "look": "Le four est libre. À qui le tour ? Le chef regarde chaque ticket.",
+    "again": "Un nouveau ticket arrive, et le chef les regarde tous encore une fois.",
+    "rule": "Alors on les accroche en pyramide. Aucun ticket ne pend au-dessus d’un plus urgent.",
+    "add": "Le ticket 10 arrive en bas. Il est plus urgent que 25, alors ils échangent. Sous le 5, il s’arrête.",
+    "take": "Le four prend celui du haut : 5. Le dernier ticket, 25, saute à la place vide.",
+    "sink": "Mais 25 peut attendre. Il échange avec le plus urgent en dessous, encore et encore, jusqu’à être à sa place.",
+    "name": "« Le plus urgent sort en premier. » Cette promesse s’appelle une priority queue.",
+    "heap": "La pyramide est un heap. C’est une façon de tenir cette promesse, et une façon très courante.",
+    "steps": "Un ticket suit un seul chemin. Même avec un million de tickets, ça fait moins de 20 échanges.",
+    "rest": "Seul le haut est sûr. Le reste n’est pas trié. Si deux sont aussi urgents, n’importe lequel peut passer d’abord.",
+    "recap": "Heap en une phrase : le plus urgent est toujours en haut, et le reste n’est rangé qu’à peu près."
+  },
+  "words": {
+    "minutes": "Minutes",
+    "looks": "Coups d’œil",
+    "place": "Place",
+    "swaps": "Échanges",
+    "promise": "La promesse",
+    "how": "Une façon de la tenir",
+    "slips": "Tickets",
+    "levels": "Niveaux",
+    "most": "Échanges, au plus",
+    "order": "Trié ?",
+    "same": "Égalité ?",
+    "path": "un chemin"
+  }
+}

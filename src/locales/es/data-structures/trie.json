@@ -1,0 +1,46 @@
+{
+  "question": "¿Cómo adivina el teléfono el nombre con tres letras?",
+  "code": [
+    "Nombres que comparten sus primeras letras"
+  ],
+  "chapters": [
+    "Letra por letra",
+    "Un camino de letras",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Un cliente busca una pizza en el teléfono y escribe la primera letra: M.",
+    "show": "El teléfono debe mostrar enseguida qué nombres encajan, y otra vez después de cada letra nueva.",
+    "slow": "Con cuatro nombres, puede leer todo el menú cada vez. Con miles, eso tarda demasiado.",
+    "share": "Mira: Margherita y Marinara empiezan con M, A, R. Esa parte la ponemos una sola vez.",
+    "split": "Así, cada nombre se vuelve un camino. Donde los nombres cambian, el camino se divide.",
+    "type": "Escribe M: un paso, encajan tres nombres. Luego A y R: dos pasos más, encajan dos nombres.",
+    "name": "Esto se llama trie: un tree en el que cada paso es una letra. Casi todos lo pronuncian “trai”.",
+    "steps": "Das un paso por cada letra que escribiste. No importa lo largo que sea el menú.",
+    "end": "Una marca significa: aquí termina un nombre. MAR no tiene marca. Es un comienzo, no un nombre.",
+    "use": "Los buscadores y los teclados pueden usarlo para terminar la palabra que empezaste.",
+    "typo": "Una camarera entiende “Magherita”. Aquí, el camino se acaba. Y todas estas casillas ocupan memoria.",
+    "recap": "Trie en una frase: las palabras que empiezan igual comparten el mismo camino."
+  },
+  "words": {
+    "search": "Buscar",
+    "menu": "Menú",
+    "typed": "Escrito",
+    "fit": "Nombres posibles",
+    "looks": "Miradas",
+    "names": "Nombres",
+    "letters": "Letras",
+    "boxes": "Casillas",
+    "steps": "Pasos",
+    "say": "se dice “trai”",
+    "name": "un nombre",
+    "start": "solo un comienzo",
+    "wrong": "¡Magherita!",
+    "right": "¿Margherita?",
+    "memory": "Memoria",
+    "many": "{n} nombres",
+    "keyboard": "Teclado",
+    "ends": "Fin del camino"
+  }
+}

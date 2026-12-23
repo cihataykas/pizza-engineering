@@ -1,0 +1,46 @@
+{
+  "question": "Comment le téléphone devine-t-il le nom en trois lettres ?",
+  "code": [
+    "Des noms avec les mêmes premières lettres"
+  ],
+  "chapters": [
+    "Une lettre à la fois",
+    "Un chemin de lettres",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Un client cherche une pizza sur le téléphone et tape la première lettre : M.",
+    "show": "Le téléphone doit montrer tout de suite les noms possibles, et encore après chaque nouvelle lettre.",
+    "slow": "Avec quatre noms, il peut relire tout le menu à chaque fois. Avec des milliers, c’est trop long.",
+    "share": "Regarde : Margherita et Marinara commencent toutes les deux par M, A, R. On ne pose cette partie qu’une fois.",
+    "split": "Chaque nom devient ainsi un chemin. Là où les noms diffèrent, le chemin se sépare.",
+    "type": "Tape M : un pas, trois noms possibles. Puis A et R : deux pas de plus, deux noms possibles.",
+    "name": "Ça s’appelle un trie : un arbre où chaque pas est une lettre. La plupart des gens disent « traï », comme « try » en anglais.",
+    "steps": "Tu fais un pas par lettre tapée. Peu importe la longueur du menu.",
+    "end": "Une marque veut dire : un nom finit ici. MAR n’a pas de marque. C’est un début, pas un nom.",
+    "use": "Les champs de recherche et les claviers peuvent s’en servir pour finir le mot que tu as commencé.",
+    "typo": "Une serveuse comprend « Magherita ». Ici, le chemin s’arrête, c’est tout. Et toutes ces cases prennent de la mémoire.",
+    "recap": "Trie en une phrase : les mots qui commencent pareil partagent le même chemin."
+  },
+  "words": {
+    "search": "Rechercher",
+    "menu": "Menu",
+    "typed": "Tapé",
+    "fit": "Noms possibles",
+    "looks": "Coups d’œil",
+    "names": "Noms",
+    "letters": "Lettres",
+    "boxes": "Cases",
+    "steps": "Pas",
+    "say": "dis « traï »",
+    "name": "un nom",
+    "start": "juste un début",
+    "wrong": "Magherita !",
+    "right": "Margherita ?",
+    "memory": "Mémoire",
+    "many": "{n} noms",
+    "keyboard": "Clavier",
+    "ends": "Fin du chemin"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "question": "E se todas as lanternas ficarem de um lado só?",
+  "code": [
+    "Uma rotation para a esquerda"
+  ],
+  "chapters": [
+    "Uma corrente comprida",
+    "Um pequeno giro",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Cada mesa tem uma lanterna com seu número. A menor fica à esquerda, a maior à direita.",
+    "chain": "As mesas abrem em ordem, de 1 a 7. Cada lanterna é maior, então fica mais embaixo e à direita.",
+    "slow": "Agora o caminho até a lanterna 7 passa por todas as outras. São sete olhadas.",
+    "turn": "A gente começa de novo. Com três lanternas, a número 2 sobe, e a número 1 desce à esquerda dela.",
+    "rule": "A regra continua valendo: a 1 está à esquerda da 2, e a 3 está à direita. Mas o caminho é mais curto.",
+    "more": "A gente faz isso sempre que um lado fica comprido demais. Sete lanternas, mas só três níveis.",
+    "name": "Isso se chama balanced tree. O giro é uma rotation. Ele mantém a árvore baixa.",
+    "tall": "Uma corrente de um milhão de números tem um milhão de níveis. Arrumada do nosso jeito, tem menos de 30.",
+    "wide": "Para um index, muitos databases usam um tipo largo: a B-tree. Muitos números numa caixa, poucos níveis.",
+    "links": "No computador, nada balança. Mudam só umas ligações. Mesmo assim, cada mudança custa um trabalhinho a mais.",
+    "recap": "Balanced tree em uma frase: uma árvore de busca que gira um pouco para nunca ficar alta demais."
+  },
+  "words": {
+    "smaller": "menor",
+    "larger": "maior",
+    "levels": "Níveis",
+    "looks": "Olhadas",
+    "chain": "Corrente",
+    "ours": "Com giros",
+    "low": "Árvore baixa",
+    "before": "Antes",
+    "after": "Depois",
+    "many": "{n} níveis",
+    "few": "menos de {n} níveis",
+    "numbers": "{n} números",
+    "two": "Binary tree",
+    "link": "Ligação",
+    "first": "Topo",
+    "left": "{n}, esquerda",
+    "right": "{n}, direita",
+    "none": "nada",
+    "changed": "{n} ligações mudam"
+  }
+}

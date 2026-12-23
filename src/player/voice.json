@@ -1,5 +1,5 @@
 {
- "software-engineering/algorithm": [
+ "algorithms/algorithm": [
   {
    "id": "open",
    "start": 0.0,
@@ -61,7 +61,7 @@
    "text": "Algorithm in one line: clear steps, in order, that end with a result."
   }
  ],
- "software-engineering/big-o": [
+ "algorithms/big-o": [
   {
    "id": "open",
    "start": 0.0,
@@ -123,183 +123,7 @@
    "text": "Big O in one line: when there is more, how much more work is it?"
   }
  ],
- "software-engineering/array-linked-list": [
-  {
-   "id": "open",
-   "start": 0.0,
-   "text": "We have six jars of toppings. How do we keep them so that we find them fast?"
-  },
-  {
-   "id": "shelf",
-   "start": 6.5,
-   "text": "Way one: a shelf with numbers, starting at 0. Jar number 4? We go straight to it."
-  },
-  {
-   "id": "push",
-   "start": 14.5,
-   "text": "But a new jar has to go in place 2. Now four jars must move over to make room."
-  },
-  {
-   "id": "chain",
-   "start": 23.0,
-   "text": "Way two: boxes anywhere in the room. A note on each box tells where the next one is."
-  },
-  {
-   "id": "insert",
-   "start": 31.5,
-   "text": "Adding a box is easy. We write two notes, and no other box has to move."
-  },
-  {
-   "id": "walk",
-   "start": 39.0,
-   "text": "But where is number 4? We start at 0 and follow the notes. We open five boxes."
-  },
-  {
-   "id": "name",
-   "start": 47.0,
-   "text": "The shelf with numbers is an array. The boxes with notes are a linked list."
-  },
-  {
-   "id": "memory",
-   "start": 54.5,
-   "text": "In a computer, an array sits side by side in memory. So any number is one jump away."
-  },
-  {
-   "id": "pointer",
-   "start": 62.5,
-   "text": "A linked list is spread out. Each item keeps the address of the next one: a pointer."
-  },
-  {
-   "id": "limits",
-   "start": 70.5,
-   "text": "A computer reads neighbors together, in one go. So in real life, an array is often faster anyway."
-  },
-  {
-   "id": "recap",
-   "start": 79.5,
-   "text": "In one line: an array finds by number at once, a linked list adds without moving the rest."
-  }
- ],
- "software-engineering/stack-queue": [
-  {
-   "id": "open",
-   "start": 0.0,
-   "text": "Clean plates go on a pile. Each new plate is put on top."
-  },
-  {
-   "id": "pile",
-   "start": 6.5,
-   "text": "The cook takes the top plate. So the last one in is the first one out."
-  },
-  {
-   "id": "line",
-   "start": 14.0,
-   "text": "Guests are different. They stand in a line. The first one in is the first one out."
-  },
-  {
-   "id": "unfair",
-   "start": 22.0,
-   "text": "What if we served guests like plates? The first guest would wait all night."
-  },
-  {
-   "id": "name",
-   "start": 29.5,
-   "text": "The pile is called a stack. The line is called a queue."
-  },
-  {
-   "id": "ends",
-   "start": 35.5,
-   "text": "Both do two things: one goes in, one comes out. The only question is at which end."
-  },
-  {
-   "id": "undo",
-   "start": 43.5,
-   "text": "Undo is a stack. Each change goes on top, and undo takes back the last one. The back button does it too."
-  },
-  {
-   "id": "print",
-   "start": 52.0,
-   "text": "A printer keeps a queue. The page you send first is printed first."
-  },
-  {
-   "id": "leave",
-   "start": 59.5,
-   "text": "A guest can get tired and leave the line. In a simple queue, nobody leaves from the middle."
-  },
-  {
-   "id": "full",
-   "start": 67.5,
-   "text": "And if more comes in than goes out, both keep growing until the memory is full."
-  },
-  {
-   "id": "recap",
-   "start": 75.5,
-   "text": "In one line: a stack gives back the newest first, a queue gives back the oldest first."
-  }
- ],
- "software-engineering/hash-map": [
-  {
-   "id": "open",
-   "start": 0.0,
-   "text": "500 coats hang by the door. Ada wants hers back, so we check them one by one."
-  },
-  {
-   "id": "idea",
-   "start": 7.5,
-   "text": "What if the name itself could tell us the hook?"
-  },
-  {
-   "id": "sum",
-   "start": 13.0,
-   "text": "Give each letter a number and add them up. Ada is 1, 4 and 1. That makes 6: hook 6."
-  },
-  {
-   "id": "digit",
-   "start": 21.0,
-   "text": "Leo makes 32. We only have ten hooks, so we keep the last digit: hook 2."
-  },
-  {
-   "id": "find",
-   "start": 28.5,
-   "text": "Ada comes back. We do the same sum, get 6 again, and go straight to her coat."
-  },
-  {
-   "id": "crash",
-   "start": 36.0,
-   "text": "Now Efe arrives. 5, 6 and 5 make 16. That is hook 6 again, and it is taken!"
-  },
-  {
-   "id": "share",
-   "start": 43.5,
-   "text": "No problem: both hang there, with name tags. We check two coats, not 500."
-  },
-  {
-   "id": "name",
-   "start": 51.0,
-   "text": "This is a hash map. The name is the key, the coat is the value, and our rule is the hash function."
-  },
-  {
-   "id": "computer",
-   "start": 59.5,
-   "text": "Computers use it all day. A user name goes in, and the right profile comes out, without a search."
-  },
-  {
-   "id": "grow",
-   "start": 67.5,
-   "text": "When too many share a hook, it gets slow. So a hash map adds hooks and gives everyone a new place."
-  },
-  {
-   "id": "sorted",
-   "start": 76.5,
-   "text": "And the hooks are not in alphabetical order. For that, you need a sorted list."
-  },
-  {
-   "id": "recap",
-   "start": 83.0,
-   "text": "Hash map in one line: the name tells you where to look, so you never search."
-  }
- ],
- "software-engineering/binary-search": [
+ "algorithms/binary-search": [
   {
    "id": "open",
    "start": 0.0,
@@ -361,7 +185,7 @@
    "text": "Binary search in one line: ask the middle, throw away half."
   }
  ],
- "software-engineering/recursion": [
+ "algorithms/recursion": [
   {
    "id": "open",
    "start": 0.0,
@@ -421,6 +245,1347 @@
    "id": "recap",
    "start": 80.0,
    "text": "Recursion in one line: do the same on something smaller, and know when to stop."
+  }
+ ],
+ "algorithms/bubble-sort": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The pizzas should stand in the window from small to large. But the row is mixed up."
+  },
+  {
+   "id": "hands",
+   "start": 7.0,
+   "text": "The waiter has two hands, so only two pizzas can be compared at a time."
+  },
+  {
+   "id": "ask",
+   "start": 13.0,
+   "text": "Can the whole row get sorted when we only ever look at two?"
+  },
+  {
+   "id": "compare",
+   "start": 18.5,
+   "text": "We start at the left and compare two neighbors. If the left one is larger, they swap."
+  },
+  {
+   "id": "walk",
+   "start": 25.5,
+   "text": "One step to the right, and the same again. So the largest pizza walks to the end."
+  },
+  {
+   "id": "rounds",
+   "start": 32.5,
+   "text": "In the next round, the end is already done. A round without a swap? Then all is sorted."
+  },
+  {
+   "id": "name",
+   "start": 40.0,
+   "text": "This is called bubble sort. The large ones rise to the end, like bubbles in water."
+  },
+  {
+   "id": "list",
+   "start": 47.0,
+   "text": "A program does the same with names, dates or prices. Compare, swap, one step on."
+  },
+  {
+   "id": "cost",
+   "start": 54.0,
+   "text": "10 pizzas need up to 45 looks, 20 need up to 190. Twice as many, about four times the work."
+  },
+  {
+   "id": "limits",
+   "start": 62.0,
+   "text": "You see at a glance how five pizzas should stand. For long lists, programs use faster ways."
+  },
+  {
+   "id": "recap",
+   "start": 69.5,
+   "text": "Bubble sort in one line: swap neighbors until there is nothing left to swap."
+  }
+ ],
+ "algorithms/merge-sort": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Closing time. Eight order slips hang on the board, all mixed up. We want them in order."
+  },
+  {
+   "id": "hard",
+   "start": 7.5,
+   "text": "To find the smallest one, we look through all the slips. For the next one, we start again."
+  },
+  {
+   "id": "easy",
+   "start": 15.0,
+   "text": "But one kind of pile is easy. A single slip is always in order!"
+  },
+  {
+   "id": "split",
+   "start": 20.5,
+   "text": "So we split the pile in half, and again, and again, until every slip is alone."
+  },
+  {
+   "id": "merge",
+   "start": 27.0,
+   "text": "Now we join two piles. We only compare their first slips and take the smaller one."
+  },
+  {
+   "id": "last",
+   "start": 34.0,
+   "text": "Piles of two become piles of four, and those become one pile of eight, in order."
+  },
+  {
+   "id": "name",
+   "start": 41.0,
+   "text": "This is called merge sort. To merge means to join two sorted lists into one."
+  },
+  {
+   "id": "levels",
+   "start": 47.5,
+   "text": "You can halve 1,000 slips about ten times. On each level, every slip moves once."
+  },
+  {
+   "id": "grow",
+   "start": 54.5,
+   "text": "So twice the slips is only a little more than twice the work, even on a bad day."
+  },
+  {
+   "id": "space",
+   "start": 61.5,
+   "text": "Our board has room for everything. In a computer, joining usually needs extra memory."
+  },
+  {
+   "id": "recap",
+   "start": 68.5,
+   "text": "Merge sort in one line: split until it is easy, then join the sorted piles."
+  }
+ ],
+ "algorithms/quicksort": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Seven bottles of oil have arrived. At the bottom they should stand from small to large."
+  },
+  {
+   "id": "slow",
+   "start": 7.5,
+   "text": "The waiter could compare every bottle with every other one. That makes 21 looks."
+  },
+  {
+   "id": "ask",
+   "start": 14.5,
+   "text": "Is there one question that brings some order to all of them?"
+  },
+  {
+   "id": "pick",
+   "start": 20.0,
+   "text": "Pick one bottle: number 4. The smaller ones go to its left, the larger ones to its right."
+  },
+  {
+   "id": "place",
+   "start": 27.5,
+   "text": "Now 4 is in its final place. Three are smaller, three are larger. It never moves again."
+  },
+  {
+   "id": "again",
+   "start": 35.0,
+   "text": "Then the same on the left side, with 2. And the same on the right side, with 6. Done!"
+  },
+  {
+   "id": "name",
+   "start": 42.0,
+   "text": "This is called quicksort. The bottle that we pick is called the pivot."
+  },
+  {
+   "id": "fast",
+   "start": 48.0,
+   "text": "A good pivot cuts the row about in half. We needed 10 looks, not 21. Usually it is this fast."
+  },
+  {
+   "id": "bad",
+   "start": 56.0,
+   "text": "But if the pivot is always the smallest, each round places only one bottle. That is slow."
+  },
+  {
+   "id": "random",
+   "start": 63.5,
+   "text": "You can see which bottle is medium. A program cannot, so it often picks one at random."
+  },
+  {
+   "id": "recap",
+   "start": 71.0,
+   "text": "Quicksort in one line: smaller left, larger right, and again on each side."
+  }
+ ],
+ "algorithms/two-pointers": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "A guest has a gift card for 20, and wants to spend it all on exactly two things."
+  },
+  {
+   "id": "many",
+   "start": 7.0,
+   "text": "Eight things stand in the glass case. That makes 28 pairs. Must we try them all?"
+  },
+  {
+   "id": "sorted",
+   "start": 14.0,
+   "text": "Luckily they stand in order: the cheapest on the left, the most expensive on the right."
+  },
+  {
+   "id": "ends",
+   "start": 21.5,
+   "text": "One finger points at the left end, one at the right end. 1 and 18 make 19. Too little!"
+  },
+  {
+   "id": "drop",
+   "start": 29.0,
+   "text": "18 is the largest, and even with it 1 is too small. So 1 is out, and the left finger moves."
+  },
+  {
+   "id": "found",
+   "start": 36.5,
+   "text": "Too much? Then the right finger moves in. A few steps later: 7 and 13, exactly 20!"
+  },
+  {
+   "id": "name",
+   "start": 43.5,
+   "text": "This is called two pointers. A pointer is a number that says which place we look at."
+  },
+  {
+   "id": "work",
+   "start": 50.5,
+   "text": "Every step rules one thing out. So 8 things need 7 looks at most, and 1,000 need 999."
+  },
+  {
+   "id": "word",
+   "start": 58.5,
+   "text": "It can also check whether a word reads the same from both ends, like “level”."
+  },
+  {
+   "id": "order",
+   "start": 65.0,
+   "text": "It only works because the prices are in order. In a mixed row, a step can lose the answer."
+  },
+  {
+   "id": "recap",
+   "start": 72.5,
+   "text": "Two pointers in one line: start at both ends, and rule one out with each step."
+  }
+ ],
+ "algorithms/sliding-window": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "We can pay a helper for three hours in a row. Which three hours are the busiest?"
+  },
+  {
+   "id": "list",
+   "start": 7.0,
+   "text": "The waiter has counted the guests for every hour, from noon until the evening."
+  },
+  {
+   "id": "again",
+   "start": 13.5,
+   "text": "We add three hours, then the next three, and so on. But most of them we added before!"
+  },
+  {
+   "id": "frame",
+   "start": 20.5,
+   "text": "So we take a frame that is three hours wide. Inside are 2, 5 and 3. That makes 10."
+  },
+  {
+   "id": "slide",
+   "start": 27.5,
+   "text": "One step to the right: 4 comes in, 2 goes out. 10 plus 4 minus 2 is 12."
+  },
+  {
+   "id": "best",
+   "start": 33.5,
+   "text": "We slide to the end and remember the best: 20 guests, from four to seven o’clock."
+  },
+  {
+   "id": "name",
+   "start": 40.5,
+   "text": "This is called a sliding window. It moves over a list, one step at a time."
+  },
+  {
+   "id": "big",
+   "start": 47.0,
+   "text": "With three hours, we save little. With 100 days, each step needs 2 numbers instead of 100."
+  },
+  {
+   "id": "real",
+   "start": 54.5,
+   "text": "Programs use it for the average of the last 7 days, which makes a jumpy line smooth."
+  },
+  {
+   "id": "undo",
+   "start": 61.5,
+   "text": "A sum is easy: we take the old hour off. If you want the largest number, it is harder."
+  },
+  {
+   "id": "recap",
+   "start": 69.0,
+   "text": "Sliding window in one line: add what comes in, take off what goes out."
+  }
+ ],
+ "algorithms/bfs": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "We have leaflets for the whole town. The houses closest to the shop should get them first."
+  },
+  {
+   "id": "far",
+   "start": 7.5,
+   "text": "If the waiter just keeps walking, a far house gets one while B, right next to us, waits."
+  },
+  {
+   "id": "twice",
+   "start": 15.0,
+   "text": "And without a plan, the waiter may ring at the same door twice."
+  },
+  {
+   "id": "one",
+   "start": 20.5,
+   "text": "First come all the houses that are one street away: A and B. Each of them gets a mark."
+  },
+  {
+   "id": "two",
+   "start": 28.0,
+   "text": "Then all that are two streets away. D is next to A and B, but it gets only one leaflet."
+  },
+  {
+   "id": "line",
+   "start": 35.5,
+   "text": "Every new house goes to the end of a line. The front one is next, so near comes before far."
+  },
+  {
+   "id": "name",
+   "start": 43.0,
+   "text": "This is BFS, breadth-first search: first wide, then far. The line is called a queue."
+  },
+  {
+   "id": "path",
+   "start": 50.0,
+   "text": "Because it moves out ring by ring, it also finds a way with the fewest streets."
+  },
+  {
+   "id": "real",
+   "start": 57.0,
+   "text": "Programs use it to find friends of friends, or the fewest moves in a puzzle."
+  },
+  {
+   "id": "jump",
+   "start": 63.5,
+   "text": "A waiter would run back and forth. A program just jumps. And it counts streets, not minutes."
+  },
+  {
+   "id": "recap",
+   "start": 71.0,
+   "text": "BFS in one line: first everything near, then one step further."
+  }
+ ],
+ "algorithms/dfs": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The old copper pan is somewhere in the cellar. It is dark, and there are many corridors."
+  },
+  {
+   "id": "light",
+   "start": 7.5,
+   "text": "There is no map, and the lamp shows only the next crossing."
+  },
+  {
+   "id": "loop",
+   "start": 13.0,
+   "text": "The waiter walks around without a plan and ends up at crossing 1 again."
+  },
+  {
+   "id": "thread",
+   "start": 19.0,
+   "text": "Now with a plan: tie a thread to the door, and follow one way as far as it goes."
+  },
+  {
+   "id": "back",
+   "start": 26.0,
+   "text": "A dead end! We follow the thread back to the last crossing and try the next corridor."
+  },
+  {
+   "id": "found",
+   "start": 33.0,
+   "text": "Chalk marks tell us where we have been. One more dead end, and there is the pan!"
+  },
+  {
+   "id": "name",
+   "start": 40.0,
+   "text": "This is DFS, depth-first search: first deep, then back. The thread is called a stack."
+  },
+  {
+   "id": "call",
+   "start": 47.0,
+   "text": "A stack gives back the last place first. A function that calls itself does the same."
+  },
+  {
+   "id": "real",
+   "start": 54.0,
+   "text": "Programs use it to go through folders, or to find out if two things wait for each other."
+  },
+  {
+   "id": "longer",
+   "start": 61.5,
+   "text": "It finds a way, but not always the shortest. Our thread is 6 corridors long. 4 would do."
+  },
+  {
+   "id": "recap",
+   "start": 69.0,
+   "text": "DFS in one line: go as deep as you can, then back to the last crossing."
+  }
+ ],
+ "algorithms/dijkstra": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "A pizza has to go to house G. The direct street takes 10 minutes. That is long."
+  },
+  {
+   "id": "map",
+   "start": 7.0,
+   "text": "There are other streets too. The map shows how many minutes each of them takes."
+  },
+  {
+   "id": "all",
+   "start": 14.0,
+   "text": "We could try every way. But in a big city there are far too many of them."
+  },
+  {
+   "id": "start",
+   "start": 20.5,
+   "text": "We write down what we know: B takes 1 minute, A 4, G 10. B is closest, so B is certain."
+  },
+  {
+   "id": "better",
+   "start": 28.0,
+   "text": "Over B we reach A in 3 minutes, not 4. So we write down the better time."
+  },
+  {
+   "id": "go",
+   "start": 34.5,
+   "text": "Again we take the closest: A, then C. Each helps its neighbors. G drops from 10 to 7."
+  },
+  {
+   "id": "name",
+   "start": 41.5,
+   "text": "This is Dijkstra’s algorithm, named after Edsger Dijkstra, who found it in 1956."
+  },
+  {
+   "id": "certain",
+   "start": 48.5,
+   "text": "Why was B certain? Every other way starts with a street of 4 minutes or more."
+  },
+  {
+   "id": "streets",
+   "start": 55.0,
+   "text": "The quickest way has four streets: 1, 2, 2 and 2 minutes. The direct one is just one street."
+  },
+  {
+   "id": "maps",
+   "start": 62.5,
+   "text": "Map apps build on this idea and add tricks, because a country has millions of crossings."
+  },
+  {
+   "id": "minus",
+   "start": 70.0,
+   "text": "No street takes less than zero minutes. With negative numbers, this way can be wrong."
+  },
+  {
+   "id": "recap",
+   "start": 77.0,
+   "text": "Dijkstra in one line: the closest one is certain, and it helps its neighbors."
+  }
+ ],
+ "algorithms/greedy": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "A guest gets 18 back. The waiter wants to give as few coins as possible."
+  },
+  {
+   "id": "drawer",
+   "start": 6.5,
+   "text": "The drawer has coins of 10, 5, 2 and 1. There are 31 ways to make 18 with them."
+  },
+  {
+   "id": "line",
+   "start": 13.5,
+   "text": "But the guests are waiting. Nobody has time to try all of that."
+  },
+  {
+   "id": "rule",
+   "start": 19.0,
+   "text": "So the waiter has a simple rule: always take the largest coin that still fits."
+  },
+  {
+   "id": "go",
+   "start": 25.5,
+   "text": "10, then 5, then 2, then 1. Four coins, done! And here no way needs fewer."
+  },
+  {
+   "id": "name",
+   "start": 32.0,
+   "text": "This is a greedy algorithm. It takes what looks best right now and never takes it back."
+  },
+  {
+   "id": "fair",
+   "start": 39.5,
+   "text": "At the fair, the coins are 1, 3 and 4. For 6, greedy takes a 4. Then a 1, and another 1."
+  },
+  {
+   "id": "better",
+   "start": 47.0,
+   "text": "That is three coins. But 3 and 3 are only two! The best first step was not the largest."
+  },
+  {
+   "id": "table",
+   "start": 54.5,
+   "text": "For some jobs it is always right. To fit most bookings, take the one that ends first."
+  },
+  {
+   "id": "proof",
+   "start": 61.5,
+   "text": "Most real coins are made so that greedy works. For other jobs, someone must prove it first."
+  },
+  {
+   "id": "recap",
+   "start": 69.0,
+   "text": "Greedy in one line: take the best piece now, and never look back."
+  }
+ ],
+ "algorithms/dynamic-programming": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "At the fair, there are only coins of 1, 3 and 4. We owe a guest 6. How few coins will do?"
+  },
+  {
+   "id": "ask",
+   "start": 7.5,
+   "text": "If a 1 comes last, what is best for 5? If it is a 3, for 3? If it is a 4, for 2?"
+  },
+  {
+   "id": "tree",
+   "start": 14.5,
+   "text": "Every question asks new ones. That makes 24 questions, and we ask about 2 four times!"
+  },
+  {
+   "id": "small",
+   "start": 21.5,
+   "text": "So we take a notebook and start small. 1 needs one coin, 2 needs two, 3 needs one."
+  },
+  {
+   "id": "next",
+   "start": 28.5,
+   "text": "For 4 and 5 we try each coin and look up the rest. The best answer gets written down."
+  },
+  {
+   "id": "six",
+   "start": 35.5,
+   "text": "For 6, a coin of 3 is best: one more than the answer for 3. That makes two coins."
+  },
+  {
+   "id": "name",
+   "start": 42.5,
+   "text": "This is called dynamic programming: solve every small part once and keep the answer."
+  },
+  {
+   "id": "memo",
+   "start": 49.5,
+   "text": "You can also start at 6 and note each answer the first time. That is called memoization."
+  },
+  {
+   "id": "grow",
+   "start": 57.0,
+   "text": "For 30, asking again and again makes 2,550,408 questions. The notebook needs 30 lines."
+  },
+  {
+   "id": "limits",
+   "start": 66.0,
+   "text": "A notebook takes up memory. And it only helps when the same small questions come back."
+  },
+  {
+   "id": "recap",
+   "start": 73.5,
+   "text": "Dynamic programming in one line: answer each small question once, then build on it."
+  }
+ ],
+ "data-structures/array-linked-list": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "We have six jars of toppings. How do we keep them so that we find them fast?"
+  },
+  {
+   "id": "shelf",
+   "start": 6.5,
+   "text": "Way one: a shelf with numbers, starting at 0. Jar number 4? We go straight to it."
+  },
+  {
+   "id": "push",
+   "start": 14.5,
+   "text": "But a new jar has to go in place 2. Now four jars must move over to make room."
+  },
+  {
+   "id": "chain",
+   "start": 23.0,
+   "text": "Way two: boxes anywhere in the room. A note on each box tells where the next one is."
+  },
+  {
+   "id": "insert",
+   "start": 31.5,
+   "text": "Adding a box is easy. We write two notes, and no other box has to move."
+  },
+  {
+   "id": "walk",
+   "start": 39.0,
+   "text": "But where is number 4? We start at 0 and follow the notes. We open five boxes."
+  },
+  {
+   "id": "name",
+   "start": 47.0,
+   "text": "The shelf with numbers is an array. The boxes with notes are a linked list."
+  },
+  {
+   "id": "memory",
+   "start": 54.5,
+   "text": "In a computer, an array sits side by side in memory. So any number is one jump away."
+  },
+  {
+   "id": "pointer",
+   "start": 62.5,
+   "text": "A linked list is spread out. Each item keeps the address of the next one: a pointer."
+  },
+  {
+   "id": "limits",
+   "start": 70.5,
+   "text": "A computer reads neighbors together, in one go. So in real life, an array is often faster anyway."
+  },
+  {
+   "id": "recap",
+   "start": 79.5,
+   "text": "In one line: an array finds by number at once, a linked list adds without moving the rest."
+  }
+ ],
+ "data-structures/stack-queue": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Clean plates go on a pile. Each new plate is put on top."
+  },
+  {
+   "id": "pile",
+   "start": 6.5,
+   "text": "The cook takes the top plate. So the last one in is the first one out."
+  },
+  {
+   "id": "line",
+   "start": 14.0,
+   "text": "Guests are different. They stand in a line. The first one in is the first one out."
+  },
+  {
+   "id": "unfair",
+   "start": 22.0,
+   "text": "What if we served guests like plates? The first guest would wait all night."
+  },
+  {
+   "id": "name",
+   "start": 29.5,
+   "text": "The pile is called a stack. The line is called a queue."
+  },
+  {
+   "id": "ends",
+   "start": 35.5,
+   "text": "Both do two things: one goes in, one comes out. The only question is at which end."
+  },
+  {
+   "id": "undo",
+   "start": 43.5,
+   "text": "Undo is a stack. Each change goes on top, and undo takes back the last one. The back button does it too."
+  },
+  {
+   "id": "print",
+   "start": 52.0,
+   "text": "A printer keeps a queue. The page you send first is printed first."
+  },
+  {
+   "id": "leave",
+   "start": 59.5,
+   "text": "A guest can get tired and leave the line. In a simple queue, nobody leaves from the middle."
+  },
+  {
+   "id": "full",
+   "start": 67.5,
+   "text": "And if more comes in than goes out, both keep growing until the memory is full."
+  },
+  {
+   "id": "recap",
+   "start": 75.5,
+   "text": "In one line: a stack gives back the newest first, a queue gives back the oldest first."
+  }
+ ],
+ "data-structures/hash-map": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "500 coats hang by the door. Ada wants hers back, so we check them one by one."
+  },
+  {
+   "id": "idea",
+   "start": 7.5,
+   "text": "What if the name itself could tell us the hook?"
+  },
+  {
+   "id": "sum",
+   "start": 13.0,
+   "text": "Give each letter a number and add them up. Ada is 1, 4 and 1. That makes 6: hook 6."
+  },
+  {
+   "id": "digit",
+   "start": 21.0,
+   "text": "Leo makes 32. We only have ten hooks, so we keep the last digit: hook 2."
+  },
+  {
+   "id": "find",
+   "start": 28.5,
+   "text": "Ada comes back. We do the same sum, get 6 again, and go straight to her coat."
+  },
+  {
+   "id": "crash",
+   "start": 36.0,
+   "text": "Now Efe arrives. 5, 6 and 5 make 16. That is hook 6 again, and it is taken!"
+  },
+  {
+   "id": "share",
+   "start": 43.5,
+   "text": "No problem: both hang there, with name tags. We check two coats, not 500."
+  },
+  {
+   "id": "name",
+   "start": 51.0,
+   "text": "This is a hash map. The name is the key, the coat is the value, and our rule is the hash function."
+  },
+  {
+   "id": "computer",
+   "start": 59.5,
+   "text": "Computers use it all day. A user name goes in, and the right profile comes out, without a search."
+  },
+  {
+   "id": "grow",
+   "start": 67.5,
+   "text": "When too many share a hook, it gets slow. So a hash map adds hooks and gives everyone a new place."
+  },
+  {
+   "id": "sorted",
+   "start": 76.5,
+   "text": "And the hooks are not in alphabetical order. For that, you need a sorted list."
+  },
+  {
+   "id": "recap",
+   "start": 83.0,
+   "text": "Hash map in one line: the name tells you where to look, so you never search."
+  }
+ ],
+ "data-structures/dynamic-array": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Finished pizzas wait on this counter, side by side, in order. It has four places."
+  },
+  {
+   "id": "full",
+   "start": 7.0,
+   "text": "Now pizza number five is ready, and there is no free place."
+  },
+  {
+   "id": "wall",
+   "start": 12.5,
+   "text": "We cannot make the counter longer. The fridge stands right next to it."
+  },
+  {
+   "id": "move",
+   "start": 18.5,
+   "text": "So we set up a counter twice as long, and carry all four pizzas over."
+  },
+  {
+   "id": "easy",
+   "start": 24.5,
+   "text": "That was work. But now there is room, and the next ones are put down in one move each."
+  },
+  {
+   "id": "why",
+   "start": 32.0,
+   "text": "With only one new place each time, we would carry everything again for every pizza."
+  },
+  {
+   "id": "name",
+   "start": 39.0,
+   "text": "This is a dynamic array. It keeps its items in one piece of memory, side by side."
+  },
+  {
+   "id": "grow",
+   "start": 46.0,
+   "text": "When it is full, it takes a piece that is often 1.5 or 2 times as long, and copies everything."
+  },
+  {
+   "id": "rare",
+   "start": 54.0,
+   "text": "One add can be slow. But copies are rare, so on average an add stays cheap."
+  },
+  {
+   "id": "empty",
+   "start": 60.5,
+   "text": "On a counter you see the empty places. In a computer nobody sees them, but they cost memory."
+  },
+  {
+   "id": "recap",
+   "start": 68.0,
+   "text": "Dynamic array in one line: a row that moves to a bigger place when it is full."
+  }
+ ],
+ "data-structures/set": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Something is missing in the kitchen? Everyone writes it on the shopping list."
+  },
+  {
+   "id": "twice",
+   "start": 6.5,
+   "text": "The cook writes cheese. An hour later, the waiter writes cheese too."
+  },
+  {
+   "id": "waste",
+   "start": 12.5,
+   "text": "So the owner buys it twice. And the second cheese goes bad."
+  },
+  {
+   "id": "tray",
+   "start": 18.0,
+   "text": "Let us make a better list: a board where every topping has one place of its own."
+  },
+  {
+   "id": "again",
+   "start": 25.0,
+   "text": "Cheese is already in. If someone brings it again, nothing changes."
+  },
+  {
+   "id": "ask",
+   "start": 31.0,
+   "text": "Are olives in there? We look at one place, not at the whole list. No."
+  },
+  {
+   "id": "name",
+   "start": 37.0,
+   "text": "This is called a set. Each thing is in it once, or not at all."
+  },
+  {
+   "id": "how",
+   "start": 42.5,
+   "text": "It is usually built like a hash map: the name tells the place. There is just no value with it."
+  },
+  {
+   "id": "use",
+   "start": 50.5,
+   "text": "Programs use it to take out doubles. Five visits to a page, but only three different people."
+  },
+  {
+   "id": "order",
+   "start": 58.0,
+   "text": "On paper you can write “three cheeses”, in order. A set does not count, and many keep no order."
+  },
+  {
+   "id": "recap",
+   "start": 66.0,
+   "text": "Set in one line: everything once, and a fast answer to “is it in there?”"
+  }
+ ],
+ "data-structures/tree": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Our menu is one long list, and everything in it is mixed up."
+  },
+  {
+   "id": "want",
+   "start": 5.5,
+   "text": "A guest wants a lemonade, and reads line after line: pizza, cake, tea."
+  },
+  {
+   "id": "slow",
+   "start": 11.5,
+   "text": "It is the very last line. Seven looks for one lemonade."
+  },
+  {
+   "id": "root",
+   "start": 16.5,
+   "text": "So we hang up signs. At the very top there is only one: the menu."
+  },
+  {
+   "id": "groups",
+   "start": 22.5,
+   "text": "Pizza, drinks and sweets hang from it. And from each of those hangs what belongs to it."
+  },
+  {
+   "id": "path",
+   "start": 30.0,
+   "text": "Now the guest goes down: menu, drinks, lemonade. Three signs, and the rest is skipped."
+  },
+  {
+   "id": "name",
+   "start": 37.5,
+   "text": "This is called a tree. It grows down: the root is at the top, and the leaves are at the ends."
+  },
+  {
+   "id": "parent",
+   "start": 45.5,
+   "text": "Everything below the root hangs from exactly one parent. A parent can have many children."
+  },
+  {
+   "id": "use",
+   "start": 53.0,
+   "text": "Folders on a computer are a tree. A web page is one too: boxes inside boxes."
+  },
+  {
+   "id": "two",
+   "start": 59.5,
+   "text": "Affogato is coffee with ice cream: a drink and a sweet. Hang it from both, and it is no tree anymore."
+  },
+  {
+   "id": "recap",
+   "start": 68.0,
+   "text": "Tree in one line: one beginning, and everything else hangs from exactly one thing."
+  }
+ ],
+ "data-structures/binary-search-tree": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Seven order slips hang on the wall, in no order at all."
+  },
+  {
+   "id": "ask",
+   "start": 5.0,
+   "text": "A guest comes for order 60. The waiter reads one slip after the other."
+  },
+  {
+   "id": "slow",
+   "start": 11.0,
+   "text": "It is the last one. Seven slips, seven looks."
+  },
+  {
+   "id": "rule",
+   "start": 16.0,
+   "text": "A new rule. Every slip starts at the top. Smaller goes left, larger goes right."
+  },
+  {
+   "id": "build",
+   "start": 23.0,
+   "text": "Slip 40 is smaller than 50: left. It is larger than 30: right. That is its place."
+  },
+  {
+   "id": "find",
+   "start": 30.0,
+   "text": "Now we look for 60. Larger than 50, smaller than 70, and there it is. Three looks."
+  },
+  {
+   "id": "name",
+   "start": 37.0,
+   "text": "This is a binary search tree. Binary means: at most two ways lead down from each slip."
+  },
+  {
+   "id": "levels",
+   "start": 44.5,
+   "text": "We take one look per level. When all levels are full, 20 of them hold a million slips."
+  },
+  {
+   "id": "sorted",
+   "start": 52.0,
+   "text": "And there is a present: read it from left to right, and all the slips are sorted."
+  },
+  {
+   "id": "chain",
+   "start": 59.0,
+   "text": "But if slips arrive in order, each one goes right. The tree becomes a chain: seven looks again."
+  },
+  {
+   "id": "recap",
+   "start": 67.0,
+   "text": "Binary search tree in one line: at every slip, go left or right, and skip the rest."
+  }
+ ],
+ "data-structures/balanced-tree": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Every table has a lantern with its number. Smaller hangs on the left, larger on the right."
+  },
+  {
+   "id": "chain",
+   "start": 7.5,
+   "text": "Tables open in order, from 1 to 7. Each lantern is larger, so it hangs lower and to the right."
+  },
+  {
+   "id": "slow",
+   "start": 15.5,
+   "text": "Now the way to lantern 7 goes past all the others. That is seven looks."
+  },
+  {
+   "id": "turn",
+   "start": 21.5,
+   "text": "We start again. At three lanterns, number 2 goes up, and number 1 comes down on its left."
+  },
+  {
+   "id": "rule",
+   "start": 29.0,
+   "text": "The rule still holds: 1 is left of 2, and 3 is right of it. But the way is shorter."
+  },
+  {
+   "id": "more",
+   "start": 36.0,
+   "text": "We do this each time one side gets too long. Seven lanterns, but only three levels."
+  },
+  {
+   "id": "name",
+   "start": 43.0,
+   "text": "This is called a balanced tree. The turn is a rotation. It keeps the tree low."
+  },
+  {
+   "id": "tall",
+   "start": 49.5,
+   "text": "A chain of a million numbers has a million levels. Repaired our way, it has fewer than 30."
+  },
+  {
+   "id": "wide",
+   "start": 57.0,
+   "text": "For an index, many databases use a wide kind: the B-tree. Many numbers in one box, few levels."
+  },
+  {
+   "id": "links",
+   "start": 65.0,
+   "text": "In a computer nothing swings. A few links change. Still, every change costs a little extra work."
+  },
+  {
+   "id": "recap",
+   "start": 73.0,
+   "text": "Balanced tree in one line: a search tree that turns a little so that it never gets too tall."
+  }
+ ],
+ "data-structures/heap": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Each slip says in how many minutes the pizza must be ready. The smallest number is most urgent."
+  },
+  {
+   "id": "look",
+   "start": 8.0,
+   "text": "The oven is free. Which one is next? The cook looks at every slip."
+  },
+  {
+   "id": "again",
+   "start": 14.0,
+   "text": "A new slip comes in, and the cook looks at all of them again."
+  },
+  {
+   "id": "rule",
+   "start": 19.5,
+   "text": "So we hang them like a pyramid. No slip hangs above a more urgent one."
+  },
+  {
+   "id": "add",
+   "start": 26.5,
+   "text": "Slip 10 comes in at the bottom. It is more urgent than 25, so they swap. Under 5 it stops."
+  },
+  {
+   "id": "take",
+   "start": 34.0,
+   "text": "The oven takes the top one: 5. The last slip, 25, jumps into the empty place."
+  },
+  {
+   "id": "sink",
+   "start": 40.5,
+   "text": "But 25 can wait. It swaps with the more urgent one below it, again and again, until it fits."
+  },
+  {
+   "id": "name",
+   "start": 48.0,
+   "text": "“The most urgent one comes out first.” This promise is called a priority queue."
+  },
+  {
+   "id": "heap",
+   "start": 55.0,
+   "text": "The pyramid is a heap. It is one way to keep that promise, and a very common one."
+  },
+  {
+   "id": "steps",
+   "start": 62.0,
+   "text": "A slip moves along one single path. Even with a million slips, that is fewer than 20 swaps."
+  },
+  {
+   "id": "rest",
+   "start": 69.5,
+   "text": "Only the top is sure. The rest is not sorted. If two are equally urgent, either may be first."
+  },
+  {
+   "id": "recap",
+   "start": 77.5,
+   "text": "Heap in one line: the most urgent one is always on top, and the rest is only roughly in order."
+  }
+ ],
+ "data-structures/trie": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "A guest looks for a pizza on the phone and types the first letter: M."
+  },
+  {
+   "id": "show",
+   "start": 6.0,
+   "text": "The phone should show at once which names fit, and again after every new letter."
+  },
+  {
+   "id": "slow",
+   "start": 13.0,
+   "text": "With four names, it can read the whole menu each time. With thousands, that takes too long."
+  },
+  {
+   "id": "share",
+   "start": 20.5,
+   "text": "Look: Margherita and Marinara both begin with M, A, R. We lay down that part only once."
+  },
+  {
+   "id": "split",
+   "start": 28.0,
+   "text": "So every name becomes a path. Where names differ, the path splits."
+  },
+  {
+   "id": "type",
+   "start": 34.5,
+   "text": "Type M: one step, three names fit. Then A and R: two more steps, two names fit."
+  },
+  {
+   "id": "name",
+   "start": 41.5,
+   "text": "This is called a trie: a tree in which every step is a letter. Most people say it like “try”."
+  },
+  {
+   "id": "steps",
+   "start": 49.5,
+   "text": "You take one step per letter that you typed. It does not matter how long the menu is."
+  },
+  {
+   "id": "end",
+   "start": 56.5,
+   "text": "A mark means: a name ends here. MAR has no mark. It is a beginning, not a name."
+  },
+  {
+   "id": "use",
+   "start": 63.5,
+   "text": "Search boxes and keyboards can use it to finish the word you have started."
+  },
+  {
+   "id": "typo",
+   "start": 70.0,
+   "text": "A waiter understands “Magherita”. Here, the path just ends. And all these boxes take memory."
+  },
+  {
+   "id": "recap",
+   "start": 77.5,
+   "text": "Trie in one line: words that begin the same share the same path."
+  }
+ ],
+ "data-structures/graph": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The courier has pizzas for five houses. Here is the list of names."
+  },
+  {
+   "id": "list",
+   "start": 6.0,
+   "text": "But the list does not say how to get from one house to the next."
+  },
+  {
+   "id": "lost",
+   "start": 12.0,
+   "text": "From Leo straight to Zoe? There is no such street. The courier has to turn around."
+  },
+  {
+   "id": "draw",
+   "start": 19.0,
+   "text": "So we draw it: a circle for every place, and a line for every street."
+  },
+  {
+   "id": "ways",
+   "start": 25.0,
+   "text": "Now we can see it: four ways lead from the shop to Zoe. You could even ride in circles."
+  },
+  {
+   "id": "more",
+   "start": 32.5,
+   "text": "One street is one-way: it gets an arrow. And every line can carry its minutes."
+  },
+  {
+   "id": "name",
+   "start": 39.0,
+   "text": "This is called a graph. The circles are nodes. The lines are edges."
+  },
+  {
+   "id": "kinds",
+   "start": 45.0,
+   "text": "With one-way lines it is a directed graph. With numbers on the lines it is a weighted graph."
+  },
+  {
+   "id": "use",
+   "start": 52.5,
+   "text": "Friends in an app are a graph. Web pages are one too: each link points to another page."
+  },
+  {
+   "id": "place",
+   "start": 60.0,
+   "text": "A map knows where a house is. A graph only knows what is connected. Move a circle: same graph."
+  },
+  {
+   "id": "recap",
+   "start": 68.5,
+   "text": "Graph in one line: things, and the lines that connect them."
+  }
+ ],
+ "data-structures/lru-cache": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "All our jars are down in the cellar. On the kitchen counter there is room for three."
+  },
+  {
+   "id": "stairs",
+   "start": 7.0,
+   "text": "A jar on the counter is quick. For any other jar, the waiter has to take the stairs."
+  },
+  {
+   "id": "full",
+   "start": 14.0,
+   "text": "Soon the cook will need tuna. But the counter is full. Which jar should go?"
+  },
+  {
+   "id": "front",
+   "start": 20.5,
+   "text": "A jar that we use goes to the front. So the one at the back has been unused the longest."
+  },
+  {
+   "id": "out",
+   "start": 28.0,
+   "text": "Now we need tuna. The one at the back goes down to the cellar, and tuna comes to the front."
+  },
+  {
+   "id": "again",
+   "start": 35.5,
+   "text": "Olives again? They are still here. No stairs this time."
+  },
+  {
+   "id": "name",
+   "start": 40.5,
+   "text": "This is an LRU cache. LRU stands for “least recently used”: not used for the longest time."
+  },
+  {
+   "id": "how",
+   "start": 48.0,
+   "text": "Two things work together. A hash map finds the jar at once. A doubly linked list keeps order."
+  },
+  {
+   "id": "links",
+   "start": 56.0,
+   "text": "In that list, each one knows its two neighbors. To move one, only a few links change."
+  },
+  {
+   "id": "real",
+   "start": 63.0,
+   "text": "Browsers and databases use this, or something close to it, to keep things at hand."
+  },
+  {
+   "id": "fail",
+   "start": 70.0,
+   "text": "Once a month we taste every jar once. Then jars we hardly need push out the good ones."
+  },
+  {
+   "id": "recap",
+   "start": 77.5,
+   "text": "LRU cache in one line: little room, and what was unused for longest has to go."
+  }
+ ],
+ "data-structures/bloom-filter": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "On the first visit, a guest gets a free lemonade. So: was this guest here before?"
+  },
+  {
+   "id": "book",
+   "start": 7.0,
+   "text": "The answer is in the thick guest book. Looking takes minutes, and the line grows."
+  },
+  {
+   "id": "want",
+   "start": 14.0,
+   "text": "Most guests are new. Could we see that right at the door, without the book?"
+  },
+  {
+   "id": "light",
+   "start": 20.5,
+   "text": "We hang up twelve lamps. Each name turns on three of them, and always the same three."
+  },
+  {
+   "id": "no",
+   "start": 27.5,
+   "text": "Here comes Eva. One of Eva’s lamps is off. So Eva has surely never been here."
+  },
+  {
+   "id": "maybe",
+   "start": 34.0,
+   "text": "Here comes Tim. All three lamps are on. So maybe Tim was here. Now we open the book."
+  },
+  {
+   "id": "name",
+   "start": 41.0,
+   "text": "This is called a Bloom filter, after Burton Bloom. It says “surely not” or “maybe”."
+  },
+  {
+   "id": "hash",
+   "start": 48.0,
+   "text": "A computer has bits instead of lamps. Hash functions turn a name into the numbers of its bits."
+  },
+  {
+   "id": "wrong",
+   "start": 56.0,
+   "text": "Tim is not in the book: Leo, Mia and Ada lit those lamps. “Maybe” can be wrong, “no” never."
+  },
+  {
+   "id": "real",
+   "start": 63.5,
+   "text": "Some databases ask it first. If it says no, they do not have to read the slow disk."
+  },
+  {
+   "id": "remove",
+   "start": 70.5,
+   "text": "You can cross Ada out of the book. But Ada’s lamps must stay on: Mia needs one of them too."
+  },
+  {
+   "id": "recap",
+   "start": 78.0,
+   "text": "Bloom filter in one line: a small row of lamps that says “surely not” or “maybe”."
   }
  ],
  "software-engineering/abstraction": [

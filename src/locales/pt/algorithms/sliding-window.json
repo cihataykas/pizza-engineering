@@ -1,0 +1,41 @@
+{
+  "question": "Quais horas seguidas são as mais cheias?",
+  "code": [
+    "Um entra, um sai"
+  ],
+  "chapters": [
+    "As três horas mais cheias",
+    "Uma moldura que desliza",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "A gente pode pagar um ajudante por três horas seguidas. Quais são as três horas mais cheias?",
+    "list": "O garçom contou os clientes de cada hora, do meio-dia até a noite.",
+    "again": "A gente soma três horas, depois as três seguintes, e assim vai. Mas a maioria já tinha sido somada!",
+    "frame": "Então a gente pega uma moldura de três horas de largura. Dentro estão 2, 5 e 3. Isso dá 10.",
+    "slide": "Um passo para a direita: o 4 entra, o 2 sai. 10 mais 4 menos 2 são 12.",
+    "best": "A gente desliza até o fim e lembra o melhor: 20 clientes, das 16 às 19 horas.",
+    "name": "Isso se chama sliding window. É uma janela que anda por uma lista, um passo de cada vez.",
+    "big": "Com três horas, a economia é pequena. Com 100 dias, cada passo precisa de 2 números em vez de 100.",
+    "real": "Os programas usam isso para a média dos últimos 7 dias. Assim, uma linha cheia de saltos fica suave.",
+    "undo": "Uma soma é fácil: a gente tira a hora antiga. Se você quer o maior número, é mais difícil.",
+    "recap": "Sliding window em uma frase: some o que entra, tire o que sai."
+  },
+  "words": {
+    "which": "Quais três?",
+    "hour": "Hora",
+    "guests": "Clientes",
+    "sum": "Soma",
+    "best": "Melhor",
+    "comes": "entra",
+    "goes": "sai",
+    "again": "já somados",
+    "all": "Somar tudo",
+    "slide": "Deslizar",
+    "numbers": "números",
+    "average": "Últimos 7 dias",
+    "largest": "Maior",
+    "search": "olhar de novo"
+  }
+}

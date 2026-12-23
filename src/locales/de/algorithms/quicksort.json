@@ -1,0 +1,39 @@
+{
+  "question": "Und wenn eine Flasche alle anderen aufteilt?",
+  "code": [
+    "Kleinere links, größere rechts, dann jede Seite noch mal"
+  ],
+  "chapters": [
+    "Sieben Flaschen",
+    "Kleiner oder größer?",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Sieben Flaschen Öl sind da. Unten im Regal sollen sie von klein nach groß stehen.",
+    "slow": "Der Kellner könnte jede Flasche mit jeder anderen vergleichen. Das macht 21 Blicke.",
+    "ask": "Gibt es eine einzige Frage, die in alle ein bisschen Ordnung bringt?",
+    "pick": "Such dir eine Flasche aus: Nummer 4. Die kleineren kommen links daneben, die größeren rechts.",
+    "place": "Jetzt steht die 4 an ihrem festen Platz. Drei sind kleiner, drei sind größer. Sie rückt nie wieder.",
+    "again": "Dann das Gleiche auf der linken Seite, mit der 2. Und auf der rechten Seite, mit der 6. Fertig!",
+    "name": "Das heißt Quicksort. Die Flasche, die wir aussuchen, heißt Pivot.",
+    "fast": "Ein guter Pivot teilt die Reihe etwa in der Mitte. Wir brauchten 10 Blicke, nicht 21. Meist geht es so schnell.",
+    "bad": "Ist der Pivot aber immer der kleinste, findet pro Runde nur eine Flasche ihren Platz. Das ist langsam.",
+    "random": "Du siehst, welche Flasche mittelgroß ist. Ein Programm nicht, also nimmt es oft eine zufällige.",
+    "recap": "Quicksort in einem Satz: kleinere links, größere rechts, und auf jeder Seite noch mal."
+  },
+  "words": {
+    "small": "klein",
+    "large": "groß",
+    "all": "Alle Paare",
+    "looks": "Blicke",
+    "smaller": "kleiner",
+    "larger": "größer",
+    "good": "Guter Pivot",
+    "bad": "Schlechter Pivot",
+    "which": "Eine Frage?",
+    "lucky": "zufällig",
+    "guess": "?",
+    "place": "fester Platz"
+  }
+}

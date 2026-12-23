@@ -1,0 +1,41 @@
+{
+  "question": "Peut-on trier une rangée deux pizzas à la fois ?",
+  "code": [
+    "Échanger les voisins, finir sans échange"
+  ],
+  "chapters": [
+    "Une rangée en désordre",
+    "Deux voisines à la fois",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Dans la vitrine, les pizzas doivent aller de la plus petite à la plus grande. Mais tout est mélangé.",
+    "hands": "La serveuse a deux mains, donc elle ne peut comparer que deux pizzas à la fois.",
+    "ask": "Peut-on trier toute la rangée en ne regardant que deux pizzas à la fois ?",
+    "compare": "On commence à gauche et on compare deux voisines. Si celle de gauche est plus grande, on les échange.",
+    "walk": "Un pas à droite, et on recommence. La plus grande pizza avance ainsi jusqu’au bout.",
+    "rounds": "Au tour suivant, le bout est déjà prêt. Un tour sans échange ? Alors tout est trié.",
+    "name": "Ça s’appelle le bubble sort. Les grandes montent vers le bout, comme des bulles dans l’eau.",
+    "list": "Un programme fait pareil avec des noms, des dates ou des prix. Comparer, échanger, avancer d’un pas.",
+    "cost": "10 pizzas demandent jusqu’à 45 coups d’œil, 20 jusqu’à 190. Deux fois plus de pizzas, environ quatre fois plus de travail.",
+    "limits": "Pour cinq pizzas, tu vois l’ordre tout de suite. Pour les longues listes, il existe des façons plus rapides.",
+    "recap": "Bubble sort en une phrase : échange les voisins jusqu’à ce qu’il n’y ait plus rien à échanger."
+  },
+  "words": {
+    "mixed": "Mélangées !",
+    "two": "Que deux…",
+    "looks": "Regards",
+    "round": "Tour {n}",
+    "swap": "échanger",
+    "stay": "rester",
+    "none": "pas d’échange",
+    "done": "Triées !",
+    "small": "petite",
+    "large": "grande",
+    "names": "Noms",
+    "pizzas": "{n} pizzas",
+    "glance": "Je vois !",
+    "slow": "1 000 nombres"
+  }
+}

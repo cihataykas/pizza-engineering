@@ -1,0 +1,44 @@
+{
+  "question": "¿Conviene siempre empezar por la moneda mayor?",
+  "code": [
+    "La moneda más grande que cabe"
+  ],
+  "chapters": [
+    "18 en monedas",
+    "Primero la moneda más grande",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Un cliente recibe 18 de cambio. La camarera quiere darle el menor número de monedas posible.",
+    "drawer": "En el cajón hay monedas de 10, 5, 2 y 1. Con ellas hay 31 formas de juntar 18.",
+    "line": "Pero los clientes esperan. Nadie tiene tiempo de probar todo eso.",
+    "rule": "Así que la camarera tiene una regla simple: tomar siempre la moneda más grande que todavía cabe.",
+    "go": "10, luego 5, luego 2, luego 1. Cuatro monedas, ¡listo! Y aquí ninguna forma usa menos.",
+    "name": "Esto es un greedy algorithm, o sea, codicioso. Toma lo que ahora parece mejor y nunca lo devuelve.",
+    "fair": "En la feria, las monedas son de 1, 3 y 4. Para 6, greedy toma un 4. Luego un 1, y otro 1.",
+    "better": "Son tres monedas. ¡Pero 3 y 3 son solo dos! El mejor primer paso no era la más grande.",
+    "table": "En algunas tareas siempre acierta. Para que quepan más reservas, toma la que termina primero.",
+    "proof": "Casi todas las monedas reales están hechas para que greedy funcione. En otras tareas, primero hay que demostrarlo.",
+    "recap": "Greedy en una frase: toma ahora la mejor pieza y nunca mires atrás."
+  },
+  "words": {
+    "back": "18 de cambio",
+    "few": "¡Pocas monedas!",
+    "ways": "{n} formas",
+    "coins": "monedas",
+    "left": "Falta",
+    "fits": "cabe",
+    "fair": "Feria",
+    "greedy": "Greedy",
+    "best": "Mejor",
+    "wait": "¡Rápido!",
+    "bookings": "reservas",
+    "longest": "Primero la larga",
+    "earliest": "Termina antes",
+    "shop": "Nuestras monedas",
+    "proof": "¿prueba?",
+    "other": "otras tareas",
+    "never": "sin vuelta atrás"
+  }
+}

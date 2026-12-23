@@ -1,0 +1,42 @@
+{
+  "question": "Wie viele Wege führen zu Zoe?",
+  "code": [
+    "Die Straßen zwischen den Häusern"
+  ],
+  "chapters": [
+    "Wer wohnt neben wem?",
+    "Kreise und Linien",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Der Bote hat Pizzen für fünf Häuser. Hier ist die Liste mit den Namen.",
+    "list": "Aber die Liste sagt nicht, wie man von einem Haus zum nächsten kommt.",
+    "lost": "Von Leo direkt zu Zoe? So eine Straße gibt es nicht. Der Bote muss umdrehen.",
+    "draw": "Also zeichnen wir es: einen Kreis für jeden Ort und eine Linie für jede Straße.",
+    "ways": "Jetzt sehen wir es: Vier Wege führen vom Laden zu Zoe. Du könntest sogar im Kreis fahren.",
+    "more": "Eine Straße ist eine Einbahnstraße: Sie bekommt einen Pfeil. Und an jeder Linie können ihre Minuten stehen.",
+    "name": "Das heißt Graph. Die Kreise sind Nodes. Die Linien sind Edges.",
+    "kinds": "Mit Einbahn-Linien ist es ein Directed Graph. Mit Zahlen an den Linien ist es ein Weighted Graph.",
+    "use": "Freunde in einer App sind ein Graph. Webseiten auch: Jeder Link zeigt auf eine andere Seite.",
+    "place": "Eine Karte weiß, wo ein Haus steht. Ein Graph weiß nur, was verbunden ist. Schieb einen Kreis weg: derselbe Graph.",
+    "recap": "Graph in einem Satz: Dinge und die Linien, die sie verbinden."
+  },
+  "words": {
+    "shop": "Laden",
+    "list": "Bestellungen",
+    "ways": "{n} Wege",
+    "oneway": "Einbahn",
+    "minutes": "{n} Minuten",
+    "nodes": "Nodes",
+    "edges": "Edges",
+    "friends": "Freunde",
+    "pages": "Webseiten",
+    "person": "ein Mensch",
+    "page": "eine Seite",
+    "friendship": "sie sind Freunde",
+    "link": "ein Link",
+    "next": "Neben",
+    "none": "keine Straße"
+  }
+}
