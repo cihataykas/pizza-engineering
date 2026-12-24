@@ -1,0 +1,43 @@
+{
+  "question": "Was kosten sieben Pizzen?",
+  "code": [
+    "Ein Start, ein Schritt"
+  ],
+  "chapters": [
+    "Was kosten 7?",
+    "Ein Start und ein Schritt",
+    "Der richtige Name",
+    "Wo Entwickler das nutzen",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Das Telefon klingelt. „Was kosten 2 Pizzen, bis an die Tür gebracht? Und 3? Und 7?“",
+    "list": "Der Kellner schaut auf die Preisliste, aber 7 steht nicht drauf. Müssen wir jede Zahl aufschreiben?",
+    "start": "Nein, zwei Zahlen reichen. Die Fahrt kostet 5, noch vor der ersten Pizza. Das ist der Start.",
+    "step": "Dann kommen für jede Pizza 10 dazu. Immer derselbe Schritt: 15, 25, 35.",
+    "line": "Also liegen alle Preise auf einer geraden Linie. Wir folgen ihr bis 7 Pizzen und lesen 75 ab.",
+    "name": "Das heißt Linear Function (lineare Funktion). Jeder Schritt ist gleich, also ist die Linie gerade.",
+    "write": "Man schreibt sie so: y = ax + b. b ist der Start, a ist der Schritt, x sagt, wie viele Pizzen.",
+    "use1": "Eine Server-Rechnung ist oft so: 20 im Monat, plus 1 für je 100 Nutzer. 3.000 Nutzer kosten 50.",
+    "use2": "Ein Ladebalken schätzt damit: 30 von 120 Fotos haben 1 Minute gedauert, also bleiben noch 3 Minuten.",
+    "use3": "Und eine Wetter-App macht aus Celsius Fahrenheit: Start bei 32, und 1,8 dazu für jedes Grad.",
+    "bend": "Aber ab der sechsten Pizza kostet jede nur noch 6. Die Linie knickt, und unser alter Tipp ist zu hoch.",
+    "recap": "Linear Function in einem Satz: ein Start und dann immer wieder derselbe Schritt."
+  },
+  "words": {
+    "ask": "Und 7 Pizzen?",
+    "prices": "Preise",
+    "pizzas": "Pizzen",
+    "price": "Preis",
+    "start": "Start",
+    "step": "Schritt",
+    "users": "Nutzer",
+    "bill": "Rechnung",
+    "photos": "Fotos",
+    "left": "noch {n} min",
+    "done": "{n} min",
+    "guess": "Alter Tipp",
+    "real": "Echter Preis",
+    "each": "je 6"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "question": "Onde está a azeitona quando a pizza gira?",
+  "code": [
+    "Oito pontos num círculo de carregamento"
+  ],
+  "chapters": [
+    "Siga a azeitona",
+    "Para o lado e para cima",
+    "O nome de verdade",
+    "Onde a engenharia usa isso",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "A pizza da nossa vitrine gira. Uma lampadinha deve iluminar sempre esta azeitona.",
+    "rails": "A lâmpada está pendurada em dois trilhos. Só anda para os lados, e para cima e para baixo. Para onde, agora?",
+    "two": "A gente sabe o quanto a pizza girou. Precisa de dois números: quanto para o lado e a que altura.",
+    "wave": "A gente anota a altura em cada momento da volta. E olhe: aparece uma onda.",
+    "name": "A altura se chama sine (seno), e o caminho para o lado, cosine (cosseno): sin e cos, para abreviar.",
+    "half": "Você dá um ângulo e recebe um número. A 30 graus, o seno é um meio: metade da altura da borda.",
+    "use1": "Os pontos de um círculo de carregamento: cada um tem seu ângulo, e o seno e o cosseno dão o lugar dele.",
+    "use2": "Num jogo, algo sai voando a 40 graus. O cosseno diz a rapidez para o lado, o seno, a rapidez para cima.",
+    "use3": "Um tom puro é uma onda de seno. Um programa calcula essa onda, muitas vezes com 48.000 números por segundo.",
+    "radians": "Atenção: para a maioria dos programas, uma volta inteira não é 360, e sim duas vezes pi, cerca de 6,28.",
+    "recap": "Sine e cosine em uma frase: transformam um ângulo em que altura e quanto para o lado."
+  },
+  "words": {
+    "side": "para o lado",
+    "high": "altura",
+    "angle": "Ângulo",
+    "loading": "Carregando",
+    "sideways": "para o lado",
+    "up": "para cima",
+    "speed": "Velocidade",
+    "turn": "Volta inteira",
+    "most": "Quase todo programa",
+    "people": "Pessoas",
+    "second": "1 segundo",
+    "radius": "vezes o raio",
+    "where": "Onde?"
+  }
+}

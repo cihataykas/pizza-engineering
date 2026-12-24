@@ -1,0 +1,47 @@
+{
+  "question": "¿Cómo giras un letrero entero de una vez?",
+  "code": [
+    "Una tabla gira todas las esquinas"
+  ],
+  "chapters": [
+    "Gira el letrero",
+    "Una pequeña tabla",
+    "Su verdadero nombre",
+    "Dónde se usa en ingeniería",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Nuestro letrero nuevo apunta a la derecha. Pero la pizzería está calle arriba, todo recto.",
+    "redo": "Podríamos medir otra vez las siete esquinas y dibujarlas de nuevo. Y otra vez para cada calle.",
+    "rule": "Pero todas las esquinas siguen la misma regla. Esta estaba en (2, 1), y va a (−1, 2).",
+    "table": "La regla cabe en una tabla con cuatro números. Pasamos por ella las siete esquinas.",
+    "other": "Con otros números, la misma tabla hace el letrero más ancho o le da la vuelta como un espejo.",
+    "name": "Una tabla así se llama matrix (matriz). Cada fila se multiplica por la esquina y se suma.",
+    "order": "El orden importa. Girar primero y luego estirar da otro letrero que estirar primero y luego girar.",
+    "use1": "Cuando giras una foto en el teléfono, una matriz dice a dónde va cada píxel.",
+    "use2": "Un juego 3D pasa cada punto de su mundo por tablas así, 60 veces por segundo o más.",
+    "use3": "Un modelo de IA es sobre todo matrices enormes que se multiplican. Las tarjetas gráficas son rapidísimas en eso.",
+    "shift": "Una tabla de 2 por 2 no puede correr el letrero a un lado: cero sigue siendo cero. Por eso se añade una fila y una columna.",
+    "recap": "Matrix en una frase: una pequeña tabla de números que mueve todos los puntos con la misma regla."
+  },
+  "words": {
+    "corners": "Esquinas",
+    "again": "¿Otra vez?",
+    "turn": "Girar",
+    "wide": "Más ancho",
+    "flip": "Espejo",
+    "before": "antes",
+    "after": "después",
+    "x": "nueva x",
+    "y": "nueva y",
+    "points": "puntos",
+    "times": "veces por segundo",
+    "first": "primero",
+    "then": "luego",
+    "inn": "entra",
+    "out": "sale",
+    "zero": "cero",
+    "gpu": "Tarjeta gráfica",
+    "stretch": "Estirar"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "question": "Qual pizza combina direitinho com o pedido?",
+  "code": [
+    "As pizzas atrás das portas"
+  ],
+  "chapters": [
+    "Essa não!",
+    "Portas para pizzas",
+    "O nome de verdade",
+    "Onde a engenharia usa isso",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "“Com queijo, mas sem cogumelos!” Oito pizzas diferentes estão prontas. Quais servem?",
+    "wrong": "O garçom pega uma com pressa: queijo, sim, mas cogumelos também. Meio certo ainda é errado.",
+    "cheese": "Então a gente põe portas. A primeira só abre para pizzas com queijo. Sobram quatro.",
+    "not": "A segunda porta vira a pergunta do avesso: sem cogumelos! Passam duas pizzas.",
+    "either": "O próximo cliente diz: queijo ou azeitonas. Basta um dos dois, então seis pizzas servem.",
+    "name": "Isso se chama Boolean logic (lógica booleana), por causa de George Boole. Toda resposta é verdadeira ou falsa.",
+    "three": "AND precisa dos dois. OR precisa de pelo menos um. NOT vira a resposta do avesso.",
+    "use1": "Um app de loja filtra assim: menos de 10 AND NOT esgotado. Só sobram duas coisas.",
+    "use2": "Um alarme também: a porta está aberta AND a loja está fechada. Só aí ele toca.",
+    "use3": "E um chip é feito de uma quantidade enorme dessas portas. Só quatro delas já somam 1 e 1.",
+    "talk": "“Chá ou café?” Na conversa, a gente quer dizer um dos dois. Num programa, OR também vale para os dois.",
+    "recap": "Boolean logic em uma frase: sim ou não, juntados com AND, OR e NOT."
+  },
+  "words": {
+    "wish": "Com queijo,\nsem cogumelos!",
+    "other": "Queijo\nou azeitonas!",
+    "cheese": "Queijo",
+    "mushroom": "Cogumelo",
+    "olive": "Azeitonas",
+    "without": "Sem cogumelo",
+    "all": "Os dois",
+    "any": "Basta um",
+    "never": "tanto faz",
+    "picked": "Escolhida",
+    "wanted": "Pedida",
+    "yes": "verdade",
+    "no": "falso",
+    "sold": "Esgotado",
+    "cheap": "Menos de 10",
+    "left": "Não esgotado",
+    "shown": "Aparece",
+    "open": "Aberto",
+    "closed": "Fechado",
+    "door": "Porta aberta",
+    "night": "Loja fechada",
+    "ring": "Toca",
+    "sum": "Soma",
+    "ask": "Chá ou café?",
+    "tea": "Chá",
+    "coffee": "Café",
+    "talk": "Na conversa",
+    "program": "Programa: OR"
+  }
+}

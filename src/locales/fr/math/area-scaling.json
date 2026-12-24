@@ -1,0 +1,43 @@
+{
+  "question": "Une grande pizza ou deux petites ?",
+  "code": [
+    "Une grande pizza contre deux petites"
+  ],
+  "chapters": [
+    "Une grande ou deux petites ?",
+    "Compte les carrés",
+    "Son vrai nom",
+    "Là où les développeurs s’en servent",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Le même prix : une pizza de 30 centimètres, ou deux de 20. Où y a-t-il le plus de pizza ?",
+    "guess": "Deux, ça a l’air mieux. 20 et 20 font 40, et 40, c’est plus que 30.",
+    "squares": "Mais on mange toute la surface, pas la largeur. Alors on couvre les pizzas de petits carrés.",
+    "result": "Les deux petites ont 628 carrés ensemble. La grande toute seule en a 707 !",
+    "twice": "Deux fois plus large, c’est quatre fois plus de pizza, car elle grandit sur le côté et aussi vers le bas.",
+    "name": "C’est le scaling (changement d’échelle). Des longueurs 3 fois plus longues, et la surface grandit de 3 fois 3.",
+    "circle": "Pour un cercle, prends le rayon fois lui-même. Un peu plus de 3 de ces carrés le remplissent : pi.",
+    "use1": "Une photo aux côtés deux fois plus longs a quatre fois plus de pixels, et prend quatre fois plus de mémoire.",
+    "use2": "Sur un écran de téléphone bien net, 3 pixels sur 3 remplacent un seul d’avant. Les icônes en demandent neuf fois plus.",
+    "use3": "Un programme pour imprimante 3D le sait : un cube plein deux fois plus grand demande huit fois plus de plastique.",
+    "crust": "Tout ne grandit pas comme la surface. Si une pizza est deux fois plus large, la croûte est juste deux fois plus longue.",
+    "recap": "Area et scaling en une phrase : des côtés 2 fois plus longs, 2 fois 2 fois plus à l’intérieur."
+  },
+  "words": {
+    "two": "Deux petites",
+    "one": "Une grande",
+    "width": "Largeur",
+    "area": "Surface",
+    "side": "Côté",
+    "memory": "Mémoire",
+    "old": "Ancien écran",
+    "new": "Écran net",
+    "plastic": "Plastique",
+    "crust": "Croûte",
+    "times": "fois",
+    "radius": "rayon",
+    "pixels": "pixels",
+    "more": "Plus ?"
+  }
+}

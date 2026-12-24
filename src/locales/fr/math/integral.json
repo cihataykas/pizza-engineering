@@ -1,0 +1,56 @@
+{
+  "question": "Combien d’eau y a-t-il dans la marmite ?",
+  "code": [
+    "Beaucoup de tranches fines, additionnées"
+  ],
+  "chapters": [
+    "Il y en a combien ?",
+    "Couper le temps en tranches",
+    "Son vrai nom",
+    "Là où les développeurs s’en servent",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Le chef ouvre doucement le robinet, puis le referme doucement. Ça prend 6 minutes.",
+    "ask": "On sait seulement à quelle vitesse l’eau coulait à chaque instant. Combien y en a-t-il dans la marmite ?",
+    "even": "Avec 9 litres tout le temps, ce serait 9 fois 6. Mais elle n’a coulé si vite qu’une seule fois.",
+    "slices": "Alors on coupe le temps en 3 tranches, et chacune coule régulièrement. Ça fait 32 litres.",
+    "thin": "Avec 6 tranches, c’est 35, avec 12, c’est 35,75. Plus les tranches sont fines, plus on approche de 36.",
+    "name": "C’est l’integral (intégrale). Avec des tranches de plus en plus fines, elle trouve la surface sous la courbe.",
+    "write": "On l’écrit avec un long S, pour somme : chaque débit, fois un tout petit bout de temps.",
+    "back": "La derivative (dérivée) va de la quantité à la vitesse. L’intégrale fait le chemin inverse.",
+    "use1": "La vitesse de ton internet monte et descend. Additionnée dans le temps, elle donne les données utilisées.",
+    "use2": "Un téléphone additionne le courant qui sort de la batterie. Il sait donc combien il en reste.",
+    "use3": "Un jeu ajoute un petit bout de chemin, 60 fois par seconde. C’est comme ça que les choses bougent.",
+    "drift": "Les petites erreurs s’additionnent aussi. Un téléphone qui ne sent que ses propres mouvements se trompe vite d’endroit.",
+    "recap": "Integral en une phrase : coupe en tranches fines, et additionne-les toutes."
+  },
+  "words": {
+    "flow": "Débit",
+    "minutes": "min",
+    "perMinute": "litres / min",
+    "litres": "litres",
+    "howMuch": "Combien ?",
+    "slices": "Tranches",
+    "much": "Quantité",
+    "fast": "Vitesse",
+    "sum": "somme",
+    "flowNote": "débit",
+    "tiny": "petit temps",
+    "whole": "toute l’eau",
+    "speed": "Vitesse",
+    "used": "Utilisé",
+    "current": "Courant",
+    "left": "Reste",
+    "pause": "Pause",
+    "video": "Vidéo",
+    "game": "Jeu",
+    "step": "un pas",
+    "pictures": "Images",
+    "way": "Chemin",
+    "real": "vrai chemin",
+    "counted": "chemin compté",
+    "off": "Écart",
+    "steps": "Pas"
+  }
+}

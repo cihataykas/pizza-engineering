@@ -1,0 +1,54 @@
+{
+  "question": "¿Pueden romperse los dos hornos el mismo día?",
+  "code": [
+    "Dos hornos y diez servicios"
+  ],
+  "chapters": [
+    "El horno está roto",
+    "Dibuja todos los casos",
+    "Su verdadero nombre",
+    "Dónde se usa en ingeniería",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Nuestro horno se rompe más o menos 1 día de cada 100. Ese día no hay pizza.",
+    "second": "¿Vale la pena pagar un segundo horno? También puede romperse el mismo día.",
+    "field": "A lo ancho, 100 días del horno uno; hacia abajo, 100 días del horno dos. Son 10.000 cuadrados.",
+    "cross": "Una columna y una fila están en rojo. Los dos hornos están rotos solo donde se cruzan.",
+    "years": "Es 1 cuadrado de 10.000. Un día sin pizza llega más o menos una vez en 27 años.",
+    "name": "Esto es probability (probabilidad): un número de 0 a 1. Cero es nunca, uno es siempre.",
+    "write": "Se escribe con una P. Para que pasen las dos cosas a la vez, multiplicas: 0,01 por 0,01.",
+    "use1": "Una nube guarda tu foto en varios discos. Que todos se rompan a la vez es muy poco probable.",
+    "use2": "Una página necesita 10 servicios, y cada uno funciona el 99 % del tiempo. La página, solo cerca del 90 %.",
+    "use3": "¿Gusta el botón nuevo? 6 de 10 puede ser pura suerte. 600 de 1.000, casi nunca.",
+    "power": "Solo puedes multiplicar si una cosa no tiene nada que ver con la otra. Un solo apagón detiene los dos hornos.",
+    "recap": "Probability en una frase: de todos los casos, ¿cuántos son los que buscas?"
+  },
+  "words": {
+    "days": "100 días",
+    "broken": "roto",
+    "dayIn": "1 de cada 100",
+    "one": "Horno 1",
+    "two": "Horno 2",
+    "both": "Los dos",
+    "noPizza": "¡No hay pizza!",
+    "squares": "cuadrados",
+    "onlyOne": "solo el 1 roto",
+    "onlyTwo": "solo el 2 roto",
+    "bothBroken": "los dos rotos",
+    "none": "todo bien",
+    "years": "años",
+    "never": "nunca",
+    "always": "siempre",
+    "and": "y",
+    "photo": "Foto",
+    "oneIn": "1 de cada {n}",
+    "chain": "Funciona",
+    "easily": "fácilmente",
+    "hardly": "casi nunca",
+    "power": "Corriente",
+    "mean": "los que busco",
+    "cases": "todos los casos",
+    "lost": "perdida"
+  }
+}

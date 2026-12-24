@@ -1,0 +1,56 @@
+{
+  "question": "Quanta água tem na panela?",
+  "code": [
+    "Muitas fatias finas, somadas"
+  ],
+  "chapters": [
+    "Quanta tem na panela?",
+    "Corte o tempo em fatias",
+    "O nome de verdade",
+    "Onde a engenharia usa isso",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "O chef abre a torneira devagar e devagar fecha de novo. Isso leva 6 minutos.",
+    "ask": "A gente só sabe com que rapidez a água corria em cada momento. Quanta tem na panela agora?",
+    "even": "Com 9 litros o tempo todo, seriam 9 vezes 6. Mas ela só correu tão rápido uma vez.",
+    "slices": "Então a gente corta o tempo em 3 fatias, e em cada uma a água corre igual. Dá 32 litros.",
+    "thin": "Com 6 fatias são 35, com 12 são 35,75. Quanto mais finas as fatias, mais perto de 36.",
+    "name": "Isso é a integral. Com fatias cada vez mais finas, ela acha a área embaixo da curva.",
+    "write": "Ela se escreve com um S comprido, de soma: cada fluxo, vezes um pedacinho de tempo.",
+    "back": "A derivative (derivada) vai de quanto tem para com que rapidez. A integral faz o caminho de volta.",
+    "use1": "A velocidade da sua internet sobe e desce. Somada ao longo do tempo, dá os dados que você usou.",
+    "use2": "Um celular soma a corrente que sai da bateria, e assim sabe quanto ainda resta.",
+    "use3": "Um jogo soma um pedacinho de caminho, 60 vezes por segundo. É assim que as coisas se movem.",
+    "drift": "Erros pequenos também se somam. Um celular que só sente o próprio movimento logo mostra o lugar errado.",
+    "recap": "Integral em uma frase: corte em fatias finas e some todas."
+  },
+  "words": {
+    "flow": "Fluxo",
+    "minutes": "min",
+    "perMinute": "litros / min",
+    "litres": "litros",
+    "howMuch": "Quanta?",
+    "slices": "Fatias",
+    "much": "Quanta tem",
+    "fast": "Que rapidez",
+    "sum": "soma",
+    "flowNote": "fluxo",
+    "tiny": "tempo minúsculo",
+    "whole": "toda a água",
+    "speed": "Velocidade",
+    "used": "Usado",
+    "current": "Corrente",
+    "left": "Resta",
+    "pause": "Pausa",
+    "video": "Vídeo",
+    "game": "Jogo",
+    "step": "um passo",
+    "pictures": "Imagens",
+    "way": "Caminho",
+    "real": "caminho real",
+    "counted": "caminho calculado",
+    "off": "Erro",
+    "steps": "Passos"
+  }
+}

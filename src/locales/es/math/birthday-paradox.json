@@ -1,0 +1,48 @@
+{
+  "question": "¿Dos clientes cumplen años el mismo día?",
+  "code": [
+    "¿Qué tan probable es una coincidencia?"
+  ],
+  "chapters": [
+    "Un pastel, dos velas",
+    "Cuenta los pares",
+    "Su verdadero nombre",
+    "Dónde se usa en ingeniería",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Hay 23 clientes en la pizzería. ¿Dos de ellos cumplen años el mismo día?",
+    "guess": "Un año tiene 365 días, y solo hay 23 clientes. La camarera dice: seguro que no.",
+    "truth": "Pero es un poco más probable que sí. La probabilidad es del 50,7 %.",
+    "pairs": "No hay que contar clientes, sino pares. 3 clientes forman 3 pares, y 5 clientes ya forman 10.",
+    "all": "23 clientes forman 253 pares. Y cada par puede tener el mismo día.",
+    "name": "Esto es el birthday paradox (paradoja del cumpleaños). No hay ningún error, solo nos sorprende.",
+    "write": "Calculas qué tan probable es que todos los días sean distintos. Lo que falta hasta 1 es la respuesta.",
+    "fifty": "Y sube muy rápido. Con 50 clientes ya es del 97 %.",
+    "use1": "Códigos de pedido al azar, de 4 cifras: hay 10.000. Con 119 pedidos, lo probable es que uno se repita.",
+    "use2": "Por eso las apps hacen ids al azar muy largos. Incluso entre mil millones, una repetición es casi imposible.",
+    "use3": "En un hash map, dos nombres caen pronto en el mismo lugar. Así que tiene que estar preparado.",
+    "yours": "Hablamos de dos clientes cualquiera. Que uno de los otros 22 tenga tu cumpleaños: solo cerca del 6 %.",
+    "recap": "Birthday paradox en una frase: pocos clientes, pero muchos pares."
+  },
+  "words": {
+    "guests": "Clientes",
+    "days": "Días",
+    "same": "¿El mismo día?",
+    "no": "¡Seguro que no!",
+    "double": "mismo día",
+    "different": "todos distintos",
+    "pairs": "Pares",
+    "feels": "Parece",
+    "is": "Es",
+    "orders": "Pedidos",
+    "chance": "¿Repetido?",
+    "codes": "10.000 códigos",
+    "names": "Nombres",
+    "you": "Tú",
+    "any": "dos cualquiera",
+    "yours": "tu día",
+    "possible": "ids posibles",
+    "billion": "mil millones de ids"
+  }
+}

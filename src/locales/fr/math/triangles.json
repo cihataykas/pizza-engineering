@@ -1,0 +1,44 @@
+{
+  "question": "Combien de carreaux pour une terrasse de travers ?",
+  "code": [
+    "La surface de toute forme aux côtés droits"
+  ],
+  "chapters": [
+    "Une terrasse de travers",
+    "Coupe-la en triangles",
+    "Son vrai nom",
+    "Là où les développeurs s’en servent",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "On veut de nouveaux carreaux pour notre terrasse. Combien de mètres carrés faut-il acheter ?",
+    "odd": "Pour un rectangle, c’est facile : longueur fois largeur. Mais cette forme a six coins de travers.",
+    "cut": "Alors on tend des ficelles d’un coin à l’autre. Maintenant, la terrasse, c’est quatre triangles.",
+    "half": "Un triangle, c’est facile : sa surface est toujours la moitié de la base fois la hauteur.",
+    "sum": "On additionne les quatre, et on le sait : 37 mètres carrés.",
+    "name": "Ça s’appelle la triangulation. Une forme à n coins donne n moins 2 triangles.",
+    "legs": "Les triangles sont spéciaux : trois points sont toujours à plat. Une table à trois pieds n’est donc jamais bancale.",
+    "use1": "Dans les jeux et les films, les objets 3D sont des filets de triangles. Ce poivron en a 128.",
+    "use2": "Une carte graphique demande pour chaque pixel : est-il dans le triangle ? Alors elle le colorie.",
+    "use3": "Une app de cartes pose des triangles sur les collines, pour que tu voies si le chemin est raide.",
+    "round": "Une chose ronde ne tombe jamais pile. Avec plus de coins, on s’approche, mais ça fait plus de travail.",
+    "recap": "Triangles en une phrase : coupe une forme difficile en morceaux simples, toujours plats."
+  },
+  "words": {
+    "length": "longueur",
+    "width": "largeur",
+    "base": "base",
+    "height": "hauteur",
+    "corners": "Coins",
+    "triangles": "Triangles",
+    "wobbles": "bancale",
+    "still": "stable",
+    "inside": "dedans",
+    "outside": "dehors",
+    "m2": "m²",
+    "steep": "raide",
+    "flat": "plat",
+    "covered": "couvert",
+    "work": "Travail"
+  }
+}

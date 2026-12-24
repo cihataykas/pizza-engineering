@@ -1,0 +1,48 @@
+{
+  "question": "Deux clients ont-ils le même anniversaire ?",
+  "code": [
+    "Quelle chance d’avoir un doublon ?"
+  ],
+  "chapters": [
+    "Un gâteau, deux bougies",
+    "Compte les paires",
+    "Son vrai nom",
+    "Là où les développeurs s’en servent",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Il y a 23 clients dans la pizzeria. Deux d’entre eux ont-ils le même anniversaire ?",
+    "guess": "Une année a 365 jours, et il n’y a que 23 clients. La serveuse dit : sûrement pas.",
+    "truth": "Pourtant, c’est un peu plus probable que le contraire. La chance est de 50,7 %.",
+    "pairs": "Il ne faut pas compter les clients, mais les paires. 3 clients font 3 paires, 5 clients déjà 10.",
+    "all": "23 clients font 253 paires. Et chaque paire peut tomber sur le même jour.",
+    "name": "C’est le birthday paradox (paradoxe des anniversaires). Il n’y a rien de faux, ça nous surprend, c’est tout.",
+    "write": "On calcule la chance que tous les jours soient différents. Ce qui manque pour aller à 1, c’est la réponse.",
+    "fifty": "Et ça monte vite. Avec 50 clients, on est déjà à 97 %.",
+    "use1": "Des codes de commande au hasard, à 4 chiffres : ça fait 10 000 codes. À 119 commandes, un doublon est probable.",
+    "use2": "Alors les apps font des ids au hasard très longs. Même parmi un milliard, un doublon est presque impossible.",
+    "use3": "Dans une hash map, deux noms tombent vite à la même place. Elle doit donc y être préparée.",
+    "yours": "Ici, on parle de deux clients au hasard. Que l’un des 22 autres ait ton anniversaire : seulement 6 % environ.",
+    "recap": "Birthday paradox en une phrase : peu de clients, mais beaucoup de paires."
+  },
+  "words": {
+    "guests": "Clients",
+    "days": "Jours",
+    "same": "Même jour ?",
+    "no": "Sûrement pas !",
+    "double": "même jour",
+    "different": "tous différents",
+    "pairs": "Paires",
+    "feels": "On croit",
+    "is": "En vrai",
+    "orders": "Commandes",
+    "chance": "Doublon ?",
+    "codes": "10 000 codes",
+    "names": "Noms",
+    "you": "Toi",
+    "any": "deux au hasard",
+    "yours": "ton jour",
+    "possible": "ids possibles",
+    "billion": "1 milliard d’ids"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "question": "¿A quién esconde el promedio?",
+  "code": [
+    "Ordena, y luego mira un solo lugar"
+  ],
+  "chapters": [
+    "Un buen promedio",
+    "Ponlos en orden",
+    "Su verdadero nombre",
+    "Dónde se usa en ingeniería",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Esta noche 20 clientes esperaron su pizza. En promedio tardó 8 minutos. Suena bien.",
+    "angry": "Pero uno esperó 30 minutos, y otro, 40. Están enojados, y el promedio los esconde.",
+    "sort": "Así que los ponemos en orden, de la espera más corta a la más larga.",
+    "middle": "El cliente número 10 esperó 5 minutos. La mitad de los clientes esperó 5 minutos o menos.",
+    "late": "El cliente número 19 esperó 30 minutos. 95 de cada 100 esperaron eso o menos.",
+    "name": "Estos lugares en la fila se llaman percentiles. El del medio es p50, y este es p95.",
+    "rule": "Para hallar p95, toma el 95 % de 20 clientes. Son 19, así que mira el número 19. Es una regla muy usada.",
+    "use1": "Los equipos miran cuánto tarda en responder un servidor. El p50 parece tranquilo, el p99 muestra el problema.",
+    "use2": "Una página pregunta a 20 servidores. Si cada uno es lento 1 vez de 100, unas 18 páginas de 100 son lentas.",
+    "use3": "Y ayuda a decidir: cuando p95 sube por encima de la línea, arranca un servidor más.",
+    "few": "No puedes sacar el promedio de dos p95. Pon a todos los clientes en una sola fila y mira otra vez.",
+    "recap": "Percentiles en una frase: ponlos en orden y mira cuánto esperaron 95 de cada 100."
+  },
+  "words": {
+    "average": "Promedio",
+    "minutes": "min",
+    "guests": "clientes",
+    "all": "en total",
+    "place": "Cliente {n}",
+    "half": "la mitad",
+    "most": "95 de cada 100",
+    "times": "Tiempo de respuesta",
+    "calm": "tranquilo",
+    "trouble": "¡problema!",
+    "slow": "lentas",
+    "pages": "100 páginas",
+    "limit": "Límite",
+    "servers": "Servidores",
+    "shopA": "Pizzería A",
+    "shopB": "Pizzería B",
+    "line": "Una sola fila"
+  }
+}

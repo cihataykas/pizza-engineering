@@ -1,0 +1,49 @@
+{
+  "question": "Combien de pizzas doivent tenir dans le four ?",
+  "code": [
+    "Little’s law, dans les deux sens"
+  ],
+  "chapters": [
+    "Un four de quelle taille ?",
+    "Observe et compte",
+    "Son vrai nom",
+    "Là où les développeurs s’en servent",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Chaque minute, 2 pizzas entrent dans le four. Chacune y reste 10 minutes.",
+    "ask": "On veut acheter le nôtre. Combien de pizzas doivent y tenir en même temps ?",
+    "fill": "Après 1 minute, il y en a 2 dedans. Après 5 minutes, il y en a 10.",
+    "steady": "Après 10 minutes, les premières sortent. À partir de là, il y en a toujours 20 dedans.",
+    "times": "Et 20, c’est simplement 2 par minute, fois 10 minutes.",
+    "name": "C’est Little’s law (loi de Little). John Little l’a prouvée en 1961. Elle marche pour les fours, les magasins et les serveurs.",
+    "write": "On l’écrit comme ça. L dit combien sont dedans, lambda combien arrivent, W combien de temps ils restent.",
+    "turn": "Tu peux la retourner. 30 clients dedans, 1 arrive chaque minute : donc chacun reste environ 30 minutes.",
+    "use1": "Un serveur reçoit 50 requêtes par seconde, et chacune prend 0,2 seconde. Ça en fait 10 en même temps.",
+    "use2": "Il lui faut donc environ 10 lignes vers la database, et plutôt quelques-unes de plus. Avec 5, les requêtes s’entassent.",
+    "use3": "Et une file qui ne fait que s’allonger te dit : il en entre plus qu’il n’en sort.",
+    "rush": "La loi parle de la moyenne sur un temps long. Elle ne montre pas le coup de feu de 7 heures du soir.",
+    "recap": "Little’s law en une phrase : combien arrivent, fois combien de temps chacun reste."
+  },
+  "words": {
+    "perMinute": "{n} par minute",
+    "perSecond": "{n} par seconde",
+    "minutes": "{n} min",
+    "seconds": "{n} s",
+    "inside": "Dedans",
+    "howMany": "Combien ?",
+    "oven": "Four",
+    "shop": "Pizzeria",
+    "server": "Serveur",
+    "comes": "arrivent",
+    "stays": "restent",
+    "lines": "lignes",
+    "waiting": "En attente",
+    "in": "entrent",
+    "out": "sortent",
+    "average": "Moyenne",
+    "queue": "File",
+    "time": "temps",
+    "guests": "clients"
+  }
+}

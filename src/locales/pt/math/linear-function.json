@@ -1,0 +1,43 @@
+{
+  "question": "Quanto custam sete pizzas?",
+  "code": [
+    "Um início, um passo"
+  ],
+  "chapters": [
+    "Quanto custam 7?",
+    "Um início e um passo",
+    "O nome de verdade",
+    "Onde a engenharia usa isso",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "O telefone toca. “Quanto custam 2 pizzas, entregues na minha porta? E 3? E 7?”",
+    "list": "O garçom olha a lista de preços, mas o 7 não está lá. Será que é preciso anotar todos os números?",
+    "start": "Não, bastam dois números. A viagem custa 5, mesmo antes da primeira pizza. Esse é o início.",
+    "step": "Depois, cada pizza soma 10. Sempre o mesmo passo: 15, 25, 35.",
+    "line": "Então todos os preços ficam numa linha reta. A gente segue a linha até 7 pizzas e lê 75.",
+    "name": "Isso se chama linear function (função linear). Cada passo é igual, por isso a linha é reta.",
+    "write": "A gente escreve assim: y = ax + b. b é o início, a é o passo, x é quantas pizzas são.",
+    "use1": "A conta de um servidor costuma ser assim: 20 por mês, mais 1 a cada 100 usuários. 3.000 usuários custam 50.",
+    "use2": "Uma barra de progresso calcula com ela: 30 de 120 fotos levaram 1 minuto, então faltam 3 minutos.",
+    "use3": "E um app do tempo transforma Celsius em Fahrenheit: começa em 32 e soma 1,8 para cada grau.",
+    "bend": "Mas a partir da sexta pizza, cada uma custa só 6. A linha dobra, e o nosso palpite antigo fica alto demais.",
+    "recap": "Linear function em uma frase: um início, e depois o mesmo passo de novo e de novo."
+  },
+  "words": {
+    "ask": "E 7 pizzas?",
+    "prices": "Preços",
+    "pizzas": "Pizzas",
+    "price": "Preço",
+    "start": "Início",
+    "step": "Passo",
+    "users": "Usuários",
+    "bill": "Conta",
+    "photos": "Fotos",
+    "left": "faltam {n} min",
+    "done": "{n} min",
+    "guess": "Palpite antigo",
+    "real": "Preço real",
+    "each": "6 cada uma"
+  }
+}

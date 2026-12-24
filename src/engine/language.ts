@@ -41,5 +41,8 @@ const tags: Partial<Record<Lang, string>> = { tr: 'tr-TR', de: 'de-DE', es: 'es-
 /** 1,000 in English, 1.000 in Turkish. Digits stay 0 to 9 in every language. */
 export const formatNumber = (value: number, lang: Lang) =>
   value.toLocaleString(tags[lang] ?? 'en-US', { useGrouping: 'always' })
+/** A word inside a line of text. German keeps the capital of its nouns. */
+export const lower = (word: string, lang: Lang) => (lang === 'de' ? word : word.toLocaleLowerCase(lang))
+
 export const percent = (value: number, lang: Lang) =>
   (value / 100).toLocaleString(tags[lang] ?? 'en-US', { style: 'percent', maximumFractionDigits: 1 })

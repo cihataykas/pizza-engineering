@@ -1,0 +1,53 @@
+{
+  "question": "¿Por qué 0,1 más 0,2 no es exactamente 0,3?",
+  "code": [
+    "Casi iguales, y el dinero en céntimos"
+  ],
+  "chapters": [
+    "Un pequeño 4 al final",
+    "Mitades de mitades",
+    "Su verdadero nombre",
+    "Dónde se usa en ingeniería",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "0,1 kilos de queso y 0,2 kilos de jamón son 0,3. ¡Pero la computadora muestra un pequeño 4 al final!",
+    "broken": "¿Está rota? No. Una balanza vieja del sótano nos muestra por qué.",
+    "weights": "Esta balanza tiene pesas especiales: un medio, un cuarto, un octavo. Cada una es la mitad de la anterior.",
+    "tenth": "Con ellas pesamos una décima de kilo. Siempre añadimos la pesa más grande que todavía cabe.",
+    "never": "Nos acercamos más y más, pero nunca llegamos. Como un tercio: 0,333, y los 3 no se acaban nunca.",
+    "name": "Esto se llama floating point (coma flotante). La computadora guarda las cifras y dónde va la coma.",
+    "room": "Sus cifras también son mitades de mitades, y solo caben 53. Por eso 0,1 es solo casi 0,1.",
+    "use1": "Un juego mueve la pelota con números así, muchas veces por segundo. Son rápidos y bastante exactos.",
+    "use2": "El dinero tiene que ser exacto. Por eso muchas tiendas cuentan céntimos enteros: 10 más 20 son justo 30.",
+    "use3": "Y un test no pregunta si dos de estos números son iguales, sino si son casi iguales.",
+    "drift": "El error no es azar: la misma suma siempre da el mismo. Pero después de miles de sumas puede crecer.",
+    "recap": "Floating point en una frase: números rápidos que son casi exactos."
+  },
+  "words": {
+    "cheese": "Queso",
+    "ham": "Jamón",
+    "again": "Otra vez",
+    "same": "¡Siempre igual!",
+    "kilo": "1 kilo",
+    "sum": "Total",
+    "goal": "Meta",
+    "third": "Un tercio",
+    "tenth": "Una décima",
+    "digits": "Cifras",
+    "point": "Coma",
+    "spot": "tras la cifra {n}",
+    "full": "No cabe más",
+    "kept": "Se guarda",
+    "place": "Lugar de la pelota",
+    "dot": "Punto en la pantalla",
+    "cents": "céntimos",
+    "equal": "¿Iguales?",
+    "near": "¿Casi iguales?",
+    "enough": "bastante cerca",
+    "sums": "{n} sumas",
+    "error": "Error",
+    "fast": "rápidos",
+    "almost": "casi exactos"
+  }
+}

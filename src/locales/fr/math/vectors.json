@@ -1,0 +1,49 @@
+{
+  "question": "Où le vent pousse-t-il le drone ?",
+  "code": [
+    "Additionner des flèches, et les comparer"
+  ],
+  "chapters": [
+    "Le vent pousse",
+    "Des flèches bout à bout",
+    "Son vrai nom",
+    "Là où les développeurs s’en servent",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Notre drone à pizza vole tout droit vers la maison rouge. Mais il atterrit à côté d’une autre !",
+    "wind": "Le vent l’a poussé pendant tout le trajet. Comment calculer où il va vraiment ?",
+    "arrows": "On dessine deux flèches. L’une est le vol, l’autre est le vent. Une flèche plus longue est plus forte.",
+    "add": "Maintenant, on met le vent à la pointe du vol. Du départ à l’arrivée : voilà le vrai chemin.",
+    "aim": "Alors le drone vise un peu contre le vent. Maintenant, les deux flèches ensemble finissent à la maison.",
+    "name": "Une telle flèche s’appelle un vector (vecteur) : une direction et une longueur. Un ordinateur la garde en nombres.",
+    "taste": "Les nombres peuvent tout vouloir dire : si c’est sucré, si c’est piquant. Des flèches dans le même sens ont un goût proche.",
+    "use1": "Dans un jeu, la vitesse est un vecteur. À chaque image, le programme l’ajoute à la position.",
+    "use2": "« Tu aimeras aussi » : tu es une flèche, chaque film est une flèche. L’app prend la direction la plus proche.",
+    "use3": "L’IA change un mot en une flèche de centaines de nombres. Chien et chiot pointent presque dans le même sens.",
+    "many": "Personne ne peut dessiner une flèche de 300 nombres. Mais additionner et comparer marchent pareil.",
+    "recap": "Vectors en une phrase : des flèches faites de nombres, qu’on peut additionner et comparer."
+  },
+  "words": {
+    "flight": "Vol",
+    "wind": "Vent",
+    "real": "Vrai chemin",
+    "right": "à droite",
+    "up": "en haut",
+    "sweet": "sucré",
+    "spicy": "piquant",
+    "place": "Position",
+    "speed": "Vitesse",
+    "you": "Toi",
+    "like": "Tu aimeras aussi",
+    "action": "action",
+    "funny": "drôle",
+    "dog": "chien",
+    "puppy": "chiot",
+    "oven": "four",
+    "alike": "proche",
+    "numbers": "nombres",
+    "film": "Film",
+    "goal": "But"
+  }
+}

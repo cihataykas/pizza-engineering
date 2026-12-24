@@ -1,0 +1,48 @@
+{
+  "question": "¿Qué mesa es la que está junto a la planta?",
+  "code": [
+    "¿Está el botón debajo del dedo?"
+  ],
+  "chapters": [
+    "¿Qué mesa?",
+    "Dos números",
+    "Su verdadero nombre",
+    "Dónde se usa en ingeniería",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "La camarera nueva lleva una pizza caliente. “Para la mesa junto a la planta”, dice el dueño.",
+    "lost": "Pero hay cinco plantas, y catorce mesas están junto a una. La pizza se enfría.",
+    "count": "Así que contamos desde la puerta: 3 a la derecha y luego 2 hacia abajo. Ahí solo hay una mesa.",
+    "swap": "El orden importa. 2 a la derecha y 3 hacia abajo es otra mesa, con otros clientes.",
+    "zero": "Y todos deben empezar en la misma puerta. Desde la puerta de la cocina, llegas a otro sitio.",
+    "name": "Estos dos números se llaman coordinates (coordenadas). Primero x, a la derecha. Luego y, aquí hacia abajo.",
+    "third": "Un tercer número, z, dice a qué altura está algo, como la lámpara sobre la mesa.",
+    "use1": "Cuando tocas el teléfono, la app recibe dos números. Mira qué botón hay en ese lugar.",
+    "use2": "Una imagen está hecha de cuadraditos, los píxeles. Dos números dicen cuál recibe cada color.",
+    "use3": "Un mapa le da dos números a cada lugar de la Tierra. Estambul está a 41 norte y 29 este.",
+    "flip": "Ojo: en casi todas las pantallas la y crece hacia abajo, y en clase de matemáticas, hacia arriba. Y la Tierra es una bola.",
+    "recap": "Coordinates en una frase: un cero y dos números, y todos encuentran el mismo lugar."
+  },
+  "words": {
+    "near": "junto a la planta",
+    "which": "¿Cuál es?",
+    "here": "¡Aquí!",
+    "other": "otra mesa",
+    "door": "Puerta",
+    "kitchen": "Cocina",
+    "start": "Inicio",
+    "right": "derecha",
+    "down": "abajo",
+    "high": "altura",
+    "finger": "Dedo",
+    "button": "Pedir",
+    "pixel": "Píxel",
+    "north": "norte",
+    "east": "este",
+    "screen": "Pantalla",
+    "school": "En clase",
+    "earth": "La Tierra",
+    "tables": "Mesas junto a una planta"
+  }
+}

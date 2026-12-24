@@ -1,0 +1,46 @@
+{
+  "question": "Pourquoi 13 pizzas ne tiennent-elles que sur une longue rangée ?",
+  "code": [
+    "Est-il premier ? Et lequel se cache dedans ?"
+  ],
+  "chapters": [
+    "La 13e pizza",
+    "Facile à l’aller, dur au retour",
+    "Son vrai nom",
+    "Là où les développeurs s’en servent",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "12 pizzas remplissent une plaque en rangées complètes : 3 sur 4, ou 2 sur 6.",
+    "thirteen": "Et une de plus. Avec 13, il y a toujours un trou quelque part. Seule une longue rangée est pleine.",
+    "times": "53 et 61 sont aussi des nombres comme ça. Les multiplier va vite : 3 233.",
+    "safe": "Le patron n’écrit que 3 233 sur le coffre. Il s’ouvre avec les deux nombres qui l’ont fait.",
+    "back": "Si tu ne les connais pas, tu dois essayer : 2, 3, 5, 7… Seul le 16e essai marche, et ce nombre est petit.",
+    "name": "Un nombre comme 13 est un prime number (nombre premier). Seuls 1 et lui-même le divisent.",
+    "build": "Tous les autres nombres au-dessus de 1 sont faits de nombres premiers, d’une seule façon : 12, c’est 2 × 2 × 3.",
+    "use1": "Beaucoup de sites web prouvent qui ils sont avec RSA. Sa clé cache deux nombres premiers d’environ 300 chiffres chacun.",
+    "use2": "Les anciens numéros de livres utilisent le nombre premier 11. Un chiffre faux, et la somme ne tombe plus juste.",
+    "use3": "Certaines hash tables ont un nombre premier de places. Les choses s’étalent alors, au lieu de s’entasser.",
+    "hard": "Personne n’a prouvé que ça doit rester dur. Un gros ordinateur quantique y arriverait, alors de nouvelles serrures arrivent.",
+    "recap": "Prime number en une phrase : il ne remplit jamais une plaque, juste une longue rangée."
+  },
+  "words": {
+    "gaps": "trous",
+    "full": "plein",
+    "quick": "rapide",
+    "slow": "lent",
+    "attempt": "Essai",
+    "digits": "{n} chiffres",
+    "secret": "secret",
+    "open": "public",
+    "book": "Numéro de livre",
+    "typo": "Un chiffre faux",
+    "fits": "juste",
+    "left": "reste {n}",
+    "places": "{n} places",
+    "used": "{n} prises",
+    "proof": "Prouvé ?",
+    "quantum": "Ordinateur quantique",
+    "lock": "Autre serrure"
+  }
+}

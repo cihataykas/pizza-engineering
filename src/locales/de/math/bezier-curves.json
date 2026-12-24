@@ -1,0 +1,46 @@
+{
+  "question": "Wie beschreibt man eine weiche Kurve?",
+  "code": [
+    "Die Mitte der Mitten"
+  ],
+  "chapters": [
+    "Eine scharfe Ecke",
+    "Die Mitte der Mitten",
+    "Der richtige Name",
+    "Wo Entwickler das nutzen",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Der Bote fährt geradeaus und biegt dann scharf ab. Im Karton rutscht die Pizza zur Seite.",
+    "soft": "Eine weiche Kurve wäre besser. Aber wie beschreiben wir sie, damit auch ein Roboter sie fahren kann?",
+    "points": "Wir legen vier Punkte hin: einen Start, ein Ende und zwei, die den Weg auf ihre Seite ziehen.",
+    "middles": "Wir nehmen die Mitte jeder Linie, dann die Mitten davon, bis nur noch ein Punkt übrig ist.",
+    "slide": "Jetzt nicht nur in der Mitte, sondern an jeder Stelle des Weges. Der letzte Punkt malt die Kurve.",
+    "name": "Das ist eine Bézier Curve (Bézierkurve). Pierre Bézier hat mit solchen Kurven bei Renault Autos entworfen.",
+    "pull": "Nur vier Punkte muss man speichern. Zieh an einem davon, und die ganze Kurve geht mit.",
+    "use1": "Die Buchstaben auf deinem Bildschirm bestehen aus solchen Kurven. So bleiben sie in jeder Größe scharf.",
+    "use2": "Viele Icons auch: ein paar Punkte statt ein Feld voller Pixel. Größer gemacht werden sie nicht unscharf.",
+    "use3": "Und Bewegung: Mit einer Kurve für die Zeit startet ein Fenster langsam, wird schnell und hält sanft an.",
+    "circle": "Die Kurve geht an den Punkten vorbei, die ziehen. Und ein perfekter Kreis wird es nie, nur fast einer.",
+    "recap": "Bézier Curves in einem Satz: zwei Enden, zwei Punkte, die ziehen, und dazwischen ein glatter Weg."
+  },
+  "words": {
+    "sharp": "scharf",
+    "soft": "weich",
+    "start": "Start",
+    "end": "Ende",
+    "pulls": "zieht",
+    "how": "Wie?",
+    "saved": "Speichern",
+    "points": "Punkte",
+    "pixels": "Pixel",
+    "curves": "Kurven",
+    "even": "Gleichmäßig",
+    "time": "Zeit",
+    "way": "Weg",
+    "circle": "Kreis",
+    "off": "Daneben",
+    "first": "1.",
+    "step": "Mitten"
+  }
+}

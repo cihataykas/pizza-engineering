@@ -1,0 +1,56 @@
+{
+  "question": "Wie viel Wasser ist im Topf?",
+  "code": [
+    "Viele dünne Scheiben, zusammengezählt"
+  ],
+  "chapters": [
+    "Wie viel ist im Topf?",
+    "Die Zeit in Scheiben schneiden",
+    "Der richtige Name",
+    "Wo Entwickler das nutzen",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Der Koch dreht den Hahn langsam auf und langsam wieder zu. Das dauert 6 Minuten.",
+    "ask": "Wir wissen nur, wie schnell das Wasser in jedem Moment lief. Wie viel ist jetzt im Topf?",
+    "even": "Bei 9 Litern die ganze Zeit wären es 9 mal 6. Aber so schnell lief es nur einmal.",
+    "slices": "Also schneiden wir die Zeit in 3 Scheiben und lassen jede gleichmäßig laufen. Das macht 32 Liter.",
+    "thin": "Mit 6 Scheiben sind es 35, mit 12 sind es 35,75. Je dünner die Scheiben, desto näher an 36.",
+    "name": "Das ist das Integral. Mit immer dünneren Scheiben findet es die Fläche unter der Kurve.",
+    "write": "Man schreibt es mit einem langen S, für Summe: jeder Zufluss mal ein winziges Stück Zeit.",
+    "back": "Die Derivative (Ableitung) geht von wie viel zu wie schnell. Das Integral geht den Weg zurück.",
+    "use1": "Das Tempo von deinem Internet geht rauf und runter. Über die Zeit zusammengezählt sind das deine verbrauchten Daten.",
+    "use2": "Ein Handy zählt den Strom zusammen, der aus dem Akku fließt. So weiß es, wie viel noch übrig ist.",
+    "use3": "Ein Spiel zählt ein kleines Stück Weg dazu, 60-mal pro Sekunde. So bewegen sich die Dinge.",
+    "drift": "Auch kleine Fehler werden mitgezählt. Ein Handy, das nur seine eigene Bewegung spürt, zeigt bald den falschen Ort.",
+    "recap": "Integral in einem Satz: Schneid es in dünne Scheiben und zähl sie alle zusammen."
+  },
+  "words": {
+    "flow": "Zufluss",
+    "minutes": "min",
+    "perMinute": "Liter / min",
+    "litres": "Liter",
+    "howMuch": "Wie viel?",
+    "slices": "Scheiben",
+    "much": "Wie viel",
+    "fast": "Wie schnell",
+    "sum": "Summe",
+    "flowNote": "Zufluss",
+    "tiny": "winzige Zeit",
+    "whole": "das ganze Wasser",
+    "speed": "Tempo",
+    "used": "Verbraucht",
+    "current": "Strom",
+    "left": "Übrig",
+    "pause": "Pause",
+    "video": "Video",
+    "game": "Spiel",
+    "step": "ein Schritt",
+    "pictures": "Bilder",
+    "way": "Weg",
+    "real": "echter Weg",
+    "counted": "gezählter Weg",
+    "off": "Daneben",
+    "steps": "Schritte"
+  }
+}

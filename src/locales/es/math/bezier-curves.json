@@ -1,0 +1,46 @@
+{
+  "question": "¿Cómo se describe una curva suave?",
+  "code": [
+    "El medio de los medios"
+  ],
+  "chapters": [
+    "Una esquina brusca",
+    "El medio de los medios",
+    "Su verdadero nombre",
+    "Dónde se usa en ingeniería",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "El repartidor va recto y luego gira de golpe. En la caja, la pizza se resbala a un lado.",
+    "soft": "Una curva suave sería mejor. Pero ¿cómo la describimos para que también la siga un robot?",
+    "points": "Ponemos cuatro puntos: un inicio, un final y dos que tiran del camino hacia su lado.",
+    "middles": "Tomamos el medio de cada línea, luego los medios de esos, hasta que solo queda un punto.",
+    "slide": "Y ahora no solo en el medio, sino en cada parte del camino. El último punto dibuja la curva.",
+    "name": "Esto es una Bézier curve (curva de Bézier). Pierre Bézier las usaba para diseñar autos en Renault.",
+    "pull": "Solo hay que guardar cuatro puntos. Tira de uno, y toda la curva lo sigue.",
+    "use1": "Las letras de tu pantalla están hechas de curvas así. Por eso se ven nítidas a cualquier tamaño.",
+    "use2": "Muchos íconos también: unos pocos puntos en vez de un campo de píxeles. En grande no se ven borrosos.",
+    "use3": "Y el movimiento: con una curva para el tiempo, una ventana arranca lento, acelera y frena suave.",
+    "circle": "La curva no pasa por los puntos que tiran. Y nunca hace un círculo perfecto, solo uno muy parecido.",
+    "recap": "Bézier curves en una frase: dos extremos, dos puntos que tiran y un camino suave en medio."
+  },
+  "words": {
+    "sharp": "brusca",
+    "soft": "suave",
+    "start": "Inicio",
+    "end": "Final",
+    "pulls": "tira",
+    "how": "¿Cómo?",
+    "saved": "Se guarda",
+    "points": "puntos",
+    "pixels": "Píxeles",
+    "curves": "Curvas",
+    "even": "Constante",
+    "time": "Tiempo",
+    "way": "Camino",
+    "circle": "Círculo",
+    "off": "Diferencia",
+    "first": "1.º",
+    "step": "Medios"
+  }
+}

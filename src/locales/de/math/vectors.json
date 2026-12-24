@@ -1,0 +1,49 @@
+{
+  "question": "Wohin schiebt der Wind die Drohne?",
+  "code": [
+    "Pfeile zusammensetzen und vergleichen"
+  ],
+  "chapters": [
+    "Der Wind schiebt",
+    "Pfeile, Spitze an Ende",
+    "Der richtige Name",
+    "Wo Entwickler das nutzen",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Unsere Pizza-Drohne fliegt gerade auf das rote Haus zu. Aber sie landet neben einem anderen!",
+    "wind": "Der Wind hat sie den ganzen Weg geschoben. Wie rechnen wir aus, wohin sie wirklich fliegt?",
+    "arrows": "Wir zeichnen zwei Pfeile. Einer ist der Flug, einer ist der Wind. Ein längerer Pfeil ist stärker.",
+    "add": "Jetzt setzen wir den Wind an die Spitze vom Flug. Vom Start bis zum Ende: Das ist der echte Weg.",
+    "aim": "Also zielt die Drohne ein bisschen gegen den Wind. Jetzt enden beide Pfeile zusammen am Haus.",
+    "name": "So ein Pfeil heißt Vector (Vektor): eine Richtung und eine Länge. Ein Computer merkt ihn sich als Zahlen.",
+    "taste": "Die Zahlen können alles bedeuten: wie süß, wie scharf. Pfeile in dieselbe Richtung schmecken ähnlich.",
+    "use1": "In einem Spiel ist das Tempo ein Vektor. Bei jedem Bild zählt das Programm ihn zum Ort dazu.",
+    "use2": "„Das könnte dir auch gefallen“: Du bist ein Pfeil, jeder Film ist ein Pfeil. Die App nimmt die ähnlichste Richtung.",
+    "use3": "KI macht aus einem Wort einen Pfeil mit Hunderten Zahlen. Hund und Welpe zeigen fast in dieselbe Richtung.",
+    "many": "Keiner kann einen Pfeil mit 300 Zahlen zeichnen. Aber Zusammenzählen und Vergleichen klappen genauso.",
+    "recap": "Vectors in einem Satz: Pfeile aus Zahlen, die du zusammenzählen und vergleichen kannst."
+  },
+  "words": {
+    "flight": "Flug",
+    "wind": "Wind",
+    "real": "Echter Weg",
+    "right": "rechts",
+    "up": "hoch",
+    "sweet": "süß",
+    "spicy": "scharf",
+    "place": "Ort",
+    "speed": "Tempo",
+    "you": "Du",
+    "like": "Könnte dir gefallen",
+    "action": "Action",
+    "funny": "lustig",
+    "dog": "Hund",
+    "puppy": "Welpe",
+    "oven": "Ofen",
+    "alike": "ähnlich",
+    "numbers": "Zahlen",
+    "film": "Film",
+    "goal": "Ziel"
+  }
+}

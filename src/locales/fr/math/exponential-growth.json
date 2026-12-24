@@ -1,0 +1,48 @@
+{
+  "question": "Comment un client devient-il mille clients ?",
+  "code": [
+    "Doubler, et attendre 1, 2, 4, 8 secondes"
+  ],
+  "chapters": [
+    "Qui connaît notre pizzeria ?",
+    "Chacun le dit à un ami",
+    "Son vrai nom",
+    "Là où les développeurs s’en servent",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Notre pizzeria est nouvelle, et un seul client la connaît. Combien la connaîtront dans dix jours ?",
+    "guess": "Le patron se dit : 2 de plus par jour. Après dix jours, ça ferait 21 personnes.",
+    "double": "Mais chaque personne qui la connaît en parle chaque jour à une nouvelle. 1, 2, 4, 8 : le nombre double !",
+    "ten": "Au jour dix, 1 024 personnes connaissent la pizzeria. Le patron avait pensé à 21.",
+    "twenty": "Et au jour vingt, il y en aurait plus d’un million. Ça commence petit, et puis ça s’envole.",
+    "name": "C’est l’exponential growth (croissance exponentielle). À chaque étape, on n’ajoute pas le même nombre, on multiplie par le même.",
+    "write": "Doubler dix fois s’écrit comme ça : 2¹⁰. Le petit 10 compte combien de fois on double.",
+    "use1": "Une vidéo que tout le monde partage grandit comme ça. L’équipe doit ajouter des serveurs avant qu’elle s’envole.",
+    "use2": "Un programme s’en sert pour être patient. Si le serveur est occupé, il attend 1, 2, 4, puis 8 secondes.",
+    "use3": "Et c’est un avertissement : 10 interrupteurs dans une app font 1 024 cas à tester, 30 en font plus d’un milliard.",
+    "full": "Mais il n’y a que 5 000 habitants dans notre ville. Au jour 13, tous le savent, et la courbe devient plate.",
+    "recap": "Exponential growth en une phrase : fois le même nombre, encore et encore."
+  },
+  "words": {
+    "day": "Jour",
+    "days": "Jours",
+    "people": "Personnes",
+    "knows": "Bonne pizza !",
+    "plus": "2 de plus par jour",
+    "guess": "Estimé",
+    "real": "Réel",
+    "million": "plus d’1 million",
+    "views": "Vues",
+    "servers": "Serveurs",
+    "busy": "occupé",
+    "done": "fini",
+    "wait": "Attendre",
+    "seconds": "{n} s",
+    "switches": "Boutons",
+    "cases": "Cas",
+    "town": "Ville : {n}",
+    "flat": "tous le savent",
+    "count": "10 fois"
+  }
+}

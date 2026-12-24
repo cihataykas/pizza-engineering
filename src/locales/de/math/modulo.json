@@ -1,0 +1,47 @@
+{
+  "question": "Wer nimmt Bestellung Nummer 14?",
+  "code": [
+    "Immer im Kreis, auch unter null"
+  ],
+  "chapters": [
+    "Wer nimmt Bestellung 14?",
+    "Was übrig bleibt",
+    "Der richtige Name",
+    "Wo Entwickler das nutzen",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Vier Boten warten an der Tür: 0, 1, 2 und 3. Wer nimmt Bestellung 14?",
+    "unfair": "Wenn sie einfach zugreifen, nimmt der schnellste sieben Bestellungen, und der letzte bekommt keine.",
+    "rows": "Also legen wir die 14 Zettel in Viererreihen. Drei Reihen sind voll, und 2 Zettel bleiben übrig: Bote 2!",
+    "round": "Bestellung 15 geht an Bote 3, und 16 wieder an Bote 0. Immer im Kreis, und alle bekommen gleich viel.",
+    "name": "Das heißt Modulo: Teile und behalte nur, was übrig bleibt. 14 modulo 4 ist 2.",
+    "clock": "Jede Uhr macht das. Es ist 22 Uhr, und 5 Stunden später ist es nicht 27, sondern 3.",
+    "use1": "Große Websites teilen ihre Arbeit so auf: Anfrage 14 geht an Server 14 modulo 4.",
+    "use2": "Eine Hash Map macht aus einem Namen eine große Zahl. Modulo macht daraus einen Platz im Regal.",
+    "use3": "Ein Kalender nutzt modulo 7: In 100 Tagen sind wir 2 Wochentage weiter. Gestreifte Listen nutzen modulo 2.",
+    "fifth": "Jetzt kommt ein fünfter Bote, und wir zählen in Fünfern. 16 von 20 Bestellungen wechseln den Boten!",
+    "recap": "Modulo in einem Satz: Geh immer im Kreis und behalte nur, was übrig bleibt."
+  },
+  "words": {
+    "who": "Wer nimmt 14?",
+    "orders": "Bestellungen",
+    "full": "volle Reihen",
+    "over": "übrig",
+    "each": "je {n}",
+    "request": "Anfrage",
+    "server": "Server",
+    "name": "Name",
+    "number": "Zahl",
+    "place": "Platz",
+    "now": "jetzt",
+    "later": "5 Stunden später",
+    "today": "Heute",
+    "after": "In 100 Tagen",
+    "weeks": "14 Wochen",
+    "striped": "Gestreifte Liste",
+    "changed": "Gewechselt",
+    "four": "Durch 4",
+    "five": "Durch 5"
+  }
+}

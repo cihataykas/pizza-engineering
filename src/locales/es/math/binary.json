@@ -1,0 +1,47 @@
+{
+  "question": "¿Cómo forman dos signos todos los números?",
+  "code": [
+    "El trece en binario, y tres permisos en un solo número"
+  ],
+  "chapters": [
+    "¿Qué mesa llama?",
+    "Bastan cinco lámparas",
+    "Su verdadero nombre",
+    "Dónde se usa en ingeniería",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "En la cocina hay mucho ruido. Cuando llama una mesa, el chef no oye cuál es.",
+    "many": "Podríamos colgar una lámpara por mesa. Pero 31 mesas necesitarían 31 lámparas.",
+    "worth": "Hay una forma mejor. Cinco lámparas, y cada una vale un número: 16, 8, 4, 2 y 1.",
+    "thirteen": "Ahora están encendidas la 8, la 4 y la 1. El chef suma las encendidas: ¡mesa 13!",
+    "double": "Con una lámpara más, podemos decir el doble. Cinco lámparas llegan a 31, ocho llegan a 255.",
+    "name": "Esto se llama binary (binario). Encendida se escribe 1, apagada 0. Así, 13 es 01101.",
+    "bits": "Dentro de una computadora hay interruptores diminutos: encendido o apagado. Uno es un bit, ocho son un byte.",
+    "use1": "Cada punto de la pantalla son tres bytes: rojo, verde y azul. Dan más de 16 millones de colores.",
+    "use2": "Las letras también son números. Escribes una A mayúscula, y la computadora guarda 65: 01000001.",
+    "use3": "Y un solo número puede guardar una fila de síes y noes: puede leer, puede escribir, no puede borrar.",
+    "full": "Pero las lámparas se acaban. Con ocho, 255 más 1 no cabe, y volvemos al 0.",
+    "recap": "Binary en una frase: solo encendido y apagado, y aun así todos los números enteros, si hay lámparas suficientes."
+  },
+  "words": {
+    "here": "¡Aquí!",
+    "which": "¿Qué mesa?",
+    "clang": "¡Clang!",
+    "whirr": "¡Brrrum!",
+    "tables": "Mesas",
+    "lamps": "Lámparas",
+    "upTo": "Hasta",
+    "red": "Rojo",
+    "green": "Verde",
+    "blue": "Azul",
+    "colors": "colores",
+    "read": "Leer",
+    "write": "Escribir",
+    "remove": "Borrar",
+    "file": "Archivo del menú",
+    "gone": "sin lámpara",
+    "table": "¡Mesa {n}!",
+    "byte": "1 byte = 8 bits"
+  }
+}

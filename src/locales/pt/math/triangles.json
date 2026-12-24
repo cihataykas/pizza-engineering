@@ -1,0 +1,44 @@
+{
+  "question": "De quantos ladrilhos um terraço torto precisa?",
+  "code": [
+    "A área de qualquer figura de lados retos"
+  ],
+  "chapters": [
+    "Um terraço torto",
+    "Corte em triângulos",
+    "O nome de verdade",
+    "Onde a engenharia usa isso",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "A gente quer ladrilhos novos para o terraço. Quantos metros quadrados é preciso comprar?",
+    "odd": "Num retângulo é fácil: comprimento vezes largura. Mas esta figura tem seis cantos tortos.",
+    "cut": "Então a gente estica barbantes de canto a canto. Agora o terraço são quatro triângulos.",
+    "half": "Um triângulo é fácil: a área é sempre metade de base vezes altura.",
+    "sum": "A gente soma os quatro, e pronto: 37 metros quadrados.",
+    "name": "Isso se chama triangulation (triangulação). Uma figura com n cantos dá n menos 2 triângulos.",
+    "legs": "Triângulos são especiais: três pontos estão sempre num plano. Por isso uma mesa de três pernas nunca balança.",
+    "use1": "Em jogos e filmes, as coisas 3D são redes de triângulos. Este pimentão tem 128 deles.",
+    "use2": "Uma placa de vídeo pergunta para cada pixel: está dentro do triângulo? Então ela o pinta.",
+    "use3": "Um app de mapas põe triângulos sobre os morros, para você ver o quanto o caminho é íngreme.",
+    "round": "Uma coisa redonda nunca encaixa direito. Com mais cantos chega mais perto, mas dá mais trabalho.",
+    "recap": "Triangles em uma frase: corte uma figura difícil em peças simples que são sempre planas."
+  },
+  "words": {
+    "length": "comprimento",
+    "width": "largura",
+    "base": "base",
+    "height": "altura",
+    "corners": "Cantos",
+    "triangles": "Triângulos",
+    "wobbles": "balança",
+    "still": "fica firme",
+    "inside": "dentro",
+    "outside": "fora",
+    "m2": "m²",
+    "steep": "íngreme",
+    "flat": "plano",
+    "covered": "coberto",
+    "work": "Trabalho"
+  }
+}

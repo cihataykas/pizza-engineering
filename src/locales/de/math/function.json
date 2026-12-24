@@ -1,0 +1,49 @@
+{
+  "question": "Warum hat die Maschine nie einen schlechten Tag?",
+  "code": [
+    "Eine ist pure, eine nicht"
+  ],
+  "chapters": [
+    "Der Koch und seine Launen",
+    "Die Teigmaschine",
+    "Der richtige Name",
+    "Wo Entwickler das nutzen",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Teig für 4 Pizzen, bitte! Am Montag macht der Koch 900 Gramm, am Dienstag 1.200.",
+    "plan": "So kann keiner planen. Mal ist zu wenig Teig da, am nächsten Tag zu viel.",
+    "machine": "Die Teigmaschine folgt einer Regel: 250 Gramm pro Pizza. 4 geht hinein, 1.000 kommt heraus.",
+    "again": "Am Morgen, in der Nacht, an einem schlechten Tag: 4 geht hinein, und 1.000 kommt heraus. Jedes Mal.",
+    "others": "Eine andere Zahl hinein, eine andere heraus. Wir wissen sie, bevor wir auf den Knopf drücken.",
+    "name": "Das heißt Function (Funktion): Eins geht hinein, eins kommt heraus, und dazwischen steht eine Regel.",
+    "write": "Man schreibt sie so: y = f(x). x geht hinein, f ist die Regel, und y kommt heraus.",
+    "use1": "Gleiches hinein gibt Gleiches heraus. Also kann ein Programm die Antwort im Cache aufheben und sich die Arbeit sparen.",
+    "use2": "Auch ein Test nutzt das: Gib 4 hinein und schau, ob 1.000 kommt. Kommt etwas anderes, wird er rot.",
+    "use3": "Ein Fotofilter ist eine Funktion für einen Punkt: Farbe hinein, neue Farbe heraus. Sie läuft für jeden Punkt.",
+    "clock": "Im Code darf eine Funktion auch auf die Uhr schauen und anders antworten. Eine ohne solche Tricks ist pure.",
+    "recap": "Function in einem Satz: Gleiches hinein, Gleiches heraus."
+  },
+  "words": {
+    "ask": "Teig für 4!",
+    "monday": "Montag",
+    "tuesday": "Dienstag",
+    "need": "Gebraucht",
+    "short": "zu wenig",
+    "much": "zu viel",
+    "pizzas": "Pizzen",
+    "grams": "Gramm",
+    "in": "Hinein",
+    "rule": "Regel",
+    "out": "Heraus",
+    "first": "Erstes Mal",
+    "second": "Zweites Mal",
+    "test": "Teigtest",
+    "want": "Erwartet",
+    "got": "Bekommen",
+    "before": "Vorher",
+    "after": "Nachher",
+    "morning": "Guten Morgen, {n}",
+    "hello": "Hallo, {n}"
+  }
+}

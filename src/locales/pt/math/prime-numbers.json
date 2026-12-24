@@ -1,0 +1,46 @@
+{
+  "question": "Por que 13 pizzas só cabem numa fila comprida?",
+  "code": [
+    "É primo? E qual está escondido dentro?"
+  ],
+  "chapters": [
+    "A pizza número 13",
+    "Fácil de ida, difícil de volta",
+    "O nome de verdade",
+    "Onde a engenharia usa isso",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "12 pizzas cabem numa bandeja em filas cheias: 3 por 4, ou 2 por 6.",
+    "thirteen": "Agora mais uma. Com 13, sempre sobra um buraco em algum lugar. Só uma fila comprida fica cheia.",
+    "times": "53 e 61 também são números assim. Multiplicar os dois é rápido: 3.233.",
+    "safe": "O dono escreve só 3.233 no cofre. Ele abre com os dois números que formaram esse.",
+    "back": "Quem não sabe quais são tem que tentar: 2, 3, 5, 7 ... Só a tentativa 16 dá certo, e este número é pequeno.",
+    "name": "Um número como 13 é um prime number (número primo). Só o 1 e ele mesmo o dividem.",
+    "build": "Todos os outros números maiores que 1 são feitos de primos, cada um de um jeito só: 12 é 2 × 2 × 3.",
+    "use1": "Muitos sites provam quem são com RSA. A chave dele esconde dois primos de uns 300 dígitos cada.",
+    "use2": "Os números de livros mais antigos usam o primo 11. Digite um dígito errado, e a soma não fecha mais.",
+    "use3": "Algumas hash tables têm um número primo de lugares. Assim as coisas se espalham em vez de se amontoar.",
+    "hard": "Ninguém provou que isso vai ser sempre difícil. Um grande computador quântico conseguiria, então já vêm aí cadeados novos.",
+    "recap": "Prime number em uma frase: nunca enche uma bandeja, só uma fila comprida."
+  },
+  "words": {
+    "gaps": "buracos",
+    "full": "cheia",
+    "quick": "rápido",
+    "slow": "lento",
+    "attempt": "Tentativa",
+    "digits": "{n} dígitos",
+    "secret": "secreto",
+    "open": "público",
+    "book": "Número do livro",
+    "typo": "Um dígito errado",
+    "fits": "fecha",
+    "left": "sobra {n}",
+    "places": "{n} lugares",
+    "used": "{n} usados",
+    "proof": "Provado?",
+    "quantum": "Computador quântico",
+    "lock": "Cadeado novo"
+  }
+}

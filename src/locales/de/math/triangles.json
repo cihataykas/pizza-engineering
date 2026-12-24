@@ -1,0 +1,44 @@
+{
+  "question": "Wie viele Fliesen braucht eine schiefe Terrasse?",
+  "code": [
+    "Die Fläche jeder Form mit geraden Seiten"
+  ],
+  "chapters": [
+    "Eine schiefe Terrasse",
+    "Schneid sie in Dreiecke",
+    "Der richtige Name",
+    "Wo Entwickler das nutzen",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Wir wollen neue Fliesen für unsere Terrasse. Wie viele Quadratmeter müssen wir kaufen?",
+    "odd": "Beim Rechteck ist es leicht: Länge mal Breite. Aber diese Form hat sechs schiefe Ecken.",
+    "cut": "Also spannen wir Schnüre von Ecke zu Ecke. Jetzt besteht die Terrasse aus vier Dreiecken.",
+    "half": "Ein Dreieck ist leicht: Seine Fläche ist immer die Hälfte von Grundseite mal Höhe.",
+    "sum": "Wir zählen die vier zusammen und wissen es: 37 Quadratmeter.",
+    "name": "Das heißt Triangulation. Eine Form mit n Ecken gibt n minus 2 Dreiecke.",
+    "legs": "Dreiecke sind besonders: Drei Punkte liegen immer flach. Darum wackelt ein Tisch mit drei Beinen nie.",
+    "use1": "In Spielen und Filmen sind 3D-Dinge Netze aus Dreiecken. Diese Paprika hat 128 davon.",
+    "use2": "Eine Grafikkarte fragt bei jedem Pixel: Liegt er im Dreieck? Dann malt sie ihn an.",
+    "use3": "Eine Karten-App legt Dreiecke über Hügel, damit du siehst, wie steil der Weg ist.",
+    "round": "Etwas Rundes passt nie ganz genau. Mehr Ecken kommen näher heran, machen aber mehr Arbeit.",
+    "recap": "Triangles in einem Satz: Schneid eine schwere Form in einfache Teile, die immer flach sind."
+  },
+  "words": {
+    "length": "Länge",
+    "width": "Breite",
+    "base": "Grundseite",
+    "height": "Höhe",
+    "corners": "Ecken",
+    "triangles": "Dreiecke",
+    "wobbles": "wackelt",
+    "still": "steht still",
+    "inside": "innen",
+    "outside": "außen",
+    "m2": "m²",
+    "steep": "steil",
+    "flat": "flach",
+    "covered": "bedeckt",
+    "work": "Arbeit"
+  }
+}

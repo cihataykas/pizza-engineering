@@ -1,0 +1,43 @@
+{
+  "question": "Uma pizza grande ou duas pequenas?",
+  "code": [
+    "Uma pizza grande contra duas pequenas"
+  ],
+  "chapters": [
+    "Uma grande ou duas pequenas?",
+    "Conte os quadradinhos",
+    "O nome de verdade",
+    "Onde a engenharia usa isso",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "O mesmo preço: uma pizza de 30 centímetros ou duas de 20. Onde tem mais pizza?",
+    "guess": "Duas parece melhor. 20 e 20 são 40, e 40 é mais que 30.",
+    "squares": "Mas a gente come a área toda, não a largura. Então a gente cobre as pizzas com quadradinhos.",
+    "result": "As duas pequenas têm juntas 628 quadradinhos. A grande sozinha tem 707!",
+    "twice": "O dobro da largura é quatro vezes mais, porque ela cresce para o lado e também para baixo.",
+    "name": "Isso se chama scaling (escala). Deixe todos os lados 3 vezes maiores, e a área cresce 3 vezes 3.",
+    "circle": "No círculo, multiplique o raio por ele mesmo. Cabem um pouco mais de 3 desses quadrados: pi.",
+    "use1": "Uma foto com lados duas vezes maiores tem quatro vezes mais pixels e ocupa quatro vezes mais memória.",
+    "use2": "Numa tela bem nítida, há 3 por 3 pixels onde antes havia um. Os ícones precisam de nove vezes mais.",
+    "use3": "Um programa de impressora 3D sabe: um cubo maciço duas vezes maior gasta oito vezes mais plástico.",
+    "crust": "Nem tudo cresce como a área. Se a pizza tem o dobro da largura, a borda só tem o dobro do comprimento.",
+    "recap": "Area e scaling em uma frase: lados 2 vezes maiores, 2 vezes 2 mais coisa dentro."
+  },
+  "words": {
+    "two": "Duas pequenas",
+    "one": "Uma grande",
+    "width": "Largura",
+    "area": "Área",
+    "side": "Lado",
+    "memory": "Memória",
+    "old": "Tela antiga",
+    "new": "Tela nítida",
+    "plastic": "Plástico",
+    "crust": "Borda",
+    "times": "vezes",
+    "radius": "raio",
+    "pixels": "pixels",
+    "more": "Mais?"
+  }
+}

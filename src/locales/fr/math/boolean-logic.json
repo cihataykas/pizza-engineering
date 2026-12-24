@@ -1,0 +1,57 @@
+{
+  "question": "Quelle pizza correspond exactement au souhait ?",
+  "code": [
+    "Des pizzas derrière les portes"
+  ],
+  "chapters": [
+    "Pas celle-là !",
+    "Des portes pour les pizzas",
+    "Son vrai nom",
+    "Là où les développeurs s’en servent",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "« Avec fromage, mais sans champignons ! » Huit pizzas différentes sont prêtes. Lesquelles vont ?",
+    "wrong": "La serveuse en prend une à la hâte : fromage, oui, mais champignons aussi. À moitié juste, c’est quand même faux.",
+    "cheese": "Alors on installe des portes. La première ne s’ouvre qu’aux pizzas avec fromage. Il en reste quatre.",
+    "not": "La deuxième porte retourne la question : pas de champignons ! Deux pizzas passent.",
+    "either": "Le client suivant dit : fromage ou olives. Un des deux suffit, donc six pizzas vont.",
+    "name": "Ça s’appelle la Boolean logic (logique booléenne), d’après George Boole. Chaque réponse est vraie ou fausse.",
+    "three": "AND veut les deux. OR en veut au moins un. NOT retourne la réponse.",
+    "use1": "Une app de magasin filtre comme ça : moins cher que 10 AND NOT épuisé. Il ne reste que deux articles.",
+    "use2": "Une alarme aussi : la porte est ouverte AND la pizzeria est fermée. Là seulement, elle sonne.",
+    "use3": "Et une puce est faite d’une foule de ces portes. Quatre d’entre elles savent déjà additionner 1 et 1.",
+    "talk": "« Thé ou café ? » En parlant, on veut dire l’un des deux. Dans un programme, OR est vrai aussi pour les deux.",
+    "recap": "Boolean logic en une phrase : oui ou non, reliés par AND, OR et NOT."
+  },
+  "words": {
+    "wish": "Fromage, sans\nchampignons !",
+    "other": "Fromage\nou olives !",
+    "cheese": "Fromage",
+    "mushroom": "Champignons",
+    "olive": "Olives",
+    "without": "Sans champi",
+    "all": "Les deux",
+    "any": "Un suffit",
+    "never": "peu importe",
+    "picked": "Prise",
+    "wanted": "Voulue",
+    "yes": "vrai",
+    "no": "faux",
+    "sold": "Épuisé",
+    "cheap": "Moins de 10",
+    "left": "Pas épuisé",
+    "shown": "Affiché",
+    "open": "Ouvert",
+    "closed": "Fermé",
+    "door": "Porte ouverte",
+    "night": "Pizzeria fermée",
+    "ring": "Sonne",
+    "sum": "Somme",
+    "ask": "Thé ou café ?",
+    "tea": "Thé",
+    "coffee": "Café",
+    "talk": "En parlant",
+    "program": "Programme : OR"
+  }
+}

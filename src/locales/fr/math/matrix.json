@@ -1,0 +1,47 @@
+{
+  "question": "Comment tourner tout un panneau d’un seul coup ?",
+  "code": [
+    "Un seul tableau tourne tous les coins"
+  ],
+  "chapters": [
+    "Tourne le panneau",
+    "Un petit tableau",
+    "Son vrai nom",
+    "Là où les développeurs s’en servent",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Notre nouveau panneau pointe à droite. Mais la pizzeria est en haut de la rue, tout droit.",
+    "redo": "On pourrait remesurer les sept coins et les redessiner. Et recommencer pour chaque autre rue.",
+    "rule": "Mais chaque coin suit la même règle. Celui-ci était en (2, 1), et va en (−1, 2).",
+    "table": "La règle tient dans un tableau de quatre nombres. On y fait passer les sept coins.",
+    "other": "Avec d’autres nombres, le même tableau élargit le panneau, ou le retourne comme un miroir.",
+    "name": "Un tel tableau s’appelle une matrix (matrice). Chaque ligne est multipliée par le coin, puis additionnée.",
+    "order": "L’ordre compte. D’abord tourner, puis étirer ne donne pas le même panneau que d’abord étirer, puis tourner.",
+    "use1": "Quand tu tournes une photo sur ton téléphone, une matrice dit où chaque pixel doit aller.",
+    "use2": "Un jeu en 3D fait passer chaque point de son monde par ces tableaux, 60 fois par seconde ou plus.",
+    "use3": "Un modèle d’IA, c’est surtout de grandes matrices que l’on multiplie. Les cartes graphiques font ça très vite.",
+    "shift": "Un tableau de 2 sur 2 ne peut pas décaler le panneau : zéro reste zéro. Alors les programmes ajoutent une ligne et une colonne.",
+    "recap": "Matrix en une phrase : un petit tableau de nombres qui déplace chaque point avec la même règle."
+  },
+  "words": {
+    "corners": "Coins",
+    "again": "Encore ?",
+    "turn": "Tourner",
+    "wide": "Élargir",
+    "flip": "Miroir",
+    "before": "avant",
+    "after": "après",
+    "x": "nouveau x",
+    "y": "nouveau y",
+    "points": "points",
+    "times": "fois par seconde",
+    "first": "d’abord",
+    "then": "puis",
+    "inn": "entrée",
+    "out": "sortie",
+    "zero": "zéro",
+    "gpu": "Carte graphique",
+    "stretch": "Étirer"
+  }
+}

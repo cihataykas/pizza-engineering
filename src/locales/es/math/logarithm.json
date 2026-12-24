@@ -1,0 +1,46 @@
+{
+  "question": "¿En cuántas rondas sale la mejor de un millón de pizzas?",
+  "code": [
+    "Cuenta las rondas"
+  ],
+  "chapters": [
+    "El concurso de pizzas",
+    "La mitad se va a casa",
+    "Su verdadero nombre",
+    "Dónde se usa en ingeniería",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "¡Un concurso con 16 pizzas! Se enfrentan de dos en dos, y solo se queda la mejor.",
+    "ask": "¿Cuántas rondas hacen falta para tener una ganadora? El salón cierra a las diez.",
+    "halve": "Después de cada ronda, la mitad se va a casa. 16, 8, 4, 2 y luego la ganadora: cuatro rondas.",
+    "plus": "Con 32 pizzas es solo una ronda más. ¡El doble de pizzas y un solo paso más!",
+    "million": "1.000 pizzas necesitan 10 rondas. ¿Y un millón de pizzas? Solo 20.",
+    "name": "Esto se llama logarithm (logaritmo). Pregunta: ¿cuántas veces puedo partir a la mitad hasta que quede una?",
+    "write": "Es duplicar, pero al revés. 2⁴ es 16, así que log₂ 16 es 4. El 2 pequeño significa partir a la mitad.",
+    "use1": "En el index de una database, cada paso deja 1 parte de 100. Tres pasos hallan una fila entre un millón.",
+    "use2": "En este gráfico, cada línea es diez veces la de abajo. Así caben juntos lo pequeño y lo enorme.",
+    "use3": "Una app de terremotos también lo usa: uno más en la escala es una sacudida diez veces mayor.",
+    "share": "Solo funciona si cada paso quita la misma parte. ¿Una pizza por ronda? Entonces 16 necesitan 15 rondas.",
+    "recap": "Logarithm en una frase: ¿cuántas veces puedes partirlo a la mitad?"
+  },
+  "words": {
+    "contest": "Concurso de pizzas",
+    "best": "¿La mejor?",
+    "round": "Ronda {n}",
+    "rounds": "Rondas",
+    "pizzas": "Pizzas",
+    "close": "cierra a las 10",
+    "plusOne": "+1 ronda",
+    "step": "Paso {n}",
+    "rows": "Filas",
+    "normal": "Pasos iguales",
+    "log": "Siempre por 10",
+    "day": "Terremoto",
+    "shaking": "Sacudida",
+    "half": "Se va la mitad",
+    "single": "Se va una",
+    "doubling": "duplicar",
+    "halving": "a la mitad"
+  }
+}

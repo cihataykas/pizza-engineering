@@ -1,0 +1,46 @@
+{
+  "question": "Warum passen 13 Pizzen nur in eine lange Reihe?",
+  "code": [
+    "Ist es eine Primzahl? Und welche steckt darin?"
+  ],
+  "chapters": [
+    "Die 13. Pizza",
+    "Hin leicht, zurück schwer",
+    "Der richtige Name",
+    "Wo Entwickler das nutzen",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "12 Pizzen passen in vollen Reihen aufs Blech: 3 mal 4 oder 2 mal 6.",
+    "thirteen": "Jetzt eine mehr. Bei 13 ist immer irgendwo eine Lücke. Nur eine lange Reihe ist voll.",
+    "times": "53 und 61 sind auch solche Zahlen. Malnehmen geht schnell: 3.233.",
+    "safe": "Die Chefin schreibt nur 3.233 auf den Tresor. Er öffnet sich für die zwei Zahlen, aus denen sie gemacht ist.",
+    "back": "Wer sie nicht kennt, muss probieren: 2, 3, 5, 7 … Erst der 16. Versuch passt, und diese Zahl ist klein.",
+    "name": "Eine Zahl wie 13 heißt Prime Number (Primzahl). Nur durch 1 und sich selbst kann man sie teilen.",
+    "build": "Alle anderen Zahlen über 1 sind aus Primzahlen gebaut, jede nur auf eine Art: 12 ist 2 × 2 × 3.",
+    "use1": "Viele Websites beweisen mit RSA, wer sie sind. Im Schlüssel stecken zwei Primzahlen mit je etwa 300 Ziffern.",
+    "use2": "Ältere Buchnummern nutzen die Primzahl 11. Tippst du eine Ziffer falsch, geht die Summe nicht mehr auf.",
+    "use3": "Manche Hash Tables haben eine Primzahl als Zahl der Plätze. So verteilen sich die Dinge, statt sich zu stapeln.",
+    "hard": "Keiner hat bewiesen, dass das schwer bleiben muss. Ein großer Quantencomputer könnte es, also kommen neue Schlösser.",
+    "recap": "Prime Number in einem Satz: Sie macht nie ein volles Blech, nur eine lange Reihe."
+  },
+  "words": {
+    "gaps": "Lücken",
+    "full": "voll",
+    "quick": "schnell",
+    "slow": "langsam",
+    "attempt": "Versuch",
+    "digits": "{n} Ziffern",
+    "secret": "geheim",
+    "open": "öffentlich",
+    "book": "Buchnummer",
+    "typo": "Eine Ziffer falsch",
+    "fits": "passt",
+    "left": "{n} übrig",
+    "places": "{n} Plätze",
+    "used": "{n} belegt",
+    "proof": "Bewiesen?",
+    "quantum": "Quantencomputer",
+    "lock": "Neues Schloss"
+  }
+}

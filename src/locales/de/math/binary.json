@@ -1,0 +1,47 @@
+{
+  "question": "Wie machen zwei Zeichen jede Zahl?",
+  "code": [
+    "Dreizehn in Binary, und drei Rechte in einer Zahl"
+  ],
+  "chapters": [
+    "Welcher Tisch ruft da?",
+    "Fünf Lampen reichen",
+    "Der richtige Name",
+    "Wo Entwickler das nutzen",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "In der Küche ist es laut. Wenn ein Tisch ruft, hört der Koch nicht, welcher es ist.",
+    "many": "Wir könnten für jeden Tisch eine Lampe aufhängen. Aber 31 Tische bräuchten 31 Lampen.",
+    "worth": "Es geht besser. Fünf Lampen, und jede ist eine Zahl wert: 16, 8, 4, 2 und 1.",
+    "thirteen": "Jetzt leuchten 8, 4 und 1. Der Koch zählt die leuchtenden Lampen zusammen: Tisch 13!",
+    "double": "Eine Lampe mehr, und wir können doppelt so viel sagen. Fünf Lampen gehen bis 31, acht bis 255.",
+    "name": "Das heißt Binary (Binärsystem). An schreibt man als 1, aus als 0. So wird aus 13 die 01101.",
+    "bits": "In einem Computer sind winzige Schalter, nur an oder aus. Einer ist ein Bit, acht sind ein Byte.",
+    "use1": "Jeder Punkt auf dem Bildschirm sind drei Bytes: Rot, Grün und Blau. Das ergibt über 16 Millionen Farben.",
+    "use2": "Auch Buchstaben sind Zahlen. Du tippst ein großes A, und der Computer merkt sich 65: 01000001.",
+    "use3": "Und eine Zahl kann viele Ja und Nein merken: darf lesen, darf schreiben, darf nicht löschen.",
+    "full": "Aber die Lampen gehen aus. Bei acht passt 255 plus 1 nicht mehr, und wir sind wieder bei 0.",
+    "recap": "Binary in einem Satz: nur an und aus, und trotzdem jede ganze Zahl, wenn du genug Lampen hast."
+  },
+  "words": {
+    "here": "Hier drüben!",
+    "which": "Welcher Tisch?",
+    "clang": "Klong!",
+    "whirr": "Brumm!",
+    "tables": "Tische",
+    "lamps": "Lampen",
+    "upTo": "Bis",
+    "red": "Rot",
+    "green": "Grün",
+    "blue": "Blau",
+    "colors": "Farben",
+    "read": "Lesen",
+    "write": "Schreiben",
+    "remove": "Löschen",
+    "file": "Speisekarte",
+    "gone": "keine Lampe",
+    "table": "Tisch {n}!",
+    "byte": "1 Byte = 8 Bits"
+  }
+}

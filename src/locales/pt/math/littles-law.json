@@ -1,0 +1,49 @@
+{
+  "question": "Quantas pizzas precisam caber no forno?",
+  "code": [
+    "Little’s law, nas duas direções"
+  ],
+  "chapters": [
+    "De que tamanho deve ser o forno?",
+    "Olhe e conte",
+    "O nome de verdade",
+    "Onde a engenharia usa isso",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "A cada minuto, 2 pizzas entram no forno. Cada uma fica lá dentro por 10 minutos.",
+    "ask": "A gente quer comprar um forno próprio. Quantas pizzas precisam caber ao mesmo tempo?",
+    "fill": "Depois de 1 minuto há 2 lá dentro. Depois de 5 minutos há 10.",
+    "steady": "Depois de 10 minutos saem as primeiras. Daqui em diante, há sempre 20 lá dentro.",
+    "times": "E 20 é simplesmente 2 por minuto, vezes 10 minutos.",
+    "name": "Isso é a Little’s law (lei de Little). John Little a provou em 1961. Vale para fornos, lojas e servidores.",
+    "write": "A gente escreve assim. L é quantas estão dentro, lambda, quantas entram, W, quanto tempo ficam.",
+    "turn": "Dá para virar do avesso. 30 clientes dentro, 1 entra por minuto: cada um fica uns 30 minutos.",
+    "use1": "Um servidor recebe 50 requests por segundo, e cada um leva 0,2 segundo. São 10 ao mesmo tempo.",
+    "use2": "Então ele precisa de umas 10 conexões com o database, e melhor algumas a mais. Com 5, os requests se acumulam.",
+    "use3": "E uma fila que só aumenta conta uma coisa: entra mais do que sai.",
+    "rush": "A lei fala da média num tempo longo. Ela não mostra a correria das 7 da noite.",
+    "recap": "Little’s law em uma frase: quantos entram, vezes quanto tempo cada um fica."
+  },
+  "words": {
+    "perMinute": "{n} por minuto",
+    "perSecond": "{n} por segundo",
+    "minutes": "{n} min",
+    "seconds": "{n} s",
+    "inside": "Dentro",
+    "howMany": "Quantas?",
+    "oven": "Forno",
+    "shop": "Loja",
+    "server": "Servidor",
+    "comes": "entram",
+    "stays": "ficam",
+    "lines": "conexões",
+    "waiting": "Esperando",
+    "in": "entram",
+    "out": "saem",
+    "average": "Média",
+    "queue": "Fila",
+    "time": "tempo",
+    "guests": "clientes"
+  }
+}

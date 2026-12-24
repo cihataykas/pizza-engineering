@@ -1,0 +1,54 @@
+{
+  "question": "Welche Maschine macht den Lärm?",
+  "code": [
+    "Wie viel von einem Ton steckt in der Welle?"
+  ],
+  "chapters": [
+    "Was für ein Lärm!",
+    "Finde die Zutaten",
+    "Der richtige Name",
+    "Wo Entwickler das nutzen",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "In unserer Küche ist es heute laut. Ein Mikrofon malt den Lärm: eine einzige wilde Linie.",
+    "who": "Drei Maschinen laufen gleichzeitig. Welche ist so laut? Die Linie verrät es nicht.",
+    "alone": "Allein macht jede Maschine eine ruhige, gleichmäßige Welle: der Kühlschrank eine langsame, der Wasserkocher eine schnelle.",
+    "sum": "Die wilde Linie ist nur diese drei, in jedem Moment zusammengezählt.",
+    "back": "Es geht auch rückwärts, wie wenn du eine Soße probierst und die Zutaten findest. Der Mixer ist am lautesten!",
+    "name": "Das ist die Fourier Transform (Fourier-Transformation). Eine Welle geht hinein. Heraus kommen ihre Töne und wie stark jeder ist.",
+    "how": "Sie nimmt die Welle mit einem reinen Ton mal. Steckt der Ton darin, bleibt viel übrig. Wenn nicht, hebt sich alles auf.",
+    "use1": "MP3 und JPEG nutzen eine nahe Verwandte. Sie speichern weniger von dem, was wir kaum hören oder sehen.",
+    "use2": "Um eine Aufnahme zu säubern, setzt ein Programm den Balken vom Brummen auf null und zählt den Rest zusammen.",
+    "use3": "WLAN sendet auf vielen Tönen zugleich. Dein Handy trennt sie mit der Fourier Transform wieder.",
+    "when": "Sie sagt, welche Töne da sind, aber nicht wann. Also schneiden Programme den Klang oft erst in Stücke.",
+    "recap": "Fourier Transform in einem Satz: Zerleg eine wilde Welle in reine Wellen."
+  },
+  "words": {
+    "fridge": "Kühlschrank",
+    "mixer": "Mixer",
+    "kettle": "Kocher",
+    "sum": "Summe",
+    "slow": "langsam",
+    "fast": "schnell",
+    "strong": "Wie stark",
+    "tones": "Töne",
+    "loudest": "am lautesten",
+    "time": "Zeit",
+    "hum": "Brummen",
+    "before": "Vorher",
+    "after": "Nachher",
+    "big": "groß",
+    "small": "klein",
+    "sound": "Klang",
+    "picture": "Bild",
+    "which": "Welche?",
+    "left": "übrig",
+    "nothing": "nichts",
+    "whole": "Alles auf einmal",
+    "pieces": "In Stücken",
+    "wave": "Welle",
+    "fits": "passt",
+    "not_": "passt nicht"
+  }
+}

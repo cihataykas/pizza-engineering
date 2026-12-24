@@ -1,0 +1,46 @@
+{
+  "question": "Wie viele Runden finden die beste von einer Million Pizzen?",
+  "code": [
+    "Die Runden zählen"
+  ],
+  "chapters": [
+    "Der Pizza-Wettbewerb",
+    "Die Hälfte geht nach Hause",
+    "Der richtige Name",
+    "Wo Entwickler das nutzen",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Ein Wettbewerb mit 16 Pizzen! Immer zwei treten an, und nur die bessere bleibt.",
+    "ask": "Wie viele Runden brauchen wir bis zum Sieger? Die Halle muss um zehn schließen.",
+    "halve": "Nach jeder Runde geht die Hälfte nach Hause. 16, 8, 4, 2 und dann der Sieger: vier Runden.",
+    "plus": "Bei 32 Pizzen ist es nur eine Runde mehr. Doppelt so viele, und bloß ein Schritt mehr!",
+    "million": "1.000 Pizzen brauchen 10 Runden. Und eine Million Pizzen? Nur 20.",
+    "name": "Das heißt Logarithm (Logarithmus). Er fragt: Wie oft kann ich halbieren, bis eins übrig ist?",
+    "write": "Er ist Verdoppeln, nur umgedreht. 2⁴ ist 16, also ist log₂ 16 gleich 4. Die kleine 2 steht fürs Halbieren.",
+    "use1": "In einem Datenbank-Index behält jeder Schritt 1 Teil von 100. Drei Schritte finden eine Zeile aus einer Million.",
+    "use2": "In diesem Diagramm ist jede Linie zehnmal so viel wie die darunter. So passen Kleines und Riesiges nebeneinander.",
+    "use3": "Eine Erdbeben-App nutzt ihn auch: Eins mehr auf der Skala heißt zehnmal so starkes Wackeln.",
+    "share": "Es klappt nur, wenn jeder Schritt denselben Anteil wegnimmt. Eine Pizza pro Runde? Dann brauchen 16 schon 15 Runden.",
+    "recap": "Logarithm in einem Satz: Wie oft kannst du es halbieren?"
+  },
+  "words": {
+    "contest": "Pizza-Wettbewerb",
+    "best": "Beste Pizza?",
+    "round": "Runde {n}",
+    "rounds": "Runden",
+    "pizzas": "Pizzen",
+    "close": "Schluss um 10",
+    "plusOne": "+1 Runde",
+    "step": "Schritt {n}",
+    "rows": "Zeilen",
+    "normal": "Gleiche Schritte",
+    "log": "Mal 10",
+    "day": "Beben",
+    "shaking": "Wackeln",
+    "half": "Hälfte geht",
+    "single": "Eine geht",
+    "doubling": "verdoppeln",
+    "halving": "halbieren"
+  }
+}

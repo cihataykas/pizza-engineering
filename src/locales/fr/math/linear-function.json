@@ -1,0 +1,43 @@
+{
+  "question": "Combien coûtent sept pizzas ?",
+  "code": [
+    "Un départ, un pas"
+  ],
+  "chapters": [
+    "Combien pour 7 ?",
+    "Un départ et un pas",
+    "Son vrai nom",
+    "Là où les développeurs s’en servent",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Le téléphone sonne. « Combien coûtent 2 pizzas, livrées chez moi ? Et 3 ? Et 7 ? »",
+    "list": "La serveuse regarde la liste des prix, mais 7 n’y est pas. Faut-il écrire tous les nombres ?",
+    "start": "Non, deux nombres suffisent. Le trajet coûte 5, avant même la première pizza. C’est le départ.",
+    "step": "Ensuite, chaque pizza ajoute 10. Toujours le même pas : 15, 25, 35.",
+    "line": "Tous les prix sont donc sur une seule ligne droite. On la suit jusqu’à 7 pizzas, et on lit 75.",
+    "name": "Ça s’appelle une linear function (fonction linéaire). Chaque pas est le même, alors la ligne est droite.",
+    "write": "On l’écrit comme ça : y = ax + b. b est le départ, a est le pas, x est le nombre de pizzas.",
+    "use1": "Une facture de serveur est souvent comme ça : 20 par mois, plus 1 pour 100 utilisateurs. 3 000 utilisateurs coûtent 50.",
+    "use2": "Une barre de progression s’en sert pour deviner : 30 photos sur 120 ont pris 1 minute, il reste donc 3 minutes.",
+    "use3": "Et une app météo change les Celsius en Fahrenheit : pars de 32, et ajoute 1,8 pour chaque degré.",
+    "bend": "Mais à partir de la sixième pizza, chacune ne coûte que 6. La ligne plie, et notre ancien calcul est trop haut.",
+    "recap": "Linear function en une phrase : un départ, puis toujours le même pas, encore et encore."
+  },
+  "words": {
+    "ask": "Et 7 pizzas ?",
+    "prices": "Prix",
+    "pizzas": "Pizzas",
+    "price": "Prix",
+    "start": "Départ",
+    "step": "Pas",
+    "users": "Utilisateurs",
+    "bill": "Facture",
+    "photos": "Photos",
+    "left": "reste {n} min",
+    "done": "{n} min",
+    "guess": "Ancien calcul",
+    "real": "Vrai prix",
+    "each": "6 chacune"
+  }
+}

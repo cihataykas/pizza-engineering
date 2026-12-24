@@ -1,0 +1,52 @@
+{
+  "question": "Wenn du immer die Hälfte nimmst, ist die Pizza je weg?",
+  "code": [
+    "Nah genug an der Wurzel aus 2"
+  ],
+  "chapters": [
+    "Immer die Hälfte",
+    "Zähl zusammen, was weg ist",
+    "Der richtige Name",
+    "Wo Entwickler das nutzen",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Eine Pizza ist noch da. Die Hausregel: Nimm die Hälfte von dem, was da ist, nie alles.",
+    "again": "Der erste Gast isst ein Halb, der zweite ein Viertel, der dritte ein Achtel.",
+    "ask": "Etwas bleibt immer übrig. Wo hört das also auf?",
+    "sum": "Zählen wir zusammen, was gegessen ist: ein Halb, dann drei Viertel, dann sieben Achtel.",
+    "close": "Nach 10 Gästen fehlt nur noch 1 Teil von 1.024. Wir kommen so nah an eine ganze Pizza, wie wir wollen.",
+    "name": "Die Zahl, auf die es zugeht, heißt Limit (Grenzwert). Hier ist das Limit eine ganze Pizza.",
+    "write": "Man schreibt es so: Wenn die Zahl der Gäste, n, ohne Ende wächst, geht die Summe auf 1 zu.",
+    "use1": "Big O fragt, was mit der Arbeit passiert, wenn n riesig wird. Dann ist der kleine Rest egal.",
+    "use2": "Ein Programm sucht die Wurzel aus 2 Schritt für Schritt und hört auf, wenn es nah genug dran ist.",
+    "use3": "Eine Karten-App will dein Tempo in diesem Moment: den Weg, den du fährst, in immer kürzerer Zeit.",
+    "past": "Nicht jede Summe, die langsamer wird, hat ein Limit. Eins plus ein Halb plus ein Drittel und so weiter kommt über jede Zahl.",
+    "recap": "Limit in einem Satz: die Zahl, der du immer näher kommst, auch wenn du nie ankommst."
+  },
+  "words": {
+    "rule": "Nimm die Hälfte!",
+    "eaten": "Gegessen",
+    "whole": "1 Pizza",
+    "missing": "Fehlt",
+    "where": "Wo hört das auf?",
+    "guests": "Gäste",
+    "guest": "n = Gäste",
+    "sum": "bisher gegessen",
+    "limit": "das Limit",
+    "extra": "Rest",
+    "work": "Arbeit",
+    "guess": "Versuch",
+    "stop": "Stopp!",
+    "close": "Nah genug",
+    "time": "Zeit",
+    "way": "Weg",
+    "speed": "Tempo",
+    "now": "jetzt",
+    "hasLimit": "bleibt unter 2",
+    "noLimit": "kein Limit",
+    "passes": "über {n}",
+    "after": "nach {n} Stücken",
+    "side": "Seite"
+  }
+}

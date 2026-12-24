@@ -1,0 +1,49 @@
+{
+  "question": "¿Hacia dónde empuja el viento al dron?",
+  "code": [
+    "Sumar flechas y compararlas"
+  ],
+  "chapters": [
+    "El viento empuja",
+    "Flechas, una tras otra",
+    "Su verdadero nombre",
+    "Dónde se usa en ingeniería",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Nuestro dron de pizzas vuela directo a la casa roja. ¡Pero aterriza junto a otra!",
+    "wind": "El viento lo ha empujado todo el camino. ¿Cómo calculamos a dónde va de verdad?",
+    "arrows": "Dibujamos dos flechas. Una es el vuelo, la otra es el viento. Una flecha más larga es más fuerte.",
+    "add": "Ahora ponemos el viento en la punta del vuelo. Del inicio al final: ese es el camino real.",
+    "aim": "Así que el dron apunta un poco contra el viento. Ahora las dos flechas juntas acaban en la casa.",
+    "name": "Una flecha así se llama vector: una dirección y una longitud. La computadora la guarda como números.",
+    "taste": "Los números pueden ser cualquier cosa: qué tan dulce, qué tan picante. Flechas hacia el mismo lado saben parecido.",
+    "use1": "En un juego, la velocidad es un vector. En cada imagen, el programa la suma al lugar.",
+    "use2": "“También te puede gustar”: tú eres una flecha, cada película es una flecha. La app elige la dirección más cercana.",
+    "use3": "La IA convierte una palabra en una flecha con cientos de números. Perro y cachorro apuntan casi al mismo lado.",
+    "many": "Nadie puede dibujar una flecha con 300 números. Pero sumar y comparar funcionan igual.",
+    "recap": "Vectors en una frase: flechas hechas de números que puedes sumar y comparar."
+  },
+  "words": {
+    "flight": "Vuelo",
+    "wind": "Viento",
+    "real": "Camino real",
+    "right": "a la derecha",
+    "up": "hacia arriba",
+    "sweet": "dulce",
+    "spicy": "picante",
+    "place": "Lugar",
+    "speed": "Velocidad",
+    "you": "Tú",
+    "like": "También te puede gustar",
+    "action": "acción",
+    "funny": "divertida",
+    "dog": "perro",
+    "puppy": "cachorro",
+    "oven": "horno",
+    "alike": "parecido",
+    "numbers": "números",
+    "film": "Película",
+    "goal": "Destino"
+  }
+}
