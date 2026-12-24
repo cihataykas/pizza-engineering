@@ -1,0 +1,46 @@
+{
+  "question": "Comment décrire un virage tout doux ?",
+  "code": [
+    "Le milieu des milieux"
+  ],
+  "chapters": [
+    "Un virage trop sec",
+    "Le milieu des milieux",
+    "Son vrai nom",
+    "Là où les développeurs s’en servent",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Le livreur roule tout droit, puis tourne d’un coup. Dans la boîte, la pizza glisse sur le côté.",
+    "soft": "Un virage doux serait mieux. Mais comment le décrire, pour qu’un robot puisse le prendre aussi ?",
+    "points": "On pose quatre points : un départ, une arrivée, et deux qui tirent le chemin de leur côté.",
+    "middles": "On prend le milieu de chaque ligne, puis les milieux de ces milieux, jusqu’à ce qu’il ne reste qu’un point.",
+    "slide": "Et maintenant, pas seulement au milieu, mais à chaque endroit du chemin. Le dernier point dessine le virage.",
+    "name": "C’est une Bézier curve (courbe de Bézier). Pierre Bézier dessinait des voitures avec ces courbes, chez Renault.",
+    "pull": "Il suffit d’enregistrer quatre points. Tire sur l’un d’eux, et tout le virage suit.",
+    "use1": "Les lettres sur ton écran sont faites de ces courbes. Elles restent donc nettes à toutes les tailles.",
+    "use2": "Beaucoup d’icônes aussi : quelques points au lieu d’une grille de pixels. En plus grand, elles ne sont pas floues.",
+    "use3": "Et le mouvement : avec une courbe pour le temps, une fenêtre part lentement, accélère et s’arrête en douceur.",
+    "circle": "La courbe ne passe pas par les points qui tirent. Et elle ne fait jamais un cercle parfait, juste presque.",
+    "recap": "Bézier curves en une phrase : deux bouts, deux points qui tirent, et un chemin tout lisse entre eux."
+  },
+  "words": {
+    "sharp": "sec",
+    "soft": "doux",
+    "start": "Départ",
+    "end": "Arrivée",
+    "pulls": "tire",
+    "how": "Comment ?",
+    "saved": "À garder",
+    "points": "points",
+    "pixels": "Pixels",
+    "curves": "Courbes",
+    "even": "Régulier",
+    "time": "Temps",
+    "way": "Chemin",
+    "circle": "Cercle",
+    "off": "Écart",
+    "first": "1er",
+    "step": "Milieux"
+  }
+}

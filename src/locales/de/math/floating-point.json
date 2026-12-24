@@ -1,0 +1,53 @@
+{
+  "question": "Warum ist 0,1 plus 0,2 nicht genau 0,3?",
+  "code": [
+    "Fast gleich, und Geld in Cent"
+  ],
+  "chapters": [
+    "Eine kleine 4 am Ende",
+    "Hälften von Hälften",
+    "Der richtige Name",
+    "Wo Entwickler das nutzen",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "0,1 Kilo Käse und 0,2 Kilo Schinken sind 0,3. Aber der Computer zeigt am Ende eine winzige 4!",
+    "broken": "Ist er kaputt? Nein. Eine alte Waage im Keller kann uns zeigen, warum.",
+    "weights": "Diese Waage hat besondere Gewichte: ein Halb, ein Viertel, ein Achtel. Jedes ist halb so schwer wie das davor.",
+    "tenth": "Damit wiegen wir ein Zehntel Kilo ab. Wir legen immer das größte Gewicht dazu, das noch passt.",
+    "never": "Wir kommen immer näher, aber nie ganz hin. Wie bei einem Drittel: 0,333, und die Dreien hören nie auf.",
+    "name": "Das heißt Floating Point (Gleitkomma). Der Computer merkt sich die Ziffern und wo das Komma hingehört.",
+    "room": "Auch seine Ziffern sind Hälften von Hälften, und Platz ist für 53. Also ist 0,1 nur fast 0,1.",
+    "use1": "Ein Spiel bewegt den Ball mit solchen Zahlen, viele Male pro Sekunde. Sie sind schnell und genau genug.",
+    "use2": "Geld muss genau stimmen. Also zählt ein Shop oft ganze Cent: 10 plus 20 ist genau 30.",
+    "use3": "Und ein Test fragt nicht, ob zwei solche Zahlen gleich sind, sondern ob sie fast gleich sind.",
+    "drift": "Der Fehler ist kein Zufall: Dieselbe Rechnung gibt immer denselben. Aber über Tausende kann er wachsen.",
+    "recap": "Floating Point in einem Satz: schnelle Zahlen, die fast genau sind."
+  },
+  "words": {
+    "cheese": "Käse",
+    "ham": "Schinken",
+    "again": "Noch mal",
+    "same": "Immer gleich!",
+    "kilo": "1 Kilo",
+    "sum": "Summe",
+    "goal": "Ziel",
+    "third": "Ein Drittel",
+    "tenth": "Ein Zehntel",
+    "digits": "Ziffern",
+    "point": "Komma",
+    "spot": "nach Ziffer {n}",
+    "full": "Kein Platz mehr",
+    "kept": "Gemerkt als",
+    "place": "Ort des Balls",
+    "dot": "Punkt am Bildschirm",
+    "cents": "Cent",
+    "equal": "Gleich?",
+    "near": "Fast gleich?",
+    "enough": "genau genug",
+    "sums": "{n} Rechnungen",
+    "error": "Fehler",
+    "fast": "schnell",
+    "almost": "fast genau"
+  }
+}

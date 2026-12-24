@@ -1,0 +1,46 @@
+{
+  "question": "Combien de pizzas différentes peut-on faire ?",
+  "code": [
+    "Multiplier les choix"
+  ],
+  "chapters": [
+    "Une photo de chaque pizza",
+    "Les choix se multiplient",
+    "Son vrai nom",
+    "Là où les développeurs s’en servent",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "On a 10 garnitures. Pour chacune, le client dit oui ou non.",
+    "want": "Le patron veut au mur une photo de chaque pizza possible. Ça en fait combien ?",
+    "two": "Avec une garniture, il y a 2 pizzas : avec olives, ou sans.",
+    "double": "Une deuxième garniture en fait 4, une troisième en fait 8. Chacune double le nombre.",
+    "all": "Avec 10 garnitures, il nous faut 1 024 photos. Le mur est plein.",
+    "name": "Compter ce qui est possible sans tout écrire, ça s’appelle combinatorics (combinatoire).",
+    "write": "La première règle : multiplie les choix. Dix fois un 2, ça s’écrit avec un petit 10.",
+    "order": "Dans une file, les choix diminuent : 3 pour la première place, puis 2, puis 1. Ça fait 6 ordres.",
+    "use1": "3 navigateurs, 4 téléphones et 10 langues font 120 cas à tester. Alors les équipes prennent les plus importants.",
+    "use2": "Un mot de passe de 8 lettres minuscules : 209 milliards de possibilités. Avec 12 lettres : 95 millions de milliards.",
+    "use3": "On peut faire 10 arrêts dans 3 628 800 ordres. Alors une app de livraison en cherche un bon, pas tous.",
+    "likely": "Elle compte ce qui est possible, pas ce qui est probable. Beaucoup de gens prennent juste pizza123.",
+    "recap": "Combinatorics en une phrase : multiplie les choix, et regarde comme ça grandit vite."
+  },
+  "words": {
+    "choice": "Oui ou non ?",
+    "howMany": "Combien ?",
+    "photos": "Photos",
+    "toppings": "Garnitures",
+    "times": "10 fois",
+    "places": "place {n}",
+    "orders": "ordres",
+    "browsers": "Navigateurs",
+    "phones": "Téléphones",
+    "languages": "Langues",
+    "cases": "cas",
+    "letters": "{n} lettres",
+    "stops": "arrêts",
+    "good": "assez bon",
+    "possible": "possibles",
+    "chosen": "vraiment pris"
+  }
+}

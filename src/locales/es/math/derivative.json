@@ -1,0 +1,54 @@
+{
+  "question": "¿A qué velocidad va la moto justo ahora?",
+  "code": [
+    "La pendiente, medida en un paso diminuto"
+  ],
+  "chapters": [
+    "¿Qué tan rápido justo ahora?",
+    "Mira más de cerca",
+    "Su verdadero nombre",
+    "Dónde se usa en ingeniería",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "La moto del repartidor va cada vez más rápido. ¿A qué velocidad iba justo en el segundo 3?",
+    "one": "A los 3 segundos había recorrido 9 metros, y a los 4 segundos, 16. Son 7 metros en un segundo.",
+    "but": "Pero durante ese segundo también aceleró. Así que 7 es solo un promedio.",
+    "half": "Tomemos entonces un trozo más corto. Del segundo 3 al 3,5 son 6,5 metros por segundo.",
+    "tiny": "Hasta 3,1 son 6,1, y hasta 3,01 son 6,01. El número se acerca a 6.",
+    "name": "Esto se llama derivative (derivada): qué tan rápido cambia algo en un solo momento.",
+    "slope": "En la curva es la pendiente. Cuanto más de cerca miras, más recta se ve la curva.",
+    "write": "Se escribe así: un trocito de camino, dividido entre un trocito de tiempo.",
+    "use1": "Una alarma puede vigilar la pendiente. ¿Hay pocos errores, pero crecen rápido? Entonces suena antes.",
+    "use2": "Un juego la usa dos veces. La velocidad es la pendiente del lugar. Cuánto aceleras es la pendiente de la velocidad.",
+    "use3": "Al entrenar una IA se calcula una pendiente para cada botón, y se gira cuesta abajo hasta que casi es plano.",
+    "jump": "Los números medidos dan saltos, y los programas los suavizan primero. Y en una esquina no hay una sola pendiente.",
+    "recap": "Derivative en una frase: ¿qué tan rápido está cambiando justo ahora?"
+  },
+  "words": {
+    "seconds": "Segundos",
+    "metres": "Metros",
+    "average": "promedio",
+    "howFast": "¿Qué velocidad?",
+    "piece": "Trozo",
+    "speed": "Velocidad",
+    "slope": "pendiente",
+    "way": "un trocito de camino",
+    "time": "un trocito de tiempo",
+    "here": "velocidad en este momento",
+    "errors": "Errores",
+    "old": "límite viejo",
+    "rings": "¡Ya suena!",
+    "perMinute": "+{n} por minuto",
+    "place": "Lugar",
+    "gas": "Aceleración",
+    "knob": "Botón",
+    "wrong": "Fallos",
+    "measured": "medido",
+    "smooth": "suavizado",
+    "corner": "¿Qué pendiente?",
+    "down": "cuesta abajo",
+    "flat": "casi plano",
+    "closer": "más cerca"
+  }
+}

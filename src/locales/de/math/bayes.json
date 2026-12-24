@@ -1,0 +1,56 @@
+{
+  "question": "Ist die Nachricht vom Gratis-Ofen Spam?",
+  "code": [
+    "Zwei Hinweise, einer nach dem anderen"
+  ],
+  "chapters": [
+    "Gratis-Pizzaofen!",
+    "Zähl die alten Nachrichten",
+    "Der richtige Name",
+    "Wo Entwickler das nutzen",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Eine Nachricht kommt an: „Ein Ofen für dich, gratis!“ Ist das echt oder Spam?",
+    "sure": "Spam liebt das Wort „gratis“. Also will die Chefin die Nachricht gleich wegwerfen.",
+    "but": "Aber auch gute Gäste schreiben „gratis“: Ist die Limo gratis?",
+    "all": "Schauen wir uns 1.000 alte Nachrichten an. 100 waren Spam, 900 waren gut.",
+    "free": "„Gratis“ steht in 60 Spam-Nachrichten und in 45 guten.",
+    "ratio": "Also sagen 105 Nachrichten „gratis“, und 60 davon sind Spam. Das sind 57 %, also lange nicht sicher.",
+    "name": "Das ist Bayes’ theorem (Satz von Bayes). Fang mit dem an, was du wusstest. Dann ändert jeder Hinweis die Zahl.",
+    "write": "Man schreibt es mit P für Wahrscheinlichkeit. Der Strich darin heißt: wenn wir das schon wissen.",
+    "use1": "Ein einfacher Spamfilter macht das Wort für Wort. Jedes Wort schiebt die Zahl nach oben oder unten.",
+    "use2": "Auch eine Bank wägt Hinweise ab: ein neues Land, nachts, ein hoher Preis. Bist das noch du?",
+    "use3": "Sucht eine Uhr nach einer seltenen Krankheit, sind die meisten Alarme falsch. Fast alle sind gesund.",
+    "start": "Eine falsche Startzahl gibt eine falsche Antwort. Und Spammer lernen dazu: Jetzt schreiben sie „gr4tis“.",
+    "recap": "Bayes’ theorem in einem Satz: Fang mit dem an, was du wusstest, und wäge dann jeden Hinweis ab."
+  },
+  "words": {
+    "message": "Ein Ofen für\ndich, gratis!",
+    "lemonade": "Ist die\nLimo gratis?",
+    "word": "gratis",
+    "spam": "Spam",
+    "good": "gut",
+    "spamAsk": "Spam?",
+    "messages": "Nachrichten",
+    "withFree": "mit „gratis“",
+    "knew": "Vorher",
+    "clue": "Hinweis",
+    "given": "wenn",
+    "inbox": "Posteingang",
+    "hello": "hallo",
+    "click": "klick hier",
+    "country": "neues Land",
+    "night": "3 Uhr nachts",
+    "price": "hoher Preis",
+    "you": "Bist du das?",
+    "notYou": "Nicht du?",
+    "alarms": "Alarme",
+    "real": "wirklich krank",
+    "falseOnes": "Fehlalarm",
+    "people": "1.000 Leute",
+    "start": "Start",
+    "trick": "gr4tis",
+    "unknown": "nie gesehen"
+  }
+}

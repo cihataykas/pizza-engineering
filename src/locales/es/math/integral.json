@@ -1,0 +1,56 @@
+{
+  "question": "¿Cuánta agua hay en la olla?",
+  "code": [
+    "Muchos trozos finos, sumados"
+  ],
+  "chapters": [
+    "¿Cuánta hay en la olla?",
+    "Corta el tiempo en trozos",
+    "Su verdadero nombre",
+    "Dónde se usa en ingeniería",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "El chef abre el grifo poco a poco, y poco a poco lo vuelve a cerrar. Tarda 6 minutos.",
+    "ask": "Solo sabemos qué tan rápido corría el agua en cada momento. ¿Cuánta hay ahora en la olla?",
+    "even": "Con 9 litros todo el tiempo, serían 9 por 6. Pero solo corrió así de rápido una vez.",
+    "slices": "Así que cortamos el tiempo en 3 trozos, y en cada uno el agua corre pareja. Eso da 32 litros.",
+    "thin": "Con 6 trozos son 35, con 12 son 35,75. Cuanto más finos los trozos, más cerca de 36.",
+    "name": "Esto es la integral. Con trozos cada vez más finos, encuentra el área bajo la curva.",
+    "write": "Se escribe con una S larga, de suma: cada flujo, por un trocito de tiempo.",
+    "back": "La derivative (derivada) va de cuánto hay a qué tan rápido. La integral hace el camino de vuelta.",
+    "use1": "La velocidad de tu internet sube y baja. Sumada en el tiempo, son los datos que gastaste.",
+    "use2": "Un teléfono suma la corriente que sale de la batería, y así sabe cuánta queda.",
+    "use3": "Un juego suma un trocito de camino, 60 veces por segundo. Así se mueven las cosas.",
+    "drift": "Los errores pequeños también se suman. Un teléfono que solo siente su propio movimiento pronto se equivoca de lugar.",
+    "recap": "Integral en una frase: córtalo en trozos finos y súmalos todos."
+  },
+  "words": {
+    "flow": "Flujo",
+    "minutes": "min",
+    "perMinute": "litros / min",
+    "litres": "litros",
+    "howMuch": "¿Cuánta?",
+    "slices": "Trozos",
+    "much": "Cuánta hay",
+    "fast": "Qué tan rápido",
+    "sum": "suma",
+    "flowNote": "flujo",
+    "tiny": "tiempo diminuto",
+    "whole": "toda el agua",
+    "speed": "Velocidad",
+    "used": "Gastado",
+    "current": "Corriente",
+    "left": "Queda",
+    "pause": "Pausa",
+    "video": "Video",
+    "game": "Juego",
+    "step": "un paso",
+    "pictures": "Imágenes",
+    "way": "Camino",
+    "real": "camino real",
+    "counted": "camino calculado",
+    "off": "Error",
+    "steps": "Pasos"
+  }
+}

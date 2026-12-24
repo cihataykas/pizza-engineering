@@ -1,0 +1,54 @@
+{
+  "question": "Wie schnell ist der Roller genau jetzt?",
+  "code": [
+    "Die Steigung, gemessen über einen winzigen Schritt"
+  ],
+  "chapters": [
+    "Wie schnell genau jetzt?",
+    "Schau näher hin",
+    "Der richtige Name",
+    "Wo Entwickler das nutzen",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Der Roller vom Boten wird immer schneller. Wie schnell war er genau bei Sekunde 3?",
+    "one": "Nach 3 Sekunden war er 9 Meter weit, nach 4 Sekunden 16. Das sind 7 Meter in einer Sekunde.",
+    "but": "Aber auch in dieser Sekunde wurde er schneller. Also ist 7 nur ein Durchschnitt.",
+    "half": "Nehmen wir also ein kürzeres Stück. Von Sekunde 3 bis 3,5 sind es 6,5 Meter pro Sekunde.",
+    "tiny": "Bis 3,1 sind es 6,1, bis 3,01 sind es 6,01. Die Zahl geht auf 6 zu.",
+    "name": "Das heißt Derivative (Ableitung): wie schnell sich etwas in einem Moment ändert.",
+    "slope": "Auf der Kurve ist sie die Steigung. Je näher du hinschaust, desto gerader wird die Kurve.",
+    "write": "Man schreibt sie so: ein winziges Stück Weg, geteilt durch ein winziges Stück Zeit.",
+    "use1": "Ein Alarm kann auf die Steigung achten. Noch wenige Fehler, aber es werden schnell mehr? Dann klingelt er früh.",
+    "use2": "Ein Spiel nutzt sie zweimal. Tempo ist die Steigung vom Ort. Wie stark du Gas gibst, ist die Steigung vom Tempo.",
+    "use3": "Das KI-Training berechnet für jeden Regler eine Steigung und dreht ihn bergab, bis es fast flach ist.",
+    "jump": "Gemessene Zahlen springen, also glätten Programme sie erst. Und an einer scharfen Ecke gibt es nicht die eine Steigung.",
+    "recap": "Derivative in einem Satz: Wie schnell ändert es sich genau jetzt?"
+  },
+  "words": {
+    "seconds": "Sekunden",
+    "metres": "Meter",
+    "average": "Durchschnitt",
+    "howFast": "Wie schnell hier?",
+    "piece": "Stück",
+    "speed": "Tempo",
+    "slope": "Steigung",
+    "way": "ein winziges Stück Weg",
+    "time": "ein winziges Stück Zeit",
+    "here": "Tempo in diesem Moment",
+    "errors": "Fehler",
+    "old": "alte Grenze",
+    "rings": "Klingelt jetzt!",
+    "perMinute": "+{n} pro Minute",
+    "place": "Ort",
+    "gas": "Gas geben",
+    "knob": "Regler",
+    "wrong": "Fehler",
+    "measured": "gemessen",
+    "smooth": "geglättet",
+    "corner": "Welche Steigung?",
+    "down": "bergab",
+    "flat": "fast flach",
+    "closer": "näher"
+  }
+}

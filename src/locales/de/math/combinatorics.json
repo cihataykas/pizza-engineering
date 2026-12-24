@@ -1,0 +1,46 @@
+{
+  "question": "Wie viele verschiedene Pizzen gibt es bei uns?",
+  "code": [
+    "Die Möglichkeiten malnehmen"
+  ],
+  "chapters": [
+    "Ein Foto von jeder Pizza",
+    "Möglichkeiten malnehmen",
+    "Der richtige Name",
+    "Wo Entwickler das nutzen",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Wir haben 10 Beläge. Bei jedem sagt der Gast ja oder nein.",
+    "want": "Die Chefin will ein Foto von jeder möglichen Pizza an der Wand. Wie viele sind das?",
+    "two": "Mit einem Belag gibt es 2 Pizzen: mit Oliven oder ohne.",
+    "double": "Mit einem zweiten Belag sind es 4, mit einem dritten 8. Jeder verdoppelt die Zahl.",
+    "all": "Bei 10 Belägen brauchen wir 1.024 Fotos. Die Wand ist voll.",
+    "name": "Zählen, was möglich ist, ohne alles aufzuschreiben: Das heißt Combinatorics (Kombinatorik).",
+    "write": "Die erste Regel: Nimm die Möglichkeiten mal. Zehnmal die 2 schreibt man mit einer kleinen 10.",
+    "order": "In einer Reihe werden es immer weniger: 3 für den ersten Platz, dann 2, dann 1. Das macht 6 Reihenfolgen.",
+    "use1": "3 Browser, 4 Handys und 10 Sprachen sind 120 Fälle zum Testen. Also nehmen Teams nur die wichtigen.",
+    "use2": "Ein Passwort mit 8 Kleinbuchstaben: 209 Milliarden Möglichkeiten. Mit 12 Buchstaben: 95 Billiarden.",
+    "use3": "10 Stopps kann man in 3.628.800 Reihenfolgen fahren. Also sucht eine Boten-App eine gute, nicht alle.",
+    "likely": "Sie zählt, was möglich ist, nicht, was wahrscheinlich ist. Viele nehmen einfach pizza123.",
+    "recap": "Combinatorics in einem Satz: Nimm die Möglichkeiten mal und sieh, wie schnell es wächst."
+  },
+  "words": {
+    "choice": "Ja oder nein?",
+    "howMany": "Wie viele?",
+    "photos": "Fotos",
+    "toppings": "Beläge",
+    "times": "10-mal",
+    "places": "Platz {n}",
+    "orders": "Folgen",
+    "browsers": "Browser",
+    "phones": "Handys",
+    "languages": "Sprachen",
+    "cases": "Fälle",
+    "letters": "{n} Zeichen",
+    "stops": "Stopps",
+    "good": "gut genug",
+    "possible": "möglich",
+    "chosen": "echt gewählt"
+  }
+}

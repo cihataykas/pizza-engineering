@@ -1,0 +1,54 @@
+{
+  "question": "Os dois fornos podem quebrar no mesmo dia?",
+  "code": [
+    "Dois fornos e dez serviços"
+  ],
+  "chapters": [
+    "O forno quebrou",
+    "Desenhe todos os casos",
+    "O nome de verdade",
+    "Onde a engenharia usa isso",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Nosso forno quebra mais ou menos 1 dia em 100. Nesse dia não tem pizza.",
+    "second": "Vale a pena pagar um segundo forno? Ele também pode quebrar no mesmo dia.",
+    "field": "Para o lado, 100 dias do forno um; para baixo, 100 dias do forno dois. São 10.000 quadradinhos.",
+    "cross": "Uma coluna e uma linha estão vermelhas. Os dois fornos só estão quebrados onde elas se cruzam.",
+    "years": "É 1 quadradinho em 10.000. Um dia sem pizza vem mais ou menos uma vez em 27 anos.",
+    "name": "Isso é probability (probabilidade): um número de 0 a 1. Zero quer dizer nunca, um quer dizer sempre.",
+    "write": "A gente escreve com um P. Para os dois ao mesmo tempo, você multiplica: 0,01 vezes 0,01.",
+    "use1": "Uma nuvem guarda a sua foto em vários discos. Que todos quebrem de uma vez é muito improvável.",
+    "use2": "Uma página precisa de 10 serviços, e cada um funciona 99% do tempo. A página, só uns 90%.",
+    "use3": "As pessoas gostam do botão novo? 6 em 10 pode muito bem ser sorte. 600 em 1.000, quase nunca.",
+    "power": "Só dá para multiplicar se um não tem nada a ver com o outro. Uma única falta de luz desliga os dois fornos.",
+    "recap": "Probability em uma frase: de todos os casos, quantos são os que você procura?"
+  },
+  "words": {
+    "days": "100 dias",
+    "broken": "quebrado",
+    "dayIn": "1 em 100",
+    "one": "Forno 1",
+    "two": "Forno 2",
+    "both": "Os dois",
+    "noPizza": "Sem pizza!",
+    "squares": "quadradinhos",
+    "onlyOne": "só o 1 quebrado",
+    "onlyTwo": "só o 2 quebrado",
+    "bothBroken": "os dois quebrados",
+    "none": "tudo certo",
+    "years": "anos",
+    "never": "nunca",
+    "always": "sempre",
+    "and": "e",
+    "photo": "Foto",
+    "oneIn": "1 em {n}",
+    "chain": "No ar",
+    "easily": "facilmente",
+    "hardly": "quase nunca",
+    "power": "Energia",
+    "mean": "os que procuro",
+    "cases": "todos os casos",
+    "lost": "perdida"
+  }
+}

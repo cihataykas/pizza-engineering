@@ -1,0 +1,49 @@
+{
+  "question": "Pourquoi la machine n’a-t-elle jamais de mauvais jour ?",
+  "code": [
+    "Une qui est pure, et une qui ne l’est pas"
+  ],
+  "chapters": [
+    "Le chef et ses humeurs",
+    "La machine à pâte",
+    "Son vrai nom",
+    "Là où les développeurs s’en servent",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "De la pâte pour 4 pizzas, s’il te plaît ! Lundi, le chef en fait 900 grammes, mardi 1 200.",
+    "plan": "Personne ne peut s’organiser comme ça. Un jour il y a trop peu de pâte, le lendemain trop.",
+    "machine": "La machine à pâte suit une règle : 250 grammes par pizza. 4 entre, 1 000 sort.",
+    "again": "Le matin, la nuit, un mauvais jour : 4 entre, et 1 000 sort. À chaque fois.",
+    "others": "Un autre nombre entre, un autre nombre sort. On peut le connaître avant d’appuyer sur le bouton.",
+    "name": "Ça s’appelle une function (fonction) : une chose entre, une chose sort, et une règle se tient au milieu.",
+    "write": "On l’écrit comme ça : y = f(x). x entre, f est la règle, et y sort.",
+    "use1": "La même entrée donne la même sortie. Un programme peut donc garder la réponse dans un cache et s’éviter le travail.",
+    "use2": "Un test s’en sert aussi : mets 4, et attends 1 000. Si autre chose sort, il passe au rouge.",
+    "use3": "Un filtre photo est une fonction pour un point : une couleur entre, une nouvelle sort. Elle tourne pour chaque point.",
+    "clock": "Dans le code, une fonction peut aussi regarder l’heure et répondre autrement. Sans ces astuces, elle est pure.",
+    "recap": "Function en une phrase : la même entrée, la même sortie."
+  },
+  "words": {
+    "ask": "Pâte pour 4 !",
+    "monday": "Lundi",
+    "tuesday": "Mardi",
+    "need": "Il faut",
+    "short": "trop peu",
+    "much": "trop",
+    "pizzas": "Pizzas",
+    "grams": "Grammes",
+    "in": "Entrée",
+    "rule": "Règle",
+    "out": "Sortie",
+    "first": "1re fois",
+    "second": "2e fois",
+    "test": "Test de pâte",
+    "want": "Attendu",
+    "got": "Obtenu",
+    "before": "Avant",
+    "after": "Après",
+    "morning": "Bonjour, {n}",
+    "hello": "Salut, {n}"
+  }
+}

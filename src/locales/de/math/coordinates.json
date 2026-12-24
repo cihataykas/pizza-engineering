@@ -1,0 +1,48 @@
+{
+  "question": "Welcher Tisch ist der bei der Pflanze?",
+  "code": [
+    "Ist der Knopf unter dem Finger?"
+  ],
+  "chapters": [
+    "Welcher Tisch?",
+    "Zwei Zahlen",
+    "Der richtige Name",
+    "Wo Entwickler das nutzen",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Der neue Kellner hat eine heiße Pizza. „Für den Tisch bei der Pflanze“, sagt die Chefin.",
+    "lost": "Aber es gibt fünf Pflanzen, und vierzehn Tische stehen bei einer. Die Pizza wird kalt.",
+    "count": "Also zählen wir von der Tür aus: 3 nach rechts, dann 2 nach unten. Da steht nur ein Tisch.",
+    "swap": "Die Reihenfolge ist wichtig. 2 nach rechts und 3 nach unten ist ein anderer Tisch mit anderen Gästen.",
+    "zero": "Und alle müssen an derselben Tür anfangen. Von der Küchentür aus landest du woanders.",
+    "name": "Diese zwei Zahlen heißen Coordinates (Koordinaten). Erst x, nach rechts. Dann y, hier nach unten.",
+    "third": "Eine dritte Zahl, z, sagt, wie hoch etwas ist, zum Beispiel die Lampe über dem Tisch.",
+    "use1": "Tippst du aufs Handy, bekommt die App zwei Zahlen. Sie prüft, welcher Knopf an dieser Stelle ist.",
+    "use2": "Ein Bild besteht aus winzigen Quadraten, den Pixeln. Zwei Zahlen sagen, welches welche Farbe bekommt.",
+    "use3": "Eine Karte gibt jedem Ort der Erde zwei Zahlen. Istanbul liegt bei 41 Nord und 29 Ost.",
+    "flip": "Vorsicht: Auf den meisten Bildschirmen wächst y nach unten, in Mathe nach oben. Und die Erde ist eine Kugel.",
+    "recap": "Coordinates in einem Satz: eine Null und zwei Zahlen, und alle finden denselben Ort."
+  },
+  "words": {
+    "near": "bei der Pflanze",
+    "which": "Welcher?",
+    "here": "Hier!",
+    "other": "anderer Tisch",
+    "door": "Tür",
+    "kitchen": "Küche",
+    "start": "Start",
+    "right": "rechts",
+    "down": "runter",
+    "high": "hoch",
+    "finger": "Finger",
+    "button": "Bestellen",
+    "pixel": "Pixel",
+    "north": "Nord",
+    "east": "Ost",
+    "screen": "Bildschirm",
+    "school": "Matheunterricht",
+    "earth": "Erde",
+    "tables": "Tische bei einer Pflanze"
+  }
+}

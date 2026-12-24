@@ -1,0 +1,47 @@
+{
+  "question": "Como dois sinais formam todos os números?",
+  "code": [
+    "O treze em binário, e três permissões num número só"
+  ],
+  "chapters": [
+    "Que mesa está chamando?",
+    "Cinco lâmpadas bastam",
+    "O nome de verdade",
+    "Onde a engenharia usa isso",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "A cozinha é barulhenta. Quando uma mesa chama, o chef não consegue ouvir qual é.",
+    "many": "Dava para pendurar uma lâmpada por mesa. Mas 31 mesas precisariam de 31 lâmpadas.",
+    "worth": "Tem um jeito melhor. Cinco lâmpadas, e cada uma vale um número: 16, 8, 4, 2 e 1.",
+    "thirteen": "Agora a 8, a 4 e a 1 estão acesas. O chef soma as lâmpadas acesas: mesa 13!",
+    "double": "Uma lâmpada a mais, e dá para dizer o dobro. Cinco lâmpadas vão até 31, oito vão até 255.",
+    "name": "Isso se chama binary (binário). Acesa se escreve 1, apagada, 0. Então 13 vira 01101.",
+    "bits": "Dentro do computador há chavinhas minúsculas, só ligadas ou desligadas. Uma é um bit, oito são um byte.",
+    "use1": "Cada ponto da tela são três bytes: vermelho, verde e azul. Isso dá mais de 16 milhões de cores.",
+    "use2": "Letras também são números. Você digita um A maiúsculo, e o computador guarda 65: 01000001.",
+    "use3": "E um número só pode guardar uma fila de sim e não: pode ler, pode escrever, não pode apagar.",
+    "full": "Mas as lâmpadas acabam. Com oito delas, 255 mais 1 não cabe, e a gente volta para o 0.",
+    "recap": "Binary em uma frase: só ligado e desligado, e mesmo assim todo número inteiro, se houver lâmpadas suficientes."
+  },
+  "words": {
+    "here": "Aqui!",
+    "which": "Que mesa?",
+    "clang": "Clang!",
+    "whirr": "Vrrrum!",
+    "tables": "Mesas",
+    "lamps": "Lâmpadas",
+    "upTo": "Até",
+    "red": "Vermelho",
+    "green": "Verde",
+    "blue": "Azul",
+    "colors": "cores",
+    "read": "Ler",
+    "write": "Escrever",
+    "remove": "Apagar",
+    "file": "Arquivo do menu",
+    "gone": "sem lâmpada",
+    "table": "Mesa {n}!",
+    "byte": "1 byte = 8 bits"
+  }
+}

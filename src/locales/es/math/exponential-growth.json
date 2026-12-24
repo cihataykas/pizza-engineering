@@ -1,0 +1,48 @@
+{
+  "question": "¿Cómo se convierte un cliente en mil?",
+  "code": [
+    "Duplicar, y esperar 1, 2, 4, 8 segundos"
+  ],
+  "chapters": [
+    "¿Quién conoce la pizzería?",
+    "Cada uno se lo cuenta a otro",
+    "Su verdadero nombre",
+    "Dónde se usa en ingeniería",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Nuestra pizzería es nueva, y solo la conoce un cliente. ¿Cuántos la conocerán en diez días?",
+    "guess": "El dueño piensa: 2 más cada día. Después de diez días serían 21 personas.",
+    "double": "Pero cada persona que la conoce se lo cuenta cada día a una nueva. 1, 2, 4, 8: ¡el número se duplica!",
+    "ten": "El día diez, 1.024 personas conocen la pizzería. El dueño había pensado en 21.",
+    "twenty": "Y el día veinte serían más de un millón. Empieza pequeño y luego se dispara.",
+    "name": "Esto se llama exponential growth (crecimiento exponencial). Cada paso no suma lo mismo: multiplica por lo mismo.",
+    "write": "Diez duplicaciones se escriben así: 2¹⁰. El 10 pequeño cuenta cuántas veces duplicamos.",
+    "use1": "Un video que todos comparten crece así. Hay que añadir servidores antes de que se dispare.",
+    "use2": "Un programa lo usa para tener paciencia. Si el servidor está ocupado, espera 1, 2, 4 y luego 8 segundos.",
+    "use3": "Y es una advertencia: 10 interruptores en una app dan 1.024 casos para probar, y 30, más de mil millones.",
+    "full": "Pero en nuestro pueblo solo viven 5.000 personas. El día 13 ya lo saben todas, y la curva se aplana.",
+    "recap": "Exponential growth en una frase: por el mismo número, una y otra vez."
+  },
+  "words": {
+    "day": "Día",
+    "days": "Días",
+    "people": "Personas",
+    "knows": "¡Qué buena pizza!",
+    "plus": "2 más al día",
+    "guess": "Cálculo",
+    "real": "Real",
+    "million": "más de 1 millón",
+    "views": "Vistas",
+    "servers": "Servidores",
+    "busy": "ocupado",
+    "done": "listo",
+    "wait": "Espera",
+    "seconds": "{n} s",
+    "switches": "Interruptores",
+    "cases": "Casos",
+    "town": "Pueblo: {n}",
+    "flat": "ya la conocen",
+    "count": "10 veces"
+  }
+}

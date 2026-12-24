@@ -1,0 +1,49 @@
+{
+  "question": "Wie viele Pizzen müssen in den Ofen passen?",
+  "code": [
+    "Little’s law, in beide Richtungen"
+  ],
+  "chapters": [
+    "Wie groß muss der Ofen sein?",
+    "Beobachten und zählen",
+    "Der richtige Name",
+    "Wo Entwickler das nutzen",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Jede Minute fahren 2 Pizzen in den Ofen. Jede bleibt 10 Minuten drin.",
+    "ask": "Wir wollen einen eigenen kaufen. Wie viele Pizzen müssen gleichzeitig hineinpassen?",
+    "fill": "Nach 1 Minute sind 2 drin. Nach 5 Minuten sind es 10.",
+    "steady": "Nach 10 Minuten kommen die ersten heraus. Von jetzt an sind immer 20 drin.",
+    "times": "Und 20 ist einfach 2 pro Minute, mal 10 Minuten.",
+    "name": "Das ist Little’s law (Littles Gesetz). John Little hat es 1961 bewiesen. Es gilt für Öfen, Läden und Server.",
+    "write": "Man schreibt es so. L sagt, wie viele drin sind, Lambda, wie viele kommen, W, wie lange sie bleiben.",
+    "turn": "Du kannst es umdrehen. 30 Gäste sind drin, jede Minute kommt 1: Also bleibt jeder etwa 30 Minuten.",
+    "use1": "Ein Server bekommt 50 Anfragen pro Sekunde, und jede dauert 0,2 Sekunden. Das sind 10 gleichzeitig.",
+    "use2": "Also braucht er etwa 10 Leitungen zur Datenbank, besser ein paar mehr. Bei 5 stauen sich die Anfragen.",
+    "use3": "Und eine Schlange, die nur länger wird, verrät dir: Es kommt mehr herein, als hinausgeht.",
+    "rush": "Das Gesetz spricht vom Durchschnitt über lange Zeit. Den Andrang um 7 Uhr abends zeigt es nicht.",
+    "recap": "Little’s law in einem Satz: wie viele kommen, mal wie lange jeder bleibt."
+  },
+  "words": {
+    "perMinute": "{n} pro Minute",
+    "perSecond": "{n} pro Sekunde",
+    "minutes": "{n} min",
+    "seconds": "{n} s",
+    "inside": "Drin",
+    "howMany": "Wie viele?",
+    "oven": "Ofen",
+    "shop": "Laden",
+    "server": "Server",
+    "comes": "kommen",
+    "stays": "bleiben",
+    "lines": "Leitungen",
+    "waiting": "Warten",
+    "in": "rein",
+    "out": "raus",
+    "average": "Durchschnitt",
+    "queue": "Schlange",
+    "time": "Zeit",
+    "guests": "Gäste"
+  }
+}

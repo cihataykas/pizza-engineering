@@ -1,0 +1,46 @@
+{
+  "question": "Wie weit ist das Haus auf direktem Weg?",
+  "code": [
+    "Berühren sich zwei runde Dinge?"
+  ],
+  "chapters": [
+    "Ist es nah genug?",
+    "Fliesen an jeder Seite",
+    "Der richtige Name",
+    "Wo Entwickler das nutzen",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Wir liefern an jedes Haus bis 5 Blocks weit weg, gerade gemessen, so wie ein Vogel fliegt.",
+    "house": "Dieses Haus ist 3 Blocks nach rechts und 4 Blocks nach oben. Auf der Straße sind das 7 Blocks.",
+    "straight": "Aber wie weit ist es geradeaus? Wir können ja nicht durch alle Häuser hindurch messen.",
+    "tiles": "Also legen wir quadratische Fliesen. Die Seite mit 3 bekommt 3 mal 3, das sind 9. Die Seite mit 4 bekommt 16.",
+    "sum": "Jetzt schieben wir alle 25 an die lange Seite. Sie bilden ein Quadrat aus 5 mal 5. Also ist der Weg 5!",
+    "name": "Das ist das Pythagorean theorem (Satz des Pythagoras): a Quadrat plus b Quadrat ist c Quadrat.",
+    "root": "Welche Zahl mal sich selbst ist 25? Die 5. Diese Frage heißt Quadratwurzel.",
+    "use1": "Eine Karten-App vergleicht Läden so: Aus den zwei Schritten bekommt sie den geraden Weg zu jedem.",
+    "use2": "In einem Spiel berühren sich zwei runde Dinge, wenn sie näher sind als beide Radien zusammen.",
+    "use3": "Es klappt auch mit drei Zahlen oder mehr. So findet eine Musik-App das Lied, das am ähnlichsten ist.",
+    "limits": "Es braucht einen rechten Winkel und flachen Boden. Für weite Wege auf der runden Erde nehmen Karten eine andere Formel.",
+    "recap": "Pythagorean theorem in einem Satz: Zwei Schritte im rechten Winkel verraten dir den geraden Weg."
+  },
+  "words": {
+    "blocks": "Blocks",
+    "street": "Per Straße",
+    "straight": "Gerade",
+    "limit": "bis 5",
+    "closest": "am nächsten",
+    "gap": "Abstand",
+    "radii": "Beide Radien",
+    "touch": "Berührt!",
+    "no": "Kein Kontakt",
+    "fast": "schnell",
+    "loud": "laut",
+    "happy": "fröhlich",
+    "song": "Lied",
+    "alike": "am ähnlichsten",
+    "angle": "Kein rechter Winkel",
+    "earth": "Runde Erde",
+    "times": "mal sich selbst"
+  }
+}

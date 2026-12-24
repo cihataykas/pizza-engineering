@@ -1,0 +1,53 @@
+{
+  "question": "Pourquoi 0,1 plus 0,2 ne fait pas exactement 0,3 ?",
+  "code": [
+    "Presque égal, et l’argent en centimes"
+  ],
+  "chapters": [
+    "Un petit 4 à la fin",
+    "Des moitiés de moitiés",
+    "Son vrai nom",
+    "Là où les développeurs s’en servent",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "0,1 kilo de fromage et 0,2 kilo de jambon font 0,3. Mais l’ordinateur affiche un minuscule 4 à la fin !",
+    "broken": "Il est cassé ? Non. Une vieille balance à la cave peut nous montrer pourquoi.",
+    "weights": "Cette balance a des poids spéciaux : un demi, un quart, un huitième. Chacun est la moitié du précédent.",
+    "tenth": "On pèse un dixième de kilo avec. On ajoute toujours le plus gros poids qui rentre encore.",
+    "never": "On s’approche de plus en plus, mais on n’y arrive jamais. Comme un tiers : 0,333, et les 3 ne finissent jamais.",
+    "name": "Ça s’appelle le floating point (virgule flottante). L’ordinateur garde les chiffres, et la place de la virgule.",
+    "room": "Ses chiffres aussi sont des moitiés de moitiés, et il y a de la place pour 53. Donc 0,1 n’est que presque 0,1.",
+    "use1": "Un jeu déplace la balle avec ces nombres, plein de fois par seconde. Ils sont rapides, et assez précis.",
+    "use2": "L’argent doit tomber juste. Alors un magasin compte souvent en centimes entiers : 10 plus 20 font exactement 30.",
+    "use3": "Et un test ne demande pas si deux de ces nombres sont égaux, mais s’ils sont presque égaux.",
+    "drift": "L’erreur n’est pas un hasard : le même calcul donne toujours la même. Mais sur des milliers, elle peut grandir.",
+    "recap": "Floating point en une phrase : des nombres rapides, presque exacts."
+  },
+  "words": {
+    "cheese": "Fromage",
+    "ham": "Jambon",
+    "again": "Encore",
+    "same": "Toujours pareil !",
+    "kilo": "1 kilo",
+    "sum": "Ensemble",
+    "goal": "But",
+    "third": "Un tiers",
+    "tenth": "Un dixième",
+    "digits": "Chiffres",
+    "point": "Virgule",
+    "spot": "après chiffre {n}",
+    "full": "Plus de place",
+    "kept": "Gardé",
+    "place": "Place de la balle",
+    "dot": "Point à l’écran",
+    "cents": "centimes",
+    "equal": "Égal ?",
+    "near": "Presque égal ?",
+    "enough": "assez précis",
+    "sums": "{n} calculs",
+    "error": "Erreur",
+    "fast": "rapide",
+    "almost": "presque exact"
+  }
+}

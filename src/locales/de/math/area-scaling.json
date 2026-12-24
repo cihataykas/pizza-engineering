@@ -1,0 +1,43 @@
+{
+  "question": "Eine große Pizza oder zwei kleine?",
+  "code": [
+    "Eine große Pizza gegen zwei kleine"
+  ],
+  "chapters": [
+    "Eine große oder zwei kleine?",
+    "Zähl die Quadrate",
+    "Der richtige Name",
+    "Wo Entwickler das nutzen",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Gleicher Preis: eine Pizza mit 30 Zentimetern oder zwei mit 20. Wo bekommst du mehr Pizza?",
+    "guess": "Zwei klingt besser. 20 und 20 sind 40, und 40 ist mehr als 30.",
+    "squares": "Aber wir essen die ganze Fläche, nicht die Breite. Also legen wir kleine Quadrate auf die Pizzen.",
+    "result": "Die zwei kleinen haben zusammen 628 Quadrate. Die große allein hat 707!",
+    "twice": "Doppelt so breit ist viermal so viel, denn die Pizza wächst zur Seite und auch nach unten.",
+    "name": "Das heißt Scaling (Skalierung). Mach alle Längen 3-mal so lang, und die Fläche wächst 3 mal 3.",
+    "circle": "Beim Kreis nimmst du den Radius mal sich selbst. Etwas mehr als 3 solche Quadrate füllen ihn: Pi.",
+    "use1": "Ein Foto mit doppelt so langen Seiten hat viermal so viele Pixel und braucht viermal so viel Speicher.",
+    "use2": "Auf einem scharfen Handybildschirm sitzen 3 mal 3 Pixel, wo früher einer war. Icons brauchen neunmal so viele.",
+    "use3": "Ein Programm für 3D-Drucker weiß: Ein voller Würfel, doppelt so groß, braucht achtmal so viel Plastik.",
+    "crust": "Nicht alles wächst wie die Fläche. Ist eine Pizza doppelt so breit, ist der Rand nur doppelt so lang.",
+    "recap": "Area und Scaling in einem Satz: Seiten 2-mal so lang, innen 2 mal 2 so viel."
+  },
+  "words": {
+    "two": "Zwei kleine",
+    "one": "Eine große",
+    "width": "Breite",
+    "area": "Fläche",
+    "side": "Seite",
+    "memory": "Speicher",
+    "old": "Alter Bildschirm",
+    "new": "Scharfer Bildschirm",
+    "plastic": "Plastik",
+    "crust": "Rand",
+    "times": "mal",
+    "radius": "Radius",
+    "pixels": "Pixel",
+    "more": "Mehr?"
+  }
+}

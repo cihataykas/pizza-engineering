@@ -1,0 +1,48 @@
+{
+  "question": "Wie wird aus einem Gast ein Tausend?",
+  "code": [
+    "Verdoppeln, und 1, 2, 4, 8 Sekunden warten"
+  ],
+  "chapters": [
+    "Wer kennt unseren Laden?",
+    "Jeder sagt es einem Freund",
+    "Der richtige Name",
+    "Wo Entwickler das nutzen",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Unser Laden ist neu, und nur ein Gast kennt ihn. Wie viele kennen ihn in zehn Tagen?",
+    "guess": "Die Chefin denkt: jeden Tag 2 mehr. Nach zehn Tagen wären das 21 Leute.",
+    "double": "Aber jeder, der ihn kennt, erzählt es jeden Tag einem neuen Menschen. 1, 2, 4, 8: Die Zahl verdoppelt sich!",
+    "ten": "An Tag zehn kennen 1.024 Leute den Laden. Die Chefin hatte an 21 gedacht.",
+    "twenty": "Und an Tag zwanzig wären es mehr als eine Million. Es fängt klein an, und dann schießt es hoch.",
+    "name": "Das heißt Exponential Growth (exponentielles Wachstum). Jeder Schritt zählt nicht gleich viel dazu, er nimmt mit derselben Zahl mal.",
+    "write": "Zehnmal verdoppeln schreibt man so: 2¹⁰. Die kleine 10 zählt, wie oft wir verdoppeln.",
+    "use1": "Ein Video, das alle teilen, wächst so. Das Team muss Server dazustellen, bevor es hochschießt.",
+    "use2": "Ein Programm nutzt es, um Geduld zu haben. Ist der Server besetzt, wartet es 1, 2, 4, dann 8 Sekunden.",
+    "use3": "Und es ist eine Warnung: 10 Schalter in einer App sind 1.024 Fälle zum Testen, 30 sind über eine Milliarde.",
+    "full": "Aber in unserer Stadt wohnen nur 5.000 Leute. An Tag 13 wissen es alle, und die Kurve wird flach.",
+    "recap": "Exponential Growth in einem Satz: mal dieselbe Zahl, immer und immer wieder."
+  },
+  "words": {
+    "day": "Tag",
+    "days": "Tage",
+    "people": "Leute",
+    "knows": "Gute Pizza!",
+    "plus": "2 mehr am Tag",
+    "guess": "Tipp",
+    "real": "Echt",
+    "million": "über 1 Million",
+    "views": "Aufrufe",
+    "servers": "Server",
+    "busy": "besetzt",
+    "done": "fertig",
+    "wait": "Warten",
+    "seconds": "{n} s",
+    "switches": "Schalter",
+    "cases": "Fälle",
+    "town": "Stadt: {n}",
+    "flat": "alle wissen es",
+    "count": "10-mal"
+  }
+}

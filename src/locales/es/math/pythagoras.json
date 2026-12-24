@@ -1,0 +1,46 @@
+{
+  "question": "¿A qué distancia está la casa en línea recta?",
+  "code": [
+    "¿Se tocan dos cosas redondas?"
+  ],
+  "chapters": [
+    "¿Está bastante cerca?",
+    "Baldosas en cada lado",
+    "Su verdadero nombre",
+    "Dónde se usa en ingeniería",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Llevamos pizza a todas las casas hasta a 5 cuadras, medidas en línea recta, como vuela un pájaro.",
+    "house": "Esta casa está 3 cuadras a la derecha y 4 hacia arriba. Por la calle son 7 cuadras.",
+    "straight": "Pero ¿cuánto hay en línea recta? No podemos medir a través de todas las casas.",
+    "tiles": "Así que ponemos baldosas cuadradas. El lado de 3 recibe 3 por 3, que son 9. El lado de 4 recibe 16.",
+    "sum": "Ahora pasamos las 25 al lado largo. Forman un cuadrado de 5 por 5. ¡Así que el camino es 5!",
+    "name": "Esto es el Pythagorean theorem (teorema de Pitágoras): a al cuadrado más b al cuadrado es c al cuadrado.",
+    "root": "¿Qué número por sí mismo da 25? El 5. Esa pregunta se llama raíz cuadrada.",
+    "use1": "Una app de mapas compara tiendas así: con los dos pasos, saca el camino recto a cada una.",
+    "use2": "En un juego, dos cosas redondas se tocan cuando están más cerca que sus dos radios juntos.",
+    "use3": "Funciona con tres números o más. Así, una app de música encuentra la canción más parecida.",
+    "limits": "Necesita un ángulo recto y un suelo plano. Para ir lejos por la Tierra redonda, los mapas usan otra fórmula.",
+    "recap": "Pythagorean theorem en una frase: dos pasos en ángulo recto te dicen el camino recto."
+  },
+  "words": {
+    "blocks": "cuadras",
+    "street": "Por la calle",
+    "straight": "En línea recta",
+    "limit": "hasta 5",
+    "closest": "más cerca",
+    "gap": "Distancia",
+    "radii": "Los dos radios",
+    "touch": "¡Se tocan!",
+    "no": "No se tocan",
+    "fast": "rápida",
+    "loud": "fuerte",
+    "happy": "alegre",
+    "song": "Canción",
+    "alike": "la más parecida",
+    "angle": "Sin ángulo recto",
+    "earth": "Tierra redonda",
+    "times": "por sí mismo"
+  }
+}

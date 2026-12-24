@@ -1,0 +1,41 @@
+{
+  "question": "Où est l’olive quand la pizza tourne ?",
+  "code": [
+    "Huit points dans un cercle de chargement"
+  ],
+  "chapters": [
+    "Suis l’olive",
+    "Sur le côté et vers le haut",
+    "Son vrai nom",
+    "Là où les développeurs s’en servent",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "La pizza dans notre vitrine tourne. Une petite lampe doit toujours éclairer cette olive-là.",
+    "rails": "La lampe est accrochée à deux rails. Elle ne peut aller que sur le côté, et de haut en bas. Où va-t-elle, là ?",
+    "two": "On sait de combien la pizza a tourné. Il nous faut deux nombres : combien sur le côté, et à quelle hauteur.",
+    "wave": "On note la hauteur à chaque instant du tour. Et regarde : une vague apparaît.",
+    "name": "La hauteur s’appelle le sine (sinus), le chemin sur le côté est le cosine (cosinus) : sin et cos en court.",
+    "half": "Tu donnes un angle et tu reçois un nombre. À 30 degrés, le sinus vaut un demi : la moitié de la hauteur du bord.",
+    "use1": "Les points d’un cercle de chargement : chacun a son angle, et le sinus et le cosinus donnent sa place.",
+    "use2": "Dans un jeu, une chose s’envole à 40 degrés. Le cosinus dit sa vitesse sur le côté, le sinus sa vitesse vers le haut.",
+    "use3": "Un son pur est une onde en sinus. Un programme la calcule, souvent avec 48 000 nombres par seconde.",
+    "radians": "Attention : pour la plupart des programmes, un tour complet n’est pas 360, mais deux fois pi, environ 6,28.",
+    "recap": "Sine et cosine en une phrase : ils changent un angle en hauteur et en distance sur le côté."
+  },
+  "words": {
+    "side": "sur le côté",
+    "high": "hauteur",
+    "angle": "Angle",
+    "loading": "Chargement",
+    "sideways": "sur le côté",
+    "up": "en haut",
+    "speed": "Vitesse",
+    "turn": "Tour complet",
+    "most": "Les programmes",
+    "people": "Les gens",
+    "second": "1 seconde",
+    "radius": "fois le rayon",
+    "where": "Où ça ?"
+  }
+}

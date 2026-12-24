@@ -1,0 +1,48 @@
+{
+  "question": "Haben zwei Gäste am selben Tag Geburtstag?",
+  "code": [
+    "Wie wahrscheinlich ist ein Doppel?"
+  ],
+  "chapters": [
+    "Ein Kuchen, zwei Kerzen",
+    "Zähl die Paare",
+    "Der richtige Name",
+    "Wo Entwickler das nutzen",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Im Laden sind 23 Gäste. Haben zwei von ihnen am selben Tag Geburtstag?",
+    "guess": "Ein Jahr hat 365 Tage, und es sind nur 23 Gäste. Der Kellner sagt: bestimmt nicht.",
+    "truth": "Aber es ist etwas wahrscheinlicher als das Gegenteil. Die Chance ist 50,7 %.",
+    "pairs": "Wir dürfen nicht Gäste zählen, sondern Paare. 3 Gäste sind 3 Paare, 5 Gäste schon 10.",
+    "all": "23 Gäste sind 253 Paare. Und jedes Paar kann denselben Tag haben.",
+    "name": "Das ist das Birthday Paradox (Geburtstagsparadoxon). Daran ist nichts falsch, es überrascht uns nur.",
+    "write": "Du rechnest aus, wie wahrscheinlich lauter verschiedene Tage sind. Was bis 1 fehlt, ist die Antwort.",
+    "fifty": "Und es steigt schnell. Bei 50 Gästen sind es schon 97 %.",
+    "use1": "Zufällige Bestellcodes mit 4 Ziffern: Das sind 10.000 Codes. Bei 119 Bestellungen ist ein Doppel wahrscheinlich.",
+    "use2": "Darum machen Apps zufällige IDs sehr lang. Selbst bei einer Milliarde davon ist ein Doppel fast unmöglich.",
+    "use3": "In einer Hash Map landen bald zwei Namen auf demselben Platz. Darauf muss sie vorbereitet sein.",
+    "yours": "Es geht um irgendwelche zwei Gäste. Dass einer der 22 anderen an deinem Tag feiert: nur etwa 6 %.",
+    "recap": "Birthday Paradox in einem Satz: wenige Gäste, aber viele Paare."
+  },
+  "words": {
+    "guests": "Gäste",
+    "days": "Tage",
+    "same": "Selber Tag?",
+    "no": "Bestimmt nicht!",
+    "double": "selber Tag",
+    "different": "alle verschieden",
+    "pairs": "Paare",
+    "feels": "Gefühlt",
+    "is": "Wirklich",
+    "orders": "Bestellungen",
+    "chance": "Doppel?",
+    "codes": "10.000 Codes",
+    "names": "Namen",
+    "you": "Du",
+    "any": "egal welche zwei",
+    "yours": "dein Tag",
+    "possible": "mögliche IDs",
+    "billion": "1 Milliarde IDs"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "question": "Qual máquina faz o barulho?",
+  "code": [
+    "Quanto de um tom existe na onda?"
+  ],
+  "chapters": [
+    "Que barulho!",
+    "Ache os ingredientes",
+    "O nome de verdade",
+    "Onde a engenharia usa isso",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Nossa cozinha está barulhenta hoje. Um microfone desenha o barulho: uma linha maluca.",
+    "who": "Três máquinas funcionam ao mesmo tempo. Qual delas é tão alta? A linha não conta.",
+    "alone": "Sozinha, cada máquina faz uma onda calma e regular: a geladeira, uma lenta, a chaleira, uma rápida.",
+    "sum": "A linha maluca é só a soma das três em cada momento.",
+    "back": "Também funciona ao contrário, como provar um molho e achar os ingredientes. A batedeira é a mais alta!",
+    "name": "Isso é a Fourier transform (transformada de Fourier). Entra uma onda. Saem os tons dela e a força de cada um.",
+    "how": "Ela multiplica a onda por um tom puro. Se esse tom está dentro, sobra muito. Se não, tudo se cancela.",
+    "use1": "MP3 e JPEG usam uma parente próxima dela. Guardam menos do que a gente quase não ouve ou vê.",
+    "use2": "Para limpar uma gravação, um programa põe a barra do zumbido em zero e soma o resto.",
+    "use3": "O Wi-Fi envia em muitos tons ao mesmo tempo. O seu celular usa a Fourier transform para separar todos.",
+    "when": "Ela diz quais tons existem, mas não quando. Por isso os programas costumam cortar o som em pedaços antes.",
+    "recap": "Fourier transform em uma frase: separar uma onda maluca em ondas limpas."
+  },
+  "words": {
+    "fridge": "Geladeira",
+    "mixer": "Batedeira",
+    "kettle": "Chaleira",
+    "sum": "Soma",
+    "slow": "lenta",
+    "fast": "rápida",
+    "strong": "Força",
+    "tones": "Tons",
+    "loudest": "a mais alta",
+    "time": "Tempo",
+    "hum": "Zumbido",
+    "before": "Antes",
+    "after": "Depois",
+    "big": "grande",
+    "small": "pequeno",
+    "sound": "Som",
+    "picture": "Imagem",
+    "which": "Qual delas?",
+    "left": "sobra",
+    "nothing": "nada",
+    "whole": "Tudo de uma vez",
+    "pieces": "Em pedaços",
+    "wave": "Onda",
+    "fits": "combina",
+    "not_": "não combina"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "question": "Por que 0,1 mais 0,2 não é exatamente 0,3?",
+  "code": [
+    "Quase iguais, e dinheiro em centavos"
+  ],
+  "chapters": [
+    "Um pequeno 4 no final",
+    "Metades de metades",
+    "O nome de verdade",
+    "Onde a engenharia usa isso",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "0,1 quilo de queijo e 0,2 quilo de presunto dão 0,3. Mas o computador mostra um 4 minúsculo no final!",
+    "broken": "Ele está quebrado? Não. Uma balança velha do porão mostra o porquê.",
+    "weights": "Esta balança tem pesos especiais: um meio, um quarto, um oitavo. Cada um é a metade do anterior.",
+    "tenth": "Com eles a gente pesa um décimo de quilo. Sempre põe o maior peso que ainda cabe.",
+    "never": "A gente chega cada vez mais perto, mas nunca lá. Como um terço: 0,333, e os 3 não acabam nunca.",
+    "name": "Isso se chama floating point (ponto flutuante). O computador guarda os dígitos e o lugar da vírgula.",
+    "room": "Os dígitos dele também são metades de metades, e só cabem 53. Então 0,1 é só quase 0,1.",
+    "use1": "Um jogo move a bola com números assim, muitas vezes por segundo. São rápidos e chegam perto o bastante.",
+    "use2": "Dinheiro tem que ser exato. Por isso muitas lojas contam centavos inteiros: 10 mais 20 são exatamente 30.",
+    "use3": "E um teste não pergunta se dois números desses são iguais, e sim se são quase iguais.",
+    "drift": "O erro não é acaso: a mesma soma sempre dá o mesmo erro. Mas em milhares de somas ele pode crescer.",
+    "recap": "Floating point em uma frase: números rápidos que são quase exatos."
+  },
+  "words": {
+    "cheese": "Queijo",
+    "ham": "Presunto",
+    "again": "De novo",
+    "same": "Sempre igual!",
+    "kilo": "1 quilo",
+    "sum": "Total",
+    "goal": "Meta",
+    "third": "Um terço",
+    "tenth": "Um décimo",
+    "digits": "Dígitos",
+    "point": "Vírgula",
+    "spot": "após o dígito {n}",
+    "full": "Não cabe mais",
+    "kept": "Guardado",
+    "place": "Lugar da bola",
+    "dot": "Ponto na tela",
+    "cents": "centavos",
+    "equal": "Iguais?",
+    "near": "Quase iguais?",
+    "enough": "perto o bastante",
+    "sums": "{n} somas",
+    "error": "Erro",
+    "fast": "rápidos",
+    "almost": "quase exatos"
+  }
+}

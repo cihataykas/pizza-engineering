@@ -1,0 +1,49 @@
+{
+  "question": "Para onde o vento empurra o drone?",
+  "code": [
+    "Somar setas e comparar setas"
+  ],
+  "chapters": [
+    "O vento empurra",
+    "Setas, uma atrás da outra",
+    "O nome de verdade",
+    "Onde a engenharia usa isso",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Nosso drone de pizza voa direto para a casa vermelha. Mas pousa ao lado de outra!",
+    "wind": "O vento foi empurrando o drone o caminho todo. Como calcular para onde ele vai de verdade?",
+    "arrows": "A gente desenha duas setas. Uma é o voo, a outra é o vento. Uma seta mais comprida é mais forte.",
+    "add": "Agora a gente põe o vento na ponta do voo. Do início ao fim: esse é o caminho real.",
+    "aim": "Então o drone mira um pouco contra o vento. Agora as duas setas juntas terminam na casa.",
+    "name": "Uma seta assim se chama vector (vetor): uma direção e um comprimento. O computador a guarda como números.",
+    "taste": "Os números podem ser qualquer coisa: o quanto é doce, o quanto é picante. Setas para o mesmo lado têm gosto parecido.",
+    "use1": "Num jogo, a velocidade é um vetor. Em cada imagem, o programa soma a velocidade ao lugar.",
+    "use2": "“Você também pode gostar”: você é uma seta, cada filme é uma seta. O app escolhe a direção mais próxima.",
+    "use3": "A IA transforma uma palavra numa seta com centenas de números. Cachorro e filhote apontam quase para o mesmo lado.",
+    "many": "Ninguém consegue desenhar uma seta com 300 números. Mas somar e comparar funcionam do mesmo jeito.",
+    "recap": "Vectors em uma frase: setas feitas de números que você pode somar e comparar."
+  },
+  "words": {
+    "flight": "Voo",
+    "wind": "Vento",
+    "real": "Caminho real",
+    "right": "para a direita",
+    "up": "para cima",
+    "sweet": "doce",
+    "spicy": "picante",
+    "place": "Lugar",
+    "speed": "Velocidade",
+    "you": "Você",
+    "like": "Você também pode gostar",
+    "action": "ação",
+    "funny": "engraçado",
+    "dog": "cachorro",
+    "puppy": "filhote",
+    "oven": "forno",
+    "alike": "parecido",
+    "numbers": "números",
+    "film": "Filme",
+    "goal": "Destino"
+  }
+}

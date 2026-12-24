@@ -1,0 +1,54 @@
+{
+  "question": "Les deux fours peuvent-ils tomber en panne le même jour ?",
+  "code": [
+    "Deux fours et dix services"
+  ],
+  "chapters": [
+    "Le four est en panne",
+    "Dessine chaque cas",
+    "Son vrai nom",
+    "Là où les développeurs s’en servent",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Notre four tombe en panne environ 1 jour sur 100. Ce jour-là, pas de pizza.",
+    "second": "Un deuxième four vaut-il son prix ? Il peut tomber en panne le même jour.",
+    "field": "En largeur, 100 jours du four un, en hauteur, 100 jours du four deux. Ça fait 10 000 cases.",
+    "cross": "Une colonne et une ligne sont rouges. Les deux fours sont en panne seulement là où elles se croisent.",
+    "years": "C’est 1 case sur 10 000. Un jour sans pizza arrive environ une fois en 27 ans.",
+    "name": "C’est la probability (probabilité) : un nombre de 0 à 1. Zéro veut dire jamais, un veut dire toujours.",
+    "write": "On l’écrit avec un P. Pour les deux en même temps, on multiplie : 0,01 fois 0,01.",
+    "use1": "Un cloud garde ta photo sur plusieurs disques. Que tous tombent en panne à la fois est très peu probable.",
+    "use2": "Une page a besoin de 10 services, et chacun marche 99 % du temps. La page ne marche qu’environ 90 % du temps.",
+    "use3": "Les gens aiment-ils le nouveau bouton ? 6 sur 10, ça peut être la chance. 600 sur 1 000, presque jamais.",
+    "power": "On ne peut multiplier que si l’un n’a rien à voir avec l’autre. Une coupure de courant arrête les deux fours.",
+    "recap": "Probability en une phrase : parmi tous les cas, combien sont ceux dont tu parles ?"
+  },
+  "words": {
+    "days": "100 jours",
+    "broken": "en panne",
+    "dayIn": "1 sur 100",
+    "one": "Four 1",
+    "two": "Four 2",
+    "both": "Les deux",
+    "noPizza": "Pas de pizza !",
+    "squares": "cases",
+    "onlyOne": "1 seul en panne",
+    "onlyTwo": "2 seul en panne",
+    "bothBroken": "les deux en panne",
+    "none": "tout va bien",
+    "years": "ans",
+    "never": "jamais",
+    "always": "toujours",
+    "and": "et",
+    "photo": "Photo",
+    "oneIn": "1 sur {n}",
+    "chain": "Page marche",
+    "easily": "facile",
+    "hardly": "presque jamais",
+    "power": "Courant",
+    "mean": "mes cas",
+    "cases": "tous les cas",
+    "lost": "perdue"
+  }
+}

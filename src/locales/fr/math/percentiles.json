@@ -1,0 +1,46 @@
+{
+  "question": "Qui se cache derrière la moyenne ?",
+  "code": [
+    "Trier, puis regarder une place"
+  ],
+  "chapters": [
+    "Une bonne moyenne",
+    "Mets-les dans l’ordre",
+    "Son vrai nom",
+    "Là où les développeurs s’en servent",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Ce soir, 20 clients ont attendu leur pizza. En moyenne, 8 minutes. Ça a l’air bien.",
+    "angry": "Mais l’un a attendu 30 minutes, et un autre 40. Ils sont fâchés, et la moyenne les cache.",
+    "sort": "Alors mettons-les dans l’ordre, de l’attente la plus courte à la plus longue.",
+    "middle": "Le client numéro 10 a attendu 5 minutes. La moitié des clients a attendu 5 minutes ou moins.",
+    "late": "Le client numéro 19 a attendu 30 minutes. 95 sur 100 ont attendu aussi longtemps ou moins.",
+    "name": "Ces places dans la file s’appellent des percentiles (centiles). Le milieu, c’est p50, celui-ci, c’est p95.",
+    "rule": "Pour trouver p95, prends 95 % de 20 clients. Ça fait 19, alors regarde le numéro 19. C’est une règle courante.",
+    "use1": "Les équipes surveillent le temps de réponse d’un serveur. Le p50 a l’air calme, le p99 montre les ennuis.",
+    "use2": "Une page interroge 20 serveurs. Si chacun est lent 1 fois sur 100, environ 18 pages sur 100 sont lentes.",
+    "use3": "Et ça aide à décider : quand le p95 passe au-dessus de la ligne, on démarre un serveur de plus.",
+    "few": "On ne peut pas faire la moyenne de deux p95. Mets tous les clients dans une seule file et regarde à nouveau.",
+    "recap": "Percentiles en une phrase : mets-les dans l’ordre, et regarde combien de temps 95 sur 100 ont attendu."
+  },
+  "words": {
+    "average": "Moyenne",
+    "minutes": "min",
+    "guests": "clients",
+    "all": "en tout",
+    "place": "Client {n}",
+    "half": "la moitié",
+    "most": "95 sur 100",
+    "times": "Temps de réponse",
+    "calm": "calme",
+    "trouble": "ennuis !",
+    "slow": "lentes",
+    "pages": "100 pages",
+    "limit": "Limite",
+    "servers": "Serveurs",
+    "shopA": "Pizzeria A",
+    "shopB": "Pizzeria B",
+    "line": "Une seule file"
+  }
+}

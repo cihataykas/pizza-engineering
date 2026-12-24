@@ -1,0 +1,52 @@
+{
+  "question": "Se você sempre pega a metade, a pizza acaba um dia?",
+  "code": [
+    "Perto o bastante da raiz quadrada de 2"
+  ],
+  "chapters": [
+    "Sempre a metade",
+    "Some o que já foi",
+    "O nome de verdade",
+    "Onde a engenharia usa isso",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Sobrou uma pizza. A regra da casa: pegue metade do que tem, nunca tudo.",
+    "again": "O primeiro cliente come a metade, o segundo, um quarto, o terceiro, um oitavo.",
+    "ask": "Sempre sobra alguma coisa. Então onde isso acaba?",
+    "sum": "Vamos somar o que já foi comido: metade, depois três quartos, depois sete oitavos.",
+    "close": "Depois de 10 clientes, só falta 1 parte em 1.024. A gente chega tão perto da pizza inteira quanto quiser.",
+    "name": "O número para onde ela vai se chama limit (limite). Aqui, o limite é uma pizza inteira.",
+    "write": "A gente escreve assim: quando o número de clientes, n, cresce sem fim, a soma vai para 1.",
+    "use1": "Big O pergunta o que acontece com o trabalho quando n fica enorme. Aí o pequeno extra deixa de importar.",
+    "use2": "Um programa acha a raiz quadrada de 2 passo a passo, e termina quando está perto o bastante.",
+    "use3": "Um app de mapas quer a sua velocidade neste momento: o quanto você anda, num tempo cada vez mais curto.",
+    "past": "Nem toda soma que desacelera tem limite. Um mais um meio mais um terço, e assim por diante, passa de qualquer número.",
+    "recap": "Limit em uma frase: o número de que você chega cada vez mais perto, mesmo sem nunca alcançar."
+  },
+  "words": {
+    "rule": "Pegue metade!",
+    "eaten": "Comido",
+    "whole": "1 pizza",
+    "missing": "Falta",
+    "where": "Onde acaba?",
+    "guests": "Clientes",
+    "guest": "n = clientes",
+    "sum": "comido até agora",
+    "limit": "o limite",
+    "extra": "extra",
+    "work": "Trabalho",
+    "guess": "Palpite",
+    "stop": "Pare!",
+    "close": "Perto o bastante",
+    "time": "Tempo",
+    "way": "Caminho",
+    "speed": "Velocidade",
+    "now": "agora",
+    "hasLimit": "não chega a 2",
+    "noLimit": "sem limite",
+    "passes": "passa de {n}",
+    "after": "após {n} pedaços",
+    "side": "lado"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "question": "Welche Pizza passt genau zum Wunsch?",
+  "code": [
+    "Pizzen hinter den Toren"
+  ],
+  "chapters": [
+    "Nicht die da!",
+    "Tore für Pizzen",
+    "Der richtige Name",
+    "Wo Entwickler das nutzen",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "„Mit Käse, aber ohne Pilze!“ Acht verschiedene Pizzen sind fertig. Welche passen?",
+    "wrong": "Der Kellner greift schnell zu: Käse ja, aber auch Pilze. Halb richtig ist trotzdem falsch.",
+    "cheese": "Also stellen wir Tore auf. Das erste geht nur für Pizzen mit Käse auf. Vier bleiben übrig.",
+    "not": "Das zweite Tor dreht die Frage um: keine Pilze! Zwei Pizzen kommen durch.",
+    "either": "Der nächste Gast sagt: Käse oder Oliven. Eins von beiden reicht, also passen sechs Pizzen.",
+    "name": "Das heißt Boolean Logic (boolesche Logik), nach George Boole. Jede Antwort ist wahr oder falsch.",
+    "three": "AND braucht beides. OR braucht mindestens eins. NOT dreht die Antwort um.",
+    "use1": "Eine Shop-App filtert so: billiger als 10 AND NOT ausverkauft. Nur zwei Dinge bleiben.",
+    "use2": "Eine Alarmanlage auch: Die Tür ist offen AND der Laden ist zu. Nur dann klingelt sie.",
+    "use3": "Und ein Chip besteht aus riesig vielen solchen Toren. Schon vier davon können 1 und 1 addieren.",
+    "talk": "„Tee oder Kaffee?“ Beim Reden meinen wir eins davon. Im Programm ist OR auch bei beidem wahr.",
+    "recap": "Boolean Logic in einem Satz: Ja oder Nein, verbunden mit AND, OR und NOT."
+  },
+  "words": {
+    "wish": "Mit Käse,\nohne Pilze!",
+    "other": "Käse\noder Oliven!",
+    "cheese": "Käse",
+    "mushroom": "Pilze",
+    "olive": "Oliven",
+    "without": "Ohne Pilze",
+    "all": "Beides",
+    "any": "Eins reicht",
+    "never": "egal",
+    "picked": "Gegriffen",
+    "wanted": "Gewünscht",
+    "yes": "wahr",
+    "no": "falsch",
+    "sold": "Ausverkauft",
+    "cheap": "Unter 10",
+    "left": "Noch da",
+    "shown": "Angezeigt",
+    "open": "Offen",
+    "closed": "Zu",
+    "door": "Tür offen",
+    "night": "Laden zu",
+    "ring": "Klingelt",
+    "sum": "Summe",
+    "ask": "Tee oder Kaffee?",
+    "tea": "Tee",
+    "coffee": "Kaffee",
+    "talk": "Beim Reden",
+    "program": "Programm: OR"
+  }
+}

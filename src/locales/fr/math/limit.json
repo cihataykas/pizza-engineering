@@ -1,0 +1,52 @@
+{
+  "question": "Si on prend toujours la moitié, la pizza finit-elle un jour ?",
+  "code": [
+    "Assez près de la racine carrée de 2"
+  ],
+  "chapters": [
+    "Toujours la moitié",
+    "Additionne ce qui est parti",
+    "Son vrai nom",
+    "Là où les développeurs s’en servent",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Il reste une pizza. La règle de la maison : prends la moitié de ce qu’il y a, jamais tout.",
+    "again": "Le premier client mange un demi, le deuxième un quart, le troisième un huitième.",
+    "ask": "Il reste toujours quelque chose. Alors, où est-ce que ça finit ?",
+    "sum": "Additionnons ce qui est mangé : un demi, puis trois quarts, puis sept huitièmes.",
+    "close": "Après 10 clients, il ne manque que 1 part sur 1 024. On s’approche d’une pizza entière autant qu’on veut.",
+    "name": "Le nombre vers lequel ça va s’appelle la limit (limite). Ici, la limite, c’est une pizza entière.",
+    "write": "On l’écrit comme ça : quand le nombre de clients, n, grandit sans fin, la somme va vers 1.",
+    "use1": "Big O demande ce que devient le travail quand n est énorme. Alors le petit reste ne compte plus.",
+    "use2": "Un programme cherche la racine carrée de 2 pas à pas, et s’arrête quand il est assez près.",
+    "use3": "Une app de cartes veut ta vitesse à cet instant : le chemin que tu fais, en un temps de plus en plus court.",
+    "past": "Toutes les sommes qui ralentissent n’ont pas de limite. Un plus un demi plus un tiers, et ainsi de suite, dépasse tous les nombres.",
+    "recap": "Limit en une phrase : le nombre dont tu t’approches toujours plus, même sans jamais arriver."
+  },
+  "words": {
+    "rule": "Prends la moitié !",
+    "eaten": "Mangé",
+    "whole": "1 pizza",
+    "missing": "Manque",
+    "where": "Où ça finit ?",
+    "guests": "Clients",
+    "guest": "n = clients",
+    "sum": "déjà mangé",
+    "limit": "la limite",
+    "extra": "en plus",
+    "work": "Travail",
+    "guess": "Essai",
+    "stop": "Stop !",
+    "close": "Assez près",
+    "time": "Temps",
+    "way": "Chemin",
+    "speed": "Vitesse",
+    "now": "maintenant",
+    "hasLimit": "reste sous 2",
+    "noLimit": "pas de limite",
+    "passes": "dépasse {n}",
+    "after": "après {n} parts",
+    "side": "côté"
+  }
+}

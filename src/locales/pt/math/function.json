@@ -1,0 +1,49 @@
+{
+  "question": "Por que a máquina nunca tem um dia ruim?",
+  "code": [
+    "Uma que é pura e outra que não é"
+  ],
+  "chapters": [
+    "O chef de humor variável",
+    "A máquina de massa",
+    "O nome de verdade",
+    "Onde a engenharia usa isso",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Massa para 4 pizzas, por favor! Na segunda o chef faz 900 gramas, na terça, 1.200.",
+    "plan": "Assim ninguém consegue planejar. Um dia falta massa, no outro sobra.",
+    "machine": "A máquina de massa segue uma regra: 250 gramas por pizza. Entra 4, sai 1.000.",
+    "again": "De manhã, de noite, num dia ruim: entra 4, sai 1.000. Toda vez.",
+    "others": "Entra outro número, sai outro número. Dá para saber antes de apertar o botão.",
+    "name": "Isso se chama function (função): entra uma coisa, sai uma coisa, e no meio há uma regra.",
+    "write": "A gente escreve assim: y = f(x). O x entra, f é a regra, e sai o y.",
+    "use1": "Se entra o mesmo, sai o mesmo. Então um programa pode guardar a resposta num cache e poupar o trabalho.",
+    "use2": "Um teste também usa isso: ponha 4 e espere 1.000. Se sair outra coisa, fica vermelho.",
+    "use3": "Um filtro de foto é uma function para um ponto: entra uma cor, sai outra. Ela roda para cada ponto.",
+    "clock": "No código, uma function também pode olhar o relógio e responder diferente. A que não faz esses truques é pura.",
+    "recap": "Function em uma frase: entra o mesmo, sai o mesmo."
+  },
+  "words": {
+    "ask": "Massa para 4!",
+    "monday": "Segunda",
+    "tuesday": "Terça",
+    "need": "Precisa",
+    "short": "pouca",
+    "much": "demais",
+    "pizzas": "Pizzas",
+    "grams": "Gramas",
+    "in": "Entra",
+    "rule": "Regra",
+    "out": "Sai",
+    "first": "Primeira vez",
+    "second": "Segunda vez",
+    "test": "Teste da massa",
+    "want": "Esperado",
+    "got": "Saiu",
+    "before": "Antes",
+    "after": "Depois",
+    "morning": "Bom dia, {n}",
+    "hello": "Olá, {n}"
+  }
+}

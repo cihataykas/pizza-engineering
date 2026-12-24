@@ -1,0 +1,46 @@
+{
+  "question": "Quantas rodadas para achar a melhor de um milhão de pizzas?",
+  "code": [
+    "Conte as rodadas"
+  ],
+  "chapters": [
+    "O concurso de pizzas",
+    "Metade vai para casa",
+    "O nome de verdade",
+    "Onde a engenharia usa isso",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Um concurso com 16 pizzas! Elas se enfrentam de duas em duas, e só a melhor fica.",
+    "ask": "De quantas rodadas a gente precisa para ter uma vencedora? O salão fecha às dez.",
+    "halve": "Depois de cada rodada, metade vai para casa. 16, 8, 4, 2, e aí a vencedora: quatro rodadas.",
+    "plus": "Com 32 pizzas é só uma rodada a mais. O dobro de pizzas, e só mais um passo!",
+    "million": "1.000 pizzas precisam de 10 rodadas. E um milhão de pizzas? Só 20.",
+    "name": "Isso se chama logarithm (logaritmo). Ele pergunta: quantas vezes dá para cortar ao meio até sobrar uma?",
+    "write": "É dobrar ao contrário. 2⁴ é 16, então log₂ 16 é 4. O 2 pequeno quer dizer cortar ao meio.",
+    "use1": "No index de um database, cada passo deixa 1 parte em 100. Três passos acham uma linha em um milhão.",
+    "use2": "Neste gráfico, cada linha é dez vezes a de baixo. Assim o pequeno e o enorme cabem lado a lado.",
+    "use3": "Um app de terremotos também usa isso: um a mais na escala é um tremor dez vezes maior.",
+    "share": "Só funciona se cada passo tira a mesma parte. Uma pizza por rodada? Então 16 precisam de 15 rodadas.",
+    "recap": "Logarithm em uma frase: quantas vezes dá para cortar isso ao meio?"
+  },
+  "words": {
+    "contest": "Concurso de pizzas",
+    "best": "A melhor?",
+    "round": "Rodada {n}",
+    "rounds": "Rodadas",
+    "pizzas": "Pizzas",
+    "close": "fecha às 10",
+    "plusOne": "+1 rodada",
+    "step": "Passo {n}",
+    "rows": "Linhas",
+    "normal": "Passos iguais",
+    "log": "Sempre vezes 10",
+    "day": "Terremoto",
+    "shaking": "Tremor",
+    "half": "Sai metade",
+    "single": "Sai uma",
+    "doubling": "dobrar",
+    "halving": "cortar ao meio"
+  }
+}

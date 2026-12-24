@@ -1,0 +1,56 @@
+{
+  "question": "¿Es spam el mensaje del horno gratis?",
+  "code": [
+    "Dos pistas, una tras otra"
+  ],
+  "chapters": [
+    "¡Horno de pizza gratis!",
+    "Cuenta los mensajes viejos",
+    "Su verdadero nombre",
+    "Dónde se usa en ingeniería",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Llega un mensaje: “¡Un horno gratis para ti!” ¿Es de verdad o es spam?",
+    "sure": "Al spam le encanta la palabra “gratis”. Así que el dueño quiere tirarlo.",
+    "but": "Pero los buenos clientes también escriben “gratis”: ¿la limonada es gratis?",
+    "all": "Miremos 1.000 mensajes viejos. 100 eran spam, 900 eran buenos.",
+    "free": "“Gratis” aparece en 60 de los mensajes de spam y en 45 de los buenos.",
+    "ratio": "O sea, 105 mensajes dicen “gratis”, y 60 de ellos son spam. Es un 57 %, nada seguro.",
+    "name": "Esto es Bayes’ theorem (teorema de Bayes). Empieza con lo que ya sabías, y deja que cada pista lo cambie.",
+    "write": "Se escribe con P, de probabilidad. La raya del medio significa: si ya sabemos esto.",
+    "use1": "Un filtro de spam sencillo hace esto palabra por palabra. Cada una sube o baja el número.",
+    "use2": "Un banco también pesa pistas: un país nuevo, de noche, un precio alto. ¿Sigues siendo tú?",
+    "use3": "Si un reloj busca una enfermedad rara, casi todas las alarmas son falsas. Casi todo el mundo está sano.",
+    "start": "Un mal número inicial da una mala respuesta. Y quienes mandan spam aprenden: ahora escriben “gr4tis”.",
+    "recap": "Bayes’ theorem en una frase: empieza con lo que sabías y luego pesa cada pista."
+  },
+  "words": {
+    "message": "¡Un horno\ngratis para ti!",
+    "lemonade": "¿La limonada\nes gratis?",
+    "word": "gratis",
+    "spam": "spam",
+    "good": "bueno",
+    "spamAsk": "¿Spam?",
+    "messages": "mensajes",
+    "withFree": "con “gratis”",
+    "knew": "Lo que sabías",
+    "clue": "Pista",
+    "given": "si",
+    "inbox": "Recibidos",
+    "hello": "hola",
+    "click": "haz clic",
+    "country": "país nuevo",
+    "night": "3 de la noche",
+    "price": "precio alto",
+    "you": "¿Eres tú?",
+    "notYou": "¿No eres tú?",
+    "alarms": "Alarmas",
+    "real": "enfermos",
+    "falseOnes": "falsa alarma",
+    "people": "1.000 personas",
+    "start": "Inicio",
+    "trick": "gr4tis",
+    "unknown": "nunca vista"
+  }
+}

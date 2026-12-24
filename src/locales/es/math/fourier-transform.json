@@ -1,0 +1,54 @@
+{
+  "question": "¿Qué máquina hace el ruido?",
+  "code": [
+    "¿Cuánto de un tono hay en la onda?"
+  ],
+  "chapters": [
+    "¡Qué ruido!",
+    "Encuentra los ingredientes",
+    "Su verdadero nombre",
+    "Dónde se usa en ingeniería",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Hoy nuestra cocina hace mucho ruido. Un micrófono lo dibuja: una sola línea salvaje.",
+    "who": "Hay tres máquinas funcionando a la vez. ¿Cuál hace tanto ruido? La línea no lo dice.",
+    "alone": "Sola, cada máquina hace una onda tranquila y pareja: lenta la del refrigerador, rápida la del hervidor.",
+    "sum": "La línea salvaje es solo la suma de las tres en cada momento.",
+    "back": "También funciona al revés, como probar una salsa y descubrir los ingredientes. ¡La batidora es la más fuerte!",
+    "name": "Esto es la Fourier transform (transformada de Fourier). Entra una onda. Salen sus tonos y la fuerza de cada uno.",
+    "how": "Multiplica la onda por un tono puro. Si ese tono está dentro, queda mucho. Si no, todo se cancela.",
+    "use1": "MP3 y JPEG usan una pariente cercana. Guardan menos de lo que casi no oímos ni vemos.",
+    "use2": "Para limpiar una grabación, un programa pone en cero la barra del zumbido y suma el resto.",
+    "use3": "El wifi envía en muchos tonos a la vez. Tu teléfono usa la Fourier transform para separarlos.",
+    "when": "Dice qué tonos hay, pero no cuándo. Por eso los programas suelen cortar antes el sonido en trozos.",
+    "recap": "Fourier transform en una frase: separar una onda salvaje en ondas limpias."
+  },
+  "words": {
+    "fridge": "Refrigerador",
+    "mixer": "Batidora",
+    "kettle": "Hervidor",
+    "sum": "Suma",
+    "slow": "lenta",
+    "fast": "rápida",
+    "strong": "Qué tan fuerte",
+    "tones": "Tonos",
+    "loudest": "la más fuerte",
+    "time": "Tiempo",
+    "hum": "Zumbido",
+    "before": "Antes",
+    "after": "Después",
+    "big": "grande",
+    "small": "pequeño",
+    "sound": "Sonido",
+    "picture": "Imagen",
+    "which": "¿Cuál es?",
+    "left": "queda",
+    "nothing": "nada",
+    "whole": "Todo de una vez",
+    "pieces": "En trozos",
+    "wave": "Onda",
+    "fits": "encaja",
+    "not_": "no encaja"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "question": "Wen versteckt der Durchschnitt?",
+  "code": [
+    "Sortieren, dann auf einen Platz schauen"
+  ],
+  "chapters": [
+    "Ein guter Durchschnitt",
+    "Der Reihe nach aufstellen",
+    "Der richtige Name",
+    "Wo Entwickler das nutzen",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Heute Abend haben 20 Gäste auf ihre Pizza gewartet. Im Durchschnitt 8 Minuten. Das klingt gut.",
+    "angry": "Aber einer hat 30 Minuten gewartet und einer 40. Sie sind sauer, und der Durchschnitt versteckt sie.",
+    "sort": "Also stellen wir alle in eine Reihe, vom kürzesten Warten bis zum längsten.",
+    "middle": "Gast Nummer 10 hat 5 Minuten gewartet. Die Hälfte aller Gäste hat 5 Minuten oder weniger gewartet.",
+    "late": "Gast Nummer 19 hat 30 Minuten gewartet. 95 von 100 haben so lange oder kürzer gewartet.",
+    "name": "Diese Plätze in der Reihe heißen Percentiles (Perzentile). Die Mitte ist p50, dieser hier ist p95.",
+    "rule": "Für p95 nimmst du 95 % von 20 Gästen. Das ist 19, also schau auf Nummer 19. Das ist eine übliche Regel.",
+    "use1": "Teams beobachten, wie lange ein Server für eine Antwort braucht. Der p50 sieht ruhig aus, der p99 zeigt den Ärger.",
+    "use2": "Eine Seite fragt 20 Server. Ist jeder 1 von 100 Malen langsam, sind etwa 18 von 100 Seiten langsam.",
+    "use3": "Und es hilft beim Entscheiden: Steigt der p95 über die Linie, startet ein Server mehr.",
+    "few": "Aus zwei p95-Zahlen kannst du keinen Durchschnitt machen. Stell alle Gäste in eine Reihe und schau noch mal.",
+    "recap": "Percentiles in einem Satz: Stell alle der Reihe nach auf und sieh, wie lange 95 von 100 gewartet haben."
+  },
+  "words": {
+    "average": "Durchschnitt",
+    "minutes": "min",
+    "guests": "Gäste",
+    "all": "zusammen",
+    "place": "Gast {n}",
+    "half": "die Hälfte",
+    "most": "95 von 100",
+    "times": "Antwortzeit",
+    "calm": "ruhig",
+    "trouble": "Ärger!",
+    "slow": "langsam",
+    "pages": "100 Seiten",
+    "limit": "Grenze",
+    "servers": "Server",
+    "shopA": "Laden A",
+    "shopB": "Laden B",
+    "line": "Eine Reihe"
+  }
+}

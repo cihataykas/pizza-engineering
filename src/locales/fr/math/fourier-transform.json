@@ -1,0 +1,54 @@
+{
+  "question": "Quelle machine fait ce bruit ?",
+  "code": [
+    "Combien d’un son y a-t-il dans l’onde ?"
+  ],
+  "chapters": [
+    "Quel vacarme !",
+    "Trouve les ingrédients",
+    "Son vrai nom",
+    "Là où les développeurs s’en servent",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Notre cuisine est bruyante aujourd’hui. Un micro dessine le bruit : une seule ligne folle.",
+    "who": "Trois machines tournent en même temps. Laquelle est si bruyante ? La ligne ne le dit pas.",
+    "alone": "Seule, chaque machine fait une onde calme et régulière : lente pour le frigo, rapide pour la bouilloire.",
+    "sum": "La ligne folle, c’est juste ces trois-là, additionnées à chaque instant.",
+    "back": "Ça marche aussi à l’envers, comme goûter une sauce et trouver les ingrédients. C’est le mixeur le plus bruyant !",
+    "name": "C’est la Fourier transform (transformée de Fourier). Une onde entre. Il en sort ses sons, et la force de chacun.",
+    "how": "Elle multiplie l’onde par un son pur. Si ce son est dedans, il reste beaucoup. Sinon, tout s’annule.",
+    "use1": "Le MP3 et le JPEG utilisent une proche cousine. Ils gardent moins de ce qu’on entend ou voit à peine.",
+    "use2": "Pour nettoyer un enregistrement, un programme met la barre du ronflement à zéro et additionne le reste.",
+    "use3": "Le Wi-Fi émet sur plein de sons à la fois. Ton téléphone les sépare grâce à la Fourier transform.",
+    "when": "Elle dit quels sons sont là, mais pas quand. Alors les programmes coupent souvent le son en morceaux d’abord.",
+    "recap": "Fourier transform en une phrase : démonte une onde folle en ondes pures."
+  },
+  "words": {
+    "fridge": "Frigo",
+    "mixer": "Mixeur",
+    "kettle": "Bouilloire",
+    "sum": "Somme",
+    "slow": "lente",
+    "fast": "rapide",
+    "strong": "Force",
+    "tones": "Sons",
+    "loudest": "le plus fort",
+    "time": "Temps",
+    "hum": "Ronflement",
+    "before": "Avant",
+    "after": "Après",
+    "big": "grand",
+    "small": "petit",
+    "sound": "Son",
+    "picture": "Image",
+    "which": "Laquelle ?",
+    "left": "reste",
+    "nothing": "rien",
+    "whole": "Tout à la fois",
+    "pieces": "En morceaux",
+    "wave": "Onde",
+    "fits": "va",
+    "not_": "ne va pas"
+  }
+}

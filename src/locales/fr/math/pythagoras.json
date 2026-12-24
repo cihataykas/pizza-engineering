@@ -1,0 +1,46 @@
+{
+  "question": "À quelle distance est la maison, tout droit ?",
+  "code": [
+    "Deux choses rondes se touchent-elles ?"
+  ],
+  "chapters": [
+    "Est-elle assez près ?",
+    "Des carreaux sur chaque côté",
+    "Son vrai nom",
+    "Là où les développeurs s’en servent",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "On livre à toutes les maisons jusqu’à 5 rues d’ici, mesurées tout droit, comme vole un oiseau.",
+    "house": "Cette maison est à 3 rues à droite et 4 rues vers le haut. Par la route, ça fait 7 rues.",
+    "straight": "Mais tout droit, c’est à quelle distance ? On ne peut pas mesurer à travers toutes les maisons.",
+    "tiles": "Alors on pose des carreaux. Le côté de 3 en reçoit 3 fois 3, ça fait 9. Le côté de 4 en reçoit 16.",
+    "sum": "Maintenant, on déplace les 25 vers le long côté. Ils font un carré de 5 sur 5. Donc le chemin fait 5 !",
+    "name": "C’est le Pythagorean theorem (théorème de Pythagore) : a au carré plus b au carré égale c au carré.",
+    "root": "Quel nombre fois lui-même donne 25 ? C’est 5. Cette question s’appelle la racine carrée.",
+    "use1": "Une app de cartes compare les magasins comme ça : avec les deux pas, elle trouve le chemin tout droit vers chacun.",
+    "use2": "Dans un jeu, deux choses rondes se touchent quand elles sont plus proches que leurs deux rayons ensemble.",
+    "use3": "Ça marche avec trois nombres ou plus. Une app de musique trouve ainsi la chanson la plus ressemblante.",
+    "limits": "Il faut un angle droit et un sol plat. Pour aller loin sur la Terre ronde, les cartes prennent une autre formule.",
+    "recap": "Pythagorean theorem en une phrase : deux pas à angle droit te donnent le chemin tout droit."
+  },
+  "words": {
+    "blocks": "rues",
+    "street": "Par la route",
+    "straight": "Tout droit",
+    "limit": "jusqu’à 5",
+    "closest": "plus proche",
+    "gap": "Distance",
+    "radii": "Deux rayons",
+    "touch": "Contact !",
+    "no": "Pas de contact",
+    "fast": "rapide",
+    "loud": "fort",
+    "happy": "joyeux",
+    "song": "Chanson",
+    "alike": "très proche",
+    "angle": "Pas d’angle droit",
+    "earth": "Terre ronde",
+    "times": "fois lui-même"
+  }
+}

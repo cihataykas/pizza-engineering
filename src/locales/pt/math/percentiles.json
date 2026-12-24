@@ -1,0 +1,46 @@
+{
+  "question": "Quem a média esconde?",
+  "code": [
+    "Ordene, e depois olhe um lugar só"
+  ],
+  "chapters": [
+    "Uma boa média",
+    "Ponha em ordem",
+    "O nome de verdade",
+    "Onde a engenharia usa isso",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Esta noite, 20 clientes esperaram pela pizza. Em média, levou 8 minutos. Parece bom.",
+    "angry": "Mas um esperou 30 minutos, e outro, 40. Eles estão bravos, e a média esconde os dois.",
+    "sort": "Então vamos pôr todos em ordem, da espera mais curta à mais longa.",
+    "middle": "O cliente número 10 esperou 5 minutos. Metade dos clientes esperou 5 minutos ou menos.",
+    "late": "O cliente número 19 esperou 30 minutos. 95 em cada 100 esperaram isso ou menos.",
+    "name": "Esses lugares na fila se chamam percentiles (percentis). O do meio é o p50, este aqui é o p95.",
+    "rule": "Para achar o p95, pegue 95% de 20 clientes. Dá 19, então olhe o número 19. É uma regra bem comum.",
+    "use1": "As equipes olham quanto um servidor demora para responder. O p50 parece calmo, o p99 mostra o problema.",
+    "use2": "Uma página pergunta a 20 servidores. Se cada um é lento 1 vez em 100, umas 18 páginas em 100 são lentas.",
+    "use3": "E ajuda a decidir: quando o p95 passa da linha, entra mais um servidor.",
+    "few": "Não dá para tirar a média de dois p95. Ponha todos os clientes numa fila só e olhe de novo.",
+    "recap": "Percentiles em uma frase: ponha em ordem e veja quanto esperaram 95 em cada 100."
+  },
+  "words": {
+    "average": "Média",
+    "minutes": "min",
+    "guests": "clientes",
+    "all": "no total",
+    "place": "Cliente {n}",
+    "half": "metade deles",
+    "most": "95 em cada 100",
+    "times": "Tempo de resposta",
+    "calm": "calmo",
+    "trouble": "problema!",
+    "slow": "lentas",
+    "pages": "100 páginas",
+    "limit": "Limite",
+    "servers": "Servidores",
+    "shopA": "Pizzaria A",
+    "shopB": "Pizzaria B",
+    "line": "Uma fila só"
+  }
+}

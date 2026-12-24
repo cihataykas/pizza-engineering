@@ -1,0 +1,48 @@
+{
+  "question": "Dois clientes fazem aniversário no mesmo dia?",
+  "code": [
+    "Qual é a chance de repetir?"
+  ],
+  "chapters": [
+    "Um bolo, duas velas",
+    "Conte os pares",
+    "O nome de verdade",
+    "Onde a engenharia usa isso",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Tem 23 clientes na pizzaria. Será que dois deles fazem aniversário no mesmo dia?",
+    "guess": "O ano tem 365 dias, e só há 23 clientes. O garçom diz: claro que não.",
+    "truth": "Mas é um pouco mais provável que sim. A chance é de 50,7%.",
+    "pairs": "Não é para contar clientes, e sim pares. 3 clientes formam 3 pares, 5 clientes já formam 10.",
+    "all": "23 clientes formam 253 pares. E cada par pode ter o mesmo dia.",
+    "name": "Isso é o birthday paradox (paradoxo do aniversário). Não tem nada de errado nele, ele só surpreende.",
+    "write": "Você calcula a chance de todos os dias serem diferentes. O que falta para 1 é a resposta.",
+    "fifty": "E sobe rápido. Com 50 clientes, já são 97%.",
+    "use1": "Códigos de pedido ao acaso, com 4 dígitos: são 10.000. Com 119 pedidos, é provável que um se repita.",
+    "use2": "Por isso os apps criam ids ao acaso bem longos. Mesmo entre um bilhão deles, repetir é quase impossível.",
+    "use3": "Num hash map, dois nomes logo caem no mesmo lugar. Então ele precisa estar preparado.",
+    "yours": "Aqui valem dois clientes quaisquer. Que um dos outros 22 faça aniversário com você: só uns 6%.",
+    "recap": "Birthday paradox em uma frase: poucos clientes, mas muitos pares."
+  },
+  "words": {
+    "guests": "Clientes",
+    "days": "Dias",
+    "same": "No mesmo dia?",
+    "no": "Claro que não!",
+    "double": "mesmo dia",
+    "different": "todos diferentes",
+    "pairs": "Pares",
+    "feels": "Parece",
+    "is": "É",
+    "orders": "Pedidos",
+    "chance": "Repetido?",
+    "codes": "10.000 códigos",
+    "names": "Nomes",
+    "you": "Você",
+    "any": "dois quaisquer",
+    "yours": "o seu dia",
+    "possible": "ids possíveis",
+    "billion": "1 bilhão de ids"
+  }
+}

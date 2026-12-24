@@ -1,0 +1,54 @@
+{
+  "question": "A que velocidade a moto está agora?",
+  "code": [
+    "A inclinação, medida num passo minúsculo"
+  ],
+  "chapters": [
+    "Que velocidade agora?",
+    "Olhe mais de perto",
+    "O nome de verdade",
+    "Onde a engenharia usa isso",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "A moto do entregador anda cada vez mais rápido. Qual era a velocidade exata no segundo 3?",
+    "one": "Em 3 segundos ela tinha andado 9 metros, em 4 segundos, 16. São 7 metros em um segundo.",
+    "but": "Mas durante esse segundo ela também acelerou. Então 7 é só uma média.",
+    "half": "Então vamos pegar um pedaço menor. Do segundo 3 ao 3,5 são 6,5 metros por segundo.",
+    "tiny": "Até 3,1 são 6,1, até 3,01 são 6,01. O número vai chegando em 6.",
+    "name": "Isso se chama derivative (derivada): a rapidez com que algo muda em um momento.",
+    "slope": "Na curva, é a inclinação. Quanto mais de perto você olha, mais reta a curva fica.",
+    "write": "A gente escreve assim: um pedacinho de caminho, dividido por um pedacinho de tempo.",
+    "use1": "Um alarme pode vigiar a inclinação. Ainda há poucos erros, mas crescem rápido? Então ele toca cedo.",
+    "use2": "Um jogo usa isso duas vezes. A velocidade é a inclinação do lugar. O quanto você acelera é a inclinação da velocidade.",
+    "use3": "No treino de uma IA, calcula-se a inclinação de cada botão, e ele é girado para baixo até ficar quase plano.",
+    "jump": "Números medidos pulam, então os programas alisam primeiro. E numa quina não existe uma inclinação só.",
+    "recap": "Derivative em uma frase: com que rapidez isso está mudando agora?"
+  },
+  "words": {
+    "seconds": "Segundos",
+    "metres": "Metros",
+    "average": "média",
+    "howFast": "Que velocidade?",
+    "piece": "Pedaço",
+    "speed": "Velocidade",
+    "slope": "inclinação",
+    "way": "um pedacinho de caminho",
+    "time": "um pedacinho de tempo",
+    "here": "velocidade neste momento",
+    "errors": "Erros",
+    "old": "limite antigo",
+    "rings": "Já toca!",
+    "perMinute": "+{n} por minuto",
+    "place": "Lugar",
+    "gas": "Aceleração",
+    "knob": "Botão",
+    "wrong": "Falhas",
+    "measured": "medido",
+    "smooth": "alisado",
+    "corner": "Qual inclinação?",
+    "down": "descida",
+    "flat": "quase plano",
+    "closer": "mais perto"
+  }
+}

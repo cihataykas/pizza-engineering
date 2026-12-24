@@ -1,0 +1,44 @@
+{
+  "question": "¿Cuántas baldosas necesita una terraza torcida?",
+  "code": [
+    "El área de cualquier figura de lados rectos"
+  ],
+  "chapters": [
+    "Una terraza torcida",
+    "Córtala en triángulos",
+    "Su verdadero nombre",
+    "Dónde se usa en ingeniería",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Queremos baldosas nuevas para la terraza. ¿Cuántos metros cuadrados hay que comprar?",
+    "odd": "Con un rectángulo es fácil: largo por ancho. Pero esta figura tiene seis esquinas torcidas.",
+    "cut": "Así que tendemos cuerdas de esquina a esquina. Ahora la terraza son cuatro triángulos.",
+    "half": "Un triángulo es fácil: su área siempre es la mitad de base por altura.",
+    "sum": "Sumamos los cuatro, y ya lo sabemos: 37 metros cuadrados.",
+    "name": "Esto se llama triangulation (triangulación). Una figura con n esquinas da n menos 2 triángulos.",
+    "legs": "Los triángulos son especiales: tres puntos siempre están en un plano. Por eso una mesa de tres patas nunca cojea.",
+    "use1": "En juegos y películas, las cosas 3D son redes de triángulos. Este pimiento tiene 128.",
+    "use2": "Una tarjeta gráfica pregunta por cada píxel: ¿está dentro del triángulo? Entonces lo colorea.",
+    "use3": "Una app de mapas pone triángulos sobre las colinas, para que veas qué tan empinado es el camino.",
+    "round": "Algo redondo nunca encaja del todo. Con más esquinas se acerca más, pero dan más trabajo.",
+    "recap": "Triangles en una frase: corta una figura difícil en piezas simples que siempre son planas."
+  },
+  "words": {
+    "length": "largo",
+    "width": "ancho",
+    "base": "base",
+    "height": "altura",
+    "corners": "Esquinas",
+    "triangles": "Triángulos",
+    "wobbles": "cojea",
+    "still": "no se mueve",
+    "inside": "dentro",
+    "outside": "fuera",
+    "m2": "m²",
+    "steep": "empinado",
+    "flat": "plano",
+    "covered": "cubierto",
+    "work": "Trabajo"
+  }
+}

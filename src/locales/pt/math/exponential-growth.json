@@ -1,0 +1,48 @@
+{
+  "question": "Como um cliente vira mil?",
+  "code": [
+    "Dobrar, e esperar 1, 2, 4, 8 segundos"
+  ],
+  "chapters": [
+    "Quem conhece a pizzaria?",
+    "Cada um conta para um amigo",
+    "O nome de verdade",
+    "Onde a engenharia usa isso",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Nossa pizzaria é nova, e só um cliente conhece. Quantos vão conhecer em dez dias?",
+    "guess": "O dono pensa: mais 2 por dia. Depois de dez dias, seriam 21 pessoas.",
+    "double": "Mas cada pessoa que conhece conta para uma nova por dia. 1, 2, 4, 8: o número dobra!",
+    "ten": "No dia dez, 1.024 pessoas conhecem a pizzaria. O dono tinha pensado em 21.",
+    "twenty": "E no dia vinte seriam mais de um milhão. Começa pequeno e depois dispara.",
+    "name": "Isso se chama exponential growth (crescimento exponencial). Cada passo não soma o mesmo, multiplica pelo mesmo.",
+    "write": "Dez dobras se escrevem assim: 2¹⁰. O 10 pequeno conta quantas vezes a gente dobra.",
+    "use1": "Um vídeo que todo mundo compartilha cresce assim. É preciso pôr mais servidores antes que ele dispare.",
+    "use2": "Um programa usa isso para ter paciência. Se o servidor está ocupado, ele espera 1, 2, 4 e depois 8 segundos.",
+    "use3": "E é um aviso: 10 chaves num app dão 1.024 casos para testar, e 30 dão mais de um bilhão.",
+    "full": "Mas na nossa cidade só moram 5.000 pessoas. No dia 13 todas já conhecem, e a curva fica plana.",
+    "recap": "Exponential growth em uma frase: vezes o mesmo número, de novo e de novo."
+  },
+  "words": {
+    "day": "Dia",
+    "days": "Dias",
+    "people": "Pessoas",
+    "knows": "Pizza boa!",
+    "plus": "mais 2 por dia",
+    "guess": "Palpite",
+    "real": "Real",
+    "million": "mais de 1 milhão",
+    "views": "Acessos",
+    "servers": "Servidores",
+    "busy": "ocupado",
+    "done": "pronto",
+    "wait": "Espera",
+    "seconds": "{n} s",
+    "switches": "Chaves",
+    "cases": "Casos",
+    "town": "Cidade: {n}",
+    "flat": "todos conhecem",
+    "count": "10 vezes"
+  }
+}

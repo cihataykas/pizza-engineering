@@ -1,0 +1,47 @@
+{
+  "question": "Comment deux signes font-ils tous les nombres ?",
+  "code": [
+    "Treize en binary, et trois droits dans un seul nombre"
+  ],
+  "chapters": [
+    "Quelle table appelle ?",
+    "Cinq lampes suffisent",
+    "Son vrai nom",
+    "Là où les développeurs s’en servent",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Il y a du bruit en cuisine. Quand une table appelle, le chef n’entend pas laquelle c’est.",
+    "many": "On pourrait accrocher une lampe par table. Mais pour 31 tables, il faudrait 31 lampes.",
+    "worth": "Il y a mieux. Cinq lampes, et chacune vaut un nombre : 16, 8, 4, 2 et 1.",
+    "thirteen": "Là, 8, 4 et 1 sont allumées. Le chef additionne les lampes allumées : table 13 !",
+    "double": "Une lampe de plus, et on peut en dire deux fois plus. Cinq lampes vont jusqu’à 31, huit jusqu’à 255.",
+    "name": "Ça s’appelle le binary (binaire). Allumé s’écrit 1, éteint s’écrit 0. Alors 13 devient 01101.",
+    "bits": "Un ordinateur a de minuscules interrupteurs, allumés ou éteints. Un seul est un bit, huit font un byte (octet).",
+    "use1": "Chaque point d’un écran, c’est trois bytes : rouge, vert et bleu. Ça fait plus de 16 millions de couleurs.",
+    "use2": "Les lettres sont aussi des nombres. Tu tapes un A majuscule, et l’ordinateur garde 65 : 01000001.",
+    "use3": "Et un seul nombre peut garder une suite de oui et de non : peut lire, peut écrire, ne peut pas effacer.",
+    "full": "Mais les lampes ne sont pas infinies. Avec huit, 255 plus 1 ne rentre pas, et on revient à 0.",
+    "recap": "Binary en une phrase : juste allumé et éteint, et pourtant tous les nombres entiers, si tu as assez de lampes."
+  },
+  "words": {
+    "here": "Par ici !",
+    "which": "Quelle table ?",
+    "clang": "Clang !",
+    "whirr": "Vrrr !",
+    "tables": "Tables",
+    "lamps": "Lampes",
+    "upTo": "Jusqu’à",
+    "red": "Rouge",
+    "green": "Vert",
+    "blue": "Bleu",
+    "colors": "couleurs",
+    "read": "Lire",
+    "write": "Écrire",
+    "remove": "Effacer",
+    "file": "Fichier menu",
+    "gone": "pas de lampe",
+    "table": "Table {n} !",
+    "byte": "1 byte = 8 bits"
+  }
+}

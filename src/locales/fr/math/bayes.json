@@ -1,0 +1,56 @@
+{
+  "question": "Le message du four gratuit, c’est du spam ?",
+  "code": [
+    "Deux indices, l’un après l’autre"
+  ],
+  "chapters": [
+    "Un four à pizza gratuit !",
+    "Compte les vieux messages",
+    "Son vrai nom",
+    "Là où les développeurs s’en servent",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Un message arrive : « Un four gratuit pour toi ! » C’est vrai, ou c’est du spam ?",
+    "sure": "Le spam adore le mot « gratuit ». Alors le patron veut le jeter tout de suite.",
+    "but": "Mais les bons clients écrivent aussi « gratuit » : le soda est-il gratuit ?",
+    "all": "Regardons 1 000 vieux messages. 100 étaient du spam, 900 étaient bons.",
+    "free": "« Gratuit » est dans 60 messages de spam, et dans 45 bons messages.",
+    "ratio": "Donc 105 messages disent « gratuit », et 60 d’entre eux sont du spam. Ça fait 57 %, on est loin d’être sûr.",
+    "name": "C’est Bayes’ theorem (théorème de Bayes). Pars de ce que tu savais, puis laisse chaque indice changer le nombre.",
+    "write": "On l’écrit avec un P, pour probabilité. La barre veut dire : si on sait déjà ceci.",
+    "use1": "Un filtre à spam tout simple fait ça mot par mot. Chaque mot fait monter ou descendre le nombre.",
+    "use2": "Une banque pèse aussi des indices : un nouveau pays, la nuit, un prix élevé. Est-ce encore toi ?",
+    "use3": "Si une montre cherche une maladie rare, la plupart des alarmes sont fausses. Presque tout le monde va bien.",
+    "start": "Un mauvais nombre de départ donne une mauvaise réponse. Et les spammeurs apprennent : ils écrivent « gr4tuit ».",
+    "recap": "Bayes’ theorem en une phrase : pars de ce que tu savais, puis pèse chaque indice."
+  },
+  "words": {
+    "message": "Un four gratuit\npour toi !",
+    "lemonade": "Le soda est-il\ngratuit ?",
+    "word": "gratuit",
+    "spam": "spam",
+    "good": "bons",
+    "spamAsk": "Spam ?",
+    "messages": "messages",
+    "withFree": "avec « gratuit »",
+    "knew": "Déjà connu",
+    "clue": "Indice",
+    "given": "si",
+    "inbox": "Messages",
+    "hello": "bonjour",
+    "click": "clique ici",
+    "country": "nouveau pays",
+    "night": "3 h du matin",
+    "price": "prix élevé",
+    "you": "C’est toi ?",
+    "notYou": "Pas toi ?",
+    "alarms": "Alarmes",
+    "real": "vraiment malade",
+    "falseOnes": "fausse alarme",
+    "people": "1 000 personnes",
+    "start": "Départ",
+    "trick": "gr4tuit",
+    "unknown": "jamais vu"
+  }
+}

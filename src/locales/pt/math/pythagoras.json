@@ -1,0 +1,46 @@
+{
+  "question": "A que distância fica a casa em linha reta?",
+  "code": [
+    "Duas coisas redondas se tocam?"
+  ],
+  "chapters": [
+    "Está perto o bastante?",
+    "Ladrilhos em cada lado",
+    "O nome de verdade",
+    "Onde a engenharia usa isso",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "A gente entrega em toda casa a até 5 quadras, medidas em linha reta, como voa um pássaro.",
+    "house": "Esta casa fica 3 quadras para a direita e 4 para cima. Pela rua são 7 quadras.",
+    "straight": "Mas quanto dá em linha reta? Não dá para medir atravessando todas as casas.",
+    "tiles": "Então a gente põe ladrilhos quadrados. O lado de 3 recebe 3 vezes 3, que são 9. O lado de 4 recebe 16.",
+    "sum": "Agora a gente leva todos os 25 para o lado comprido. Eles formam um quadrado de 5 por 5. Então o caminho é 5!",
+    "name": "Isso é o Pythagorean theorem (teorema de Pitágoras): a ao quadrado mais b ao quadrado é c ao quadrado.",
+    "root": "Que número vezes ele mesmo dá 25? É o 5. Essa pergunta se chama raiz quadrada.",
+    "use1": "Um app de mapas compara lojas assim: com os dois passos, ele acha o caminho reto até cada uma.",
+    "use2": "Num jogo, duas coisas redondas se tocam quando estão mais perto do que os dois raios juntos.",
+    "use3": "Funciona com três números ou mais. Assim, um app de música acha a música mais parecida.",
+    "limits": "Precisa de um ângulo reto e de um chão plano. Para ir longe na Terra redonda, os mapas usam outra fórmula.",
+    "recap": "Pythagorean theorem em uma frase: dois passos em ângulo reto contam o caminho reto."
+  },
+  "words": {
+    "blocks": "quadras",
+    "street": "Pela rua",
+    "straight": "Em linha reta",
+    "limit": "até 5",
+    "closest": "mais perto",
+    "gap": "Distância",
+    "radii": "Os dois raios",
+    "touch": "Eles se tocam!",
+    "no": "Não se tocam",
+    "fast": "rápida",
+    "loud": "alta",
+    "happy": "alegre",
+    "song": "Música",
+    "alike": "a mais parecida",
+    "angle": "Sem ângulo reto",
+    "earth": "Terra redonda",
+    "times": "vezes ele mesmo"
+  }
+}

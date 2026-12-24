@@ -1,0 +1,47 @@
+{
+  "question": "Quem leva o pedido número 14?",
+  "code": [
+    "Voltas e voltas, também abaixo de zero"
+  ],
+  "chapters": [
+    "Quem leva o pedido 14?",
+    "O que sobra",
+    "O nome de verdade",
+    "Onde a engenharia usa isso",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Quatro entregadores esperam na porta: 0, 1, 2 e 3. Quem leva o pedido 14?",
+    "unfair": "Se cada um pega o que consegue, o mais rápido leva sete pedidos, e o último, nenhum.",
+    "rows": "Então a gente põe as 14 comandas em filas de quatro. Três filas ficam cheias, e sobram 2: entregador 2!",
+    "round": "O pedido 15 é do entregador 3, e o 16, do 0 de novo. Voltas e voltas, e todos recebem o mesmo.",
+    "name": "Isso se chama modulo (módulo): divida e fique só com o que sobra. 14 modulo 4 é 2.",
+    "clock": "Todo relógio faz isso. São 22 horas, e 5 horas depois não são 27, e sim 3.",
+    "use1": "Sites grandes dividem o trabalho assim: o request 14 vai para o servidor 14 modulo 4.",
+    "use2": "Um hash map transforma um nome num número grande. O modulo faz dele um lugar na prateleira.",
+    "use3": "Um calendário usa modulo 7: daqui a 100 dias são 2 dias da semana adiante. Listas listradas usam modulo 2.",
+    "fifth": "Agora chega um quinto entregador, e a gente conta de cinco em cinco. 16 de 20 pedidos mudam de mãos!",
+    "recap": "Modulo em uma frase: dê voltas e voltas, e fique só com o que sobra."
+  },
+  "words": {
+    "who": "Quem leva o 14?",
+    "orders": "Pedidos",
+    "full": "filas cheias",
+    "over": "sobram",
+    "each": "{n} para cada um",
+    "request": "Request",
+    "server": "Servidor",
+    "name": "Nome",
+    "number": "Número",
+    "place": "Lugar",
+    "now": "agora",
+    "later": "5 horas depois",
+    "today": "Hoje",
+    "after": "Em 100 dias",
+    "weeks": "14 semanas",
+    "striped": "Lista listrada",
+    "changed": "Mudaram",
+    "four": "De 4",
+    "five": "De 5"
+  }
+}

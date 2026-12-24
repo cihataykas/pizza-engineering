@@ -1,0 +1,47 @@
+{
+  "question": "Qui prend la commande numéro 14 ?",
+  "code": [
+    "En rond, même en dessous de zéro"
+  ],
+  "chapters": [
+    "Qui prend la commande 14 ?",
+    "Ce qui reste",
+    "Son vrai nom",
+    "Là où les développeurs s’en servent",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Quatre livreurs attendent à la porte : 0, 1, 2 et 3. Qui prend la commande 14 ?",
+    "unfair": "S’ils se servent comme ils veulent, le plus rapide prend sept commandes, et le dernier n’en a aucune.",
+    "rows": "Alors on met les 14 tickets en rangées de quatre. Trois rangées sont pleines, et il reste 2 tickets : livreur 2 !",
+    "round": "La commande 15 va au livreur 3, et la 16 de nouveau au livreur 0. On tourne en rond, et tous en ont autant.",
+    "name": "Ça s’appelle le modulo : divise, et ne garde que ce qui reste. 14 modulo 4, c’est 2.",
+    "clock": "Toutes les horloges le font. Il est 22 heures, et 5 heures plus tard, il n’est pas 27 heures, mais 3.",
+    "use1": "Les grands sites web partagent leur travail comme ça : la requête 14 va au serveur 14 modulo 4.",
+    "use2": "Une hash map fait un grand nombre à partir d’un nom. Le modulo en fait une place sur l’étagère.",
+    "use3": "Un calendrier utilise modulo 7 : dans 100 jours, on avance de 2 jours de la semaine. Les listes rayées utilisent modulo 2.",
+    "fifth": "Maintenant, un cinquième livreur arrive, et on compte par cinq. 16 commandes sur 20 changent de mains !",
+    "recap": "Modulo en une phrase : tourne en rond, et ne garde que ce qui reste."
+  },
+  "words": {
+    "who": "Qui prend la 14 ?",
+    "orders": "Commandes",
+    "full": "rangées pleines",
+    "over": "en reste",
+    "each": "{n} chacun",
+    "request": "Requête",
+    "server": "Serveur",
+    "name": "Nom",
+    "number": "Nombre",
+    "place": "Place",
+    "now": "maintenant",
+    "later": "5 heures après",
+    "today": "Aujourd’hui",
+    "after": "Dans 100 jours",
+    "weeks": "14 semaines",
+    "striped": "Liste rayée",
+    "changed": "Changé",
+    "four": "Par 4",
+    "five": "Par 5"
+  }
+}

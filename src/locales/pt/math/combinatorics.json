@@ -1,0 +1,46 @@
+{
+  "question": "Quantas pizzas diferentes dá para fazer?",
+  "code": [
+    "Multiplique as escolhas"
+  ],
+  "chapters": [
+    "Uma foto de cada pizza",
+    "As escolhas se multiplicam",
+    "O nome de verdade",
+    "Onde a engenharia usa isso",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "A gente tem 10 ingredientes. Para cada um, o cliente diz sim ou não.",
+    "want": "O dono quer na parede uma foto de cada pizza possível. Quantas são?",
+    "two": "Com um ingrediente, são 2 pizzas: com azeitonas ou sem.",
+    "double": "Com um segundo ingrediente, são 4, e com um terceiro, 8. Cada um dobra o número.",
+    "all": "Com 10 ingredientes, a gente precisa de 1.024 fotos. A parede está cheia.",
+    "name": "Contar o que é possível, sem escrever tudo, se chama combinatorics (combinatória).",
+    "write": "A primeira regra: multiplique as escolhas. Dez vezes o 2 se escreve com um 10 pequenininho.",
+    "order": "Numa fila, as escolhas diminuem: 3 para o primeiro lugar, depois 2, depois 1. Dá 6 ordens.",
+    "use1": "3 navegadores, 4 celulares e 10 idiomas dão 120 casos para testar. Então as equipes escolhem os importantes.",
+    "use2": "Uma senha com 8 letras minúsculas: 209 bilhões de possibilidades. Com 12 letras: 95 quatrilhões.",
+    "use3": "10 paradas podem ser feitas em 3.628.800 ordens. Então um app de entrega procura uma boa, não todas.",
+    "likely": "Ela conta o que é possível, não o que é provável. Muita gente simplesmente escolhe pizza123.",
+    "recap": "Combinatorics em uma frase: multiplique as escolhas e veja como cresce rápido."
+  },
+  "words": {
+    "choice": "Sim ou não?",
+    "howMany": "Quantas?",
+    "photos": "Fotos",
+    "toppings": "Ingredientes",
+    "times": "10 vezes",
+    "places": "lugar {n}",
+    "orders": "ordens",
+    "browsers": "Navegadores",
+    "phones": "Celulares",
+    "languages": "Idiomas",
+    "cases": "casos",
+    "letters": "{n} letras",
+    "stops": "paradas",
+    "good": "boa o bastante",
+    "possible": "possíveis",
+    "chosen": "escolhidas"
+  }
+}

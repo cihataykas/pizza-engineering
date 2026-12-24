@@ -1,0 +1,46 @@
+{
+  "question": "¿Por qué 13 pizzas solo caben en una fila larga?",
+  "code": [
+    "¿Es primo? ¿Y cuál se esconde dentro?"
+  ],
+  "chapters": [
+    "La pizza número 13",
+    "Fácil de ida, difícil de vuelta",
+    "Su verdadero nombre",
+    "Dónde se usa en ingeniería",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "12 pizzas caben en una bandeja en filas llenas: 3 por 4, o 2 por 6.",
+    "thirteen": "Ahora una más. Con 13 siempre queda algún hueco. Solo una fila larga queda llena.",
+    "times": "53 y 61 también son números así. Multiplicarlos es rápido: 3.233.",
+    "safe": "El dueño escribe en la caja fuerte solo 3.233. Se abre con los dos números que lo formaron.",
+    "back": "Quien no los sabe tiene que probar: 2, 3, 5, 7 ... Solo encaja el intento 16, y eso que el número es pequeño.",
+    "name": "Un número como 13 es un prime number (número primo). Solo lo dividen el 1 y él mismo.",
+    "build": "Todos los demás números mayores que 1 se forman con primos, cada uno de una sola manera: 12 es 2 × 2 × 3.",
+    "use1": "Muchas webs demuestran quiénes son con RSA. Su clave esconde dos primos de unas 300 cifras cada uno.",
+    "use2": "Los números de los libros más viejos usan el primo 11. Si escribes mal una cifra, la suma ya no encaja.",
+    "use3": "Algunas hash tables tienen un número primo de lugares. Así las cosas se reparten y no se amontonan.",
+    "hard": "Nadie ha demostrado que esto siempre será difícil. Una gran computadora cuántica podría hacerlo, así que ya llegan cerraduras nuevas.",
+    "recap": "Prime number en una frase: nunca llena una bandeja, solo una fila larga."
+  },
+  "words": {
+    "gaps": "huecos",
+    "full": "llena",
+    "quick": "rápido",
+    "slow": "lento",
+    "attempt": "Intento",
+    "digits": "{n} cifras",
+    "secret": "secreto",
+    "open": "público",
+    "book": "Número de libro",
+    "typo": "Una cifra mal",
+    "fits": "encaja",
+    "left": "sobra {n}",
+    "places": "{n} lugares",
+    "used": "{n} usados",
+    "proof": "¿Demostrado?",
+    "quantum": "Computadora cuántica",
+    "lock": "Cerradura nueva"
+  }
+}

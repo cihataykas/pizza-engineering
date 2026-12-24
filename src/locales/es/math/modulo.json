@@ -1,0 +1,47 @@
+{
+  "question": "¿Quién lleva el pedido número 14?",
+  "code": [
+    "Vueltas y vueltas, también bajo cero"
+  ],
+  "chapters": [
+    "¿Quién lleva el pedido 14?",
+    "Lo que sobra",
+    "Su verdadero nombre",
+    "Dónde se usa en ingeniería",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Cuatro repartidores esperan en la puerta: 0, 1, 2 y 3. ¿Quién lleva el pedido 14?",
+    "unfair": "Si cada uno agarra lo que puede, el más rápido se lleva siete pedidos, y el último, ninguno.",
+    "rows": "Así que ponemos las 14 notas en filas de cuatro. Tres filas están llenas y sobran 2 notas: ¡repartidor 2!",
+    "round": "El pedido 15 es del repartidor 3, y el 16, otra vez del 0. Vueltas y vueltas, y a todos les toca lo mismo.",
+    "name": "Esto se llama modulo (módulo): divide y quédate solo con lo que sobra. 14 modulo 4 es 2.",
+    "clock": "Todos los relojes lo hacen. Son las 22, y 5 horas después no son las 27, sino las 3.",
+    "use1": "Las webs grandes reparten así su trabajo: el request 14 va al servidor 14 modulo 4.",
+    "use2": "Un hash map convierte un nombre en un número grande. Con modulo, ese número es un lugar en el estante.",
+    "use3": "Un calendario usa modulo 7: dentro de 100 días es 2 días de la semana más tarde. Las listas a rayas usan modulo 2.",
+    "fifth": "Ahora llega un quinto repartidor, y contamos de cinco en cinco. ¡16 de 20 pedidos cambian de manos!",
+    "recap": "Modulo en una frase: da vueltas y vueltas, y quédate solo con lo que sobra."
+  },
+  "words": {
+    "who": "¿Quién lleva el 14?",
+    "orders": "Pedidos",
+    "full": "filas llenas",
+    "over": "sobran",
+    "each": "{n} para cada uno",
+    "request": "Request",
+    "server": "Servidor",
+    "name": "Nombre",
+    "number": "Número",
+    "place": "Lugar",
+    "now": "ahora",
+    "later": "5 horas después",
+    "today": "Hoy",
+    "after": "En 100 días",
+    "weeks": "14 semanas",
+    "striped": "Lista a rayas",
+    "changed": "Cambian",
+    "four": "De a 4",
+    "five": "De a 5"
+  }
+}

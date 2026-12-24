@@ -1,0 +1,46 @@
+{
+  "question": "Como descrever uma curva suave?",
+  "code": [
+    "O meio dos meios"
+  ],
+  "chapters": [
+    "Uma esquina brusca",
+    "O meio dos meios",
+    "O nome de verdade",
+    "Onde a engenharia usa isso",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "O entregador vai reto e depois vira de repente. Na caixa, a pizza escorrega para um lado.",
+    "soft": "Uma curva suave seria melhor. Mas como descrever a curva, para um robô também conseguir seguir?",
+    "points": "A gente põe quatro pontos: um início, um fim e dois que puxam o caminho para o lado deles.",
+    "middles": "A gente pega o meio de cada linha, depois os meios desses, até sobrar um ponto só.",
+    "slide": "E agora não só no meio, mas em cada parte do caminho. O último ponto desenha a curva.",
+    "name": "Isso é uma Bézier curve (curva de Bézier). Pierre Bézier usava essas curvas para desenhar carros na Renault.",
+    "pull": "Só é preciso guardar quatro pontos. Puxe um deles, e a curva inteira vai junto.",
+    "use1": "As letras da sua tela são feitas de curvas assim. Por isso ficam nítidas em qualquer tamanho.",
+    "use2": "Muitos ícones também: poucos pontos em vez de um campo de pixels. Maior, ele não fica borrado.",
+    "use3": "E o movimento: com uma curva para o tempo, uma janela sai devagar, acelera e freia com suavidade.",
+    "circle": "A curva não passa pelos pontos que puxam. E nunca faz um círculo perfeito, só um bem parecido.",
+    "recap": "Bézier curves em uma frase: duas pontas, dois pontos que puxam e um caminho suave no meio."
+  },
+  "words": {
+    "sharp": "brusca",
+    "soft": "suave",
+    "start": "Início",
+    "end": "Fim",
+    "pulls": "puxa",
+    "how": "Como?",
+    "saved": "Guardar",
+    "points": "pontos",
+    "pixels": "Pixels",
+    "curves": "Curvas",
+    "even": "Constante",
+    "time": "Tempo",
+    "way": "Caminho",
+    "circle": "Círculo",
+    "off": "Diferença",
+    "first": "1º",
+    "step": "Meios"
+  }
+}

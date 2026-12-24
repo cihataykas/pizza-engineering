@@ -1,0 +1,48 @@
+{
+  "question": "Qual é a mesa que fica perto da planta?",
+  "code": [
+    "O botão está embaixo do dedo?"
+  ],
+  "chapters": [
+    "Qual mesa?",
+    "Dois números",
+    "O nome de verdade",
+    "Onde a engenharia usa isso",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "O garçom novo leva uma pizza quente. “É para a mesa perto da planta”, diz o dono.",
+    "lost": "Mas há cinco plantas, e catorze mesas ficam perto de uma. A pizza esfria.",
+    "count": "Então a gente conta a partir da porta: 3 para a direita, depois 2 para baixo. Ali só há uma mesa.",
+    "swap": "A ordem importa. 2 para a direita e 3 para baixo é outra mesa, com outros clientes.",
+    "zero": "E todos têm que começar na mesma porta. Da porta da cozinha, você vai parar em outro lugar.",
+    "name": "Esses dois números se chamam coordinates (coordenadas). Primeiro x, para a direita. Depois y, aqui para baixo.",
+    "third": "Um terceiro número, z, diz a que altura está alguma coisa, como a lâmpada em cima da mesa.",
+    "use1": "Quando você toca no celular, o app recebe dois números. Ele vê qual botão está naquele lugar.",
+    "use2": "Uma imagem é feita de quadradinhos, os pixels. Dois números dizem qual deles recebe qual cor.",
+    "use3": "Um mapa dá dois números a cada lugar da Terra. Istambul fica a 41 norte e 29 leste.",
+    "flip": "Atenção: na maioria das telas o y cresce para baixo, na aula de matemática, para cima. E a Terra é uma bola.",
+    "recap": "Coordinates em uma frase: um zero e dois números, e todo mundo acha o mesmo lugar."
+  },
+  "words": {
+    "near": "perto da planta",
+    "which": "Qual delas?",
+    "here": "Aqui!",
+    "other": "outra mesa",
+    "door": "Porta",
+    "kitchen": "Cozinha",
+    "start": "Início",
+    "right": "direita",
+    "down": "para baixo",
+    "high": "altura",
+    "finger": "Dedo",
+    "button": "Pedir",
+    "pixel": "Pixel",
+    "north": "norte",
+    "east": "leste",
+    "screen": "Tela",
+    "school": "Na aula",
+    "earth": "Terra",
+    "tables": "Mesas perto de uma planta"
+  }
+}

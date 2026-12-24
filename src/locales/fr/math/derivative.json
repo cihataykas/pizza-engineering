@@ -1,0 +1,54 @@
+{
+  "question": "À quelle vitesse va le scooter, là, maintenant ?",
+  "code": [
+    "La pente, mesurée sur un tout petit pas"
+  ],
+  "chapters": [
+    "Quelle vitesse, là ?",
+    "Regarde de plus près",
+    "Son vrai nom",
+    "Là où les développeurs s’en servent",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Le scooter du livreur va de plus en plus vite. Quelle était sa vitesse exacte à la seconde 3 ?",
+    "one": "Après 3 secondes, il avait fait 9 mètres, après 4 secondes, 16. Ça fait 7 mètres en une seconde.",
+    "but": "Mais pendant cette seconde aussi, il a accéléré. Donc 7 n’est qu’une moyenne.",
+    "half": "Alors prenons un morceau plus court. De la seconde 3 à 3,5, ça fait 6,5 mètres par seconde.",
+    "tiny": "Jusqu’à 3,1, c’est 6,1, jusqu’à 3,01, c’est 6,01. Le nombre va vers 6.",
+    "name": "Ça s’appelle la derivative (dérivée) : à quelle vitesse une chose change à un moment précis.",
+    "slope": "Sur la courbe, c’est la pente. Plus tu regardes de près, plus la courbe devient droite.",
+    "write": "On l’écrit comme ça : un tout petit bout de chemin, divisé par un tout petit bout de temps.",
+    "use1": "Une alarme peut surveiller la pente. Encore peu d’erreurs, mais ça monte vite ? Alors elle sonne tôt.",
+    "use2": "Un jeu s’en sert deux fois. La vitesse est la pente de la position. L’accélération est la pente de la vitesse.",
+    "use3": "L’entraînement d’une IA calcule une pente pour chaque bouton et le tourne vers le bas, jusqu’à ce que ce soit presque plat.",
+    "jump": "Les nombres mesurés sautent, alors les programmes les lissent d’abord. Et sur un angle pointu, il n’y a pas une seule pente.",
+    "recap": "Derivative en une phrase : à quelle vitesse ça change, là, maintenant ?"
+  },
+  "words": {
+    "seconds": "Secondes",
+    "metres": "Mètres",
+    "average": "moyenne",
+    "howFast": "Quelle vitesse ici ?",
+    "piece": "Morceau",
+    "speed": "Vitesse",
+    "slope": "pente",
+    "way": "un petit bout de chemin",
+    "time": "un petit bout de temps",
+    "here": "vitesse à cet instant",
+    "errors": "Erreurs",
+    "old": "ancienne limite",
+    "rings": "Sonne déjà !",
+    "perMinute": "+{n} par minute",
+    "place": "Position",
+    "gas": "Accélération",
+    "knob": "Bouton",
+    "wrong": "Erreurs",
+    "measured": "mesuré",
+    "smooth": "lissé",
+    "corner": "Quelle pente ?",
+    "down": "vers le bas",
+    "flat": "presque plat",
+    "closer": "plus près"
+  }
+}

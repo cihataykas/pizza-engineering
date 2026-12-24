@@ -1588,6 +1588,1700 @@
    "text": "Bloom filter in one line: a small row of lamps that says “surely not” or “maybe”."
   }
  ],
+ "math/binary": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The kitchen is loud. When a table calls, the cook cannot hear which one it is."
+  },
+  {
+   "id": "many",
+   "start": 6.5,
+   "text": "We could hang up a lamp for each table. But 31 tables would need 31 lamps."
+  },
+  {
+   "id": "worth",
+   "start": 13.0,
+   "text": "There is a better way. Five lamps, and each one is worth a number: 16, 8, 4, 2 and 1."
+  },
+  {
+   "id": "thirteen",
+   "start": 20.0,
+   "text": "Now 8, 4 and 1 are on. The cook adds up the lamps that are on: table 13!"
+  },
+  {
+   "id": "double",
+   "start": 26.5,
+   "text": "One lamp more, and we can say twice as much. Five lamps go up to 31, eight go up to 255."
+  },
+  {
+   "id": "name",
+   "start": 34.5,
+   "text": "This is called binary. On is written as 1, off as 0. So 13 becomes 01101."
+  },
+  {
+   "id": "bits",
+   "start": 42.0,
+   "text": "Inside a computer are tiny switches, only on or off. One is a bit, eight are a byte."
+  },
+  {
+   "id": "use1",
+   "start": 49.0,
+   "text": "Each dot on a screen is three bytes: red, green and blue. That makes over 16 million colors."
+  },
+  {
+   "id": "use2",
+   "start": 56.5,
+   "text": "Letters are numbers too. You type a capital A, and the computer keeps 65: 01000001."
+  },
+  {
+   "id": "use3",
+   "start": 65.0,
+   "text": "And one number can keep a row of yes and no: may read, may write, may not delete."
+  },
+  {
+   "id": "full",
+   "start": 72.0,
+   "text": "But the lamps run out. With eight of them, 255 plus 1 does not fit, and we are back at 0."
+  },
+  {
+   "id": "recap",
+   "start": 79.5,
+   "text": "Binary in one line: only on and off, and still every whole number, if you have enough lamps."
+  }
+ ],
+ "math/floating-point": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "0.1 kilo of cheese and 0.2 kilo of ham make 0.3. But the computer shows a tiny 4 at the end!"
+  },
+  {
+   "id": "broken",
+   "start": 9.0,
+   "text": "Is it broken? No. An old scale in the cellar can show us why."
+  },
+  {
+   "id": "weights",
+   "start": 14.5,
+   "text": "This scale has special weights: a half, a quarter, an eighth. Each is half of the one before."
+  },
+  {
+   "id": "tenth",
+   "start": 22.5,
+   "text": "We weigh a tenth of a kilo with them. We always add the largest weight that still fits."
+  },
+  {
+   "id": "never",
+   "start": 30.0,
+   "text": "We come closer and closer, but never quite there. Like a third: 0.333, and the 3s never end."
+  },
+  {
+   "id": "name",
+   "start": 37.5,
+   "text": "This is called floating point. The computer keeps the digits, and where the point belongs."
+  },
+  {
+   "id": "room",
+   "start": 45.0,
+   "text": "Its digits are halves of halves too, and there is room for 53. So 0.1 is only almost 0.1."
+  },
+  {
+   "id": "use1",
+   "start": 53.0,
+   "text": "A game moves the ball with such numbers, many times a second. They are fast, and close enough."
+  },
+  {
+   "id": "use2",
+   "start": 61.0,
+   "text": "Money must be exact. So a shop often counts whole cents: 10 plus 20 is exactly 30."
+  },
+  {
+   "id": "use3",
+   "start": 68.0,
+   "text": "And a test does not ask if two such numbers are equal, but if they are nearly equal."
+  },
+  {
+   "id": "drift",
+   "start": 75.0,
+   "text": "The error is not chance: the same sum always gives the same one. But over thousands it can grow."
+  },
+  {
+   "id": "recap",
+   "start": 83.0,
+   "text": "Floating point in one line: fast numbers that are almost exact."
+  }
+ ],
+ "math/boolean-logic": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "“With cheese, but no mushrooms!” Eight different pizzas are ready. Which ones fit?"
+  },
+  {
+   "id": "wrong",
+   "start": 7.0,
+   "text": "The waiter picks one in a hurry: cheese, yes, but mushrooms too. Half right is still wrong."
+  },
+  {
+   "id": "cheese",
+   "start": 14.5,
+   "text": "So we put up gates. The first one opens only for pizzas with cheese. Four are left."
+  },
+  {
+   "id": "not",
+   "start": 21.5,
+   "text": "The second gate turns the question around: no mushrooms! Two pizzas come through."
+  },
+  {
+   "id": "either",
+   "start": 28.5,
+   "text": "The next guest says: cheese or olives. One of the two is enough, so six pizzas fit."
+  },
+  {
+   "id": "name",
+   "start": 35.5,
+   "text": "This is called Boolean logic, after George Boole. Every answer is true or false."
+  },
+  {
+   "id": "three",
+   "start": 42.5,
+   "text": "AND needs both. OR needs at least one. NOT turns the answer around."
+  },
+  {
+   "id": "use1",
+   "start": 48.5,
+   "text": "A shop app filters like this: cheaper than 10 AND NOT sold out. Only two things stay."
+  },
+  {
+   "id": "use2",
+   "start": 55.5,
+   "text": "So does an alarm: the door is open AND the shop is closed. Only then does it ring."
+  },
+  {
+   "id": "use3",
+   "start": 62.5,
+   "text": "And a chip is made of a huge number of such gates. Four of them can already add 1 and 1."
+  },
+  {
+   "id": "talk",
+   "start": 70.0,
+   "text": "“Tea or coffee?” In talk we mean one of them. In a program, OR is also true for both."
+  },
+  {
+   "id": "recap",
+   "start": 77.0,
+   "text": "Boolean logic in one line: yes or no, put together with AND, OR and NOT."
+  }
+ ],
+ "math/modulo": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Four couriers wait at the door: 0, 1, 2 and 3. Who takes order 14?"
+  },
+  {
+   "id": "unfair",
+   "start": 6.0,
+   "text": "If they just grab, the fastest one takes seven orders, and the last one gets none."
+  },
+  {
+   "id": "rows",
+   "start": 13.0,
+   "text": "So we put the 14 slips in rows of four. Three rows are full, and 2 slips are left over: courier 2!"
+  },
+  {
+   "id": "round",
+   "start": 21.0,
+   "text": "Order 15 goes to courier 3, and 16 to courier 0 again. Round and round, and all get the same."
+  },
+  {
+   "id": "name",
+   "start": 29.0,
+   "text": "This is called modulo: divide, and keep only what is left over. 14 modulo 4 is 2."
+  },
+  {
+   "id": "clock",
+   "start": 36.0,
+   "text": "Every clock does it. It is 22 o’clock, and 5 hours later it is not 27, but 3."
+  },
+  {
+   "id": "use1",
+   "start": 43.0,
+   "text": "Big websites share their work like this: request 14 goes to server 14 modulo 4."
+  },
+  {
+   "id": "use2",
+   "start": 50.0,
+   "text": "A hash map makes a big number from a name. Modulo turns it into a place on the shelf."
+  },
+  {
+   "id": "use3",
+   "start": 57.0,
+   "text": "A calendar uses modulo 7: 100 days from now is 2 weekdays on. Striped lists use modulo 2."
+  },
+  {
+   "id": "fifth",
+   "start": 65.0,
+   "text": "Now a fifth courier comes, and we count in fives. 16 of 20 orders change hands!"
+  },
+  {
+   "id": "recap",
+   "start": 72.0,
+   "text": "Modulo in one line: go round and round, and keep only what is left over."
+  }
+ ],
+ "math/prime-numbers": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "12 pizzas fit on a tray in full rows: 3 by 4, or 2 by 6."
+  },
+  {
+   "id": "thirteen",
+   "start": 5.5,
+   "text": "Now one more. With 13 there is always a gap somewhere. Only one long row is full."
+  },
+  {
+   "id": "times",
+   "start": 12.5,
+   "text": "53 and 61 are such numbers too. Multiplying them is quick: 3,233."
+  },
+  {
+   "id": "safe",
+   "start": 20.0,
+   "text": "The owner writes only 3,233 on the safe. It opens for the two numbers that made it."
+  },
+  {
+   "id": "back",
+   "start": 27.0,
+   "text": "Who does not know them must try: 2, 3, 5, 7 ... Only the 16th try fits, and this number is small."
+  },
+  {
+   "id": "name",
+   "start": 35.0,
+   "text": "A number like 13 is a prime number. Only 1 and the number itself divide it."
+  },
+  {
+   "id": "build",
+   "start": 41.5,
+   "text": "All other numbers above 1 are built from primes, each in only one way: 12 is 2 × 2 × 3."
+  },
+  {
+   "id": "use1",
+   "start": 49.0,
+   "text": "Many websites prove who they are with RSA. Its key hides two primes of about 300 digits each."
+  },
+  {
+   "id": "use2",
+   "start": 57.0,
+   "text": "Older book numbers use the prime 11. Type one digit wrong, and the sum no longer fits."
+  },
+  {
+   "id": "use3",
+   "start": 64.5,
+   "text": "Some hash tables have a prime number of places. Then things spread out instead of piling up."
+  },
+  {
+   "id": "hard",
+   "start": 72.0,
+   "text": "Nobody has proved that this must stay hard. A big quantum computer could do it, so new locks are coming."
+  },
+  {
+   "id": "recap",
+   "start": 80.5,
+   "text": "Prime number in one line: it never makes a full tray, only one long row."
+  }
+ ],
+ "math/function": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Dough for 4 pizzas, please! On Monday the cook makes 900 grams, on Tuesday 1,200."
+  },
+  {
+   "id": "plan",
+   "start": 7.5,
+   "text": "Nobody can plan like that. One day there is too little dough, the next day too much."
+  },
+  {
+   "id": "machine",
+   "start": 14.5,
+   "text": "The dough machine follows one rule: 250 grams for each pizza. 4 goes in, 1,000 comes out."
+  },
+  {
+   "id": "again",
+   "start": 22.5,
+   "text": "In the morning, at night, on a bad day: 4 goes in, and 1,000 comes out. Every time."
+  },
+  {
+   "id": "others",
+   "start": 29.5,
+   "text": "Another number in, another number out. We can know it before we press the button."
+  },
+  {
+   "id": "name",
+   "start": 36.5,
+   "text": "This is called a function: one thing goes in, one comes out, and a rule stands in between."
+  },
+  {
+   "id": "write",
+   "start": 44.0,
+   "text": "It is written like this: y = f(x). x goes in, f is the rule, and y comes out."
+  },
+  {
+   "id": "use1",
+   "start": 50.5,
+   "text": "The same in gives the same out, so a program can keep the answer in a cache and save the work."
+  },
+  {
+   "id": "use2",
+   "start": 58.5,
+   "text": "A test uses it too: put in 4, and look for 1,000. If something else comes out, it is red."
+  },
+  {
+   "id": "use3",
+   "start": 66.0,
+   "text": "A photo filter is a function for one dot: color in, new color out. It runs for every dot."
+  },
+  {
+   "id": "clock",
+   "start": 73.5,
+   "text": "In code, a function may also look at the clock and answer differently. One without such tricks is pure."
+  },
+  {
+   "id": "recap",
+   "start": 82.0,
+   "text": "Function in one line: the same in, the same out."
+  }
+ ],
+ "math/linear-function": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The phone rings. “What do 2 pizzas cost, brought to my door? And 3? And 7?”"
+  },
+  {
+   "id": "list",
+   "start": 6.5,
+   "text": "The waiter looks at the price list, but 7 is not on it. Must we write down every number?"
+  },
+  {
+   "id": "start",
+   "start": 14.0,
+   "text": "No, two numbers are enough. The ride costs 5, even before the first pizza. That is the start."
+  },
+  {
+   "id": "step",
+   "start": 22.0,
+   "text": "Then each pizza adds 10. Always the same step: 15, 25, 35."
+  },
+  {
+   "id": "line",
+   "start": 28.0,
+   "text": "So all the prices stand on one straight line. We follow it to 7 pizzas, and read 75."
+  },
+  {
+   "id": "name",
+   "start": 35.0,
+   "text": "This is called a linear function. Each step is the same, so the line is straight."
+  },
+  {
+   "id": "write",
+   "start": 42.0,
+   "text": "It is written like this: y = ax + b. b is the start, a is the step, x is how many pizzas."
+  },
+  {
+   "id": "use1",
+   "start": 49.5,
+   "text": "A server bill is often like this: 20 a month, plus 1 for every 100 users. 3,000 users cost 50."
+  },
+  {
+   "id": "use2",
+   "start": 58.0,
+   "text": "A progress bar guesses with it: 30 of 120 photos took 1 minute, so 3 minutes are left."
+  },
+  {
+   "id": "use3",
+   "start": 65.5,
+   "text": "And a weather app turns Celsius into Fahrenheit: start at 32, and add 1.8 for each degree."
+  },
+  {
+   "id": "bend",
+   "start": 73.0,
+   "text": "But from the sixth pizza on, each costs only 6. The line bends, and our old guess is too high."
+  },
+  {
+   "id": "recap",
+   "start": 81.0,
+   "text": "Linear function in one line: a start, and then the same step again and again."
+  }
+ ],
+ "math/exponential-growth": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Our shop is new, and only one guest knows it. How many will know it in ten days?"
+  },
+  {
+   "id": "guess",
+   "start": 7.0,
+   "text": "The owner thinks: 2 more each day. After ten days that would be 21 people."
+  },
+  {
+   "id": "double",
+   "start": 13.5,
+   "text": "But everyone who knows it tells one new person each day. 1, 2, 4, 8: the number doubles!"
+  },
+  {
+   "id": "ten",
+   "start": 21.0,
+   "text": "On day ten, 1,024 people know the shop. The owner had thought of 21."
+  },
+  {
+   "id": "twenty",
+   "start": 27.0,
+   "text": "And on day twenty it would be more than a million. It starts small, and then it shoots up."
+  },
+  {
+   "id": "name",
+   "start": 34.5,
+   "text": "This is called exponential growth. Each step does not add the same, it multiplies by the same."
+  },
+  {
+   "id": "write",
+   "start": 42.5,
+   "text": "Ten doublings are written like this: 2¹⁰. The small 10 counts how many times we double."
+  },
+  {
+   "id": "use1",
+   "start": 50.0,
+   "text": "A video that everyone shares grows like this. Engineers must add servers before it shoots up."
+  },
+  {
+   "id": "use2",
+   "start": 58.0,
+   "text": "A program uses it to be patient. If the server is busy, it waits 1, 2, 4, then 8 seconds."
+  },
+  {
+   "id": "use3",
+   "start": 65.5,
+   "text": "And it is a warning: 10 switches in an app make 1,024 cases to test, 30 make over a billion."
+  },
+  {
+   "id": "full",
+   "start": 73.0,
+   "text": "But only 5,000 people live in our town. On day 13 all of them know, and the curve goes flat."
+  },
+  {
+   "id": "recap",
+   "start": 80.5,
+   "text": "Exponential growth in one line: times the same number, again and again."
+  }
+ ],
+ "math/logarithm": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "A contest with 16 pizzas! Two meet each time, and only the better one stays."
+  },
+  {
+   "id": "ask",
+   "start": 6.5,
+   "text": "How many rounds do we need for one winner? The hall must close at ten."
+  },
+  {
+   "id": "halve",
+   "start": 12.5,
+   "text": "After each round, half go home. 16, 8, 4, 2, and then the winner: four rounds."
+  },
+  {
+   "id": "plus",
+   "start": 19.0,
+   "text": "With 32 pizzas it is only one round more. Twice as many, and just one more step!"
+  },
+  {
+   "id": "million",
+   "start": 26.0,
+   "text": "1,000 pizzas need 10 rounds. And a million pizzas? Only 20."
+  },
+  {
+   "id": "name",
+   "start": 31.5,
+   "text": "This is called a logarithm. It asks: how many times can I halve, until one is left?"
+  },
+  {
+   "id": "write",
+   "start": 38.5,
+   "text": "It is doubling turned around. 2⁴ is 16, so log₂ 16 is 4. The small 2 stands for halving."
+  },
+  {
+   "id": "use1",
+   "start": 47.5,
+   "text": "In a database index, each step keeps 1 part of 100. Three steps find one row in a million."
+  },
+  {
+   "id": "use2",
+   "start": 55.0,
+   "text": "On this chart each line is ten times the one below. So small and huge fit side by side."
+  },
+  {
+   "id": "use3",
+   "start": 62.5,
+   "text": "An earthquake app uses it too: one more on the scale means ten times larger shaking."
+  },
+  {
+   "id": "share",
+   "start": 69.5,
+   "text": "It only works if each step takes away the same share. One pizza each round? Then 16 need 15 rounds."
+  },
+  {
+   "id": "recap",
+   "start": 77.5,
+   "text": "Logarithm in one line: how many times can you halve it?"
+  }
+ ],
+ "math/coordinates": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The new waiter has a hot pizza. “For the table near the plant,” says the owner."
+  },
+  {
+   "id": "lost",
+   "start": 7.0,
+   "text": "But there are five plants, and fourteen tables are near one. The pizza gets cold."
+  },
+  {
+   "id": "count",
+   "start": 14.0,
+   "text": "So we count from the door: 3 to the right, then 2 down. Only one table is there."
+  },
+  {
+   "id": "swap",
+   "start": 21.0,
+   "text": "The order matters. 2 to the right and 3 down is another table, with other guests."
+  },
+  {
+   "id": "zero",
+   "start": 28.0,
+   "text": "And everyone must start at the same door. From the kitchen door, you end up elsewhere."
+  },
+  {
+   "id": "name",
+   "start": 35.5,
+   "text": "These two numbers are called coordinates. First x, to the right. Then y, here down."
+  },
+  {
+   "id": "third",
+   "start": 42.5,
+   "text": "A third number, z, says how high something is, like the lamp above the table."
+  },
+  {
+   "id": "use1",
+   "start": 49.5,
+   "text": "When you tap a phone, the app gets two numbers. It checks which button is at that place."
+  },
+  {
+   "id": "use2",
+   "start": 57.0,
+   "text": "A picture is made of tiny squares, the pixels. Two numbers say which one gets which color."
+  },
+  {
+   "id": "use3",
+   "start": 64.5,
+   "text": "A map gives every place on Earth two numbers. Istanbul is 41 north and 29 east."
+  },
+  {
+   "id": "flip",
+   "start": 71.5,
+   "text": "Careful: on most screens y grows down, in math class it grows up. And the Earth is a ball."
+  },
+  {
+   "id": "recap",
+   "start": 79.0,
+   "text": "Coordinates in one line: one zero and two numbers, and everybody finds the same place."
+  }
+ ],
+ "math/pythagoras": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "We deliver to every house up to 5 blocks away, measured straight, like a bird flies."
+  },
+  {
+   "id": "house",
+   "start": 7.0,
+   "text": "This house is 3 blocks to the right and 4 blocks up. By street that is 7 blocks."
+  },
+  {
+   "id": "straight",
+   "start": 14.0,
+   "text": "But how far is it straight across? We cannot measure through all the houses."
+  },
+  {
+   "id": "tiles",
+   "start": 20.5,
+   "text": "So we lay square tiles. The side of 3 gets 3 times 3, that is 9. The side of 4 gets 16."
+  },
+  {
+   "id": "sum",
+   "start": 28.0,
+   "text": "Now we move all 25 to the long side. They make a square of 5 by 5. So the way is 5!"
+  },
+  {
+   "id": "name",
+   "start": 35.0,
+   "text": "This is the Pythagorean theorem: a squared plus b squared is c squared."
+  },
+  {
+   "id": "root",
+   "start": 42.0,
+   "text": "Which number times itself is 25? It is 5. That question is called the square root."
+  },
+  {
+   "id": "use1",
+   "start": 49.0,
+   "text": "A map app compares shops like this: from the two steps, it gets the straight way to each."
+  },
+  {
+   "id": "use2",
+   "start": 56.5,
+   "text": "In a game, two round things touch when they are closer than both radii together."
+  },
+  {
+   "id": "use3",
+   "start": 63.5,
+   "text": "It works with three numbers or more. So a music app finds the song that is most alike."
+  },
+  {
+   "id": "limits",
+   "start": 71.0,
+   "text": "It needs a right angle and flat ground. Far across the round Earth, maps use another formula."
+  },
+  {
+   "id": "recap",
+   "start": 79.0,
+   "text": "Pythagorean theorem in one line: two steps at a right angle tell you the straight way."
+  }
+ ],
+ "math/area-scaling": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The same price: one pizza of 30 centimeters, or two of 20. Which is more pizza?"
+  },
+  {
+   "id": "guess",
+   "start": 7.0,
+   "text": "Two sounds better. 20 and 20 is 40, and 40 is more than 30."
+  },
+  {
+   "id": "squares",
+   "start": 12.5,
+   "text": "But we eat the whole area, not the width. So we cover the pizzas with small squares."
+  },
+  {
+   "id": "result",
+   "start": 19.5,
+   "text": "The two small ones have 628 squares together. The big one alone has 707!"
+  },
+  {
+   "id": "twice",
+   "start": 26.5,
+   "text": "Twice as wide is four times as much, because it grows to the side and also down."
+  },
+  {
+   "id": "name",
+   "start": 33.5,
+   "text": "This is called scaling. Make all lengths 3 times longer, and the area grows 3 times 3."
+  },
+  {
+   "id": "circle",
+   "start": 41.0,
+   "text": "For a circle, take the radius times itself. A bit more than 3 of these squares fill it: pi."
+  },
+  {
+   "id": "use1",
+   "start": 48.5,
+   "text": "A photo with sides twice as long has four times the pixels, and needs four times the memory."
+  },
+  {
+   "id": "use2",
+   "start": 56.0,
+   "text": "On a sharp phone screen, 3 by 3 pixels sit where one was before. Icons need nine times as many."
+  },
+  {
+   "id": "use3",
+   "start": 64.0,
+   "text": "A program for 3D printers knows: a solid cube twice as large needs eight times the plastic."
+  },
+  {
+   "id": "crust",
+   "start": 71.5,
+   "text": "Not everything grows like the area. If a pizza is twice as wide, the crust is only twice as long."
+  },
+  {
+   "id": "recap",
+   "start": 79.5,
+   "text": "Area and scaling in one line: sides 2 times as long, 2 times 2 as much inside."
+  }
+ ],
+ "math/triangles": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "We want new tiles for our terrace. How many square meters must we buy?"
+  },
+  {
+   "id": "odd",
+   "start": 6.0,
+   "text": "For a rectangle it is easy: length times width. But this shape has six crooked corners."
+  },
+  {
+   "id": "cut",
+   "start": 13.5,
+   "text": "So we stretch strings from corner to corner. Now the terrace is four triangles."
+  },
+  {
+   "id": "half",
+   "start": 20.5,
+   "text": "A triangle is easy: its area is always half of base times height."
+  },
+  {
+   "id": "sum",
+   "start": 26.5,
+   "text": "We add the four of them, and know it: 37 square meters."
+  },
+  {
+   "id": "name",
+   "start": 31.5,
+   "text": "This is called triangulation. A shape with n corners gives n minus 2 triangles."
+  },
+  {
+   "id": "legs",
+   "start": 38.5,
+   "text": "Triangles are special: three points are always flat. So a table with three legs never wobbles."
+  },
+  {
+   "id": "use1",
+   "start": 46.5,
+   "text": "In games and films, 3D things are nets of triangles. This pepper has 128 of them."
+  },
+  {
+   "id": "use2",
+   "start": 53.5,
+   "text": "A graphics card asks for each pixel: is it inside the triangle? Then it colors it."
+  },
+  {
+   "id": "use3",
+   "start": 60.5,
+   "text": "A map app lays triangles over hills, so that you see how steep the way is."
+  },
+  {
+   "id": "round",
+   "start": 67.5,
+   "text": "Something round never fits exactly. More corners come closer, but they are more work."
+  },
+  {
+   "id": "recap",
+   "start": 74.5,
+   "text": "Triangles in one line: cut a hard shape into simple pieces that are always flat."
+  }
+ ],
+ "math/sine-cosine": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The pizza in our window turns. A small lamp shall always shine on this one olive."
+  },
+  {
+   "id": "rails",
+   "start": 7.0,
+   "text": "The lamp hangs on two rails. It can only go sideways, and up and down. Where to, right now?"
+  },
+  {
+   "id": "two",
+   "start": 14.5,
+   "text": "We know how far the pizza has turned. We need two numbers: how far to the side, and how high."
+  },
+  {
+   "id": "wave",
+   "start": 22.5,
+   "text": "We write down the height for every moment of the turn. And look: a wave appears."
+  },
+  {
+   "id": "name",
+   "start": 29.5,
+   "text": "The height is called the sine, the way to the side is the cosine: sin and cos for short."
+  },
+  {
+   "id": "half",
+   "start": 37.0,
+   "text": "You give an angle and get a number. At 30 degrees, the sine is one half: half as high as the edge."
+  },
+  {
+   "id": "use1",
+   "start": 45.0,
+   "text": "The dots of a loading circle: every dot has its angle, and sine and cosine give its place."
+  },
+  {
+   "id": "use2",
+   "start": 52.5,
+   "text": "In a game, something flies off at 40 degrees. Cosine tells how fast sideways, sine how fast up."
+  },
+  {
+   "id": "use3",
+   "start": 60.5,
+   "text": "A clean tone is a sine wave. A program computes it, often 48,000 numbers for each second."
+  },
+  {
+   "id": "radians",
+   "start": 68.0,
+   "text": "Careful: for most programs, a full turn is not 360, but two times pi, about 6.28."
+  },
+  {
+   "id": "recap",
+   "start": 75.5,
+   "text": "Sine and cosine in one line: they turn an angle into how high and how far to the side."
+  }
+ ],
+ "math/vectors": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Our pizza drone flies straight at the red house. But it lands next to another one!"
+  },
+  {
+   "id": "wind",
+   "start": 7.0,
+   "text": "The wind has pushed it all the way. How do we work out where it really goes?"
+  },
+  {
+   "id": "arrows",
+   "start": 13.5,
+   "text": "We draw two arrows. One is the flight, one is the wind. A longer arrow is stronger."
+  },
+  {
+   "id": "add",
+   "start": 20.5,
+   "text": "Now we put the wind at the tip of the flight. From the start to the end: that is the real way."
+  },
+  {
+   "id": "aim",
+   "start": 28.5,
+   "text": "So the drone aims a bit against the wind. Now both arrows together end at the house."
+  },
+  {
+   "id": "name",
+   "start": 35.5,
+   "text": "Such an arrow is called a vector: a direction and a length. A computer keeps it as numbers."
+  },
+  {
+   "id": "taste",
+   "start": 43.0,
+   "text": "The numbers can mean anything: how sweet, how spicy. Arrows that point the same way taste alike."
+  },
+  {
+   "id": "use1",
+   "start": 51.0,
+   "text": "In a game, speed is a vector. For every picture, the program adds it to the place."
+  },
+  {
+   "id": "use2",
+   "start": 58.0,
+   "text": "“You may also like”: you are an arrow, each film is an arrow. The app picks the closest direction."
+  },
+  {
+   "id": "use3",
+   "start": 66.0,
+   "text": "AI turns a word into an arrow with hundreds of numbers. Dog and puppy point almost the same way."
+  },
+  {
+   "id": "many",
+   "start": 74.0,
+   "text": "Nobody can draw an arrow with 300 numbers. But adding and comparing work just the same."
+  },
+  {
+   "id": "recap",
+   "start": 81.5,
+   "text": "Vectors in one line: arrows made of numbers that you can add and compare."
+  }
+ ],
+ "math/matrix": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Our new sign points to the right. But the shop is up the street, straight ahead."
+  },
+  {
+   "id": "redo",
+   "start": 7.0,
+   "text": "We could measure all seven corners again and draw them new. And again for every other street."
+  },
+  {
+   "id": "rule",
+   "start": 15.0,
+   "text": "But every corner follows the same rule. This one was at (2, 1), and goes to (−1, 2)."
+  },
+  {
+   "id": "table",
+   "start": 22.0,
+   "text": "The rule fits into a table with four numbers. We send all seven corners through it."
+  },
+  {
+   "id": "other",
+   "start": 29.0,
+   "text": "With other numbers, the same table makes the sign wider, or flips it like a mirror."
+  },
+  {
+   "id": "name",
+   "start": 36.0,
+   "text": "Such a table is called a matrix. Each row is multiplied with the corner and added up."
+  },
+  {
+   "id": "order",
+   "start": 43.0,
+   "text": "The order matters. First turn, then stretch gives another sign than first stretch, then turn."
+  },
+  {
+   "id": "use1",
+   "start": 51.0,
+   "text": "When you turn a photo on your phone, a matrix says where each pixel has to go."
+  },
+  {
+   "id": "use2",
+   "start": 57.5,
+   "text": "A 3D game sends every point of its world through such tables, 60 times a second or more."
+  },
+  {
+   "id": "use3",
+   "start": 65.0,
+   "text": "An AI model is mostly large matrices that are multiplied. Graphics cards are very fast at that."
+  },
+  {
+   "id": "shift",
+   "start": 73.0,
+   "text": "A 2 by 2 table cannot push the sign aside: zero stays zero. So programs add a row and a column."
+  },
+  {
+   "id": "recap",
+   "start": 81.0,
+   "text": "Matrix in one line: a small table of numbers that moves every point by the same rule."
+  }
+ ],
+ "math/bezier-curves": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The courier rides straight, then turns sharply. In the box, the pizza slides to one side."
+  },
+  {
+   "id": "soft",
+   "start": 7.5,
+   "text": "A soft bend would be better. But how do we describe a bend, so that a robot can ride it too?"
+  },
+  {
+   "id": "points",
+   "start": 15.0,
+   "text": "We put down four points: a start, an end, and two that pull the way to their side."
+  },
+  {
+   "id": "middles",
+   "start": 22.0,
+   "text": "We take the middle of each line, then the middles of those, until only one point is left."
+  },
+  {
+   "id": "slide",
+   "start": 29.5,
+   "text": "Now not only at the middle, but at every part of the way. The last point draws the bend."
+  },
+  {
+   "id": "name",
+   "start": 37.0,
+   "text": "This is a Bézier curve. Pierre Bézier used such curves to design cars at Renault."
+  },
+  {
+   "id": "pull",
+   "start": 44.5,
+   "text": "Four points are all that must be saved. Pull one of them, and the whole bend follows."
+  },
+  {
+   "id": "use1",
+   "start": 51.5,
+   "text": "The letters on your screen are made of such curves. So they stay sharp at any size."
+  },
+  {
+   "id": "use2",
+   "start": 58.5,
+   "text": "Many icons too: a few points instead of a field of pixels. A larger one is not blurry."
+  },
+  {
+   "id": "use3",
+   "start": 66.0,
+   "text": "And movement: with a curve for time, a window starts slowly, gets fast and stops softly."
+  },
+  {
+   "id": "circle",
+   "start": 73.5,
+   "text": "The bend misses the points that pull. And it never makes a perfect circle, only a very close one."
+  },
+  {
+   "id": "recap",
+   "start": 81.5,
+   "text": "Bézier curves in one line: two ends, two points that pull, and a smooth way between."
+  }
+ ],
+ "math/fourier-transform": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Our kitchen is loud today. A microphone draws the noise: one wild line."
+  },
+  {
+   "id": "who",
+   "start": 6.0,
+   "text": "Three machines run at the same time. Which one is so loud? The line does not tell."
+  },
+  {
+   "id": "alone",
+   "start": 13.0,
+   "text": "Alone, each machine makes a calm, even wave: the fridge a slow one, the kettle a fast one."
+  },
+  {
+   "id": "sum",
+   "start": 20.5,
+   "text": "The wild line is only these three, added up at every moment."
+  },
+  {
+   "id": "back",
+   "start": 26.5,
+   "text": "It also works backwards, like tasting a sauce and finding the ingredients. The mixer is loudest!"
+  },
+  {
+   "id": "name",
+   "start": 34.5,
+   "text": "This is the Fourier transform. A wave goes in. Out come its tones, and how strong each one is."
+  },
+  {
+   "id": "how",
+   "start": 42.5,
+   "text": "It multiplies the wave with a clean tone. If that tone is inside, much is left. If not, it cancels out."
+  },
+  {
+   "id": "use1",
+   "start": 51.0,
+   "text": "MP3 and JPEG use a close relative of it. They store less of what we hardly hear or see."
+  },
+  {
+   "id": "use2",
+   "start": 58.5,
+   "text": "To clean a recording, a program sets the bar of the hum to zero and adds up the rest."
+  },
+  {
+   "id": "use3",
+   "start": 65.5,
+   "text": "Wi-Fi sends on many tones at once. Your phone uses the Fourier transform to pull them apart."
+  },
+  {
+   "id": "when",
+   "start": 73.0,
+   "text": "It says which tones are there, but not when. So programs often cut the sound into pieces first."
+  },
+  {
+   "id": "recap",
+   "start": 82.0,
+   "text": "Fourier transform in one line: take a wild wave apart into clean waves."
+  }
+ ],
+ "math/limit": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "One pizza is left. The house rule: take half of what is there, never all of it."
+  },
+  {
+   "id": "again",
+   "start": 7.0,
+   "text": "The first guest eats a half, the second a quarter, the third an eighth."
+  },
+  {
+   "id": "ask",
+   "start": 13.0,
+   "text": "Something is always left. So where does this end?"
+  },
+  {
+   "id": "sum",
+   "start": 18.0,
+   "text": "Let us add up what has been eaten: a half, then three quarters, then seven eighths."
+  },
+  {
+   "id": "close",
+   "start": 25.0,
+   "text": "After 10 guests, only 1 part in 1,024 is missing. We get as close to a whole pizza as we like."
+  },
+  {
+   "id": "name",
+   "start": 33.0,
+   "text": "The number it is heading for is called the limit. Here, the limit is one whole pizza."
+  },
+  {
+   "id": "write",
+   "start": 40.0,
+   "text": "It is written like this: when the number of guests, n, grows without end, the sum goes to 1."
+  },
+  {
+   "id": "use1",
+   "start": 47.5,
+   "text": "Big O asks what happens to the work when n gets huge. Then the small extra stops mattering."
+  },
+  {
+   "id": "use2",
+   "start": 55.0,
+   "text": "A program finds the square root of 2 step by step, and stops when it is close enough."
+  },
+  {
+   "id": "use3",
+   "start": 62.0,
+   "text": "A map app wants your speed at this moment: the way you ride, in a shorter and shorter time."
+  },
+  {
+   "id": "past",
+   "start": 69.5,
+   "text": "Not every sum that slows down has a limit. One plus a half plus a third, and so on, passes any number."
+  },
+  {
+   "id": "recap",
+   "start": 78.0,
+   "text": "Limit in one line: the number you get closer and closer to, even if you never arrive."
+  }
+ ],
+ "math/derivative": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The courier’s scooter gets faster and faster. How fast was it exactly at second 3?"
+  },
+  {
+   "id": "one",
+   "start": 7.0,
+   "text": "After 3 seconds it had gone 9 meters, after 4 seconds 16. That is 7 meters in one second."
+  },
+  {
+   "id": "but",
+   "start": 14.5,
+   "text": "But it got faster during that second too. So 7 is only an average."
+  },
+  {
+   "id": "half",
+   "start": 20.5,
+   "text": "So let us take a shorter piece. From second 3 to 3.5 it is 6.5 meters a second."
+  },
+  {
+   "id": "tiny",
+   "start": 27.5,
+   "text": "Up to 3.1 it is 6.1, up to 3.01 it is 6.01. The number goes to 6."
+  },
+  {
+   "id": "name",
+   "start": 36.0,
+   "text": "This is called the derivative: how fast something changes at one moment."
+  },
+  {
+   "id": "slope",
+   "start": 42.5,
+   "text": "On the curve it is the slope. The closer you look, the straighter the curve gets."
+  },
+  {
+   "id": "write",
+   "start": 49.5,
+   "text": "It is written like this: a tiny piece of way, divided by a tiny piece of time."
+  },
+  {
+   "id": "use1",
+   "start": 56.0,
+   "text": "An alarm can watch the slope. Few errors yet, but they grow fast? Then it rings early."
+  },
+  {
+   "id": "use2",
+   "start": 63.5,
+   "text": "A game uses it twice. Speed is the slope of the place. How hard you speed up is the slope of the speed."
+  },
+  {
+   "id": "use3",
+   "start": 72.0,
+   "text": "AI training works out a slope for every knob and turns it downhill, until it is almost flat."
+  },
+  {
+   "id": "jump",
+   "start": 79.5,
+   "text": "Measured numbers jump, so programs smooth them first. And at a sharp corner there is no one slope."
+  },
+  {
+   "id": "recap",
+   "start": 87.5,
+   "text": "Derivative in one line: how fast is it changing right now?"
+  }
+ ],
+ "math/integral": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The cook slowly opens the tap, and slowly closes it again. That takes 6 minutes."
+  },
+  {
+   "id": "ask",
+   "start": 7.0,
+   "text": "We only know how fast the water ran at each moment. How much is in the pot now?"
+  },
+  {
+   "id": "even",
+   "start": 14.0,
+   "text": "With 9 liters all the time, it would be 9 times 6. But it ran that fast only once."
+  },
+  {
+   "id": "slices",
+   "start": 21.0,
+   "text": "So we cut the time into 3 slices, and let each one run evenly. That makes 32 liters."
+  },
+  {
+   "id": "thin",
+   "start": 28.0,
+   "text": "With 6 slices it is 35, with 12 it is 35.75. The thinner the slices, the closer to 36."
+  },
+  {
+   "id": "name",
+   "start": 37.5,
+   "text": "This is the integral. With thinner and thinner slices, it finds the area under the curve."
+  },
+  {
+   "id": "write",
+   "start": 45.0,
+   "text": "It is written with a long S, for sum: each flow, times a tiny piece of time."
+  },
+  {
+   "id": "back",
+   "start": 51.5,
+   "text": "The derivative goes from how much to how fast. The integral goes the way back."
+  },
+  {
+   "id": "use1",
+   "start": 58.0,
+   "text": "The speed of your internet goes up and down. Added up over time, it is the data you used."
+  },
+  {
+   "id": "use2",
+   "start": 65.5,
+   "text": "A phone adds up the current that leaves the battery, and so it knows how much is left."
+  },
+  {
+   "id": "use3",
+   "start": 73.0,
+   "text": "A game adds a little piece of way, 60 times a second. That is how things move."
+  },
+  {
+   "id": "drift",
+   "start": 79.5,
+   "text": "Small errors are added up too. A phone that only feels its own movement soon shows the wrong place."
+  },
+  {
+   "id": "recap",
+   "start": 87.5,
+   "text": "Integral in one line: cut it into thin slices, and add them all up."
+  }
+ ],
+ "math/combinatorics": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "We have 10 toppings. For each one, a guest says yes or no."
+  },
+  {
+   "id": "want",
+   "start": 5.5,
+   "text": "The owner wants a photo of every possible pizza on the wall. How many is that?"
+  },
+  {
+   "id": "two",
+   "start": 12.0,
+   "text": "With one topping there are 2 pizzas: with olives, or without."
+  },
+  {
+   "id": "double",
+   "start": 17.5,
+   "text": "A second topping makes 4 of them, a third makes 8. Each one doubles the number."
+  },
+  {
+   "id": "all",
+   "start": 24.5,
+   "text": "With 10 toppings we need 1,024 photos. The wall is full."
+  },
+  {
+   "id": "name",
+   "start": 29.5,
+   "text": "Counting what is possible, without writing it all down, is called combinatorics."
+  },
+  {
+   "id": "write",
+   "start": 36.5,
+   "text": "The first rule: multiply the choices. Ten times a 2 is written with a small 10."
+  },
+  {
+   "id": "order",
+   "start": 43.5,
+   "text": "In a line, the choices get fewer: 3 for the first place, then 2, then 1. That makes 6 orders."
+  },
+  {
+   "id": "use1",
+   "start": 51.5,
+   "text": "3 browsers, 4 phones and 10 languages make 120 cases to test. So teams pick the important ones."
+  },
+  {
+   "id": "use2",
+   "start": 59.5,
+   "text": "A password with 8 small letters: 209 billion possibilities. With 12 letters: 95 quadrillion."
+  },
+  {
+   "id": "use3",
+   "start": 68.0,
+   "text": "10 stops can be driven in 3,628,800 orders. So a courier app looks for a good one, not for all."
+  },
+  {
+   "id": "likely",
+   "start": 77.0,
+   "text": "It counts what is possible, not what is likely. Many people simply take pizza123."
+  },
+  {
+   "id": "recap",
+   "start": 84.0,
+   "text": "Combinatorics in one line: multiply the choices, and see how fast it grows."
+  }
+ ],
+ "math/probability": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Our oven breaks on about 1 day in 100. On that day there is no pizza."
+  },
+  {
+   "id": "second",
+   "start": 6.0,
+   "text": "Is a second oven worth the money? It can break on the same day too."
+  },
+  {
+   "id": "field",
+   "start": 12.0,
+   "text": "Across are 100 days of oven one, down 100 days of oven two. That makes 10,000 squares."
+  },
+  {
+   "id": "cross",
+   "start": 19.5,
+   "text": "One column and one row are red. Both ovens are broken only where they cross."
+  },
+  {
+   "id": "years",
+   "start": 26.0,
+   "text": "That is 1 square in 10,000. A day without pizza comes about once in 27 years."
+  },
+  {
+   "id": "name",
+   "start": 32.5,
+   "text": "This is probability: a number from 0 to 1. Zero means never, one means always."
+  },
+  {
+   "id": "write",
+   "start": 39.5,
+   "text": "It is written with a P. For both at the same time, you multiply: 0.01 times 0.01."
+  },
+  {
+   "id": "use1",
+   "start": 47.0,
+   "text": "A cloud keeps your photo on several disks. That all of them break at once is very unlikely."
+  },
+  {
+   "id": "use2",
+   "start": 54.5,
+   "text": "A page needs 10 services, and each one is up 99% of the time. The page is up only about 90%."
+  },
+  {
+   "id": "use3",
+   "start": 63.0,
+   "text": "Do people like the new button? 6 out of 10 can easily be luck. 600 out of 1,000 hardly ever."
+  },
+  {
+   "id": "power",
+   "start": 70.5,
+   "text": "You may only multiply if one has nothing to do with the other. One power cut stops both ovens."
+  },
+  {
+   "id": "recap",
+   "start": 78.5,
+   "text": "Probability in one line: out of all cases, how many are the ones you mean?"
+  }
+ ],
+ "math/birthday-paradox": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "There are 23 guests in the shop. Do two of them have the same birthday?"
+  },
+  {
+   "id": "guess",
+   "start": 6.0,
+   "text": "A year has 365 days, and there are only 23 guests. The waiter says: surely not."
+  },
+  {
+   "id": "truth",
+   "start": 13.5,
+   "text": "But it is a little more likely than not. The chance is 50.7%."
+  },
+  {
+   "id": "pairs",
+   "start": 19.0,
+   "text": "We must not count guests, but pairs. 3 guests make 3 pairs, 5 guests already 10."
+  },
+  {
+   "id": "all",
+   "start": 26.0,
+   "text": "23 guests make 253 pairs. And every pair can have the same day."
+  },
+  {
+   "id": "name",
+   "start": 32.0,
+   "text": "This is the birthday paradox. Nothing about it is wrong, it only surprises us."
+  },
+  {
+   "id": "write",
+   "start": 38.5,
+   "text": "You work out how likely it is that all days are different. The rest of 1 is the answer."
+  },
+  {
+   "id": "fifty",
+   "start": 46.0,
+   "text": "And it goes up quickly. With 50 guests it is already 97%."
+  },
+  {
+   "id": "use1",
+   "start": 51.5,
+   "text": "Random order codes with 4 digits: that is 10,000 codes. At 119 orders, a double is likely."
+  },
+  {
+   "id": "use2",
+   "start": 59.5,
+   "text": "So apps make random ids very long. Even among a billion of these, a double is almost impossible."
+  },
+  {
+   "id": "use3",
+   "start": 67.5,
+   "text": "In a hash map, two names soon land in the same place. So it must be ready for that."
+  },
+  {
+   "id": "yours",
+   "start": 74.5,
+   "text": "This is about any two guests. That one of the 22 others has your birthday: only about 6%."
+  },
+  {
+   "id": "recap",
+   "start": 82.0,
+   "text": "Birthday paradox in one line: few guests, but many pairs."
+  }
+ ],
+ "math/bayes": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "A message comes in: “A free oven for you!” Is that real, or spam?"
+  },
+  {
+   "id": "sure",
+   "start": 6.0,
+   "text": "Spam loves the word “free”. So the owner wants to throw it away."
+  },
+  {
+   "id": "but",
+   "start": 12.0,
+   "text": "But good guests write “free” too: is the lemonade free?"
+  },
+  {
+   "id": "all",
+   "start": 17.0,
+   "text": "Let us look at 1,000 old messages. 100 were spam, 900 were good."
+  },
+  {
+   "id": "free",
+   "start": 23.0,
+   "text": "“Free” is in 60 of the spam messages, and in 45 of the good ones."
+  },
+  {
+   "id": "ratio",
+   "start": 29.0,
+   "text": "So 105 messages say “free”, and 60 of them are spam. That is 57%, far from certain."
+  },
+  {
+   "id": "name",
+   "start": 37.0,
+   "text": "This is Bayes’ theorem. Start with what you knew, then let each clue change it."
+  },
+  {
+   "id": "write",
+   "start": 44.0,
+   "text": "It is written with P, for probability. The line in it means: if we already know this."
+  },
+  {
+   "id": "use1",
+   "start": 51.0,
+   "text": "A simple spam filter does this word by word. Each word moves the number up or down."
+  },
+  {
+   "id": "use2",
+   "start": 58.0,
+   "text": "A bank weighs clues too: a new country, at night, a high price. Is it still you?"
+  },
+  {
+   "id": "use3",
+   "start": 65.0,
+   "text": "If a watch looks for a rare illness, most alarms are false. Almost everyone is healthy."
+  },
+  {
+   "id": "start",
+   "start": 72.5,
+   "text": "A wrong start number gives a wrong answer. And spammers learn: now they write “fr33”."
+  },
+  {
+   "id": "recap",
+   "start": 79.5,
+   "text": "Bayes’ theorem in one line: start with what you knew, then weigh each clue."
+  }
+ ],
+ "math/percentiles": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Tonight 20 guests waited for their pizza. On average it took 8 minutes. That sounds good."
+  },
+  {
+   "id": "angry",
+   "start": 7.5,
+   "text": "But one waited 30 minutes, and one 40. They are angry, and the average hides them."
+  },
+  {
+   "id": "sort",
+   "start": 14.5,
+   "text": "So let us put them in order, from the shortest wait to the longest."
+  },
+  {
+   "id": "middle",
+   "start": 20.5,
+   "text": "Guest number 10 waited 5 minutes. Half of all guests waited 5 minutes or less."
+  },
+  {
+   "id": "late",
+   "start": 27.0,
+   "text": "Guest number 19 waited 30 minutes. 95 out of 100 waited that long or less."
+  },
+  {
+   "id": "name",
+   "start": 34.0,
+   "text": "These places in the line are called percentiles. The middle is p50, this one is p95."
+  },
+  {
+   "id": "rule",
+   "start": 41.0,
+   "text": "To find p95, take 95% of 20 guests. That is 19, so look at number 19. This is one common rule."
+  },
+  {
+   "id": "use1",
+   "start": 50.5,
+   "text": "Teams watch how long a server takes to answer. The p50 looks calm, the p99 shows the trouble."
+  },
+  {
+   "id": "use2",
+   "start": 58.5,
+   "text": "One page asks 20 servers. If each is slow 1 time in 100, about 18 pages in 100 are slow."
+  },
+  {
+   "id": "use3",
+   "start": 66.5,
+   "text": "And it helps to decide: when p95 climbs over the line, one more server is started."
+  },
+  {
+   "id": "few",
+   "start": 73.5,
+   "text": "You cannot take the average of two p95 numbers. Put all guests in one line and look again."
+  },
+  {
+   "id": "recap",
+   "start": 81.0,
+   "text": "Percentiles in one line: put them in order, and see how long 95 out of 100 waited."
+  }
+ ],
+ "math/littles-law": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Every minute, 2 pizzas ride into the oven. Each one stays inside for 10 minutes."
+  },
+  {
+   "id": "ask",
+   "start": 7.0,
+   "text": "We want to buy our own. How many pizzas must fit in at the same time?"
+  },
+  {
+   "id": "fill",
+   "start": 13.0,
+   "text": "After 1 minute there are 2 inside. After 5 minutes there are 10."
+  },
+  {
+   "id": "steady",
+   "start": 19.0,
+   "text": "After 10 minutes the first ones come out. From now on, there are always 20 inside."
+  },
+  {
+   "id": "times",
+   "start": 26.0,
+   "text": "And 20 is simply 2 a minute, times 10 minutes."
+  },
+  {
+   "id": "name",
+   "start": 31.0,
+   "text": "This is Little’s law. John Little proved it in 1961. It works for ovens, shops and servers."
+  },
+  {
+   "id": "write",
+   "start": 38.5,
+   "text": "It is written like this. L is how many are inside, lambda how many come, W how long they stay."
+  },
+  {
+   "id": "turn",
+   "start": 46.5,
+   "text": "You can turn it round. 30 guests inside, 1 comes each minute: so each stays about 30 minutes."
+  },
+  {
+   "id": "use1",
+   "start": 54.5,
+   "text": "A server gets 50 requests a second, and each takes 0.2 seconds. That is 10 at the same time."
+  },
+  {
+   "id": "use2",
+   "start": 62.0,
+   "text": "So it needs about 10 lines to the database, and better a few more. With 5, requests pile up."
+  },
+  {
+   "id": "use3",
+   "start": 69.5,
+   "text": "And a queue that only gets longer tells you: more comes in than goes out."
+  },
+  {
+   "id": "rush",
+   "start": 76.0,
+   "text": "The law is about the average over a long time. It does not show the rush at 7 in the evening."
+  },
+  {
+   "id": "recap",
+   "start": 84.0,
+   "text": "Little’s law in one line: how many come, times how long each one stays."
+  }
+ ],
  "software-engineering/abstraction": [
   {
    "id": "open",

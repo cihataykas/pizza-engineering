@@ -1,0 +1,49 @@
+{
+  "question": "¿Por qué la máquina nunca tiene un mal día?",
+  "code": [
+    "Una que es pura y otra que no"
+  ],
+  "chapters": [
+    "El chef y sus humores",
+    "La máquina de masa",
+    "Su verdadero nombre",
+    "Dónde se usa en ingeniería",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "¡Masa para 4 pizzas, por favor! El lunes el chef hace 900 gramos, el martes 1.200.",
+    "plan": "Así nadie puede planear nada. Un día falta masa, y al día siguiente sobra.",
+    "machine": "La máquina de masa sigue una regla: 250 gramos por pizza. Entra un 4 y salen 1.000.",
+    "again": "Por la mañana, por la noche, en un mal día: entra un 4 y salen 1.000. Siempre.",
+    "others": "Si entra otro número, sale otro número. Podemos saberlo antes de apretar el botón.",
+    "name": "Esto se llama function (función): entra una cosa, sale una cosa, y en medio hay una regla.",
+    "write": "Se escribe así: y = f(x). x entra, f es la regla, y sale y.",
+    "use1": "Si entra lo mismo, sale lo mismo. Un programa puede guardar la respuesta en un cache y ahorrarse el trabajo.",
+    "use2": "Un test también la usa: mete un 4 y espera 1.000. Si sale otra cosa, se pone rojo.",
+    "use3": "Un filtro de fotos es una function para un punto: entra un color, sale otro. Se repite con cada punto.",
+    "clock": "En el código, una function también puede mirar el reloj y responder distinto. La que no hace esos trucos es pura.",
+    "recap": "Function en una frase: si entra lo mismo, sale lo mismo."
+  },
+  "words": {
+    "ask": "¡Masa para 4!",
+    "monday": "Lunes",
+    "tuesday": "Martes",
+    "need": "Hace falta",
+    "short": "muy poca",
+    "much": "demasiada",
+    "pizzas": "Pizzas",
+    "grams": "Gramos",
+    "in": "Entra",
+    "rule": "Regla",
+    "out": "Sale",
+    "first": "Primera vez",
+    "second": "Segunda vez",
+    "test": "Test de la masa",
+    "want": "Esperado",
+    "got": "Salió",
+    "before": "Antes",
+    "after": "Después",
+    "morning": "Buenos días, {n}",
+    "hello": "Hola, {n}"
+  }
+}

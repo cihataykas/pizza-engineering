@@ -122,6 +122,33 @@ import { stateBinding } from './ios/state-binding'
 import { swiftData } from './ios/swiftdata'
 import { swiftui } from './ios/swiftui'
 import { viewController } from './ios/view-controller'
+import { areaScaling } from './math/area-scaling'
+import { bayes } from './math/bayes'
+import { bezierCurves } from './math/bezier-curves'
+import { binary } from './math/binary'
+import { birthdayParadox } from './math/birthday-paradox'
+import { booleanLogic } from './math/boolean-logic'
+import { combinatorics } from './math/combinatorics'
+import { coordinates } from './math/coordinates'
+import { derivative } from './math/derivative'
+import { exponentialGrowth } from './math/exponential-growth'
+import { floatingPoint } from './math/floating-point'
+import { fourierTransform } from './math/fourier-transform'
+import { functionConcept } from './math/function'
+import { integral } from './math/integral'
+import { limit } from './math/limit'
+import { linearFunction } from './math/linear-function'
+import { littlesLaw } from './math/littles-law'
+import { logarithm } from './math/logarithm'
+import { matrix } from './math/matrix'
+import { modulo } from './math/modulo'
+import { percentiles } from './math/percentiles'
+import { primeNumbers } from './math/prime-numbers'
+import { probability } from './math/probability'
+import { pythagoras } from './math/pythagoras'
+import { sineCosine } from './math/sine-cosine'
+import { triangles } from './math/triangles'
+import { vectors } from './math/vectors'
 import { appLifecycle } from './mobile/app-lifecycle'
 import { appRelease } from './mobile/app-release'
 import { nativeCrossPlatform } from './mobile/native-cross-platform'
@@ -224,6 +251,39 @@ export const catalog: Category[] = [
       { slug: 'graph', title: 'Graph', question: { en: 'How many ways lead to Zoe?', tr: 'Zoe’ye kaç yol gider?' }, episode: graph },
       { slug: 'lru-cache', title: 'LRU cache', question: { en: 'Which jar goes back to the cellar?', tr: 'Hangi kavanoz mahzene geri döner?' }, episode: lruCache },
       { slug: 'bloom-filter', title: 'Bloom filter', question: { en: 'Was this guest here before?', tr: 'Bu müşteri daha önce geldi mi?' }, episode: bloomFilter },
+    ],
+  },
+  {
+    slug: 'math',
+    title: 'Math',
+    concepts: [
+      { slug: 'binary', title: 'Binary', question: { en: 'How do two signs make every number?', tr: 'İki işaret bütün sayıları nasıl yazar?' }, episode: binary },
+      { slug: 'floating-point', title: 'Floating point', question: { en: 'Why is 0.1 plus 0.2 not exactly 0.3?', tr: '0,1 artı 0,2 neden tam 0,3 etmez?' }, episode: floatingPoint },
+      { slug: 'boolean-logic', title: 'Boolean logic', question: { en: 'Which pizza fits the wish exactly?', tr: 'Hangi pizza isteğe tam uyar?' }, episode: booleanLogic },
+      { slug: 'modulo', title: 'Modulo', question: { en: 'Who takes order number 14?', tr: '14 numaralı siparişi kim götürür?' }, episode: modulo },
+      { slug: 'prime-numbers', title: 'Prime numbers', question: { en: 'Why do 13 pizzas only fit in one long row?', tr: '13 pizza neden yalnızca tek uzun sıraya sığar?' }, episode: primeNumbers },
+      { slug: 'function', title: 'Function', question: { en: 'Why does the machine never have a bad day?', tr: 'Makinenin neden hiç kötü günü olmaz?' }, episode: functionConcept },
+      { slug: 'linear-function', title: 'Linear function', question: { en: 'What will seven pizzas cost?', tr: 'Yedi pizza ne tutar?' }, episode: linearFunction },
+      { slug: 'exponential-growth', title: 'Exponential growth', question: { en: 'How does one guest become a thousand?', tr: 'Bir müşteri nasıl bin müşteri olur?' }, episode: exponentialGrowth },
+      { slug: 'logarithm', title: 'Logarithm', question: { en: 'How many rounds find the best of a million pizzas?', tr: 'Bir milyon pizzanın en iyisi kaç turda bulunur?' }, episode: logarithm },
+      { slug: 'coordinates', title: 'Coordinates', question: { en: 'Which table is the one by the plant?', tr: 'Bitkinin yanındaki masa hangisi?' }, episode: coordinates },
+      { slug: 'pythagoras', title: 'Pythagorean theorem', question: { en: 'How far is the house straight across?', tr: 'Ev düz çizgiyle ne kadar uzakta?' }, episode: pythagoras },
+      { slug: 'area-scaling', title: 'Area & scaling', question: { en: 'One big pizza or two small ones?', tr: 'Bir büyük pizza mı, iki küçük mü?' }, episode: areaScaling },
+      { slug: 'triangles', title: 'Triangles', question: { en: 'How many tiles does a crooked terrace need?', tr: 'Yamuk terasa kaç karo gerekir?' }, episode: triangles },
+      { slug: 'sine-cosine', title: 'Sine & cosine', question: { en: 'Where is the olive when the pizza turns?', tr: 'Pizza dönünce zeytin nerede?' }, episode: sineCosine },
+      { slug: 'vectors', title: 'Vectors', question: { en: 'Where does the wind push the drone?', tr: 'Rüzgâr drone’u nereye iter?' }, episode: vectors },
+      { slug: 'matrix', title: 'Matrix', question: { en: 'How do you turn a whole sign at once?', tr: 'Koca tabela bir seferde nasıl döner?' }, episode: matrix },
+      { slug: 'bezier-curves', title: 'Bézier curves', question: { en: 'How do you describe a soft bend?', tr: 'Yumuşak bir viraj nasıl anlatılır?' }, episode: bezierCurves },
+      { slug: 'fourier-transform', title: 'Fourier transform', question: { en: 'Which machine makes the noise?', tr: 'Gürültüyü hangi makine yapıyor?' }, episode: fourierTransform },
+      { slug: 'limit', title: 'Limit', question: { en: 'If you always take half, does the pizza ever end?', tr: 'Hep yarısını alırsan pizza biter mi?' }, episode: limit },
+      { slug: 'derivative', title: 'Derivative', question: { en: 'How fast is the scooter right now?', tr: 'Scooter tam şu anda ne kadar hızlı?' }, episode: derivative },
+      { slug: 'integral', title: 'Integral', question: { en: 'How much water is in the pot?', tr: 'Tencerede ne kadar su var?' }, episode: integral },
+      { slug: 'combinatorics', title: 'Combinatorics', question: { en: 'How many different pizzas can we make?', tr: 'Kaç farklı pizza yapabiliriz?' }, episode: combinatorics },
+      { slug: 'probability', title: 'Probability', question: { en: 'Can both ovens break on the same day?', tr: 'İki fırın aynı gün bozulur mu?' }, episode: probability },
+      { slug: 'birthday-paradox', title: 'Birthday paradox', question: { en: 'Do two guests have the same birthday?', tr: 'İki müşterinin doğum günü aynı mı?' }, episode: birthdayParadox },
+      { slug: 'bayes', title: 'Bayes’ theorem', question: { en: 'Is the message about a free oven spam?', tr: 'Bedava fırın mesajı spam mı?' }, episode: bayes },
+      { slug: 'percentiles', title: 'Percentiles', question: { en: 'Who does the average hide?', tr: 'Ortalama kimi saklıyor?' }, episode: percentiles },
+      { slug: 'littles-law', title: 'Little’s law', question: { en: 'How many pizzas must fit into the oven?', tr: 'Fırına kaç pizza sığmalı?' }, episode: littlesLaw },
     ],
   },
   {

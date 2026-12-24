@@ -1,0 +1,54 @@
+{
+  "question": "Können beide Öfen am selben Tag kaputtgehen?",
+  "code": [
+    "Zwei Öfen und zehn Dienste"
+  ],
+  "chapters": [
+    "Der Ofen ist kaputt",
+    "Zeichne jeden Fall",
+    "Der richtige Name",
+    "Wo Entwickler das nutzen",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Unser Ofen geht an etwa 1 von 100 Tagen kaputt. An dem Tag gibt es keine Pizza.",
+    "second": "Lohnt sich ein zweiter Ofen? Er kann ja am selben Tag auch kaputtgehen.",
+    "field": "Zur Seite stehen 100 Tage von Ofen eins, nach unten 100 Tage von Ofen zwei. Das sind 10.000 Kästchen.",
+    "cross": "Eine Spalte und eine Zeile sind rot. Nur wo sie sich kreuzen, sind beide Öfen kaputt.",
+    "years": "Das ist 1 Kästchen von 10.000. Ein Tag ohne Pizza kommt etwa einmal in 27 Jahren.",
+    "name": "Das ist Probability (Wahrscheinlichkeit): eine Zahl von 0 bis 1. Null heißt nie, eins heißt immer.",
+    "write": "Man schreibt sie mit einem P. Für beides zugleich nimmst du mal: 0,01 mal 0,01.",
+    "use1": "Eine Cloud speichert dein Foto auf mehreren Festplatten. Dass alle zugleich kaputtgehen, ist sehr unwahrscheinlich.",
+    "use2": "Eine Seite braucht 10 Dienste, und jeder läuft 99 % der Zeit. Die Seite läuft nur etwa 90 %.",
+    "use3": "Mögen die Leute den neuen Knopf? 6 von 10 können leicht Glück sein. 600 von 1.000 fast nie.",
+    "power": "Malnehmen darfst du nur, wenn eins nichts mit dem anderen zu tun hat. Ein Stromausfall stoppt beide Öfen.",
+    "recap": "Probability in einem Satz: Wie viele von allen Fällen sind die, die du meinst?"
+  },
+  "words": {
+    "days": "100 Tage",
+    "broken": "kaputt",
+    "dayIn": "1 von 100",
+    "one": "Ofen 1",
+    "two": "Ofen 2",
+    "both": "Beide",
+    "noPizza": "Keine Pizza!",
+    "squares": "Kästchen",
+    "onlyOne": "nur 1 kaputt",
+    "onlyTwo": "nur 2 kaputt",
+    "bothBroken": "beide kaputt",
+    "none": "alles gut",
+    "years": "Jahre",
+    "never": "nie",
+    "always": "immer",
+    "and": "und",
+    "photo": "Foto",
+    "oneIn": "1 von {n}",
+    "chain": "Seite läuft",
+    "easily": "leicht",
+    "hardly": "fast nie",
+    "power": "Strom",
+    "mean": "was ich meine",
+    "cases": "alle Fälle",
+    "lost": "weg"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "question": "C’est laquelle, la table près de la plante ?",
+  "code": [
+    "Le bouton est-il sous le doigt ?"
+  ],
+  "chapters": [
+    "Quelle table ?",
+    "Deux nombres",
+    "Son vrai nom",
+    "Là où les développeurs s’en servent",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "La nouvelle serveuse a une pizza bien chaude. « Pour la table près de la plante », dit le patron.",
+    "lost": "Mais il y a cinq plantes, et quatorze tables sont près d’une plante. La pizza refroidit.",
+    "count": "Alors on compte depuis la porte : 3 à droite, puis 2 vers le bas. Il n’y a qu’une table à cet endroit.",
+    "swap": "L’ordre compte. 2 à droite et 3 vers le bas, c’est une autre table, avec d’autres clients.",
+    "zero": "Et tout le monde doit partir de la même porte. Depuis la porte de la cuisine, tu arrives ailleurs.",
+    "name": "Ces deux nombres s’appellent les coordinates (coordonnées). D’abord x, à droite. Puis y, ici vers le bas.",
+    "third": "Un troisième nombre, z, dit à quelle hauteur se trouve une chose, comme la lampe au-dessus de la table.",
+    "use1": "Quand tu touches un téléphone, l’app reçoit deux nombres. Elle cherche quel bouton est à cet endroit.",
+    "use2": "Une image est faite de tout petits carrés, les pixels. Deux nombres disent lequel prend quelle couleur.",
+    "use3": "Une carte donne deux nombres à chaque lieu de la Terre. Istanbul, c’est 41 nord et 29 est.",
+    "flip": "Attention : sur la plupart des écrans, y grandit vers le bas, en cours de maths vers le haut. Et la Terre est une boule.",
+    "recap": "Coordinates en une phrase : un zéro et deux nombres, et tout le monde trouve le même endroit."
+  },
+  "words": {
+    "near": "près de la plante",
+    "which": "Laquelle ?",
+    "here": "Ici !",
+    "other": "autre table",
+    "door": "Porte",
+    "kitchen": "Cuisine",
+    "start": "Départ",
+    "right": "à droite",
+    "down": "en bas",
+    "high": "hauteur",
+    "finger": "Doigt",
+    "button": "Commander",
+    "pixel": "Pixel",
+    "north": "nord",
+    "east": "est",
+    "screen": "Écran",
+    "school": "Cours de maths",
+    "earth": "Terre",
+    "tables": "Tables près d’une plante"
+  }
+}

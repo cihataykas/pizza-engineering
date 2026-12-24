@@ -1,0 +1,47 @@
+{
+  "question": "Como girar uma placa inteira de uma vez?",
+  "code": [
+    "Uma tabela gira todos os cantos"
+  ],
+  "chapters": [
+    "Gire a placa",
+    "Uma pequena tabela",
+    "O nome de verdade",
+    "Onde a engenharia usa isso",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Nossa placa nova aponta para a direita. Mas a pizzaria fica rua acima, sempre em frente.",
+    "redo": "Dava para medir de novo os sete cantos e desenhar tudo outra vez. E outra vez para cada rua.",
+    "rule": "Mas todos os cantos seguem a mesma regra. Este estava em (2, 1), e vai para (−1, 2).",
+    "table": "A regra cabe numa tabela com quatro números. A gente passa os sete cantos por ela.",
+    "other": "Com outros números, a mesma tabela deixa a placa mais larga ou vira a placa como num espelho.",
+    "name": "Uma tabela assim se chama matrix (matriz). Cada linha é multiplicada pelo canto e somada.",
+    "order": "A ordem importa. Primeiro girar e depois esticar dá outra placa que primeiro esticar e depois girar.",
+    "use1": "Quando você gira uma foto no celular, uma matriz diz para onde vai cada pixel.",
+    "use2": "Um jogo 3D passa cada ponto do seu mundo por tabelas assim, 60 vezes por segundo ou mais.",
+    "use3": "Um modelo de IA é quase todo feito de matrizes grandes que se multiplicam. Placas de vídeo são muito rápidas nisso.",
+    "shift": "Uma tabela 2 por 2 não consegue empurrar a placa: zero continua zero. Então os programas põem mais uma linha e uma coluna.",
+    "recap": "Matrix em uma frase: uma pequena tabela de números que move todos os pontos pela mesma regra."
+  },
+  "words": {
+    "corners": "Cantos",
+    "again": "De novo?",
+    "turn": "Girar",
+    "wide": "Mais larga",
+    "flip": "Espelho",
+    "before": "antes",
+    "after": "depois",
+    "x": "novo x",
+    "y": "novo y",
+    "points": "pontos",
+    "times": "vezes por segundo",
+    "first": "primeiro",
+    "then": "depois",
+    "inn": "entra",
+    "out": "sai",
+    "zero": "zero",
+    "gpu": "Placa de vídeo",
+    "stretch": "Esticar"
+  }
+}

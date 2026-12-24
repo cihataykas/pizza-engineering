@@ -1,0 +1,47 @@
+{
+  "question": "Wie dreht man ein ganzes Schild auf einmal?",
+  "code": [
+    "Eine Tabelle dreht jede Ecke"
+  ],
+  "chapters": [
+    "Dreh das Schild",
+    "Eine kleine Tabelle",
+    "Der richtige Name",
+    "Wo Entwickler das nutzen",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Unser neues Schild zeigt nach rechts. Aber der Laden liegt die Straße hoch, geradeaus.",
+    "redo": "Wir könnten alle sieben Ecken neu messen und neu zeichnen. Und für jede andere Straße noch mal.",
+    "rule": "Aber jede Ecke folgt derselben Regel. Diese war bei (2, 1) und geht nach (−1, 2).",
+    "table": "Die Regel passt in eine Tabelle mit vier Zahlen. Wir schicken alle sieben Ecken hindurch.",
+    "other": "Mit anderen Zahlen macht dieselbe Tabelle das Schild breiter oder klappt es um wie ein Spiegel.",
+    "name": "So eine Tabelle heißt Matrix. Jede Zeile wird mit der Ecke malgenommen und zusammengezählt.",
+    "order": "Die Reihenfolge ist wichtig. Erst drehen, dann strecken gibt ein anderes Schild als erst strecken, dann drehen.",
+    "use1": "Wenn du auf dem Handy ein Foto drehst, sagt eine Matrix, wohin jeder Pixel muss.",
+    "use2": "Ein 3D-Spiel schickt jeden Punkt seiner Welt durch solche Tabellen, 60-mal pro Sekunde oder öfter.",
+    "use3": "Ein KI-Modell besteht fast nur aus großen Matrizen, die malgenommen werden. Grafikkarten können das sehr schnell.",
+    "shift": "Eine 2-mal-2-Tabelle kann das Schild nicht verschieben: Null bleibt null. Also fügen Programme eine Zeile und eine Spalte an.",
+    "recap": "Matrix in einem Satz: eine kleine Zahlentabelle, die jeden Punkt nach derselben Regel bewegt."
+  },
+  "words": {
+    "corners": "Ecken",
+    "again": "Noch mal?",
+    "turn": "Drehen",
+    "wide": "Breiter",
+    "flip": "Spiegel",
+    "before": "vorher",
+    "after": "nachher",
+    "x": "neues x",
+    "y": "neues y",
+    "points": "Punkte",
+    "times": "mal pro Sekunde",
+    "first": "erst",
+    "then": "dann",
+    "inn": "hinein",
+    "out": "heraus",
+    "zero": "Null",
+    "gpu": "Grafikkarte",
+    "stretch": "Strecken"
+  }
+}

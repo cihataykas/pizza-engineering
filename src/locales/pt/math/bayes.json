@@ -1,0 +1,56 @@
+{
+  "question": "A mensagem do forno grátis é spam?",
+  "code": [
+    "Duas pistas, uma depois da outra"
+  ],
+  "chapters": [
+    "Forno de pizza grátis!",
+    "Conte as mensagens antigas",
+    "O nome de verdade",
+    "Onde a engenharia usa isso",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Chega uma mensagem: “Um forno grátis para você!” É de verdade ou é spam?",
+    "sure": "Spam adora a palavra “grátis”. Então o dono quer jogar fora.",
+    "but": "Mas clientes bons também escrevem “grátis”: a limonada é grátis?",
+    "all": "Vamos olhar 1.000 mensagens antigas. 100 eram spam, 900 eram boas.",
+    "free": "“Grátis” aparece em 60 das mensagens de spam e em 45 das boas.",
+    "ratio": "Então 105 mensagens dizem “grátis”, e 60 delas são spam. Dá 57%, longe de ter certeza.",
+    "name": "Isso é o Bayes’ theorem (teorema de Bayes). Comece com o que já sabia, e deixe cada pista mudar isso.",
+    "write": "Ele é escrito com P, de probabilidade. O risco no meio quer dizer: se a gente já sabe isto.",
+    "use1": "Um filtro de spam simples faz isso palavra por palavra. Cada uma sobe ou desce o número.",
+    "use2": "Um banco também pesa pistas: um país novo, de noite, um preço alto. Ainda é você?",
+    "use3": "Se um relógio procura uma doença rara, a maioria dos alarmes é falsa. Quase todo mundo está saudável.",
+    "start": "Um número inicial errado dá uma resposta errada. E quem manda spam aprende: agora escreve “gr4tis”.",
+    "recap": "Bayes’ theorem em uma frase: comece com o que já sabia e depois pese cada pista."
+  },
+  "words": {
+    "message": "Um forno grátis\npara você!",
+    "lemonade": "A limonada\né grátis?",
+    "word": "grátis",
+    "spam": "spam",
+    "good": "boa",
+    "spamAsk": "Spam?",
+    "messages": "mensagens",
+    "withFree": "com “grátis”",
+    "knew": "O que já sabia",
+    "clue": "Pista",
+    "given": "se",
+    "inbox": "Entrada",
+    "hello": "olá",
+    "click": "clique aqui",
+    "country": "país novo",
+    "night": "3 da manhã",
+    "price": "preço alto",
+    "you": "É você?",
+    "notYou": "Não é você?",
+    "alarms": "Alarmes",
+    "real": "doentes",
+    "falseOnes": "alarme falso",
+    "people": "1.000 pessoas",
+    "start": "Início",
+    "trick": "gr4tis",
+    "unknown": "nunca vista"
+  }
+}

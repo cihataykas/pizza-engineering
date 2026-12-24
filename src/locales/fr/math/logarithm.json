@@ -1,0 +1,46 @@
+{
+  "question": "Combien de tours pour trouver la meilleure d’un million de pizzas ?",
+  "code": [
+    "Compter les tours"
+  ],
+  "chapters": [
+    "Le concours de pizzas",
+    "La moitié rentre à la maison",
+    "Son vrai nom",
+    "Là où les développeurs s’en servent",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Un concours avec 16 pizzas ! Elles s’affrontent deux par deux, et seule la meilleure reste.",
+    "ask": "Combien de tours faut-il pour avoir une gagnante ? La salle ferme à dix heures.",
+    "halve": "Après chaque tour, la moitié rentre à la maison. 16, 8, 4, 2, puis la gagnante : quatre tours.",
+    "plus": "Avec 32 pizzas, c’est juste un tour de plus. Deux fois plus de pizzas, et un seul pas en plus !",
+    "million": "1 000 pizzas demandent 10 tours. Et un million de pizzas ? Seulement 20.",
+    "name": "Ça s’appelle un logarithm (logarithme). Combien de fois peut-on couper en deux, avant qu’il n’en reste qu’un ?",
+    "write": "C’est doubler, mais à l’envers. 2⁴ font 16, donc log₂ 16 égale 4. Le petit 2 veut dire couper en deux.",
+    "use1": "Dans l’index d’une database, chaque pas garde 1 part sur 100. Trois pas trouvent une ligne parmi un million.",
+    "use2": "Sur ce graphique, chaque ligne vaut dix fois celle du dessous. Le petit et l’énorme tiennent donc côte à côte.",
+    "use3": "Une app de séismes s’en sert aussi : un de plus sur l’échelle, c’est une secousse dix fois plus grande.",
+    "share": "Ça ne marche que si chaque pas enlève la même part. Une pizza par tour ? Alors 16 demandent 15 tours.",
+    "recap": "Logarithm en une phrase : combien de fois peux-tu couper en deux ?"
+  },
+  "words": {
+    "contest": "Concours de pizzas",
+    "best": "La meilleure ?",
+    "round": "Tour {n}",
+    "rounds": "Tours",
+    "pizzas": "Pizzas",
+    "close": "ferme à 10 h",
+    "plusOne": "+1 tour",
+    "step": "Pas {n}",
+    "rows": "Lignes",
+    "normal": "Pas égaux",
+    "log": "Fois 10",
+    "day": "Séisme",
+    "shaking": "Secousse",
+    "half": "Moitié part",
+    "single": "Une part",
+    "doubling": "doubler",
+    "halving": "diviser par 2"
+  }
+}

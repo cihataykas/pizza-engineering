@@ -1,0 +1,41 @@
+{
+  "question": "Wo ist die Olive, wenn sich die Pizza dreht?",
+  "code": [
+    "Acht Punkte in einem Ladekreis"
+  ],
+  "chapters": [
+    "Folge der Olive",
+    "Zur Seite und nach oben",
+    "Der richtige Name",
+    "Wo Entwickler das nutzen",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Die Pizza in unserem Fenster dreht sich. Eine kleine Lampe soll immer auf diese eine Olive leuchten.",
+    "rails": "Die Lampe hängt an zwei Schienen. Sie kann nur zur Seite und hoch und runter. Wohin, genau jetzt?",
+    "two": "Wir wissen, wie weit sich die Pizza gedreht hat. Wir brauchen zwei Zahlen: wie weit zur Seite und wie hoch.",
+    "wave": "Wir schreiben für jeden Moment der Drehung die Höhe auf. Und schau: Eine Welle erscheint.",
+    "name": "Die Höhe heißt Sine (Sinus), der Weg zur Seite Cosine (Kosinus): kurz sin und cos.",
+    "half": "Du gibst einen Winkel und bekommst eine Zahl. Bei 30 Grad ist der Sinus ein Halb: halb so hoch wie der Rand.",
+    "use1": "Die Punkte im Ladekreis: Jeder Punkt hat seinen Winkel, und Sinus und Kosinus geben ihm seinen Platz.",
+    "use2": "In einem Spiel fliegt etwas mit 40 Grad los. Der Kosinus sagt, wie schnell zur Seite, der Sinus, wie schnell nach oben.",
+    "use3": "Ein reiner Ton ist eine Sinuswelle. Ein Programm berechnet sie, oft mit 48.000 Zahlen für jede Sekunde.",
+    "radians": "Vorsicht: Für die meisten Programme ist eine volle Drehung nicht 360, sondern zwei mal Pi, also etwa 6,28.",
+    "recap": "Sine und Cosine in einem Satz: Sie machen aus einem Winkel, wie hoch und wie weit zur Seite."
+  },
+  "words": {
+    "side": "zur Seite",
+    "high": "hoch",
+    "angle": "Winkel",
+    "loading": "Lädt",
+    "sideways": "zur Seite",
+    "up": "hoch",
+    "speed": "Tempo",
+    "turn": "Volle Drehung",
+    "most": "Meiste Programme",
+    "people": "Menschen",
+    "second": "1 Sekunde",
+    "radius": "mal Radius",
+    "where": "Wohin?"
+  }
+}
