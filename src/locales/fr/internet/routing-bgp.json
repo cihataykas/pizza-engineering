@@ -1,0 +1,40 @@
+{
+  "question": "Qui connaît tout le chemin ?",
+  "code": [
+    "Regarde chaque hop toi-même"
+  ],
+  "chapters": [
+    "Personne ne connaît tout le chemin",
+    "Juste la prochaine étape",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Cette boîte a un long chemin à faire. Et aucun livreur ne le connaît en entier.",
+    "ask": "Ce n’est pas grave. À chaque carrefour, quelqu’un lit l’adresse et montre : par là !",
+    "table": "Là non plus, personne ne connaît tout le chemin. Un petit tableau dit juste quelle route vient après.",
+    "hop": "Au carrefour suivant, c’est pareil, et à celui d’après aussi. Et la boîte se rapproche, encore et encore.",
+    "broken": "Une route est fermée ? Alors les tableaux changent, et la boîte prend un autre chemin.",
+    "name": "Sur Internet, les carrefours sont des routers. Chaque étape de l’un à l’autre est un hop.",
+    "bgp": "Internet est fait de plus de 70 000 réseaux. Avec BGP, ils se disent entre eux qui ils peuvent joindre.",
+    "money": "Un livreur prend le chemin le plus court. Les réseaux prennent souvent celui qui leur coûte le moins.",
+    "trust": "Et entre voisins, on se croit presque toujours. En 2008, un seul faux message a coupé YouTube pendant environ deux heures.",
+    "recap": "Routing en une phrase : chacun connaît juste la prochaine étape, et ça suffit."
+  },
+  "words": {
+    "harbor": "Quai",
+    "hill": "Butte",
+    "old": "Vieux centre",
+    "way": "Par là !",
+    "closed": "fermée",
+    "network": "Réseau",
+    "reach": "Je joins\n203.0.113 !",
+    "short": "plus court",
+    "long": "plus long",
+    "dear": "plus cher",
+    "cheap": "moins cher",
+    "lie": "YouTube ?\nPar ici !",
+    "hours": "2 heures",
+    "gone": "rien n’arrive"
+  }
+}

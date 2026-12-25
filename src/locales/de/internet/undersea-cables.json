@@ -1,0 +1,46 @@
+{
+  "question": "Wie kommt die Speisekarte über den Ozean?",
+  "code": [
+    "Wie lange braucht das Licht?"
+  ],
+  "chapters": [
+    "Ein Ozean dazwischen",
+    "Ein Kabel am Meeresboden",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Ein Freund in New York will unsere Speisekarte sehen. Zwischen uns liegt ein ganzer Ozean.",
+    "sky": "Fliegt sie hoch zu einem Satelliten? Das denken viele.",
+    "sea": "Aber fast alles zwischen den Kontinenten läuft unter Wasser, durch Kabel am Meeresboden.",
+    "ship": "Spezielle Schiffe verlegen diese Kabel, ganz langsam, über Tausende Kilometer.",
+    "inside": "In der Tiefsee ist so ein Kabel nur so dick wie ein Gartenschlauch. Innen ist Glas, so dünn wie ein Haar.",
+    "name": "Dieses Glas heißt Optical Fiber, also Glasfaser. Unsere Speisekarte reist darin als Licht.",
+    "boost": "Unterwegs wird das Licht schwächer. Darum macht es ungefähr alle 80 Kilometer ein Repeater wieder stark.",
+    "cold": "Mit dem Schiff wäre eine Pizza über eine Woche unterwegs. Das Licht braucht nicht mal eine Zehntelsekunde.",
+    "cut": "Anker und Fischernetze beschädigen Kabel, mehr als hundertmal im Jahr.",
+    "other": "Du merkst kaum etwas davon. Die Daten nehmen ein anderes Kabel, bis ein Schiff das kaputte repariert hat.",
+    "recap": "Undersea Cables in einem Satz: Zwischen den Kontinenten liegt das Internet am Meeresboden."
+  },
+  "words": {
+    "here": "Istanbul",
+    "there": "New York",
+    "satellite": "Satellit",
+    "cable": "Kabel",
+    "laid": "verlegt",
+    "hose": "Gartenschlauch",
+    "hair": "ein Haar",
+    "on": "Licht = 1",
+    "off": "dunkel = 0",
+    "strength": "Licht",
+    "every": "alle 80 km",
+    "ship": "Pizza auf See",
+    "light": "Licht",
+    "week": "über eine Woche",
+    "short": "unter 0,1 s",
+    "year": "in einem Jahr",
+    "menu": "Karte",
+    "first": "Kabel A",
+    "second": "Kabel B"
+  }
+}

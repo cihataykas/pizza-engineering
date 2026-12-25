@@ -1,0 +1,43 @@
+{
+  "question": "Et si attendre était pire que perdre ?",
+  "code": [
+    "Envoyer, c’est tout"
+  ],
+  "chapters": [
+    "Une part chaque seconde",
+    "Le spectacle continue",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "À la fête de la rue, le chef lance à Leo une part gratuite chaque seconde.",
+    "fall": "Une part tombe. Faut-il arrêter le spectacle et relancer celle-là ?",
+    "stop": "Si on s’arrête pour chaque part perdue, toutes les autres arrivent en retard, et Leo reste les mains vides.",
+    "on": "Alors on continue. Il manque une part, mais la suivante est déjà en l’air.",
+    "name": "Sur Internet, c’est UDP. Il envoie, et n’attend pas de réponse.",
+    "small": "Pas de salut, rien à compter, rien à renvoyer. Du coup, il est petit et simple.",
+    "where": "Les appels vidéo et les jeux rapides l’utilisent. Une image d’il y a deux secondes ne sert plus à rien.",
+    "faster": "Mais UDP n’est pas une route plus rapide. Les câbles sont les mêmes. Il n’attend pas, c’est tout.",
+    "care": "Si quelque chose doit absolument arriver, c’est au programme de s’en occuper.",
+    "recap": "UDP en une phrase : envoie, et regarde devant toi."
+  },
+  "words": {
+    "gets": "Leo reçoit",
+    "stopped": "Si on arrête",
+    "late": "retard",
+    "send": "envoyer",
+    "none": "pas de réponse",
+    "hello": "Salut",
+    "count": "Compter",
+    "again": "Renvoyer",
+    "video": "Appel vidéo",
+    "game": "Jeu rapide",
+    "mail": "E-mail",
+    "now": "direct",
+    "program": "Ton programme",
+    "task": "compte et renvoie",
+    "only": "envoie, c’est tout",
+    "waits": "attend",
+    "bytes": "bytes"
+  }
+}

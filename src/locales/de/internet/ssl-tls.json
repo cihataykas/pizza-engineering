@@ -1,0 +1,52 @@
+{
+  "question": "Wie teilen sich zwei Fremde ein Geheimnis?",
+  "code": [
+    "Worauf haben sich beide Seiten geeinigt?"
+  ],
+  "chapters": [
+    "Jeder kann es lesen",
+    "Der Trick mit dem offenen Schloss",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Leo schickt eine Bestellung mit einem Geheimnis: einer Kartennummer. Unterwegs kann sie jeder lesen.",
+    "box": "Ein Karton mit Schloss würde helfen. Aber der Laden braucht den Schlüssel, und der reist auf demselben Weg.",
+    "padlock": "Also schickt der Laden ein offenes Vorhängeschloss. Zumachen kann es jeder, aufmachen nur der Laden.",
+    "inside": "Leo legt einen neuen Schlüssel in den Karton und macht das Schloss zu. Jetzt kommt nur noch der Laden dran.",
+    "both": "Jetzt haben beide denselben Schlüssel, und keiner sonst hat ihn gesehen. Ab hier wird alles damit abgeschlossen.",
+    "name": "Das ist TLS. Das offene Schloss ist der Public Key, und dieser Anfang ist der TLS Handshake.",
+    "ssl": "Früher hieß es SSL. SSL ist alt und nicht mehr sicher, aber viele sagen es immer noch.",
+    "why": "Warum nehmen wir nicht immer das Vorhängeschloss? Es ist langsam. Der gemeinsame Schlüssel ist viel schneller.",
+    "mix": "Heute, mit TLS 1.3, reist gar kein Schlüssel mehr. Beide Seiten rechnen ihn aus, jede für sich.",
+    "seen": "Und das Schloss versteckt, was drin ist, aber nicht die Adresse auf dem Karton.",
+    "recap": "SSL und TLS in einem Satz: Einigt euch vor allen Leuten auf ein Geheimnis und schließt dann alles ab."
+  },
+  "words": {
+    "card": "Karte",
+    "reads": "Kann ich lesen!",
+    "box": "Karton",
+    "key": "Schlüssel",
+    "same": "gleicher Weg!",
+    "close": "zu",
+    "open": "auf",
+    "all": "jeder",
+    "shop": "nur der Laden",
+    "put": "Schlüssel rein",
+    "lock": "Schloss zu",
+    "take": "der Laden öffnet",
+    "street": "die Straße",
+    "old": "nicht sicher",
+    "slow": "langsam",
+    "fast": "schnell",
+    "padlock": "Schloss",
+    "shared": "Schlüssel",
+    "secret": "geheim",
+    "sent": "öffentlich",
+    "result": "gleich!",
+    "address": "Adresse",
+    "inside": "Inhalt",
+    "seen": "sichtbar",
+    "hidden": "geheim"
+  }
+}

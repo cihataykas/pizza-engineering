@@ -1,0 +1,47 @@
+{
+  "question": "Schneller Roller oder großer Laster?",
+  "code": [
+    "Was von beiden lässt dich warten?"
+  ],
+  "chapters": [
+    "Eine Pizza oder 500",
+    "Wer gewinnt?",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Ada will eine Pizza. Und am anderen Ende der Stadt will ein Festival 500. Wer soll fahren?",
+    "scooter": "Der Roller braucht 10 Minuten, aber es passen nur 5 Pizzen drauf.",
+    "truck": "Der Laster braucht 30 Minuten, nimmt aber alle 500 auf einmal mit.",
+    "one": "Bei einer Pizza gewinnt der Roller. Mit dem Laster müsste Ada dreimal so lange warten.",
+    "many": "Bei 500 Pizzen muss der Roller 100-mal fahren. Das dauert 33 Stunden. Jetzt gewinnt der Laster.",
+    "name": "Wie lange der Weg dauert, heißt Latency. Wie viel pro Sekunde durchpasst, heißt Bandwidth.",
+    "use": "Ein Spiel braucht eine geringe Latency. Ein großer Download braucht eine hohe Bandwidth.",
+    "buy": "Mehr Bandwidth kannst du kaufen, wie zusätzliche Spuren auf einer Straße. Aber schnelleres Licht verkauft keiner.",
+    "near": "Für eine geringe Latency muss der Weg kürzer werden. Also rücken die Daten näher an dich heran.",
+    "trips": "Und 20 kleine Fragen nacheinander heißt: 20-mal warten. Auch auf der schnellsten Leitung.",
+    "recap": "In einem Satz: Latency ist, wie lange es dauert, und Bandwidth ist, wie viel durchpasst."
+  },
+  "words": {
+    "one": "1 Pizza",
+    "festival": "Festival",
+    "min": "Min.",
+    "pizzas": "Pizzen",
+    "trips": "Fahrten",
+    "hours": "Stunden",
+    "scooter": "Roller",
+    "truck": "Laster",
+    "long": "wie lange es dauert",
+    "much": "wie viel durchpasst",
+    "game": "Spiel",
+    "film": "Film",
+    "low": "geringe Latency",
+    "high": "hohe Bandwidth",
+    "lanes": "mehr Spuren",
+    "light": "gleiches Licht",
+    "far": "weit weg",
+    "near": "nah bei dir",
+    "question": "Frage",
+    "sec": "s"
+  }
+}

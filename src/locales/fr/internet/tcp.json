@@ -1,0 +1,50 @@
+{
+  "question": "Et si la boîte 3 se perd ?",
+  "code": [
+    "Dire salut et envoyer"
+  ],
+  "chapters": [
+    "D’abord, dire salut",
+    "Compter chaque boîte",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Mia a commandé cinq boîtes. Comment savoir si elles arrivent toutes ?",
+    "hello": "Avant d’envoyer quoi que ce soit, on demande : Mia, tu m’entends ?",
+    "yes": "Oui ! Et toi, tu m’entends ? Oui ! Maintenant, les deux côtés sont sûrs.",
+    "send": "Maintenant, les boîtes numérotées partent. Pour chacune, Mia répond : bien reçu !",
+    "lost": "La boîte 3 tombe. La 4 et la 5 arrivent, mais Mia répète : j’attends encore la 3.",
+    "again": "Alors on renvoie la boîte 3. Maintenant, tout est là, et dans le bon ordre.",
+    "name": "C’est TCP. Ce salut en trois étapes s’appelle le three-way handshake.",
+    "where": "Les e-mails, les fichiers et la plupart des pages web voyagent comme ça. Il ne doit pas manquer une seule lettre.",
+    "speed": "TCP surveille aussi la route. Quand des boîtes se perdent, il en envoie moins à la fois.",
+    "wait": "Mais tout ça a un prix. Les boîtes 4 et 5 sont là, et doivent quand même attendre la 3.",
+    "give": "Et il ne fait pas de magie. Si la ligne reste coupée, TCP abandonne et prévient le programme.",
+    "recap": "TCP en une phrase : dis salut, compte les boîtes, et renvoie ce qui s’est perdu."
+  },
+  "words": {
+    "hear": "Tu m’entends ?",
+    "yesHear": "Oui ! Et toi ?",
+    "yes": "Oui !",
+    "got": "Reçu",
+    "waiting": "J’attends encore la 3 !",
+    "lost": "perdue",
+    "again": "renvoyée",
+    "all": "Tout est là !",
+    "ours": "Nous",
+    "mail": "E-mail",
+    "file": "Fichier",
+    "web": "Page web",
+    "letter": "Pas une lettre ne manque",
+    "road": "boîtes à la fois",
+    "loss": "perdue !",
+    "here": "déjà là",
+    "held": "attendent",
+    "dead": "pas de réponse",
+    "give": "Ça n’a pas marché",
+    "hello": "salut",
+    "count": "compter",
+    "resend": "renvoyer"
+  }
+}

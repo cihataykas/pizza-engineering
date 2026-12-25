@@ -1,0 +1,47 @@
+{
+  "question": "¿Cómo encuentra una caja una sola casa en todo el mundo?",
+  "code": [
+    "¿De qué red es?"
+  ],
+  "chapters": [
+    "Una caja para Ada",
+    "De lo grande a lo pequeño",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Esta caja es para Ada. Pero ¿para qué Ada? Hay muchas en el mundo.",
+    "need": "Con el nombre no basta. La casa necesita una dirección que no tenga ninguna otra.",
+    "parts": "Una buena dirección va de lo grande a lo pequeño: país, ciudad, calle, casa.",
+    "sort": "Desde lejos, solo importa la primera parte. El número de la casa cuenta al final del todo.",
+    "name": "En internet, esto es la dirección IP: cuatro números, cada uno del 0 al 255.",
+    "prefix": "Aquí, los tres primeros números son la calle, es decir, la red. El último es la casa.",
+    "count": "Así salen unos 4.000 millones de direcciones. Parecían muchísimas, pero se acabaron.",
+    "six": "Por eso hay otra más larga, IPv6. Tiene más direcciones que granos de arena hay en la Tierra.",
+    "move": "Una casa conserva su dirección. Tu teléfono recibe una nueva en cada red a la que se conecta.",
+    "who": "Y muestra en qué red estás, pero no cómo te llamas.",
+    "recap": "Dirección IP en una frase: el número que les dice a los packets adónde ir."
+  },
+  "words": {
+    "which": "¿Qué Ada?",
+    "country": "País",
+    "city": "Ciudad",
+    "street": "Calle",
+    "house": "Casa",
+    "land": "Turquía",
+    "town": "Estambul",
+    "road": "Calle Horno",
+    "japan": "Japón",
+    "brazil": "Brasil",
+    "network": "la red",
+    "device": "el aparato",
+    "range": "del 0 al 255",
+    "addresses": "direcciones",
+    "left": "se acabaron",
+    "home": "en casa",
+    "cafe": "Café",
+    "name": "Nombre",
+    "net": "Red",
+    "unknown": "aquí no está"
+  }
+}

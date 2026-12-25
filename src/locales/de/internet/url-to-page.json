@@ -1,0 +1,41 @@
+{
+  "question": "Was passiert, wenn du eine Adresse eintippst?",
+  "code": [
+    "Die Schritte mit curl ansehen"
+  ],
+  "chapters": [
+    "Ein Moment am Bildschirm",
+    "Derselbe Moment, ganz langsam",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Du tippst pizza.example ein und drückst Enter. Einen Moment später ist die Seite da.",
+    "race": "Das sieht aus wie Zauberei. Aber in diesem kurzen Moment lief eine ganze Lieferung ab.",
+    "find": "Zuerst braucht dein Browser die Adresse vom Laden. Also fragt er DNS, das Adressbuch.",
+    "knock": "Dann klopft er an die Tür. Bist du da? Ja, bin ich. Dieser Schritt heißt TCP.",
+    "lock": "Beide einigen sich auf ein geheimes Schloss, damit unterwegs keiner mitlesen kann. Das ist TLS.",
+    "ask": "Jetzt geht der Bestellzettel raus: die Seite mit der Speisekarte, bitte. Das ist HTTP.",
+    "boxes": "Die Küche ist der Server. Er schickt die Seite in vielen kleinen Kartons zurück.",
+    "build": "Der Browser packt sie aus und baut die Seite auf: erst den Text, dann Farben und Bilder.",
+    "name": "Was du eingetippt hast, ist eine URL. Sie sagt, auf welchem Weg, in welchen Laden und auf welche Seite es geht.",
+    "fast": "Eine echte Lieferung dauert eine halbe Stunde. Das alles hier dauert oft nicht mal eine Sekunde.",
+    "second": "Und der zweite Besuch geht noch schneller. Die Adresse und die Bilder sind schon da.",
+    "recap": "Von der URL zur Seite in einem Satz: finden, anklopfen, abschließen, fragen und aufbauen."
+  },
+  "words": {
+    "menu": "Karte",
+    "there": "Hallo? Bist du da?",
+    "yes": "Ja, bin ich!",
+    "page": "Seite",
+    "how": "wie",
+    "shop": "welcher Laden",
+    "which": "welche Seite",
+    "delivery": "Pizza",
+    "web": "Seite",
+    "half": "30 Minuten",
+    "short": "0,16 Sekunden",
+    "known": "schon bekannt",
+    "slow": "derselbe Moment, langsam"
+  }
+}

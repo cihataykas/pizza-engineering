@@ -1,0 +1,47 @@
+{
+  "question": "Est-ce vraiment notre pizzeria ?",
+  "code": [
+    "Lire la carte d’identité d’une page"
+  ],
+  "chapters": [
+    "Deux pizzerias, un nom",
+    "Montre-moi ta carte",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Deux pizzerias s’appellent Napoli. Elles se ressemblent. Mais l’une des deux veut juste ton argent.",
+    "box": "Une boîte fermée à clé ne sert à rien si tu la donnes à la mauvaise pizzeria.",
+    "card": "Alors la vraie pizzeria a une carte d’identité. La mairie l’a contrôlée et a mis son sceau sur la carte.",
+    "check": "Tu connais ce sceau. Le nom est bon, et la carte est encore valable. Entre !",
+    "fake": "L’autre pizzeria peut dessiner une carte, elle aussi. Mais elle ne sait pas faire le sceau. Stop !",
+    "name": "Cette carte est un certificate. HTTPS, c’est HTTP à travers TLS, une fois le certificate vérifié.",
+    "ca": "La mairie est une certificate authority. Ton navigateur a une liste de celles à qui il fait confiance.",
+    "days": "Les certificates expirent après quelques semaines ou quelques mois. Des programmes les renouvellent, parfois gratuitement.",
+    "honest": "Mais la carte prouve juste le nom. Elle ne prouve pas que les gens derrière sont honnêtes.",
+    "look": "Un voleur peut obtenir une vraie carte pour un nom presque identique. Alors lis bien le nom.",
+    "recap": "HTTPS en une phrase : une boîte fermée à clé, et la preuve de qui l’ouvre."
+  },
+  "words": {
+    "which": "Laquelle est vraie ?",
+    "same": "se ressemblent",
+    "thanks": "Merci !",
+    "hall": "Mairie",
+    "id": "Identité",
+    "name": "Nom",
+    "until": "Expire le",
+    "seal": "Sceau",
+    "known": "je connais",
+    "right": "correct",
+    "fresh": "valable",
+    "none": "absent !",
+    "stop": "Stop !",
+    "come": "Entre !",
+    "trust": "Ton navigateur croit",
+    "yes": "prouve le nom",
+    "no": "prouve l’honnêteté",
+    "renew": "refait",
+    "real": "le vrai",
+    "other": "un autre nom !"
+  }
+}

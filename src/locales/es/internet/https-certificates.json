@@ -1,0 +1,47 @@
+{
+  "question": "¿De verdad es esta nuestra pizzería?",
+  "code": [
+    "Lee la identidad de una página"
+  ],
+  "chapters": [
+    "Dos pizzerías, un nombre",
+    "Enséñame tu tarjeta",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Dos pizzerías, y las dos se llaman Napoli. Se ven iguales. Pero una solo quiere tu dinero.",
+    "box": "Una caja con llave no sirve de nada si se la das a la pizzería equivocada.",
+    "card": "Por eso la verdadera tiene una tarjeta de identidad. La alcaldía revisó la pizzería y puso su sello en la tarjeta.",
+    "check": "Tú conoces ese sello. El nombre está bien, y la fecha sigue vigente. ¡Adelante!",
+    "fake": "La otra pizzería también puede dibujar una tarjeta. Pero no puede hacer el sello. ¡Alto!",
+    "name": "Esta tarjeta es un certificate. HTTPS es HTTP dentro de TLS, y primero se revisa el certificate.",
+    "ca": "La alcaldía es una certificate authority. Tu navegador tiene una lista de las que son de confianza.",
+    "days": "Un certificate vence a las pocas semanas o meses. Los programas lo renuevan, y puede ser gratis.",
+    "honest": "Pero la tarjeta solo prueba el nombre. No prueba que la gente de detrás sea honesta.",
+    "look": "Un ladrón puede conseguir una de verdad para un nombre casi igual. Así que lee bien el nombre.",
+    "recap": "HTTPS en una frase: una caja con llave, y la prueba de quién la abre."
+  },
+  "words": {
+    "which": "¿Cuál es la real?",
+    "same": "se ve igual",
+    "thanks": "¡Gracias!",
+    "hall": "Alcaldía",
+    "id": "Identidad",
+    "name": "Nombre",
+    "until": "Vence",
+    "seal": "Sello",
+    "known": "lo conozco",
+    "right": "bien",
+    "fresh": "vigente",
+    "none": "¡no está!",
+    "stop": "¡Alto!",
+    "come": "¡Adelante!",
+    "trust": "Tu navegador confía en",
+    "yes": "prueba el nombre",
+    "no": "prueba que son honestos",
+    "renew": "nuevo",
+    "real": "real",
+    "other": "¡otro nombre!"
+  }
+}

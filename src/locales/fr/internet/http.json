@@ -1,0 +1,51 @@
+{
+  "question": "Qu’y a-t-il sur le ticket de commande ?",
+  "code": [
+    "Les deux tickets, mot pour mot"
+  ],
+  "chapters": [
+    "Tout le monde écrit le même ticket",
+    "La cuisine répond avec un ticket",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Les clients crient leurs commandes, chacun à sa façon. Et la cuisine se trompe.",
+    "slip": "Alors tout le monde remplit le même ticket. Faire quoi ? Avec quoi ? Un souhait ?",
+    "answer": "La cuisine répond de la même façon : d’abord un nombre, puis la chose elle-même.",
+    "codes": "200 veut dire : voilà. 404 veut dire : on n’a pas ça. 500 : quelque chose a cassé en cuisine.",
+    "name": "Ces tickets, c’est HTTP : une request du navigateur, et une response du serveur.",
+    "verbs": "GET demande quelque chose. POST envoie du nouveau. DELETE enlève quelque chose.",
+    "digit": "Le premier chiffre aide déjà. Avec 4, vérifie ton ticket. Avec 5, c’est à la cuisine d’agir.",
+    "forget": "Une serveuse se souvient de toi. HTTP, non. Chaque ticket doit tout redire.",
+    "card": "Et un simple ticket HTTP est comme une carte postale. En route, tout le monde peut le lire.",
+    "recap": "HTTP en une phrase : un ticket demande, un ticket répond."
+  },
+  "words": {
+    "one": "Une pizza !",
+    "two": "La ronde, là !",
+    "three": "Comme d’hab !",
+    "what": "Faire quoi ?",
+    "which": "Avec quoi ?",
+    "wish": "Un souhait ?",
+    "bring": "apporte",
+    "menu": "menu",
+    "turkish": "en français",
+    "number": "nombre",
+    "thing": "la chose elle-même",
+    "ok": "voilà",
+    "none": "on n’a pas ça",
+    "broke": "panne en cuisine",
+    "browser": "Navigateur",
+    "server": "Serveur",
+    "asks": "demande quelque chose",
+    "sends": "envoie du nouveau",
+    "takes": "enlève quelque chose",
+    "good": "tout va bien",
+    "you": "vérifie ton ticket",
+    "kitchen": "la cuisine agit",
+    "who": "Qui es-tu ?",
+    "slip": "Ticket",
+    "reads": "peut le lire"
+  }
+}

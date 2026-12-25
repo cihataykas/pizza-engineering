@@ -1,0 +1,47 @@
+{
+  "question": "Como uma caixa acha uma única casa no mundo inteiro?",
+  "code": [
+    "De qual rede ele é?"
+  ],
+  "chapters": [
+    "Uma caixa para a Ada",
+    "Do grande para o pequeno",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Esta caixa é para a Ada. Mas qual Ada? Existem muitas no mundo.",
+    "need": "Só o nome não basta. A casa precisa de um endereço que nenhuma outra casa tem.",
+    "parts": "Um bom endereço vai do grande para o pequeno: país, cidade, rua, casa.",
+    "sort": "De longe, só a primeira parte importa. O número da casa só conta lá no final.",
+    "name": "Na internet, isso é o endereço IP: quatro números, cada um de 0 a 255.",
+    "prefix": "Aqui, os três primeiros números são a rua, ou seja, a rede. O último é a casa.",
+    "count": "Isso dá uns 4 bilhões de endereços. Parecia muito, mas eles acabaram.",
+    "six": "Por isso existe um tipo mais longo, o IPv6. Ele tem mais endereços do que grãos de areia na Terra.",
+    "move": "Uma casa fica sempre com o mesmo endereço. Já o celular ganha um novo em cada rede em que entra.",
+    "who": "E ele mostra em que rede você está, mas não o seu nome.",
+    "recap": "Endereço IP em uma frase: o número que diz aos packets para onde ir."
+  },
+  "words": {
+    "which": "Qual Ada?",
+    "country": "País",
+    "city": "Cidade",
+    "street": "Rua",
+    "house": "Casa",
+    "land": "Turquia",
+    "town": "Istambul",
+    "road": "Rua do Forno",
+    "japan": "Japão",
+    "brazil": "Brasil",
+    "network": "a rede",
+    "device": "o aparelho",
+    "range": "de 0 a 255",
+    "addresses": "endereços",
+    "left": "acabaram",
+    "home": "em casa",
+    "cafe": "Café",
+    "name": "Nome",
+    "net": "Rede",
+    "unknown": "não está aqui"
+  }
+}

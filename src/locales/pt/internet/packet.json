@@ -1,0 +1,44 @@
+{
+  "question": "Por que uma pizza só viaja em seis caixas?",
+  "code": [
+    "Corte alguma coisa em packets"
+  ],
+  "chapters": [
+    "Grande demais para uma viagem só",
+    "Cada caixa pelo seu caminho",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Uma festa quer uma pizza gigante. Ela não cabe em nenhuma moto.",
+    "cut": "Então o chef corta a pizza em seis pedaços. Cada pedaço ganha sua própria caixa.",
+    "label": "Em cada caixa está escrito para onde ela vai, de onde vem e qual é o número dela.",
+    "ways": "Uma rua está cheia? A próxima caixa simplesmente vai por outra.",
+    "order": "Elas chegam todas fora de ordem. Sem problema: com os números, dá para arrumar de novo.",
+    "name": "Na internet, uma caixa dessas se chama packet. Toda música e toda mensagem viajam assim.",
+    "size": "Em um packet costumam caber uns 1.500 bytes. Uma foto precisa de uns 2.000 packets.",
+    "share": "E como todas as caixas são pequenas, muita gente pode usar o mesmo caminho ao mesmo tempo.",
+    "copy": "Pizza perdida já era. Packet perdido não é drama: quem mandou ainda tem uma cópia e manda de novo.",
+    "alone": "E o caminho não sabe quais caixas andam juntas. Só as duas pontas sabem disso.",
+    "recap": "Packet em uma frase: uma caixa pequena de dados com um endereço em cima."
+  },
+  "words": {
+    "big": "Não cabe!",
+    "to": "Para: Mia",
+    "from": "De: pizzaria",
+    "number": "Número: 3",
+    "arrived": "Chegaram",
+    "sorted": "Em ordem",
+    "photo": "foto",
+    "song": "música",
+    "message": "mensagem",
+    "one": "1 packet",
+    "all": "1 foto",
+    "bytes": "1.500 bytes",
+    "copy": "Cópias",
+    "lost": "perdida",
+    "again": "de novo",
+    "road": "O caminho vê",
+    "ends": "A Mia vê"
+  }
+}

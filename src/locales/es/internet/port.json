@@ -1,0 +1,49 @@
+{
+  "question": "¿Cuál es la puerta correcta?",
+  "code": [
+    "Dos programas, una puerta"
+  ],
+  "chapters": [
+    "Edificio correcto, puerta equivocada",
+    "Un número en cada puerta",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "La moto encontró el edificio correcto. Pero este edificio tiene muchas puertas.",
+    "wrong": "La dirección es la misma para todas. Y en la barbería nadie pidió pizza.",
+    "number": "Así que cada puerta recibe un número, y en la caja dice: este edificio, puerta 3.",
+    "listen": "Detrás de la puerta tiene que haber alguien esperando. Si no hay nadie, la caja se devuelve.",
+    "name": "En internet, este número se llama port. Una computadora tiene más de 65.000.",
+    "known": "Algunos son iguales en todas partes: 443 para páginas web seguras, 25 para el correo entre servidores.",
+    "reply": "Tu navegador también abre una puerta, con un número alto. Por ahí entra la respuesta.",
+    "taken": "Dos tiendas podrían compartir una puerta. Dos programas normalmente no: el segundo recibe un error.",
+    "closed": "Y cada puerta abierta es una entrada. Así que cierra las que no necesites.",
+    "recap": "Port en una frase: el número de puerta de un programa."
+  },
+  "words": {
+    "hair": "Barbería",
+    "flowers": "Flores",
+    "office": "Oficina",
+    "empty": "Vacío",
+    "house": "Calle Horno 12",
+    "no": "¡Yo no\npedí pizza!",
+    "thanks": "¡Gracias!",
+    "address": "Dirección",
+    "door": "Puerta",
+    "nobody": "no hay nadie",
+    "computer": "qué computadora",
+    "program": "qué programa",
+    "web": "Web",
+    "mail": "Correo",
+    "game": "Juego",
+    "data": "Database",
+    "browser": "Navegador",
+    "server": "Servidor",
+    "first": "Programa A",
+    "second": "Programa B",
+    "error": "ya ocupada",
+    "open": "abierta",
+    "shut": "cerrada"
+  }
+}

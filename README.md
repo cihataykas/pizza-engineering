@@ -12,11 +12,11 @@
 
 </div>
 
-Software engineering, data and AI concepts, explained in a pizza shop. Pick a topic from Algorithms, Data Structures, Math, Software Engineering, Frontend, React, Mobile, Swift, iOS, Android, Backend, Node.js, .NET, DevOps, Data Science & ML or AI Engineering, press play, and watch a short episode that a 12-year-old can follow.
+Software engineering, data and AI concepts, explained in a pizza shop. Pick a topic from Algorithms, Data Structures, Math, Software Engineering, Internet, Frontend, React, Mobile, Swift, iOS, Android, Backend, Node.js, .NET, DevOps, Data Science & ML or AI Engineering, press play, and watch a short episode that a 12-year-old can follow.
 
 There are no videos here. Every drawing and every movement is code. Every episode can be watched in ten languages: English, Chinese, Hindi, Spanish, Arabic, French, Portuguese, German, Japanese and Turkish. The voice is English in all of them, and can be turned off.
 
-**Türkçe:** Yazılım mühendisliği, veri ve yapay zekâ kavramlarını bir pizzacı üzerinden anlatan kısa bölümler. Algorithms, Data Structures, Math, Software Engineering, Frontend, React, Mobile, Swift, iOS, Android, Backend, Node.js, .NET, DevOps, Data Science & ML veya AI Engineering kategorisinden bir konu seç, oynat ve izle. Bütün çizimler ve animasyonlar koddur. Bölümler Türkçe ve İngilizce dahil on dilde izlenebilir. Seslendirme her dilde İngilizcedir ve kapatılabilir.
+**Türkçe:** Yazılım mühendisliği, veri ve yapay zekâ kavramlarını bir pizzacı üzerinden anlatan kısa bölümler. Algorithms, Data Structures, Math, Software Engineering, Internet, Frontend, React, Mobile, Swift, iOS, Android, Backend, Node.js, .NET, DevOps, Data Science & ML veya AI Engineering kategorisinden bir konu seç, oynat ve izle. Bütün çizimler ve animasyonlar koddur. Bölümler Türkçe ve İngilizce dahil on dilde izlenebilir. Seslendirme her dilde İngilizcedir ve kapatılabilir.
 
 ## Episodes
 
@@ -48,6 +48,14 @@ There are no videos here. Every drawing and every movement is code. Every episod
 | Linear function | Matrix | Bayes’ theorem |
 | Exponential growth | Bézier curves | Percentiles |
 | Logarithm | Fourier transform | Little’s law |
+
+| Internet |  |  |
+| --- | --- | --- |
+| From URL to page | Routing & BGP | HTTP |
+| Packet | Undersea cables | SSL & TLS |
+| IP address | Latency & bandwidth | HTTPS & certificates |
+| Port | TCP | Cookies & sessions |
+| NAT | UDP | HTTP/2 & HTTP/3 |
 
 | Data Science & ML | AI Engineering |
 | --- | --- |

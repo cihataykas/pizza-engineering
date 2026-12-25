@@ -112,6 +112,21 @@ import { responsiveDesign } from './frontend/responsive-design'
 import { routing } from './frontend/routing'
 import { state } from './frontend/state'
 import { virtualScrolling } from './frontend/virtual-scrolling'
+import { cookiesSessions } from './internet/cookies-sessions'
+import { http } from './internet/http'
+import { http2Http3 } from './internet/http2-http3'
+import { httpsCertificates } from './internet/https-certificates'
+import { ipAddress } from './internet/ip-address'
+import { latencyBandwidth } from './internet/latency-bandwidth'
+import { nat } from './internet/nat'
+import { packet } from './internet/packet'
+import { port } from './internet/port'
+import { routingBgp } from './internet/routing-bgp'
+import { sslTls } from './internet/ssl-tls'
+import { tcp } from './internet/tcp'
+import { udp } from './internet/udp'
+import { underseaCables } from './internet/undersea-cables'
+import { urlToPage } from './internet/url-to-page'
 import { autoLayout } from './ios/auto-layout'
 import { backgroundTasks } from './ios/background-tasks'
 import { codeSigning } from './ios/code-signing-testflight'
@@ -297,6 +312,27 @@ export const catalog: Category[] = [
       { slug: 'version-control', title: 'Git & version control', question: { en: 'What if two cooks change one recipe?', tr: 'İki aşçı aynı tarifi değiştirirse?' }, episode: versionControl },
       { slug: 'debugging', title: 'Debugging', question: { en: 'Why is the pizza burnt?', tr: 'Pizza neden yandı?' }, episode: debugging },
       { slug: 'technical-debt', title: 'Technical debt', question: { en: 'Can the dishes wait until tomorrow?', tr: 'Bulaşık yarına kalsa olur mu?' }, episode: technicalDebt },
+    ],
+  },
+  {
+    slug: 'internet',
+    title: 'Internet',
+    concepts: [
+      { slug: 'url-to-page', title: 'From URL to page', question: { en: 'What happens when you type an address?', tr: 'Adres yazınca neler oluyor?' }, episode: urlToPage },
+      { slug: 'packet', title: 'Packet', question: { en: 'Why does one pizza travel in six boxes?', tr: 'Bir pizza neden altı kutuda gider?' }, episode: packet },
+      { slug: 'ip-address', title: 'IP address', question: { en: 'How does a box find one house in the whole world?', tr: 'Kutu koca dünyada tek bir evi nasıl bulur?' }, episode: ipAddress },
+      { slug: 'port', title: 'Port', question: { en: 'Which door is the right one?', tr: 'Doğru kapı hangisi?' }, episode: port },
+      { slug: 'nat', title: 'NAT', question: { en: 'How do three people share one address?', tr: 'Üç kişi tek adresi nasıl paylaşır?' }, episode: nat },
+      { slug: 'routing-bgp', title: 'Routing & BGP', question: { en: 'Who knows the whole way?', tr: 'Bütün yolu kim biliyor?' }, episode: routingBgp },
+      { slug: 'undersea-cables', title: 'Undersea cables', question: { en: 'How does the menu cross the ocean?', tr: 'Menü okyanusu nasıl geçer?' }, episode: underseaCables },
+      { slug: 'latency-bandwidth', title: 'Latency & bandwidth', question: { en: 'Fast scooter or big truck?', tr: 'Hızlı scooter mı, büyük kamyon mu?' }, episode: latencyBandwidth },
+      { slug: 'tcp', title: 'TCP', question: { en: 'What if box 3 gets lost?', tr: '3 numaralı kutu kaybolursa?' }, episode: tcp },
+      { slug: 'udp', title: 'UDP', question: { en: 'What if waiting is worse than losing?', tr: 'Beklemek kaybetmekten kötüyse?' }, episode: udp },
+      { slug: 'http', title: 'HTTP', question: { en: 'What is written on the order slip?', tr: 'Sipariş fişinde ne yazıyor?' }, episode: http },
+      { slug: 'ssl-tls', title: 'SSL & TLS', question: { en: 'How do two strangers share a secret?', tr: 'İki yabancı bir sırrı nasıl paylaşır?' }, episode: sslTls },
+      { slug: 'https-certificates', title: 'HTTPS & certificates', question: { en: 'Is this really our shop?', tr: 'Burası gerçekten bizim dükkân mı?' }, episode: httpsCertificates },
+      { slug: 'cookies-sessions', title: 'Cookies & sessions', question: { en: 'How does the shop know you again?', tr: 'Dükkân seni nasıl hatırlıyor?' }, episode: cookiesSessions },
+      { slug: 'http2-http3', title: 'HTTP/2 & HTTP/3', question: { en: 'Why wait behind one big order?', tr: 'Neden büyük siparişin arkasında bekleyelim?' }, episode: http2Http3 },
     ],
   },
   {

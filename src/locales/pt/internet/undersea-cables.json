@@ -1,0 +1,46 @@
+{
+  "question": "Como o menu atravessa o oceano?",
+  "code": [
+    "Quanto tempo a luz leva?"
+  ],
+  "chapters": [
+    "Um oceano no meio",
+    "Um cabo no fundo do mar",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Um amigo em Nova York quer ver o nosso menu. Entre a gente tem um oceano inteiro.",
+    "sky": "Será que ele sobe voando até um satélite? Muita gente acha que sim.",
+    "sea": "Mas quase tudo que vai de um continente a outro passa por baixo da água, em cabos no fundo do mar.",
+    "ship": "Navios especiais colocam esses cabos, bem devagar, ao longo de milhares de quilômetros.",
+    "inside": "No mar profundo, um cabo não é mais grosso que uma mangueira de jardim. Dentro tem vidro, fino como um fio de cabelo.",
+    "name": "Esse vidro se chama optical fiber. Nosso menu viaja por ele em forma de luz.",
+    "boost": "No caminho, a luz vai ficando fraca. Então, a cada 80 quilômetros mais ou menos, um repeater devolve a força dela.",
+    "cold": "De navio, uma pizza levaria mais de uma semana. A luz leva menos de um décimo de segundo.",
+    "cut": "Âncoras e redes de pesca estragam os cabos, mais de cem vezes por ano.",
+    "other": "Você quase nem percebe. Os dados vão por outro cabo até um navio consertar o que quebrou.",
+    "recap": "Undersea cables em uma frase: entre os continentes, a internet passa pelo fundo do mar."
+  },
+  "words": {
+    "here": "Istambul",
+    "there": "Nova York",
+    "satellite": "Satélite",
+    "cable": "Cabo",
+    "laid": "de cabo",
+    "hose": "mangueira",
+    "hair": "cabelo",
+    "on": "luz = 1",
+    "off": "escuro = 0",
+    "strength": "Luz",
+    "every": "a cada 80 km",
+    "ship": "Pizza de navio",
+    "light": "Luz",
+    "week": "mais de uma semana",
+    "short": "menos de 0,1 s",
+    "year": "em um ano",
+    "menu": "Menu",
+    "first": "Cabo A",
+    "second": "Cabo B"
+  }
+}

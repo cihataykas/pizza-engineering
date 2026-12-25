@@ -1,0 +1,47 @@
+{
+  "question": "Comment une boîte trouve-t-elle une maison dans le monde entier ?",
+  "code": [
+    "À quel réseau appartient cette adresse ?"
+  ],
+  "chapters": [
+    "Une boîte pour Ada",
+    "Du plus grand au plus petit",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Cette boîte est pour Ada. Mais quelle Ada ? Il y en a beaucoup dans le monde.",
+    "need": "Un nom ne suffit pas. La maison a besoin d’une adresse qu’aucune autre maison n’a.",
+    "parts": "Une bonne adresse va du plus grand au plus petit : pays, ville, rue, maison.",
+    "sort": "De loin, seul le début compte. Le numéro de la maison ne sert qu’à la toute fin.",
+    "name": "Sur Internet, c’est l’adresse IP : quatre nombres, chacun de 0 à 255.",
+    "prefix": "Ici, les trois premiers nombres sont la rue, donc le réseau. Le dernier est la maison.",
+    "count": "Ça fait environ 4 milliards d’adresses. Ça semblait énorme, mais il n’en reste plus.",
+    "six": "Alors il existe une version plus longue, IPv6. Elle a plus d’adresses qu’il n’y a de grains de sable sur Terre.",
+    "move": "Une maison garde son adresse. Ton téléphone en reçoit une nouvelle dans chaque réseau.",
+    "who": "Et elle montre dans quel réseau tu es, mais pas ton nom.",
+    "recap": "Adresse IP en une phrase : le numéro qui dit aux packets où aller."
+  },
+  "words": {
+    "which": "Quelle Ada ?",
+    "country": "Pays",
+    "city": "Ville",
+    "street": "Rue",
+    "house": "Maison",
+    "land": "Turquie",
+    "town": "Istanbul",
+    "road": "Rue du Four",
+    "japan": "Japon",
+    "brazil": "Brésil",
+    "network": "le réseau",
+    "device": "l’appareil",
+    "range": "de 0 à 255",
+    "addresses": "adresses",
+    "left": "plus une seule",
+    "home": "chez toi",
+    "cafe": "Café",
+    "name": "Nom",
+    "net": "Réseau",
+    "unknown": "pas écrit ici"
+  }
+}

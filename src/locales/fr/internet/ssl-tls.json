@@ -1,0 +1,52 @@
+{
+  "question": "Comment deux inconnus partagent-ils un secret ?",
+  "code": [
+    "Sur quoi les deux côtés sont-ils d’accord ?"
+  ],
+  "chapters": [
+    "Tout le monde peut lire",
+    "L’astuce du cadenas ouvert",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Leo envoie une commande avec un secret : un numéro de carte. En route, tout le monde peut le lire.",
+    "box": "Une boîte fermée à clé aiderait. Mais la pizzeria a besoin de la clé, et la clé ferait le même trajet.",
+    "padlock": "Alors la pizzeria envoie un cadenas ouvert. Tout le monde peut le fermer, mais elle seule peut l’ouvrir.",
+    "inside": "Leo met une nouvelle clé dans la boîte et ferme le cadenas. Maintenant, seule la pizzeria peut la sortir.",
+    "both": "Maintenant, les deux ont la même clé, et personne d’autre ne l’a vue. À partir de là, elle sert à tout fermer.",
+    "name": "C’est TLS. Le cadenas ouvert est la public key, et ce début s’appelle le TLS handshake.",
+    "ssl": "Au début, ça s’appelait SSL. SSL est vieux et n’est plus sûr, mais beaucoup de gens le disent encore.",
+    "why": "Pourquoi ne pas toujours utiliser le cadenas ? Il est lent. La clé partagée est bien plus rapide.",
+    "mix": "Aujourd’hui, avec TLS 1.3, plus aucune clé ne voyage. Les deux la calculent, chacun de son côté.",
+    "seen": "Et le cadenas cache ce qu’il y a dedans, pas l’adresse sur la boîte.",
+    "recap": "SSL et TLS en une phrase : choisissez un secret devant tout le monde, puis fermez tout à clé."
+  },
+  "words": {
+    "card": "Carte",
+    "reads": "Je peux le lire !",
+    "box": "Boîte",
+    "key": "Clé",
+    "same": "même trajet !",
+    "close": "fermer",
+    "open": "ouvrir",
+    "all": "tous",
+    "shop": "seule la pizzeria",
+    "put": "clé dans la boîte",
+    "lock": "cadenas fermé",
+    "take": "la pizzeria ouvre",
+    "street": "la rue",
+    "old": "pas sûr",
+    "slow": "lent",
+    "fast": "rapide",
+    "padlock": "Cadenas",
+    "shared": "Clé partagée",
+    "secret": "secret",
+    "sent": "public",
+    "result": "pareil !",
+    "address": "Adresse",
+    "inside": "Contenu",
+    "seen": "visible",
+    "hidden": "caché"
+  }
+}

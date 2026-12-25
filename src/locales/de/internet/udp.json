@@ -1,0 +1,43 @@
+{
+  "question": "Was ist, wenn Warten schlimmer ist als Verlieren?",
+  "code": [
+    "Einfach losschicken"
+  ],
+  "chapters": [
+    "Jede Sekunde ein Stück",
+    "Die Show geht weiter",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Auf dem Straßenfest wirft der Koch Leo jede Sekunde ein Stück Pizza zu, ganz umsonst.",
+    "fall": "Ein Stück fällt runter. Sollen wir die Show anhalten und genau das noch mal werfen?",
+    "stop": "Halten wir für jedes verlorene Stück an, kommen alle anderen zu spät, und Leo steht mit leeren Händen da.",
+    "on": "Also machen wir einfach weiter. Ein Stück fehlt, aber das nächste ist schon in der Luft.",
+    "name": "Im Internet ist das UDP. Es schickt los und wartet nicht auf eine Antwort.",
+    "small": "Kein Hallo, kein Zählen, kein zweites Mal. Das macht es klein und einfach.",
+    "where": "Videoanrufe und schnelle Spiele nutzen das. Ein Bild von vor zwei Sekunden hilft keinem mehr.",
+    "faster": "Aber UDP ist keine schnellere Straße. Die Kabel sind dieselben. Es wartet nur nicht.",
+    "care": "Muss etwas unbedingt ankommen, dann muss sich das Programm selbst darum kümmern.",
+    "recap": "UDP in einem Satz: losschicken und nach vorn schauen."
+  },
+  "words": {
+    "gets": "Leo bekommt",
+    "stopped": "Mit Pause",
+    "late": "spät",
+    "send": "senden",
+    "none": "keine Antwort",
+    "hello": "Hallo",
+    "count": "Zählen",
+    "again": "Noch mal schicken",
+    "video": "Videoanruf",
+    "game": "Rennspiel",
+    "mail": "E-Mail",
+    "now": "jetzt",
+    "program": "Dein Programm",
+    "task": "zählt und schickt noch mal",
+    "only": "schickt nur los",
+    "waits": "wartet",
+    "bytes": "Bytes"
+  }
+}

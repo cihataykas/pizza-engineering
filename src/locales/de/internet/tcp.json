@@ -1,0 +1,50 @@
+{
+  "question": "Was ist, wenn Karton 3 verloren geht?",
+  "code": [
+    "Hallo sagen und losschicken"
+  ],
+  "chapters": [
+    "Erst mal Hallo sagen",
+    "Jeden Karton zählen",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Mia hat fünf Kartons bestellt. Woher wissen wir, dass wirklich alle ankommen?",
+    "hello": "Bevor wir etwas losschicken, fragen wir: Mia, hörst du mich?",
+    "yes": "Ja! Und hörst du mich? Ja! Jetzt sind sich beide Seiten sicher.",
+    "send": "Jetzt gehen die Kartons mit Nummern raus. Für jeden meldet Mia zurück: Hab ich!",
+    "lost": "Karton 3 fällt runter. 4 und 5 kommen an, aber Mia sagt immer wieder: Ich warte noch auf die 3.",
+    "again": "Also schicken wir Karton 3 noch mal. Jetzt ist alles da, und in der richtigen Reihenfolge.",
+    "name": "Das ist TCP. Das Hallo in drei Schritten heißt Three-Way Handshake.",
+    "where": "E-Mails, Dateien und die meisten Webseiten reisen so. Da darf kein einziger Buchstabe fehlen.",
+    "speed": "TCP behält auch die Straße im Auge. Gehen Kartons verloren, schickt es weniger auf einmal.",
+    "wait": "Aber das hat seinen Preis. Karton 4 und 5 sind da und müssen trotzdem auf die 3 warten.",
+    "give": "Und zaubern kann es nicht. Bleibt die Leitung tot, gibt TCP auf und sagt dem Programm Bescheid.",
+    "recap": "TCP in einem Satz: Sag Hallo, zähl die Kartons und schick noch mal, was verloren ging."
+  },
+  "words": {
+    "hear": "Hörst du mich?",
+    "yesHear": "Ja! Und du?",
+    "yes": "Ja!",
+    "got": "Hab",
+    "waiting": "Ich warte auf die 3!",
+    "lost": "weg",
+    "again": "noch mal",
+    "all": "Alles da!",
+    "ours": "Wir",
+    "mail": "E-Mail",
+    "file": "Datei",
+    "web": "Webseite",
+    "letter": "Kein Buchstabe fehlt",
+    "road": "Kartons auf einmal",
+    "loss": "weg!",
+    "here": "schon da",
+    "held": "warten noch",
+    "dead": "keine Antwort",
+    "give": "Klappt nicht",
+    "hello": "Hallo",
+    "count": "zählen",
+    "resend": "neu schicken"
+  }
+}
