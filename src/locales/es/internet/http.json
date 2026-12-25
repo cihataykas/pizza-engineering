@@ -1,0 +1,51 @@
+{
+  "question": "¿Qué dice la nota del pedido?",
+  "code": [
+    "Las dos notas, palabra por palabra"
+  ],
+  "chapters": [
+    "Todos escriben la misma nota",
+    "La cocina contesta con otra nota",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Los clientes gritan sus pedidos, y cada uno lo dice a su manera. La cocina se equivoca.",
+    "slip": "Así que todos llenan la misma nota. ¿Qué hacemos? ¿Qué cosa? ¿Y algo especial?",
+    "answer": "La cocina contesta igual: primero un número y luego lo que pediste.",
+    "codes": "200 significa: aquí tienes. 404 significa: eso no lo tenemos. 500: algo se rompió en la cocina.",
+    "name": "Estas notas son HTTP: el navegador manda un request, y el servidor contesta con una response.",
+    "verbs": "GET pide algo. POST manda algo nuevo. DELETE borra algo.",
+    "digit": "La primera cifra ya ayuda. Con un 4, revisa tu nota. Con un 5, le toca a la cocina.",
+    "forget": "Una camarera se acuerda de ti. HTTP no. Cada nota tiene que decirlo todo otra vez.",
+    "card": "Y una nota HTTP normal es como una postal. Cualquiera puede leerla por el camino.",
+    "recap": "HTTP en una frase: una nota pregunta y otra nota contesta."
+  },
+  "words": {
+    "one": "¡Una pizza!",
+    "two": "¡La redonda!",
+    "three": "¡Lo de siempre!",
+    "what": "¿Qué hacemos?",
+    "which": "¿Qué cosa?",
+    "wish": "¿Algo especial?",
+    "bring": "traer",
+    "menu": "menú",
+    "turkish": "en español",
+    "number": "número",
+    "thing": "lo que pediste",
+    "ok": "aquí tienes",
+    "none": "no lo tenemos",
+    "broke": "algo se rompió",
+    "browser": "Navegador",
+    "server": "Servidor",
+    "asks": "pide algo",
+    "sends": "manda algo nuevo",
+    "takes": "borra algo",
+    "good": "todo bien",
+    "you": "revisa tu nota",
+    "kitchen": "le toca a la cocina",
+    "who": "¿Quién eres?",
+    "slip": "Nota",
+    "reads": "puede leerla"
+  }
+}

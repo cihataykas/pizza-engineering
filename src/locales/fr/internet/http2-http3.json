@@ -1,0 +1,41 @@
+{
+  "question": "Pourquoi attendre derrière une grosse commande ?",
+  "code": [
+    "Activer les deux dans nginx"
+  ],
+  "chapters": [
+    "L’une derrière l’autre",
+    "Mélange les boîtes",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Une table commande trois choses : une pizza géante, une salade et une limonade. Il n’y a qu’une route.",
+    "slow": "La pizza géante part en premier. Les petites choses attendent derrière, alors qu’elles sont prêtes.",
+    "more": "On pourrait construire plus de routes. Mais chaque nouvelle route prend du temps aussi.",
+    "mix": "Mieux : on répartit tout dans de petites boîtes, mélangées sur une seule route. La limonade arrive tout de suite.",
+    "jam": "Mais si une boîte de pizza se perd, toutes les boîtes derrière s’arrêtent. Même la salade.",
+    "lanes": "Alors chaque chose a sa propre voie. Maintenant, seule la pizza attend sa boîte perdue.",
+    "name": "Mélanger sur une seule route, c’est HTTP/2, sur TCP. Une voie pour chaque chose, c’est HTTP/3, sur QUIC.",
+    "quic": "QUIC est construit sur UDP. Et il dit salut et ferme le cadenas en une seule étape.",
+    "same": "Les tickets restent les mêmes : GET, 200, 404. Seule leur façon de voyager est nouvelle.",
+    "train": "Avec un bon réseau, tu ne remarques presque rien. Dans le train, sur ton téléphone, si.",
+    "recap": "En une phrase : plein de commandes à la fois, et aucune n’attend la boîte perdue d’une autre."
+  },
+  "words": {
+    "pizza": "Pizza",
+    "salad": "Salade",
+    "juice": "Limonade",
+    "p": "P",
+    "s": "S",
+    "j": "L",
+    "waits": "attend",
+    "lost": "perdue",
+    "kitchen": "Cuisine",
+    "hello": "salut",
+    "lock": "cadenas",
+    "both": "salut + cadenas",
+    "good": "Bon réseau",
+    "train": "Dans le train"
+  }
+}

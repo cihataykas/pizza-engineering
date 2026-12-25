@@ -1,0 +1,41 @@
+{
+  "question": "¿Qué pasa cuando escribes una dirección?",
+  "code": [
+    "Mira los pasos con curl"
+  ],
+  "chapters": [
+    "Un instante en la pantalla",
+    "El mismo instante, en cámara lenta",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Escribes pizza.example y pulsas Enter. Un instante después, ahí está la página.",
+    "race": "Parece magia. Pero en ese ratito se hizo una entrega completa.",
+    "find": "Primero, tu navegador necesita la dirección de la pizzería. Se la pide al DNS, la libreta de direcciones.",
+    "knock": "Luego toca a la puerta. ¿Estás ahí? Sí, aquí estoy. Esta parte se llama TCP.",
+    "lock": "Los dos acuerdan un candado secreto, para que nadie pueda leer nada por el camino. Eso es TLS.",
+    "ask": "Ahora sale la nota con el pedido: la página del menú, por favor. Eso es HTTP.",
+    "boxes": "La cocina es el servidor. Manda la página de vuelta en muchas cajas pequeñas.",
+    "build": "El navegador las abre y arma la página: primero el texto, luego los colores y las fotos.",
+    "name": "Lo que escribiste es una URL. Dice cómo ir, a qué pizzería y a qué página.",
+    "fast": "Una entrega de verdad tarda media hora. Todo esto suele tardar menos de un segundo.",
+    "second": "Y la segunda visita es todavía más corta. La dirección y las fotos ya las tienes.",
+    "recap": "De la URL a la página en una frase: busca, toca a la puerta, pon el candado, pide y arma."
+  },
+  "words": {
+    "menu": "Menú",
+    "there": "¿Hola? ¿Estás ahí?",
+    "yes": "¡Sí, aquí estoy!",
+    "page": "Página",
+    "how": "cómo",
+    "shop": "qué pizzería",
+    "which": "qué página",
+    "delivery": "Pizza",
+    "web": "Página",
+    "half": "30 minutos",
+    "short": "0,16 segundos",
+    "known": "ya se sabe",
+    "slow": "en cámara lenta"
+  }
+}

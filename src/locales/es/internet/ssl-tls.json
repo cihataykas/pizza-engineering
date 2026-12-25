@@ -1,0 +1,52 @@
+{
+  "question": "¿Cómo comparten un secreto dos desconocidos?",
+  "code": [
+    "¿Qué acordaron los dos lados?"
+  ],
+  "chapters": [
+    "Cualquiera puede leerlo",
+    "El truco del candado abierto",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Leo manda un pedido con un secreto: el número de su tarjeta. Por el camino, todos pueden leerlo.",
+    "box": "Una caja con llave ayudaría. Pero la pizzería necesita la llave, y la llave iría por el mismo camino.",
+    "padlock": "Así que la pizzería manda un candado abierto. Cualquiera puede cerrarlo, pero solo ella puede abrirlo.",
+    "inside": "Leo mete una llave nueva en la caja y cierra el candado. Ahora solo la pizzería puede sacarla.",
+    "both": "Ya tienen los dos la misma llave, y nadie más la vio. A partir de ahora, todo se cierra con ella.",
+    "name": "Esto es TLS. El candado abierto es la public key, y este comienzo es el TLS handshake.",
+    "ssl": "Al principio se llamaba SSL. SSL es viejo y ya no es seguro, pero mucha gente lo sigue diciendo.",
+    "why": "¿Por qué no usamos siempre el candado? Porque es lento. La llave común es mucho más rápida.",
+    "mix": "Hoy, con TLS 1.3, no viaja ninguna llave. Cada lado la calcula por su cuenta.",
+    "seen": "Y el candado esconde lo de dentro, no la dirección de la caja.",
+    "recap": "SSL y TLS en una frase: acuerda un secreto delante de todos y luego ciérralo todo con llave."
+  },
+  "words": {
+    "card": "Tarjeta",
+    "reads": "¡Puedo leerlo!",
+    "box": "Caja",
+    "key": "Llave",
+    "same": "¡mismo camino!",
+    "close": "cerrar",
+    "open": "abrir",
+    "all": "todos",
+    "shop": "solo la pizzería",
+    "put": "llave a la caja",
+    "lock": "candado cerrado",
+    "take": "la pizzería la abre",
+    "street": "la calle",
+    "old": "no es seguro",
+    "slow": "lento",
+    "fast": "rápida",
+    "padlock": "Candado",
+    "shared": "Llave común",
+    "secret": "su secreto",
+    "sent": "a la vista",
+    "result": "¡la misma!",
+    "address": "Dirección",
+    "inside": "Dentro",
+    "seen": "se ve",
+    "hidden": "oculto"
+  }
+}

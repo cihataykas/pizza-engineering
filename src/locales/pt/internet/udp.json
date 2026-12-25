@@ -1,0 +1,43 @@
+{
+  "question": "E se esperar for pior do que perder?",
+  "code": [
+    "É só mandar"
+  ],
+  "chapters": [
+    "Uma fatia por segundo",
+    "O show continua",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "No festival de rua, o chef joga uma fatia grátis para o Leo a cada segundo.",
+    "fall": "Uma fatia cai no chão. Será que a gente para o show e joga essa de novo?",
+    "stop": "Se parar a cada fatia perdida, todas as outras atrasam, e o Leo fica ali de mãos vazias.",
+    "on": "Então a gente segue em frente. Falta uma fatia, mas a próxima já está no ar.",
+    "name": "Na internet, isso é UDP. Ele manda e não espera resposta.",
+    "small": "Não diz oi, não conta, não manda de novo. Por isso ele é pequeno e simples.",
+    "where": "Chamadas de vídeo e jogos rápidos usam UDP. Uma imagem de dois segundos atrás não ajuda ninguém.",
+    "faster": "Mas o UDP não é um caminho mais rápido. Os cabos são os mesmos. Ele só não espera.",
+    "care": "E se alguma coisa precisa chegar de qualquer jeito, quem cuida disso é o próprio programa.",
+    "recap": "UDP em uma frase: mande e olhe para a frente."
+  },
+  "words": {
+    "gets": "O Leo recebe",
+    "stopped": "Se parar",
+    "late": "tarde",
+    "send": "manda",
+    "none": "nada volta",
+    "hello": "Dar oi",
+    "count": "Contar",
+    "again": "Mandar de novo",
+    "video": "Chamada de vídeo",
+    "game": "Jogo rápido",
+    "mail": "E-mail",
+    "now": "agora",
+    "program": "Seu programa",
+    "task": "conta e manda de novo",
+    "only": "só manda",
+    "waits": "espera",
+    "bytes": "bytes"
+  }
+}

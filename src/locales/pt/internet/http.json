@@ -1,0 +1,51 @@
+{
+  "question": "O que está escrito na comanda?",
+  "code": [
+    "As duas comandas, palavra por palavra"
+  ],
+  "chapters": [
+    "Todo mundo usa a mesma comanda",
+    "A cozinha responde com outra comanda",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Os clientes gritam os pedidos, cada um do seu jeito. A cozinha se confunde toda.",
+    "slip": "Então todo mundo preenche a mesma comanda. O que fazer? Com o quê? E algo especial?",
+    "answer": "A cozinha responde do mesmo jeito: primeiro um número, depois o que você pediu.",
+    "codes": "200 quer dizer: aqui está. 404 quer dizer: isso a gente não tem. 500: algo quebrou na cozinha.",
+    "name": "Essas comandas são o HTTP: o navegador manda um request, e o servidor devolve uma response.",
+    "verbs": "GET pede alguma coisa. POST manda algo novo. DELETE apaga alguma coisa.",
+    "digit": "O primeiro dígito já ajuda. Se for 4, veja a sua comanda. Se for 5, é com a cozinha.",
+    "forget": "Um garçom lembra de você. O HTTP, não. Toda comanda precisa dizer tudo de novo.",
+    "card": "E uma comanda HTTP comum é como um cartão-postal. Qualquer um no caminho pode ler.",
+    "recap": "HTTP em uma frase: uma comanda pede, outra comanda responde."
+  },
+  "words": {
+    "one": "Uma pizza!",
+    "two": "A redonda!",
+    "three": "O de sempre!",
+    "what": "O que fazer?",
+    "which": "Com o quê?",
+    "wish": "Algo especial?",
+    "bring": "trazer",
+    "menu": "menu",
+    "turkish": "em português",
+    "number": "número",
+    "thing": "o que você pediu",
+    "ok": "aqui está",
+    "none": "a gente não tem",
+    "broke": "algo quebrou",
+    "browser": "Navegador",
+    "server": "Servidor",
+    "asks": "pede algo",
+    "sends": "manda algo novo",
+    "takes": "apaga algo",
+    "good": "tudo certo",
+    "you": "veja a comanda",
+    "kitchen": "é com a cozinha",
+    "who": "Quem é você?",
+    "slip": "Comanda",
+    "reads": "pode ler"
+  }
+}

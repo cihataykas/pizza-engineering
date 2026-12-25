@@ -1,0 +1,37 @@
+{
+  "question": "Comment trois personnes partagent-elles une adresse ?",
+  "code": [
+    "Une ligne dans le cahier, à la main"
+  ],
+  "chapters": [
+    "Une maison, une adresse",
+    "Un cahier à la porte",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Ada, Leo et Mia vivent dans la même maison. Vue de la rue, elle n’a qu’une adresse.",
+    "three": "Tous les trois commandent quelque chose. Trois boîtes arrivent, toutes à la même adresse. Laquelle est pour qui ?",
+    "write": "Le gardien les aide. Sur chaque commande, il écrit l’adresse de la maison et un numéro.",
+    "book": "Il note aussi le numéro dans son cahier : 1, c’est Ada, 2, c’est Leo, 3, c’est Mia.",
+    "back": "Quand une boîte revient avec le numéro 2, un coup d’œil suffit. Elle est pour Leo.",
+    "name": "C’est le NAT, network address translation. Chez toi, le gardien, c’est ton router.",
+    "private": "Dedans, chaque appareil a une adresse privée. De dehors, on dirait qu’il n’y en a qu’un.",
+    "ports": "Le numéro dans le cahier est un port. Une seule adresse suffit donc pour toute la maison.",
+    "stranger": "Une boîte que personne n’a demandée n’est pas dans le cahier. Elle n’entre pas.",
+    "forward": "Tu veux héberger un jeu chez toi ? Alors tu écris une ligne toi-même : c’est le port forwarding.",
+    "six": "Avec IPv6, chaque appareil peut de nouveau avoir sa propre adresse. Plus besoin de cette astuce.",
+    "recap": "NAT en une phrase : plein d’appareils dedans, une seule adresse dehors."
+  },
+  "words": {
+    "house": "12 rue du Four",
+    "whose": "C’est à qui ?",
+    "from": "De",
+    "leo": "C’est pour Leo !",
+    "inside": "dedans",
+    "outside": "dehors",
+    "unknown": "Pas dans mon cahier !",
+    "hand": "à la main",
+    "own": "chaque appareil a la sienne"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "Moto rápida ou caminhão grande?",
+  "code": [
+    "Qual deles faz você esperar?"
+  ],
+  "chapters": [
+    "Uma pizza ou 500",
+    "Quem ganha?",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "A Ada quer uma pizza. E do outro lado da cidade, um festival quer 500. Quem deve ir?",
+    "scooter": "A moto leva 10 minutos, mas só cabem 5 pizzas nela.",
+    "truck": "O caminhão leva 30 minutos, mas carrega as 500 de uma vez.",
+    "one": "Para uma pizza, a moto ganha. Com o caminhão, a Ada esperaria o triplo do tempo.",
+    "many": "Para 500 pizzas, a moto tem que ir 100 vezes. São 33 horas. Agora o caminhão ganha.",
+    "name": "O tempo que o caminho leva se chama latency. O tanto que passa por segundo se chama bandwidth.",
+    "use": "Um jogo precisa de latency baixa. Um download grande precisa de bandwidth alta.",
+    "buy": "Dá para comprar mais bandwidth, como pôr mais faixas numa estrada. Mas ninguém vende luz mais rápida.",
+    "near": "Para ter latency baixa, o caminho precisa ficar mais curto. Então os dados vêm para mais perto de você.",
+    "trips": "E 20 perguntinhas, uma depois da outra, esperam 20 vezes. Até na linha mais rápida.",
+    "recap": "Em uma frase: latency é quanto demora, bandwidth é quanto cabe."
+  },
+  "words": {
+    "one": "1 pizza",
+    "festival": "Festival",
+    "min": "min",
+    "pizzas": "pizzas",
+    "trips": "viagens",
+    "hours": "horas",
+    "scooter": "Moto",
+    "truck": "Caminhão",
+    "long": "quanto demora",
+    "much": "quanto cabe",
+    "game": "Jogo",
+    "film": "Filme",
+    "low": "latency baixa",
+    "high": "bandwidth alta",
+    "lanes": "mais faixas",
+    "light": "a mesma luz",
+    "far": "longe",
+    "near": "bem perto",
+    "question": "pergunta",
+    "sec": "s"
+  }
+}

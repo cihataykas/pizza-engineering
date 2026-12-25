@@ -1,0 +1,49 @@
+{
+  "question": "Quelle est la bonne porte ?",
+  "code": [
+    "Deux programmes, une porte"
+  ],
+  "chapters": [
+    "Bon immeuble, mauvaise porte",
+    "Un numéro sur chaque porte",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Le scooter a trouvé le bon immeuble. Mais cet immeuble a plein de portes.",
+    "wrong": "L’adresse est la même pour toutes. Chez le coiffeur, personne n’a commandé de pizza.",
+    "number": "Alors chaque porte reçoit un numéro, et sur la boîte, on écrit : cet immeuble, porte 3.",
+    "listen": "Derrière la porte, quelqu’un doit attendre. S’il n’y a personne, la boîte repart.",
+    "name": "Sur Internet, ce numéro s’appelle le port. Un ordinateur en a plus de 65 000.",
+    "known": "Certains sont les mêmes partout : 443 pour les pages web sécurisées, 25 pour les e-mails entre serveurs.",
+    "reply": "Ton navigateur ouvre aussi une porte, avec un grand numéro. C’est par là que la réponse entre.",
+    "taken": "Deux boutiques peuvent partager une porte. Deux programmes, en général non : le deuxième reçoit une erreur.",
+    "closed": "Et chaque porte ouverte est une entrée. Alors garde fermées celles qui ne te servent pas.",
+    "recap": "Port en une phrase : le numéro de porte d’un programme."
+  },
+  "words": {
+    "hair": "Coiffeur",
+    "flowers": "Fleurs",
+    "office": "Bureau",
+    "empty": "Vide",
+    "house": "12 rue du Four",
+    "no": "Je n’ai rien\ncommandé !",
+    "thanks": "Merci !",
+    "address": "Adresse",
+    "door": "Porte",
+    "nobody": "personne",
+    "computer": "l’ordinateur",
+    "program": "le programme",
+    "web": "Web",
+    "mail": "E-mail",
+    "game": "Jeu",
+    "data": "Database",
+    "browser": "Navigateur",
+    "server": "Serveur",
+    "first": "Programme A",
+    "second": "Programme B",
+    "error": "déjà pris",
+    "open": "ouvert",
+    "shut": "fermé"
+  }
+}

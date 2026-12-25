@@ -1,0 +1,46 @@
+{
+  "question": "Comment le menu traverse-t-il l’océan ?",
+  "code": [
+    "Combien de temps faut-il à la lumière ?"
+  ],
+  "chapters": [
+    "Un océan entre nous",
+    "Un câble au fond de la mer",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "À New York, une amie veut voir notre menu. Entre elle et nous, il y a tout un océan.",
+    "sky": "Est-ce qu’il monte jusqu’à un satellite ? Beaucoup de gens le croient.",
+    "sea": "Mais entre les continents, presque tout passe sous l’eau, par des câbles posés au fond de la mer.",
+    "ship": "Des bateaux spéciaux posent ces câbles, lentement, sur des milliers de kilomètres.",
+    "inside": "En eau profonde, un câble n’est pas plus gros qu’un tuyau d’arrosage. Dedans, il y a du verre, fin comme un cheveu.",
+    "name": "Ce verre, c’est l’optical fiber, la fibre optique. Notre menu y voyage sous forme de lumière.",
+    "boost": "En route, la lumière faiblit. Alors, tous les 80 kilomètres environ, un repeater lui redonne de la force.",
+    "cold": "En bateau, une pizza mettrait plus d’une semaine. La lumière met moins d’un dixième de seconde.",
+    "cut": "Les ancres et les filets de pêche abîment des câbles, plus de cent fois par an.",
+    "other": "Tu ne remarques presque rien. Les données prennent un autre câble, le temps qu’un bateau répare celui qui est cassé.",
+    "recap": "Undersea cables en une phrase : entre les continents, Internet est posé au fond de la mer."
+  },
+  "words": {
+    "here": "Istanbul",
+    "there": "New York",
+    "satellite": "Satellite",
+    "cable": "Câble",
+    "laid": "posés",
+    "hose": "un tuyau",
+    "hair": "un cheveu",
+    "on": "lumière = 1",
+    "off": "noir = 0",
+    "strength": "Lumière",
+    "every": "tous les 80 km",
+    "ship": "Pizza en bateau",
+    "light": "Lumière",
+    "week": "plus d’une semaine",
+    "short": "moins de 0,1 s",
+    "year": "en un an",
+    "menu": "Menu",
+    "first": "Câble A",
+    "second": "Câble B"
+  }
+}

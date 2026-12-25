@@ -1,0 +1,49 @@
+{
+  "question": "Welche Tür ist die richtige?",
+  "code": [
+    "Zwei Programme, eine Tür"
+  ],
+  "chapters": [
+    "Richtiges Haus, falsche Tür",
+    "Eine Nummer an jeder Tür",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Der Roller hat das richtige Haus gefunden. Aber dieses Haus hat viele Türen.",
+    "wrong": "Die Adresse ist für alle gleich. Beim Friseur hat keiner Pizza bestellt.",
+    "number": "Also bekommt jede Tür eine Nummer, und auf dem Karton steht: dieses Haus, Tür 3.",
+    "listen": "Hinter der Tür muss jemand warten. Ist keiner da, geht der Karton zurück.",
+    "name": "Im Internet heißt diese Nummer Port. Ein Computer hat mehr als 65.000 davon.",
+    "known": "Manche sind überall gleich: 443 für sichere Webseiten, 25 für E-Mails zwischen Servern.",
+    "reply": "Dein Browser macht auch eine Tür auf, mit einer hohen Nummer. Dort kommt die Antwort herein.",
+    "taken": "Zwei Läden können sich eine Tür teilen. Zwei Programme meistens nicht: Das zweite bekommt einen Fehler.",
+    "closed": "Und jede offene Tür ist ein Weg hinein. Also lass alle zu, die du nicht brauchst.",
+    "recap": "Port in einem Satz: die Türnummer eines Programms."
+  },
+  "words": {
+    "hair": "Friseur",
+    "flowers": "Blumen",
+    "office": "Büro",
+    "empty": "Leer",
+    "house": "Ofenstraße 12",
+    "no": "Ich wollte\nkeine Pizza!",
+    "thanks": "Danke!",
+    "address": "Adresse",
+    "door": "Tür",
+    "nobody": "keiner da",
+    "computer": "der Computer",
+    "program": "das Programm",
+    "web": "Web",
+    "mail": "E-Mail",
+    "game": "Spiel",
+    "data": "Datenbank",
+    "browser": "Browser",
+    "server": "Server",
+    "first": "Programm A",
+    "second": "Programm B",
+    "error": "schon besetzt",
+    "open": "offen",
+    "shut": "zu"
+  }
+}

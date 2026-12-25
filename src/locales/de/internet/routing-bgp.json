@@ -1,0 +1,40 @@
+{
+  "question": "Wer kennt den ganzen Weg?",
+  "code": [
+    "Sieh dir jeden Hop selbst an"
+  ],
+  "chapters": [
+    "Keiner kennt den ganzen Weg",
+    "Nur der nächste Schritt",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Dieser Karton hat einen weiten Weg vor sich. Und kein Fahrer kennt ihn ganz.",
+    "ask": "Das macht nichts. An jeder Kreuzung liest jemand die Adresse und zeigt: Da lang!",
+    "table": "Auch dort kennt keiner den ganzen Weg. In einer kleinen Tabelle steht nur, welche Straße als nächste kommt.",
+    "hop": "An der nächsten Kreuzung geht es genauso, und an der übernächsten auch. So kommt der Karton immer näher.",
+    "broken": "Ist eine Straße gesperrt? Dann ändern sich die Tabellen, und der Karton nimmt einen anderen Weg.",
+    "name": "Im Internet heißen die Kreuzungen Router. Jeder Schritt von einem zum nächsten ist ein Hop.",
+    "bgp": "Das Internet besteht aus mehr als 70.000 Netzwerken. Mit BGP sagen sie sich gegenseitig, wen sie erreichen können.",
+    "money": "Ein Fahrer nimmt den kürzesten Weg. Netzwerke nehmen oft den, der sie weniger kostet.",
+    "trust": "Und Nachbarn glauben einander meistens. 2008 war YouTube wegen einer einzigen falschen Nachricht etwa zwei Stunden lang weg.",
+    "recap": "Routing in einem Satz: Jeder kennt nur den nächsten Schritt, und das reicht."
+  },
+  "words": {
+    "harbor": "Hafen",
+    "hill": "Hügel",
+    "old": "Altstadt",
+    "way": "Da lang!",
+    "closed": "gesperrt",
+    "network": "Netzwerk",
+    "reach": "Ich erreiche\n203.0.113!",
+    "short": "kürzer",
+    "long": "länger",
+    "dear": "teurer",
+    "cheap": "billiger",
+    "lie": "YouTube?\nKomm zu mir!",
+    "hours": "2 Stunden",
+    "gone": "nichts kommt an"
+  }
+}

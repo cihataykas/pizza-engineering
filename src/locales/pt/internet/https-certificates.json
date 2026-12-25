@@ -1,0 +1,47 @@
+{
+  "question": "Esta é mesmo a nossa pizzaria?",
+  "code": [
+    "Leia a identidade de uma página"
+  ],
+  "chapters": [
+    "Duas pizzarias, um nome",
+    "Mostre sua identidade",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Duas pizzarias, as duas com o nome Napoli. Parecem iguais. Mas uma delas só quer o seu dinheiro.",
+    "box": "Uma caixa trancada não adianta nada se você entrega para a pizzaria errada.",
+    "card": "Por isso a verdadeira tem um cartão de identidade. A prefeitura conferiu a pizzaria e carimbou o cartão.",
+    "check": "Você conhece esse carimbo. O nome está certo, e o cartão ainda está no prazo. Pode entrar!",
+    "fake": "A outra pizzaria também sabe desenhar um cartão. Mas o carimbo ela não consegue fazer. Pare!",
+    "name": "Esse cartão é um certificate. HTTPS é HTTP por dentro do TLS, e o certificate é conferido primeiro.",
+    "ca": "A prefeitura é uma certificate authority. Seu navegador tem uma lista daquelas em que ele confia.",
+    "days": "Um certificate vence depois de algumas semanas ou meses. Programas renovam, e pode ser de graça.",
+    "honest": "Mas o cartão só prova o nome. Ele não prova que as pessoas por trás são honestas.",
+    "look": "Um ladrão pode conseguir um de verdade para um nome quase igual. Então leia bem o nome.",
+    "recap": "HTTPS em uma frase: uma caixa trancada e a prova de quem abre."
+  },
+  "words": {
+    "which": "Qual é a verdadeira?",
+    "same": "parece igual",
+    "thanks": "Valeu!",
+    "hall": "Prefeitura",
+    "id": "Identidade",
+    "name": "Nome",
+    "until": "Vale até",
+    "seal": "Carimbo",
+    "known": "conheço",
+    "right": "certo",
+    "fresh": "no prazo",
+    "none": "não tem!",
+    "stop": "Pare!",
+    "come": "Pode entrar!",
+    "trust": "Seu navegador confia em",
+    "yes": "prova o nome",
+    "no": "prova que são honestos",
+    "renew": "novo",
+    "real": "a certa",
+    "other": "outro nome!"
+  }
+}

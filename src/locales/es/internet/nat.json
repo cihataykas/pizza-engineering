@@ -1,0 +1,37 @@
+{
+  "question": "¿Cómo comparten tres personas una sola dirección?",
+  "code": [
+    "Una línea del cuaderno, a mano"
+  ],
+  "chapters": [
+    "Una casa, una dirección",
+    "Un cuaderno en la puerta",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Ada, Leo y Mia viven en la misma casa. Desde la calle, solo tiene una dirección.",
+    "three": "Los tres piden algo. Llegan tres cajas, todas a la misma dirección. ¿De quién es cada una?",
+    "write": "La conserje ayuda. En cada pedido pone la dirección de la casa y un número.",
+    "book": "También anota el número en el cuaderno: el 1 es Ada, el 2 es Leo, el 3 es Mia.",
+    "back": "Cuando llega una caja con el número 2, basta con mirar el cuaderno. Es para Leo.",
+    "name": "Esto es NAT, network address translation. En tu casa, el conserje es el router.",
+    "private": "Dentro, cada aparato tiene una dirección privada. Desde fuera, todos parecen uno solo.",
+    "ports": "El número del cuaderno es un port. Así, una sola dirección basta para toda la casa.",
+    "stranger": "Una caja que nadie pidió no está en el cuaderno. No puede entrar.",
+    "forward": "¿Quieres abrir en casa una partida para tus amigos? Entonces escribes tú la línea: port forwarding.",
+    "six": "Con IPv6, cada aparato puede volver a tener su propia dirección. Ya no hace falta este truco.",
+    "recap": "NAT en una frase: muchos aparatos dentro, una sola dirección fuera."
+  },
+  "words": {
+    "house": "Calle Horno 12",
+    "whose": "¿De quién es?",
+    "from": "De",
+    "leo": "¡Es para Leo!",
+    "inside": "dentro",
+    "outside": "fuera",
+    "unknown": "¡No está anotada!",
+    "hand": "a mano",
+    "own": "cada aparato tiene la suya"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "Scooter rapide ou gros camion ?",
+  "code": [
+    "Lequel des deux te fait attendre ?"
+  ],
+  "chapters": [
+    "Une pizza ou 500",
+    "Qui gagne ?",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Ada veut une pizza. Et à l’autre bout de la ville, un festival en veut 500. Qui doit y aller ?",
+    "scooter": "Le scooter met 10 minutes, mais il ne peut porter que 5 pizzas.",
+    "truck": "Le camion met 30 minutes, mais il prend les 500 d’un coup.",
+    "one": "Pour une pizza, le scooter gagne. Avec le camion, Ada attendrait trois fois plus longtemps.",
+    "many": "Pour 500 pizzas, le scooter doit faire 100 trajets. Ça prend 33 heures. Là, c’est le camion qui gagne.",
+    "name": "Le temps que prend le trajet, c’est la latency. Tout ce qui passe en une seconde, c’est la bandwidth.",
+    "use": "Un jeu a besoin d’une faible latency. Un gros téléchargement, d’une grande bandwidth.",
+    "buy": "Tu peux acheter plus de bandwidth, comme des voies en plus sur une route. Mais personne ne vend de lumière plus rapide.",
+    "near": "Pour une faible latency, le trajet doit raccourcir. Alors on rapproche les données de toi.",
+    "trips": "Et 20 petites questions, l’une après l’autre, c’est attendre 20 fois. Même sur la ligne la plus rapide.",
+    "recap": "En une phrase : la latency, c’est combien de temps ça prend, et la bandwidth, combien il en passe."
+  },
+  "words": {
+    "one": "1 pizza",
+    "festival": "Festival",
+    "min": "min",
+    "pizzas": "pizzas",
+    "trips": "trajets",
+    "hours": "heures",
+    "scooter": "Scooter",
+    "truck": "Camion",
+    "long": "combien de temps",
+    "much": "combien il en passe",
+    "game": "Jeu",
+    "film": "Film",
+    "low": "faible latency",
+    "high": "grande bandwidth",
+    "lanes": "plus de voies",
+    "light": "même lumière",
+    "far": "loin",
+    "near": "près de toi",
+    "question": "question",
+    "sec": "s"
+  }
+}

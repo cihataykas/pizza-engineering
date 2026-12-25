@@ -1,0 +1,37 @@
+{
+  "question": "Wie teilen sich drei Leute eine Adresse?",
+  "code": [
+    "Eine Zeile im Notizbuch, von Hand"
+  ],
+  "chapters": [
+    "Ein Haus, eine Adresse",
+    "Ein Notizbuch an der Tür",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Ada, Leo und Mia wohnen in einem Haus. Von der Straße aus hat es nur eine Adresse.",
+    "three": "Alle drei bestellen etwas. Drei Kartons kommen zurück, alle an dieselbe Adresse. Welcher ist für wen?",
+    "write": "Der Pförtner hilft. Auf jede Bestellung schreibt er die Adresse vom Haus und eine Nummer.",
+    "book": "Die Nummer schreibt er auch in sein Notizbuch: 1 ist Ada, 2 ist Leo, 3 ist Mia.",
+    "back": "Kommt ein Karton mit der Nummer 2 zurück, reicht ein Blick. Der ist für Leo.",
+    "name": "Das ist NAT, Network Address Translation. Zu Hause ist dein Router der Pförtner.",
+    "private": "Drinnen hat jedes Gerät eine private Adresse. Von draußen sehen alle aus wie ein einziges.",
+    "ports": "Die Nummer im Notizbuch ist ein Port. So reicht eine Adresse für das ganze Haus.",
+    "stranger": "Ein Karton, den keiner bestellt hat, steht nicht im Notizbuch. Er kommt nicht rein.",
+    "forward": "Willst du zu Hause ein Spiel hosten? Dann trägst du selbst eine Zeile ein: Port Forwarding.",
+    "six": "Mit IPv6 kann jedes Gerät wieder eine eigene Adresse haben. Dann braucht man diesen Trick nicht.",
+    "recap": "NAT in einem Satz: drinnen viele Geräte, draußen eine Adresse."
+  },
+  "words": {
+    "house": "Ofenstraße 12",
+    "whose": "Für wen?",
+    "from": "Von",
+    "leo": "Der ist für Leo!",
+    "inside": "drinnen",
+    "outside": "draußen",
+    "unknown": "Nicht im Notizbuch!",
+    "hand": "von Hand",
+    "own": "jedes Gerät hat eine eigene"
+  }
+}

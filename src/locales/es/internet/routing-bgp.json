@@ -1,0 +1,40 @@
+{
+  "question": "¿Quién conoce todo el camino?",
+  "code": [
+    "Descubre cada hop"
+  ],
+  "chapters": [
+    "Nadie conoce todo el camino",
+    "Solo el siguiente paso",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Esta caja va muy lejos. Y ningún conductor conoce todo el camino.",
+    "ask": "No importa. En cada cruce, alguien lee la dirección y señala: por aquí.",
+    "table": "Tampoco ellos conocen todo el camino. Una tabla pequeña solo dice qué calle toca ahora.",
+    "hop": "En el siguiente cruce pasa lo mismo, y en el otro también. La caja está cada vez más cerca.",
+    "broken": "¿Hay una calle cerrada? Las tablas cambian, y la caja va por otro lado.",
+    "name": "En internet, los cruces son los routers. Cada paso de uno al siguiente es un hop.",
+    "bgp": "Internet son más de 70.000 redes conectadas. Con BGP se cuentan unas a otras a quién pueden llegar.",
+    "money": "Un conductor toma el camino más corto. Entre redes, muchas veces gana el que les cuesta menos.",
+    "trust": "Y las redes vecinas casi siempre se creen. En 2008, un solo mensaje equivocado dejó a YouTube sin conexión unas dos horas.",
+    "recap": "Routing en una frase: cada uno conoce solo el siguiente paso, y con eso basta."
+  },
+  "words": {
+    "harbor": "Muelle",
+    "hill": "Colina",
+    "old": "Barrio viejo",
+    "way": "¡Por aquí!",
+    "closed": "cerrada",
+    "network": "Red",
+    "reach": "¡Yo llego a\n203.0.113!",
+    "short": "más corto",
+    "long": "más largo",
+    "dear": "cuesta más",
+    "cheap": "cuesta menos",
+    "lie": "¿YouTube?\n¡Ven aquí!",
+    "hours": "2 horas",
+    "gone": "no llega nada"
+  }
+}

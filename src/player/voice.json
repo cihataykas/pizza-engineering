@@ -3701,6 +3701,851 @@
    "text": "Technical debt in one line: a shortcut is fine if you pay it back soon."
   }
  ],
+ "internet/url-to-page": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "You type pizza.example and press Enter. A moment later, the page is there."
+  },
+  {
+   "id": "race",
+   "start": 6.5,
+   "text": "It looks like magic. But in that short moment, a whole delivery took place."
+  },
+  {
+   "id": "find",
+   "start": 13.0,
+   "text": "First your browser needs the address of the shop. It asks DNS, the address book."
+  },
+  {
+   "id": "knock",
+   "start": 20.0,
+   "text": "Then it knocks on the door. Are you there? Yes, I am. This part is called TCP."
+  },
+  {
+   "id": "lock",
+   "start": 26.5,
+   "text": "Both agree on a secret lock, so that nobody on the way can read along. That is TLS."
+  },
+  {
+   "id": "ask",
+   "start": 33.5,
+   "text": "Now the order slip goes out: the menu page, please. That is HTTP."
+  },
+  {
+   "id": "boxes",
+   "start": 39.0,
+   "text": "The kitchen is the server. It sends the page back in many small boxes."
+  },
+  {
+   "id": "build",
+   "start": 45.0,
+   "text": "The browser opens them and builds the page: first the text, then colors and pictures."
+  },
+  {
+   "id": "name",
+   "start": 52.0,
+   "text": "What you typed is a URL. It says how to go, to which shop, and for which page."
+  },
+  {
+   "id": "fast",
+   "start": 59.5,
+   "text": "A real delivery takes half an hour. All of this often takes less than a second."
+  },
+  {
+   "id": "second",
+   "start": 66.0,
+   "text": "And the second visit is even shorter. The address and the pictures are already here."
+  },
+  {
+   "id": "recap",
+   "start": 73.0,
+   "text": "From URL to page in one line: find it, knock, lock, ask, and build."
+  }
+ ],
+ "internet/packet": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "A party wants one giant pizza. It does not fit on any scooter."
+  },
+  {
+   "id": "cut",
+   "start": 5.5,
+   "text": "So the cook cuts it into six pieces. Every piece gets its own box."
+  },
+  {
+   "id": "label",
+   "start": 11.5,
+   "text": "On every box it says where it goes, where it comes from, and its number."
+  },
+  {
+   "id": "ways",
+   "start": 17.5,
+   "text": "One road is full? Then the next box simply takes another road."
+  },
+  {
+   "id": "order",
+   "start": 23.0,
+   "text": "They arrive all mixed up. No problem: the numbers put them back in order."
+  },
+  {
+   "id": "name",
+   "start": 29.5,
+   "text": "On the internet, such a box is called a packet. Every song and every message travels in them."
+  },
+  {
+   "id": "size",
+   "start": 37.0,
+   "text": "One packet usually holds about 1,500 bytes. A photo needs around 2,000 packets."
+  },
+  {
+   "id": "share",
+   "start": 44.5,
+   "text": "And because all boxes are small, many people can use the same road at the same time."
+  },
+  {
+   "id": "copy",
+   "start": 51.5,
+   "text": "A lost pizza is gone. A lost packet is no drama: the sender still has it and sends it again."
+  },
+  {
+   "id": "alone",
+   "start": 59.0,
+   "text": "And the road does not know which boxes belong together. Only the two ends know that."
+  },
+  {
+   "id": "recap",
+   "start": 66.0,
+   "text": "Packet in one line: a small box of data with an address on it."
+  }
+ ],
+ "internet/ip-address": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "This box is for Ada. But which Ada? There are many in the world."
+  },
+  {
+   "id": "need",
+   "start": 5.5,
+   "text": "A name is not enough. The house needs an address that no other house has."
+  },
+  {
+   "id": "parts",
+   "start": 12.0,
+   "text": "A good address goes from big to small: country, city, street, house."
+  },
+  {
+   "id": "sort",
+   "start": 18.0,
+   "text": "Far away, only the first part matters. The house number matters at the very end."
+  },
+  {
+   "id": "name",
+   "start": 25.0,
+   "text": "On the internet, this is the IP address: four numbers, each from 0 to 255."
+  },
+  {
+   "id": "prefix",
+   "start": 31.5,
+   "text": "Here the first three numbers are the street, the network. The last one is the house."
+  },
+  {
+   "id": "count",
+   "start": 38.5,
+   "text": "That makes about 4 billion addresses. It sounded like plenty, but they ran out."
+  },
+  {
+   "id": "six",
+   "start": 45.0,
+   "text": "So there is a longer kind, IPv6. It has more addresses than there are grains of sand on Earth."
+  },
+  {
+   "id": "move",
+   "start": 53.0,
+   "text": "A house keeps its address. Your phone gets a new one in every network it joins."
+  },
+  {
+   "id": "who",
+   "start": 59.5,
+   "text": "And it shows which network you are in, but not your name."
+  },
+  {
+   "id": "recap",
+   "start": 64.5,
+   "text": "IP address in one line: the number that tells packets where to go."
+  }
+ ],
+ "internet/port": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The scooter found the right house. But this house has many doors."
+  },
+  {
+   "id": "wrong",
+   "start": 5.5,
+   "text": "The address is the same for all of them. At the hairdresser, nobody ordered pizza."
+  },
+  {
+   "id": "number",
+   "start": 12.5,
+   "text": "So every door gets a number, and the box says: this house, door 3."
+  },
+  {
+   "id": "listen",
+   "start": 18.5,
+   "text": "Somebody must be waiting behind the door. If nobody is there, the box goes back."
+  },
+  {
+   "id": "name",
+   "start": 25.5,
+   "text": "On the internet, this number is the port. One computer has more than 65,000 of them."
+  },
+  {
+   "id": "known",
+   "start": 32.5,
+   "text": "Some are the same everywhere: 443 for secure web pages, 25 for e-mail between servers."
+  },
+  {
+   "id": "reply",
+   "start": 40.5,
+   "text": "Your browser opens a door too, with a high number. That is where the answer comes in."
+  },
+  {
+   "id": "taken",
+   "start": 47.5,
+   "text": "Two shops could share a door. Two programs usually cannot: the second one gets an error."
+  },
+  {
+   "id": "closed",
+   "start": 55.0,
+   "text": "And every open door is a way in. So keep the ones closed that you do not need."
+  },
+  {
+   "id": "recap",
+   "start": 61.5,
+   "text": "Port in one line: the door number of a program."
+  }
+ ],
+ "internet/nat": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Ada, Leo and Mia live in one house. From the street, it has only one address."
+  },
+  {
+   "id": "three",
+   "start": 6.5,
+   "text": "All three ask for something. Three boxes come back, all to the same address. Who gets which?"
+  },
+  {
+   "id": "write",
+   "start": 14.0,
+   "text": "The doorkeeper helps. Every order gets the address of the house, and a number."
+  },
+  {
+   "id": "book",
+   "start": 20.5,
+   "text": "The number goes into the notebook, too: 1 is Ada, 2 is Leo, 3 is Mia."
+  },
+  {
+   "id": "back",
+   "start": 26.5,
+   "text": "When a box comes back with number 2, one look is enough. It is for Leo."
+  },
+  {
+   "id": "name",
+   "start": 32.5,
+   "text": "This is NAT, network address translation. At home, your router is the doorkeeper."
+  },
+  {
+   "id": "private",
+   "start": 39.5,
+   "text": "Inside, every device has a private address. Outside, all of them look like one."
+  },
+  {
+   "id": "ports",
+   "start": 46.0,
+   "text": "The number in the notebook is a port. So one address is enough for the whole house."
+  },
+  {
+   "id": "stranger",
+   "start": 53.0,
+   "text": "A box that nobody asked for is not in the notebook. It does not get in."
+  },
+  {
+   "id": "forward",
+   "start": 59.0,
+   "text": "Do you want to host a game at home? Then you write a line yourself: port forwarding."
+  },
+  {
+   "id": "six",
+   "start": 66.0,
+   "text": "With IPv6, every device can have its own address again. Then this trick is not needed."
+  },
+  {
+   "id": "recap",
+   "start": 73.0,
+   "text": "NAT in one line: many devices inside, one address outside."
+  }
+ ],
+ "internet/routing-bgp": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "This box has a long way to go. And no driver knows all of it."
+  },
+  {
+   "id": "ask",
+   "start": 5.5,
+   "text": "That is fine. At every crossing, someone reads the address and points: this way."
+  },
+  {
+   "id": "table",
+   "start": 12.5,
+   "text": "They do not know the whole way either. A small table says only which road comes next."
+  },
+  {
+   "id": "hop",
+   "start": 19.5,
+   "text": "The next crossing does the same, and the next one too. So the box comes closer and closer."
+  },
+  {
+   "id": "broken",
+   "start": 27.0,
+   "text": "Is a road closed? Then the tables change, and the box takes another way."
+  },
+  {
+   "id": "name",
+   "start": 33.0,
+   "text": "On the internet, the crossings are routers. Every step from one to the next is a hop."
+  },
+  {
+   "id": "bgp",
+   "start": 40.0,
+   "text": "The internet is made of more than 70,000 networks. With BGP, they tell each other whom they can reach."
+  },
+  {
+   "id": "money",
+   "start": 48.5,
+   "text": "A driver takes the shortest way. Between networks, it is often the way that costs them less."
+  },
+  {
+   "id": "trust",
+   "start": 56.0,
+   "text": "And neighbors mostly believe each other. In 2008, one wrong message took YouTube offline for about two hours."
+  },
+  {
+   "id": "recap",
+   "start": 65.0,
+   "text": "Routing in one line: everyone knows only the next step, and that is enough."
+  }
+ ],
+ "internet/undersea-cables": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "A friend in New York wants to see our menu. Between us lies a whole ocean."
+  },
+  {
+   "id": "sky",
+   "start": 6.5,
+   "text": "Does it fly up to a satellite? That is what many people think."
+  },
+  {
+   "id": "sea",
+   "start": 12.0,
+   "text": "But almost everything between the continents goes under water, through cables on the sea floor."
+  },
+  {
+   "id": "ship",
+   "start": 20.0,
+   "text": "Special ships lay these cables, slowly, over thousands of kilometers."
+  },
+  {
+   "id": "inside",
+   "start": 26.0,
+   "text": "In the deep sea, a cable is only as thick as a garden hose. Inside is glass, as thin as a hair."
+  },
+  {
+   "id": "name",
+   "start": 34.0,
+   "text": "This glass is called optical fiber. Our menu travels through it as light."
+  },
+  {
+   "id": "boost",
+   "start": 40.5,
+   "text": "On the way, the light gets weaker. So about every 80 kilometers, a repeater makes it strong again."
+  },
+  {
+   "id": "cold",
+   "start": 48.5,
+   "text": "By ship, a pizza would need more than a week. The light needs less than a tenth of a second."
+  },
+  {
+   "id": "cut",
+   "start": 56.0,
+   "text": "Anchors and fishing nets damage cables, more than a hundred times a year."
+  },
+  {
+   "id": "other",
+   "start": 62.5,
+   "text": "You hardly notice. The data takes another cable, until a ship has repaired the broken one."
+  },
+  {
+   "id": "recap",
+   "start": 70.0,
+   "text": "Undersea cables in one line: between the continents, the internet lies on the sea floor."
+  }
+ ],
+ "internet/latency-bandwidth": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Ada wants one pizza. And across town, a festival wants 500. Who should drive?"
+  },
+  {
+   "id": "scooter",
+   "start": 6.5,
+   "text": "The scooter needs 10 minutes, but only 5 pizzas fit on it."
+  },
+  {
+   "id": "truck",
+   "start": 11.5,
+   "text": "The truck needs 30 minutes, but it takes all 500 at once."
+  },
+  {
+   "id": "one",
+   "start": 17.0,
+   "text": "For one pizza, the scooter wins. With the truck, Ada would wait three times as long."
+  },
+  {
+   "id": "many",
+   "start": 24.0,
+   "text": "For 500 pizzas, the scooter must go 100 times. That takes 33 hours. Now the truck wins."
+  },
+  {
+   "id": "name",
+   "start": 31.5,
+   "text": "How long the way takes is called latency. How much gets through per second is bandwidth."
+  },
+  {
+   "id": "use",
+   "start": 39.0,
+   "text": "A game needs low latency. A big download needs high bandwidth."
+  },
+  {
+   "id": "buy",
+   "start": 45.0,
+   "text": "You can buy more bandwidth, like more lanes on a road. But nobody sells faster light."
+  },
+  {
+   "id": "near",
+   "start": 52.5,
+   "text": "For low latency, the way must get shorter. So the data moves closer to you."
+  },
+  {
+   "id": "trips",
+   "start": 59.0,
+   "text": "And 20 small questions, one after the other, wait 20 times. Even on the fastest line."
+  },
+  {
+   "id": "recap",
+   "start": 66.0,
+   "text": "In one line: latency is how long it takes, bandwidth is how much fits."
+  }
+ ],
+ "internet/tcp": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Mia ordered five boxes. How can we be sure that every one of them arrives?"
+  },
+  {
+   "id": "hello",
+   "start": 6.5,
+   "text": "Before we send anything, we ask: Mia, can you hear me?"
+  },
+  {
+   "id": "yes",
+   "start": 11.5,
+   "text": "Yes! And can you hear me? Yes! Now both sides are sure."
+  },
+  {
+   "id": "send",
+   "start": 16.5,
+   "text": "Now the numbered boxes go out. For every box, Mia sends back: I got it."
+  },
+  {
+   "id": "lost",
+   "start": 22.5,
+   "text": "Box 3 falls off. 4 and 5 arrive, but Mia keeps saying: I am still waiting for 3."
+  },
+  {
+   "id": "again",
+   "start": 29.5,
+   "text": "So we send box 3 once more. Now everything is there, and in the right order."
+  },
+  {
+   "id": "name",
+   "start": 36.0,
+   "text": "This is TCP. The hello in three steps is called the three-way handshake."
+  },
+  {
+   "id": "where",
+   "start": 42.0,
+   "text": "E-mails, files and most web pages travel this way. Not one letter may be missing."
+  },
+  {
+   "id": "speed",
+   "start": 49.0,
+   "text": "TCP also watches the road. When boxes get lost, it sends fewer at a time."
+  },
+  {
+   "id": "wait",
+   "start": 55.5,
+   "text": "But all this has a price. Boxes 4 and 5 are here, and still must wait for number 3."
+  },
+  {
+   "id": "give",
+   "start": 62.5,
+   "text": "And it cannot do magic. If the line stays dead, TCP gives up and tells the program."
+  },
+  {
+   "id": "recap",
+   "start": 69.5,
+   "text": "TCP in one line: say hello, count the boxes, and send again what got lost."
+  }
+ ],
+ "internet/udp": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "At the street festival, the cook throws a free slice to Leo every second."
+  },
+  {
+   "id": "fall",
+   "start": 6.5,
+   "text": "One slice falls down. Should we stop the show and throw that one again?"
+  },
+  {
+   "id": "stop",
+   "start": 12.5,
+   "text": "If we stop for every lost slice, all the others come late, and Leo stands there with nothing."
+  },
+  {
+   "id": "on",
+   "start": 20.0,
+   "text": "So we just go on. One slice is missing, but the next one is already in the air."
+  },
+  {
+   "id": "name",
+   "start": 26.5,
+   "text": "On the internet, this is UDP. It sends, and does not wait for an answer."
+  },
+  {
+   "id": "small",
+   "start": 32.5,
+   "text": "No hello, no counting, no sending again. That makes it small and simple."
+  },
+  {
+   "id": "where",
+   "start": 38.5,
+   "text": "Video calls and fast games use it. A picture from two seconds ago helps nobody."
+  },
+  {
+   "id": "faster",
+   "start": 45.5,
+   "text": "But UDP is not a faster road. The cables are the same. It only does not wait."
+  },
+  {
+   "id": "care",
+   "start": 52.0,
+   "text": "If something must arrive, the program has to take care of that itself."
+  },
+  {
+   "id": "recap",
+   "start": 58.0,
+   "text": "UDP in one line: send it, and look ahead."
+  }
+ ],
+ "internet/http": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Guests shout their orders, and each one says it differently. The kitchen gets it wrong."
+  },
+  {
+   "id": "slip",
+   "start": 7.5,
+   "text": "So everybody fills in the same slip. What should we do? With what? And any wishes?"
+  },
+  {
+   "id": "answer",
+   "start": 14.5,
+   "text": "The kitchen answers in the same way: first a number, then the thing itself."
+  },
+  {
+   "id": "codes",
+   "start": 21.0,
+   "text": "200 means: here you are. 404 means: we do not have that. 500: something broke in the kitchen."
+  },
+  {
+   "id": "name",
+   "start": 28.5,
+   "text": "These slips are HTTP: a request from the browser, and a response from the server."
+  },
+  {
+   "id": "verbs",
+   "start": 35.5,
+   "text": "GET asks for something. POST sends something new. DELETE takes something away."
+  },
+  {
+   "id": "digit",
+   "start": 42.0,
+   "text": "The first digit already helps. With 4, check your slip. With 5, the kitchen has to act."
+  },
+  {
+   "id": "forget",
+   "start": 49.5,
+   "text": "A waiter remembers you. HTTP does not. Every slip has to say everything again."
+  },
+  {
+   "id": "card",
+   "start": 56.0,
+   "text": "And a plain HTTP slip is like a postcard. Everyone on the way can read it."
+  },
+  {
+   "id": "recap",
+   "start": 62.5,
+   "text": "HTTP in one line: one slip asks, one slip answers."
+  }
+ ],
+ "internet/ssl-tls": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Leo sends an order with a secret: a card number. On the way, everybody can read it."
+  },
+  {
+   "id": "box",
+   "start": 7.0,
+   "text": "A locked box would help. But the shop needs the key, and the key would travel the same way."
+  },
+  {
+   "id": "padlock",
+   "start": 14.5,
+   "text": "So the shop sends an open padlock. Everyone can close it, but only the shop can open it."
+  },
+  {
+   "id": "inside",
+   "start": 22.0,
+   "text": "Leo puts a new key into the box and closes the lock. Now only the shop can take it out."
+  },
+  {
+   "id": "both",
+   "start": 29.5,
+   "text": "Now both have the same key, and nobody else saw it. From here on, everything is locked with it."
+  },
+  {
+   "id": "name",
+   "start": 37.5,
+   "text": "This is TLS. The open padlock is the public key, and the start is the TLS handshake."
+  },
+  {
+   "id": "ssl",
+   "start": 44.5,
+   "text": "Its first name was SSL. SSL is old and not safe anymore, but many people still say it."
+  },
+  {
+   "id": "why",
+   "start": 51.5,
+   "text": "Why not use the padlock all the time? It is slow. The shared key is much faster."
+  },
+  {
+   "id": "mix",
+   "start": 58.5,
+   "text": "Today, with TLS 1.3, no key travels at all. Both sides work it out, each on their own."
+  },
+  {
+   "id": "seen",
+   "start": 65.5,
+   "text": "And the lock hides what is inside, not the address on the box."
+  },
+  {
+   "id": "recap",
+   "start": 71.0,
+   "text": "SSL and TLS in one line: agree on a secret in public, then lock everything."
+  }
+ ],
+ "internet/https-certificates": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Two shops, both called Napoli. They look the same. But one only wants your money."
+  },
+  {
+   "id": "box",
+   "start": 7.0,
+   "text": "A locked box does not help here, if you hand it to the wrong shop."
+  },
+  {
+   "id": "card",
+   "start": 13.0,
+   "text": "So the real shop has an ID card. The city hall checked the shop and put its seal on the card."
+  },
+  {
+   "id": "check",
+   "start": 20.5,
+   "text": "You know this seal. The name is right, and the date is still good. Come in!"
+  },
+  {
+   "id": "fake",
+   "start": 27.0,
+   "text": "The other shop can draw a card, too. But it cannot make the seal. Stop!"
+  },
+  {
+   "id": "name",
+   "start": 33.0,
+   "text": "This card is a certificate. HTTPS is HTTP through TLS, with the certificate checked first."
+  },
+  {
+   "id": "ca",
+   "start": 40.5,
+   "text": "The city hall is a certificate authority. Your browser has a list of the ones it trusts."
+  },
+  {
+   "id": "days",
+   "start": 48.0,
+   "text": "Certificates run out after some weeks or months. Programs renew them, and they can be free."
+  },
+  {
+   "id": "honest",
+   "start": 56.0,
+   "text": "But the card only proves the name. It does not prove that the people behind it are honest."
+  },
+  {
+   "id": "look",
+   "start": 63.5,
+   "text": "A thief can get a real one for a name that looks almost the same. So read the name."
+  },
+  {
+   "id": "recap",
+   "start": 70.5,
+   "text": "HTTPS in one line: a locked box, and proof of who opens it."
+  }
+ ],
+ "internet/cookies-sessions": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Mia orders a pizza. But this shop forgets every guest at once."
+  },
+  {
+   "id": "again",
+   "start": 6.0,
+   "text": "One minute later, Mia wants to add a drink. The shop asks: who are you?"
+  },
+  {
+   "id": "card",
+   "start": 12.0,
+   "text": "So the shop gives Mia a card with a number. In the book, it writes what belongs to it."
+  },
+  {
+   "id": "back",
+   "start": 19.0,
+   "text": "Next time, Mia shows the card. One look into the book, and the shop knows everything."
+  },
+  {
+   "id": "name",
+   "start": 26.0,
+   "text": "The card is a cookie. The browser keeps it, and shows it on every visit."
+  },
+  {
+   "id": "session",
+   "start": 32.0,
+   "text": "The page in the book is the session. That is how you stay logged in."
+  },
+  {
+   "id": "out",
+   "start": 38.0,
+   "text": "When you log out, the page is torn out. Then the card is worth nothing."
+  },
+  {
+   "id": "steal",
+   "start": 44.0,
+   "text": "Whoever has your card is you. So it must be impossible to guess, and travel only over HTTPS."
+  },
+  {
+   "id": "third",
+   "start": 51.5,
+   "text": "Some cards come from advertisers in many shops. They see where you go. Many browsers block them."
+  },
+  {
+   "id": "recap",
+   "start": 59.5,
+   "text": "In one line: with the cookie you keep the number, with the session the shop keeps the story."
+  }
+ ],
+ "internet/http2-http3": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "One table orders three things: a giant pizza, a salad and a juice. There is one road."
+  },
+  {
+   "id": "slow",
+   "start": 7.0,
+   "text": "The giant pizza goes first. The small things wait behind it, although they are ready."
+  },
+  {
+   "id": "more",
+   "start": 14.0,
+   "text": "We could build more roads. But every new road takes time, too."
+  },
+  {
+   "id": "mix",
+   "start": 19.5,
+   "text": "Better: we cut everything into small boxes, and mix them on one road. The juice is there at once."
+  },
+  {
+   "id": "jam",
+   "start": 27.5,
+   "text": "But if one pizza box gets lost, all boxes behind it stop. Even the salad."
+  },
+  {
+   "id": "lanes",
+   "start": 34.0,
+   "text": "So everything gets its own lane. Now only the pizza waits for its lost box."
+  },
+  {
+   "id": "name",
+   "start": 41.0,
+   "text": "Mixing on one road is HTTP/2, over TCP. A lane for each is HTTP/3, over QUIC."
+  },
+  {
+   "id": "quic",
+   "start": 49.0,
+   "text": "QUIC is built on UDP. And it says hello and locks the door in one single step."
+  },
+  {
+   "id": "same",
+   "start": 55.5,
+   "text": "The slips stay the same: GET, 200, 404. Only the way they travel is new."
+  },
+  {
+   "id": "train",
+   "start": 61.5,
+   "text": "On a good line, you hardly notice. On a phone in a train, you do."
+  },
+  {
+   "id": "recap",
+   "start": 67.0,
+   "text": "In one line: many orders at once, and none waits for the lost box of another."
+  }
+ ],
  "frontend/component": [
   {
    "id": "open",

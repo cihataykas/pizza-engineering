@@ -1,0 +1,41 @@
+{
+  "question": "Warum hinter einer großen Bestellung warten?",
+  "code": [
+    "Beides in nginx einschalten"
+  ],
+  "chapters": [
+    "Einer hinter dem anderen",
+    "Misch die Kartons",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Ein Tisch bestellt drei Sachen: eine Riesenpizza, einen Salat und eine Limo. Es gibt nur eine Straße.",
+    "slow": "Die Riesenpizza fährt zuerst. Die kleinen Sachen warten dahinter, obwohl sie schon fertig sind.",
+    "more": "Wir könnten mehr Straßen bauen. Aber jede neue Straße braucht auch Zeit.",
+    "mix": "Besser: Wir verteilen alles auf kleine Kartons und mischen sie auf einer Straße. Die Limo ist sofort da.",
+    "jam": "Geht aber ein Karton mit Pizza verloren, bleiben alle dahinter stehen. Sogar der Salat.",
+    "lanes": "Also bekommt alles seine eigene Spur. Jetzt wartet nur noch die Pizza auf ihren verlorenen Karton.",
+    "name": "Mischen auf einer Straße ist HTTP/2, über TCP. Eine Spur für jeden ist HTTP/3, über QUIC.",
+    "quic": "QUIC ist auf UDP gebaut. Und es schafft Hallo und Abschließen in einem einzigen Schritt.",
+    "same": "Die Zettel bleiben gleich: GET, 200, 404. Neu ist nur, wie sie reisen.",
+    "train": "Bei gutem Netz merkst du kaum etwas. Am Handy im Zug schon.",
+    "recap": "In einem Satz: viele Bestellungen auf einmal, und keine wartet auf den verlorenen Karton einer anderen."
+  },
+  "words": {
+    "pizza": "Pizza",
+    "salad": "Salat",
+    "juice": "Limo",
+    "p": "P",
+    "s": "S",
+    "j": "L",
+    "waits": "wartet",
+    "lost": "weg",
+    "kitchen": "Küche",
+    "hello": "Hallo",
+    "lock": "Schloss",
+    "both": "Hallo + Schloss",
+    "good": "Gutes Netz",
+    "train": "Im Zug"
+  }
+}

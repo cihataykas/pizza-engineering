@@ -1,0 +1,47 @@
+{
+  "question": "Ist das wirklich unser Laden?",
+  "code": [
+    "Den Ausweis einer Webseite lesen"
+  ],
+  "chapters": [
+    "Zwei Läden, ein Name",
+    "Zeig mir deinen Ausweis",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Zwei Läden, beide heißen Napoli. Sie sehen gleich aus. Aber einer will nur dein Geld.",
+    "box": "Ein abgeschlossener Karton hilft dir nicht, wenn du ihn dem falschen Laden gibst.",
+    "card": "Darum hat der echte Laden einen Ausweis. Das Rathaus hat den Laden geprüft und sein Siegel draufgesetzt.",
+    "check": "Du kennst dieses Siegel. Der Name stimmt, und der Ausweis ist noch gültig. Komm rein!",
+    "fake": "Der andere Laden kann auch einen Ausweis malen. Aber das Siegel bekommt er nicht hin. Stopp!",
+    "name": "Dieser Ausweis ist ein Certificate. HTTPS ist HTTP durch TLS, und zuerst wird das Certificate geprüft.",
+    "ca": "Das Rathaus ist eine Certificate Authority. Dein Browser hat eine Liste mit allen, denen er vertraut.",
+    "days": "Certificates laufen nach ein paar Wochen oder Monaten ab. Programme erneuern sie, und das kann kostenlos sein.",
+    "honest": "Aber der Ausweis beweist nur den Namen. Er beweist nicht, dass die Leute dahinter ehrlich sind.",
+    "look": "Auch ein Dieb kann einen echten bekommen, für einen Namen, der fast genauso aussieht. Also lies den Namen genau.",
+    "recap": "HTTPS in einem Satz: ein abgeschlossener Karton und der Beweis, wer ihn öffnet."
+  },
+  "words": {
+    "which": "Welcher ist echt?",
+    "same": "sehen gleich aus",
+    "thanks": "Danke!",
+    "hall": "Rathaus",
+    "id": "Ausweis",
+    "name": "Name",
+    "until": "Gültig bis",
+    "seal": "Siegel",
+    "known": "kenne ich",
+    "right": "stimmt",
+    "fresh": "noch gültig",
+    "none": "fehlt!",
+    "stop": "Stopp!",
+    "come": "Komm rein!",
+    "trust": "Dein Browser vertraut",
+    "yes": "beweist den Namen",
+    "no": "beweist Ehrlichkeit",
+    "renew": "neu",
+    "real": "echt",
+    "other": "ein anderer Name!"
+  }
+}

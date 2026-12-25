@@ -1,0 +1,41 @@
+{
+  "question": "Que se passe-t-il quand tu tapes une adresse ?",
+  "code": [
+    "Suivre les étapes avec curl"
+  ],
+  "chapters": [
+    "Un instant à l’écran",
+    "Le même instant, au ralenti",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Tu tapes pizza.example et tu appuies sur Entrée. Un instant plus tard, la page est là.",
+    "race": "On dirait de la magie. Mais dans ce court instant, il y a eu toute une livraison.",
+    "find": "D’abord, ton navigateur a besoin de l’adresse de la pizzeria. Il demande au DNS, l’annuaire.",
+    "knock": "Puis il frappe à la porte. Tu es là ? Oui, je suis là. Cette étape s’appelle TCP.",
+    "lock": "Les deux se mettent d’accord sur un cadenas secret, pour que personne ne lise en route. C’est TLS.",
+    "ask": "Maintenant, le ticket de commande part : la page du menu, s’il te plaît. C’est HTTP.",
+    "boxes": "La cuisine, c’est le serveur. Il renvoie la page dans plein de petites boîtes.",
+    "build": "Le navigateur les ouvre et construit la page : d’abord le texte, puis les couleurs et les images.",
+    "name": "Ce que tu as tapé est une URL. Elle dit comment y aller, chez qui, et quelle page tu veux.",
+    "fast": "Une vraie livraison prend une demi-heure. Tout ça prend souvent moins d’une seconde.",
+    "second": "Et la deuxième visite est encore plus courte. L’adresse et les images sont déjà là.",
+    "recap": "De l’URL à la page en une phrase : trouver, frapper, verrouiller, demander et construire."
+  },
+  "words": {
+    "menu": "Menu",
+    "there": "Allô ? Tu es là ?",
+    "yes": "Oui, je suis là !",
+    "page": "Page",
+    "how": "comment",
+    "shop": "chez qui",
+    "which": "quelle page",
+    "delivery": "Pizza",
+    "web": "Page",
+    "half": "30 minutes",
+    "short": "0,16 seconde",
+    "known": "déjà connue",
+    "slow": "le même instant, au ralenti"
+  }
+}

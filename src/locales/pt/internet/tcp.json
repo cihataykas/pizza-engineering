@@ -1,0 +1,50 @@
+{
+  "question": "E se a caixa 3 se perder?",
+  "code": [
+    "Diga oi e mande"
+  ],
+  "chapters": [
+    "Primeiro, diga oi",
+    "Conte cada caixa",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "A Mia pediu cinco caixas. Como ter certeza de que todas vão chegar?",
+    "hello": "Antes de mandar qualquer coisa, a gente pergunta: Mia, está me ouvindo?",
+    "yes": "Estou! E você, está me ouvindo? Estou! Agora os dois lados têm certeza.",
+    "send": "Agora saem as caixas numeradas. A cada caixa, a Mia responde: chegou!",
+    "lost": "A caixa 3 cai no caminho. A 4 e a 5 chegam, mas a Mia repete: ainda espero a 3.",
+    "again": "Então a gente manda a caixa 3 de novo. Agora está tudo aí, e na ordem certa.",
+    "name": "Isso é TCP. Esse oi em três passos se chama three-way handshake.",
+    "where": "E-mails, arquivos e a maioria das páginas web viajam assim. Não pode faltar nem uma letra.",
+    "speed": "O TCP também fica de olho no caminho. Quando caixas se perdem, ele manda menos por vez.",
+    "wait": "Mas tudo isso tem um preço. As caixas 4 e 5 já chegaram e mesmo assim precisam esperar a 3.",
+    "give": "E ele não faz mágica. Se a linha não volta mais, o TCP desiste e avisa o programa.",
+    "recap": "TCP em uma frase: diga oi, conte as caixas e mande de novo o que se perdeu."
+  },
+  "words": {
+    "hear": "Está me ouvindo?",
+    "yesHear": "Estou! E você?",
+    "yes": "Estou!",
+    "got": "Chegou:",
+    "waiting": "Ainda espero a 3!",
+    "lost": "perdida",
+    "again": "de novo",
+    "all": "Tudo aí!",
+    "ours": "Nós",
+    "mail": "E-mail",
+    "file": "Arquivo",
+    "web": "Página web",
+    "letter": "Não falta nem uma letra",
+    "road": "caixas por vez",
+    "loss": "perdida!",
+    "here": "já chegaram",
+    "held": "esperam",
+    "dead": "não atende",
+    "give": "Não deu certo",
+    "hello": "diga oi",
+    "count": "conte",
+    "resend": "mande de novo"
+  }
+}

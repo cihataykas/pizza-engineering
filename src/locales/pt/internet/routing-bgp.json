@@ -1,0 +1,40 @@
+{
+  "question": "Quem conhece o caminho inteiro?",
+  "code": [
+    "Veja cada hop de perto"
+  ],
+  "chapters": [
+    "Ninguém conhece o caminho inteiro",
+    "Só o próximo passo",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Esta caixa vai para bem longe. E nenhum motorista conhece o caminho inteiro.",
+    "ask": "Tudo bem. Em cada cruzamento, alguém lê o endereço e aponta: por aqui.",
+    "table": "Essa pessoa também não conhece o caminho inteiro. Uma tabelinha só diz qual é a próxima rua.",
+    "hop": "No próximo cruzamento é igual, e no outro também. A caixa vai chegando cada vez mais perto.",
+    "broken": "Uma rua está fechada? Aí as tabelas mudam, e a caixa vai por outro lado.",
+    "name": "Na internet, os cruzamentos são os routers. Cada passo de um para o outro é um hop.",
+    "bgp": "A internet é feita de mais de 70.000 redes. Com o BGP, uma conta para a outra até onde consegue chegar.",
+    "money": "Um motorista pega o caminho mais curto. Entre redes, muitas vezes ganha o que custa menos para elas.",
+    "trust": "E redes vizinhas quase sempre acreditam uma na outra. Em 2008, uma única mensagem errada derrubou o YouTube por umas duas horas.",
+    "recap": "Routing em uma frase: cada um só conhece o próximo passo, e isso já basta."
+  },
+  "words": {
+    "harbor": "Porto",
+    "hill": "Morro",
+    "old": "Centro velho",
+    "way": "Por aqui!",
+    "closed": "fechada",
+    "network": "Rede",
+    "reach": "Eu chego no\n203.0.113!",
+    "short": "mais curto",
+    "long": "mais longo",
+    "dear": "custa mais",
+    "cheap": "custa menos",
+    "lie": "YouTube?\nVem aqui!",
+    "hours": "2 horas",
+    "gone": "nada chega"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "question": "Warum reist eine Pizza in sechs Kartons?",
+  "code": [
+    "Etwas in Packets zerlegen"
+  ],
+  "chapters": [
+    "Zu groß für eine Fahrt",
+    "Jeder auf seinem eigenen Weg",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Eine Party bestellt eine Riesenpizza. Die passt auf keinen Roller.",
+    "cut": "Also schneidet der Koch sie in sechs Stücke. Jedes Stück bekommt einen eigenen Karton.",
+    "label": "Auf jedem Karton steht, wohin er soll, woher er kommt und welche Nummer er hat.",
+    "ways": "Eine Straße ist voll? Dann nimmt der nächste Karton einfach eine andere.",
+    "order": "Sie kommen durcheinander an. Kein Problem: Die Nummern bringen sie wieder in die richtige Reihenfolge.",
+    "name": "Im Internet heißt so ein Karton Packet. Jedes Lied und jede Nachricht reist in solchen Packets.",
+    "size": "In ein Packet passen meistens etwa 1.500 Bytes. Ein Foto braucht ungefähr 2.000 Packets.",
+    "share": "Und weil alle Kartons klein sind, können viele Leute gleichzeitig dieselbe Straße benutzen.",
+    "copy": "Eine verlorene Pizza ist weg. Ein verlorenes Packet ist kein Drama: Der Absender hat es noch und schickt es noch mal.",
+    "alone": "Und die Straße weiß nicht, welche Kartons zusammengehören. Das wissen nur die beiden Enden.",
+    "recap": "Packet in einem Satz: ein kleiner Karton voller Daten, auf dem eine Adresse steht."
+  },
+  "words": {
+    "big": "Zu groß!",
+    "to": "An: Mia",
+    "from": "Von: Pizzaladen",
+    "number": "Nummer: 3",
+    "arrived": "Angekommen",
+    "sorted": "Sortiert",
+    "photo": "Foto",
+    "song": "Lied",
+    "message": "Nachricht",
+    "one": "1 Packet",
+    "all": "1 Foto",
+    "bytes": "1.500 Bytes",
+    "copy": "Kopien",
+    "lost": "weg",
+    "again": "noch mal",
+    "road": "Straße sieht",
+    "ends": "Mia sieht"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "question": "¿Y si se pierde la caja 3?",
+  "code": [
+    "Saluda y manda"
+  ],
+  "chapters": [
+    "Primero, saluda",
+    "Cuenta cada caja",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Mia pidió cinco cajas. ¿Cómo podemos estar seguros de que llegan todas?",
+    "hello": "Antes de mandar nada, preguntamos: Mia, ¿me oyes?",
+    "yes": "¡Sí! ¿Y tú me oyes a mí? ¡Sí! Ahora los dos lados están seguros.",
+    "send": "Ahora salen las cajas numeradas. Por cada caja, Mia contesta: ¡llegó!",
+    "lost": "La caja 3 se cae. Llegan la 4 y la 5, pero Mia repite: sigo esperando la 3.",
+    "again": "Así que mandamos la caja 3 otra vez. Ya están todas, y en el orden correcto.",
+    "name": "Esto es TCP. El saludo en tres pasos se llama three-way handshake.",
+    "where": "Así viajan los correos, los archivos y la mayoría de las páginas web. No puede faltar ni una letra.",
+    "speed": "TCP también vigila el camino. Cuando se pierden cajas, manda menos a la vez.",
+    "wait": "Pero todo esto tiene un precio. Las cajas 4 y 5 ya están aquí, y aun así deben esperar a la 3.",
+    "give": "Y tampoco hace magia. Si nadie contesta nunca, TCP se rinde y avisa al programa.",
+    "recap": "TCP en una frase: saluda, cuenta las cajas y manda otra vez lo que se perdió."
+  },
+  "words": {
+    "hear": "¿Me oyes?",
+    "yesHear": "¡Sí! ¿Y tú?",
+    "yes": "¡Sí!",
+    "got": "Llegó:",
+    "waiting": "¡Sigo esperando la 3!",
+    "lost": "perdida",
+    "again": "otra vez",
+    "all": "¡Están todas!",
+    "ours": "Pizza",
+    "mail": "Correo",
+    "file": "Archivo",
+    "web": "Página web",
+    "letter": "No falta ni una letra",
+    "road": "cajas a la vez",
+    "loss": "perdida",
+    "here": "ya están aquí",
+    "held": "esperan",
+    "dead": "no contesta",
+    "give": "No funcionó",
+    "hello": "saluda",
+    "count": "cuenta",
+    "resend": "manda otra vez"
+  }
+}

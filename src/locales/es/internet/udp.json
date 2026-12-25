@@ -1,0 +1,43 @@
+{
+  "question": "¿Y si esperar es peor que perder?",
+  "code": [
+    "Mándalo y ya"
+  ],
+  "chapters": [
+    "Un trozo cada segundo",
+    "El espectáculo continúa",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "En el festival de la calle, el chef le lanza a Leo un trozo gratis cada segundo.",
+    "fall": "Un trozo se cae al suelo. ¿Paramos el espectáculo y lanzamos ese otra vez?",
+    "stop": "Si paramos por cada trozo perdido, todos los demás llegan tarde, y Leo se queda sin nada en la mano.",
+    "on": "Así que seguimos. Falta un trozo, pero el siguiente ya está en el aire.",
+    "name": "En internet, esto es UDP. Manda, y no espera respuesta.",
+    "small": "No saluda, no cuenta y no manda nada otra vez. Por eso es pequeño y sencillo.",
+    "where": "Lo usan las videollamadas y los juegos rápidos. Una imagen de hace dos segundos no le sirve a nadie.",
+    "faster": "Pero UDP no es un camino más rápido. Los cables son los mismos. Solo que no espera.",
+    "care": "Y si algo tiene que llegar sí o sí, de eso se encarga el propio programa.",
+    "recap": "UDP en una frase: manda y mira hacia adelante."
+  },
+  "words": {
+    "gets": "Leo recibe",
+    "stopped": "Si paramos",
+    "late": "tarde",
+    "send": "manda",
+    "none": "no contesta",
+    "hello": "Saludar",
+    "count": "Contar",
+    "again": "Mandar otra vez",
+    "video": "Videollamada",
+    "game": "Juego rápido",
+    "mail": "Correo",
+    "now": "ahora",
+    "program": "Tu programa",
+    "task": "cuenta y manda otra vez",
+    "only": "solo manda",
+    "waits": "espera",
+    "bytes": "bytes"
+  }
+}

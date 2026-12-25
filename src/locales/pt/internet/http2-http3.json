@@ -1,0 +1,41 @@
+{
+  "question": "Por que esperar atrás de um pedido enorme?",
+  "code": [
+    "Ligue os dois no nginx"
+  ],
+  "chapters": [
+    "Um atrás do outro",
+    "Misture as caixas",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Uma mesa pede três coisas: uma pizza gigante, uma salada e uma limonada. Só tem um caminho.",
+    "slow": "A pizza gigante vai primeiro. As coisas pequenas já estão prontas, mas esperam atrás dela.",
+    "more": "Dá para abrir mais caminhos. Mas cada caminho novo também leva tempo.",
+    "mix": "Melhor assim: a gente divide tudo em caixas pequenas e mistura num caminho só. A limonada chega na hora.",
+    "jam": "Mas se uma caixa da pizza se perde, todas as caixas atrás dela param. Até as da salada.",
+    "lanes": "Então cada coisa ganha sua própria faixa. Agora só a pizza espera pela caixa perdida.",
+    "name": "Misturar num caminho só é HTTP/2, em cima do TCP. Uma faixa para cada coisa é HTTP/3, em cima do QUIC.",
+    "quic": "O QUIC é feito em cima do UDP. E ele diz oi e fecha o cadeado num passo só.",
+    "same": "As comandas continuam iguais: GET, 200, 404. Só o jeito de viajar é novo.",
+    "train": "Numa linha boa, você quase não percebe. No celular, dentro do trem, percebe.",
+    "recap": "Em uma frase: vários pedidos ao mesmo tempo, e nenhum espera a caixa perdida do outro."
+  },
+  "words": {
+    "pizza": "Pizza",
+    "salad": "Salada",
+    "juice": "Limonada",
+    "p": "P",
+    "s": "S",
+    "j": "L",
+    "waits": "espera",
+    "lost": "perdida",
+    "kitchen": "Cozinha",
+    "hello": "oi",
+    "lock": "cadeado",
+    "both": "oi + cadeado",
+    "good": "Linha boa",
+    "train": "No trem"
+  }
+}

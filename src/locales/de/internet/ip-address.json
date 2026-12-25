@@ -1,0 +1,47 @@
+{
+  "question": "Wie findet ein Karton ein einziges Haus auf der ganzen Welt?",
+  "code": [
+    "Zu welchem Netzwerk gehört die Adresse?"
+  ],
+  "chapters": [
+    "Ein Karton für Ada",
+    "Von groß nach klein",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Dieser Karton ist für Ada. Aber für welche Ada? Auf der Welt gibt es viele.",
+    "need": "Ein Name reicht nicht. Das Haus braucht eine Adresse, die kein anderes Haus hat.",
+    "parts": "Eine gute Adresse geht von groß nach klein: Land, Stadt, Straße, Haus.",
+    "sort": "Solange der Karton weit weg ist, zählt nur der erste Teil. Die Hausnummer wird erst ganz am Ende wichtig.",
+    "name": "Im Internet ist das die IP-Adresse: vier Zahlen, jede von 0 bis 255.",
+    "prefix": "Hier sind die ersten drei Zahlen die Straße, also das Netzwerk. Die letzte ist das Haus.",
+    "count": "Das ergibt rund 4 Milliarden Adressen. Das klang nach viel, aber jetzt sind alle vergeben.",
+    "six": "Darum gibt es eine längere Sorte: IPv6. Sie hat mehr Adressen, als es Sandkörner auf der Erde gibt.",
+    "move": "Ein Haus behält seine Adresse. Dein Handy bekommt in jedem Netzwerk eine neue.",
+    "who": "Und sie zeigt, in welchem Netzwerk du bist, aber nicht, wie du heißt.",
+    "recap": "IP-Adresse in einem Satz: die Nummer, die den Packets sagt, wohin sie sollen."
+  },
+  "words": {
+    "which": "Welche Ada?",
+    "country": "Land",
+    "city": "Stadt",
+    "street": "Straße",
+    "house": "Haus",
+    "land": "Türkei",
+    "town": "Istanbul",
+    "road": "Ofenstraße",
+    "japan": "Japan",
+    "brazil": "Brasilien",
+    "network": "das Netzwerk",
+    "device": "das Gerät",
+    "range": "0 bis 255",
+    "addresses": "Adressen",
+    "left": "alle vergeben",
+    "home": "zu Hause",
+    "cafe": "Café",
+    "name": "Name",
+    "net": "Netzwerk",
+    "unknown": "steht nicht da"
+  }
+}

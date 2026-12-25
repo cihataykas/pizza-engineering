@@ -1,0 +1,48 @@
+{
+  "question": "Woran erkennt dich der Laden wieder?",
+  "code": [
+    "Die Karte ausgeben"
+  ],
+  "chapters": [
+    "Wer warst du noch mal?",
+    "Eine Karte mit einer Nummer",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Mia bestellt eine Pizza. Aber dieser Laden vergisst jeden Gast sofort wieder.",
+    "again": "Eine Minute später will Mia noch etwas zu trinken. Der Laden fragt: Wer bist du?",
+    "card": "Also gibt der Laden Mia eine Karte mit einer Nummer. In sein Buch schreibt er, was dazugehört.",
+    "back": "Beim nächsten Mal zeigt Mia die Karte. Ein Blick ins Buch, und der Laden weiß alles.",
+    "name": "Die Karte ist ein Cookie. Der Browser hebt es auf und zeigt es bei jedem Besuch.",
+    "session": "Die Seite im Buch ist die Session. So bleibst du angemeldet.",
+    "out": "Meldest du dich ab, wird die Seite herausgerissen. Dann ist die Karte nichts mehr wert.",
+    "steal": "Wer deine Karte hat, ist für den Laden du. Also darf man sie nicht erraten können, und sie darf nur über HTTPS reisen.",
+    "third": "Manche Karten kommen von Werbefirmen, die in vielen Läden sind. Sie sehen, wohin du gehst. Viele Browser blockieren sie.",
+    "recap": "In einem Satz: Mit dem Cookie behältst du die Nummer, mit der Session behält der Laden die Geschichte."
+  },
+  "words": {
+    "pizza": "Eine Pizza!",
+    "juice": "Und eine Limo!",
+    "who": "Wer bist du?",
+    "hello": "Hallo, Mia!",
+    "gone": "vergessen",
+    "number": "Nummer",
+    "guest": "Gast",
+    "order": "Bestellt",
+    "onePizza": "Pizza",
+    "both": "Pizza, Limo",
+    "visit": "Besuch",
+    "logged": "angemeldet",
+    "nothing": "nichts wert",
+    "easy": "leicht zu raten",
+    "hard": "nicht zu erraten",
+    "ad": "Werbung",
+    "shoes": "Schuhe",
+    "books": "Bücher",
+    "blocked": "blockiert",
+    "you": "Bei dir",
+    "shop": "Beim Laden",
+    "saw": "Karte A9 war hier"
+  }
+}

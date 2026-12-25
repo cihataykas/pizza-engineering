@@ -1,0 +1,48 @@
+{
+  "question": "¿Cómo se acuerda de ti la pizzería?",
+  "code": [
+    "Entrega la tarjeta"
+  ],
+  "chapters": [
+    "¿Y tú quién eras?",
+    "Una tarjeta con un número",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Mia pide una pizza. Pero esta pizzería olvida a cada cliente al instante.",
+    "again": "Un minuto después, Mia quiere pedir también una bebida. La pizzería pregunta: ¿quién eres?",
+    "card": "Así que la pizzería le da a Mia una tarjeta con un número. En el cuaderno anota qué va con ese número.",
+    "back": "La próxima vez, Mia enseña la tarjeta. Una mirada al cuaderno, y la pizzería lo sabe todo.",
+    "name": "La tarjeta es una cookie. El navegador la guarda y la enseña en cada visita.",
+    "session": "La página del cuaderno es la session. Gracias a ella no tienes que entrar otra vez.",
+    "out": "Cuando cierras sesión, se arranca esa página. Y la tarjeta ya no vale nada.",
+    "steal": "Quien tenga tu tarjeta puede hacerse pasar por ti. Por eso debe ser imposible de adivinar y viajar solo por HTTPS.",
+    "third": "Algunas tarjetas son de anunciantes que están en muchas tiendas. Ven por dónde andas. Muchos navegadores las bloquean.",
+    "recap": "En una frase: con la cookie tú guardas el número, con la session la pizzería guarda la historia."
+  },
+  "words": {
+    "pizza": "¡Una pizza!",
+    "juice": "¡Y un jugo!",
+    "who": "¿Quién eres?",
+    "hello": "¡Hola, Mia!",
+    "gone": "olvidado",
+    "number": "Número",
+    "guest": "Cliente",
+    "order": "Pedido",
+    "onePizza": "pizza",
+    "both": "pizza, jugo",
+    "visit": "Visita",
+    "logged": "sesión abierta",
+    "nothing": "no vale nada",
+    "easy": "se adivina",
+    "hard": "imposible de adivinar",
+    "ad": "Anuncio",
+    "shoes": "Zapatos",
+    "books": "Libros",
+    "blocked": "bloqueada",
+    "you": "Contigo",
+    "shop": "En la pizzería",
+    "saw": "Aquí estuvo la A9"
+  }
+}

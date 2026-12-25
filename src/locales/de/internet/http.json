@@ -1,0 +1,51 @@
+{
+  "question": "Was steht auf dem Bestellzettel?",
+  "code": [
+    "Die zwei Zettel, Wort für Wort"
+  ],
+  "chapters": [
+    "Alle schreiben den gleichen Zettel",
+    "Die Küche antwortet mit einem Zettel",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Die Gäste rufen ihre Bestellungen, und jeder sagt es anders. Die Küche bringt alles durcheinander.",
+    "slip": "Also füllen alle den gleichen Zettel aus. Was sollen wir tun? Womit? Und gibt es Wünsche?",
+    "answer": "Die Küche antwortet genauso: erst eine Zahl, dann die Sache selbst.",
+    "codes": "200 heißt: Bitte sehr. 404 heißt: Haben wir nicht. 500 heißt: In der Küche ist etwas kaputtgegangen.",
+    "name": "Diese Zettel sind HTTP: ein Request vom Browser und eine Response vom Server.",
+    "verbs": "GET fragt nach etwas. POST schickt etwas Neues. DELETE nimmt etwas weg.",
+    "digit": "Schon die erste Ziffer hilft. Bei 4 prüfst du deinen Zettel. Bei 5 muss die Küche ran.",
+    "forget": "Ein Kellner merkt sich dich. HTTP nicht. Auf jedem Zettel muss alles noch mal stehen.",
+    "card": "Und ein einfacher HTTP-Zettel ist wie eine Postkarte. Unterwegs kann jeder mitlesen.",
+    "recap": "HTTP in einem Satz: Ein Zettel fragt, ein Zettel antwortet."
+  },
+  "words": {
+    "one": "Eine Pizza!",
+    "two": "Die runde da!",
+    "three": "Wie immer!",
+    "what": "Was tun?",
+    "which": "Womit?",
+    "wish": "Wünsche?",
+    "bring": "bring",
+    "menu": "Karte",
+    "turkish": "auf Deutsch",
+    "number": "Zahl",
+    "thing": "die Sache selbst",
+    "ok": "bitte sehr",
+    "none": "haben wir nicht",
+    "broke": "Küche kaputt",
+    "browser": "Browser",
+    "server": "Server",
+    "asks": "fragt nach etwas",
+    "sends": "schickt etwas Neues",
+    "takes": "nimmt etwas weg",
+    "good": "alles gut",
+    "you": "prüf deinen Zettel",
+    "kitchen": "die Küche muss ran",
+    "who": "Wer bist du?",
+    "slip": "Zettel",
+    "reads": "kann mitlesen"
+  }
+}
