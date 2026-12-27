@@ -43,7 +43,7 @@ async function countOne(request: Request, env: Env): Promise<Response> {
   if (request.headers.get('Origin') !== new URL(request.url).origin) return new Response(null, { status: 403 })
   const text = await request.text()
   const { what, lang, path } = await Promise.resolve(text.length < 200 ? text : '').then(JSON.parse).catch(() => ({})) ?? {}
-  const known = happenings.includes(what) && /^[a-z]{2}$/.test(lang) && /^([a-z-]+\/[a-z-]+)?$/.test(path)
+  const known = happenings.includes(what) && /^[a-z]{2}$/.test(lang) && /^([a-z-]+\/[a-z\d-]+)?$/.test(path)
   if (!known) return new Response(null, { status: 400 })
   const country = (request as { cf?: { country?: string } }).cf?.country ?? ''
   env.COUNTS?.writeDataPoint({ indexes: [path || what], blobs: [what, path, lang, country], doubles: [1] })

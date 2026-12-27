@@ -76,6 +76,9 @@ describe('the counter', () => {
     })
   })
 
+  it('counts an episode with a number in its address', async () =>
+    expect((await send(play.replace('backend/cache', 'internet/http2-http3'))).status).toBe(204))
+
   it.each([
     ['another site', play, 'https://other.test', 'POST', 403],
     ['a plain visit', play, undefined, 'GET', 405],
