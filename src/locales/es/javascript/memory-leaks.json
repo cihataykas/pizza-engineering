@@ -1,0 +1,50 @@
+{
+  "question": "¿Por qué la pizzería está llena de cosas viejas?",
+  "code": [
+    "Desata lo que ataste"
+  ],
+  "chapters": [
+    "El recolector",
+    "¿Quién lo sujeta todavía?",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Todo el día, un recolector recorre la pizzería y se lleva lo que ya nadie necesita.",
+    "string": "¿Y cómo lo sabe? Fácil: si algo todavía tiene un hilo, es que alguien lo sujeta. Entonces se queda.",
+    "full": "Los clientes se van a casa, pero algunos hilos siguen atados. Día tras día, la pizzería está más llena y más lenta.",
+    "timer": "Hay un despertador que nadie apagó. Suena cada minuto para un cliente que se fue hace mucho.",
+    "bell": "Hay una campana con un cable que va a una mesa que ya ni existe.",
+    "drawer": "Y hay un cajón donde entran todas las notas, pero nunca sale ninguna.",
+    "name": "El recolector es el garbage collector. Lo que se queda aunque nadie lo necesite es un memory leak.",
+    "untie": "Así que quien ata un hilo también tiene que desatarlo: para el timer, quita el event listener, ponle un límite a la cache.",
+    "find": "¿Cómo se encuentra un leak? Abre y cierra la misma página diez veces. Si la memoria crece cada vez, algo se está quedando ahí.",
+    "snap": "Luego toma dos fotos de la memoria en el navegador, antes y después. Se llaman heap snapshots y muestran quién sujeta el hilo.",
+    "recap": "Memory leak en una frase: lo que tú no sueltas, nadie lo puede limpiar."
+  },
+  "words": {
+    "string": "con hilo",
+    "free": "sin hilo",
+    "stays": "queda",
+    "away": "se va",
+    "day": "Día {n}",
+    "slow": "más llena y más lenta",
+    "left": "ya se fue",
+    "noTable": "sin mesa",
+    "slips": "entran y nunca salen",
+    "timer": "páralo",
+    "listener": "quítalo",
+    "cache": "ponle límite",
+    "open": "abre",
+    "close": "cierra",
+    "memory": "memoria",
+    "before": "antes",
+    "after": "después",
+    "who": "¿quién sujeta?",
+    "keep": "atado",
+    "let": "suelto",
+    "cleaned": "se limpia",
+    "collects": "recoge lo que nadie sujeta",
+    "leaks": "se queda para nada"
+  }
+}

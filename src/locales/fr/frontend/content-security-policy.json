@@ -1,0 +1,53 @@
+{
+  "question": "Qui a le droit de travailler dans notre cuisine ?",
+  "code": [
+    "La liste à la porte"
+  ],
+  "chapters": [
+    "On entre comme on veut",
+    "Une liste à la porte",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "On a de l’aide de l’extérieur : quelqu’un apporte des images, un autre met de la musique, un autre compte les clients.",
+    "stranger": "Un jour, une personne inconnue entre dans la cuisine, en tablier. Personne ne demande rien. Chacun croit qu’un autre la connaît.",
+    "list": "Alors on accroche une liste à la porte : qui peut cuisiner ici, d’où peuvent venir les images, où peuvent partir les lettres.",
+    "stop": "Cette personne n’est pas sur la liste. Le gardien ne la laisse pas entrer, et il le note pour nous.",
+    "name": "Cette liste est une Content Security Policy, CSP. Notre serveur l’envoie avec la page, et le gardien, c’est le navigateur.",
+    "nonce": "Nos propres scripts portent un nonce : un numéro qui change à chaque visite. Sans le bon numéro, personne ne cuisine.",
+    "second": "La CSP est le deuxième verrou, pas le premier. Les textes des clients doivent quand même rester sous verre.",
+    "habits": "Trois habitudes en plus : mets tes packages à jour, ne mets aucune clé secrète dans la page, et revérifie tout sur le serveur.",
+    "browser": "Parce que la page est entre les mains du client. Il peut l’ouvrir, la lire et la modifier.",
+    "recap": "CSP en une phrase : seuls ceux de la liste peuvent travailler dans notre page."
+  },
+  "words": {
+    "pictures": "images",
+    "music": "musique",
+    "count": "comptage",
+    "who": "C’est qui ?",
+    "you": "Tu ne sais pas ?",
+    "list": "Peut entrer",
+    "cook": "cuisiner",
+    "letters": "lettres",
+    "kitchen": "notre cuisine",
+    "studio": "studio photo",
+    "post": "notre poste",
+    "stranger": "inconnu",
+    "notListed": "pas sur la liste",
+    "note": "noté",
+    "page": "page",
+    "keeper": "le navigateur vérifie",
+    "every": "change à chaque fois",
+    "first": "1er verrou",
+    "second": "2e verrou",
+    "glass": "sous verre",
+    "update": "packages à jour",
+    "key": "pas de clé secrète",
+    "check": "vérifier sur le serveur",
+    "edited": "modifié par le client",
+    "trust": "méfie-toi",
+    "only": "seuls ceux de la liste",
+    "price": "Prix"
+  }
+}

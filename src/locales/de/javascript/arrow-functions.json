@@ -1,0 +1,44 @@
+{
+  "question": "Wessen Theke ist „meine Theke“?",
+  "code": [
+    "Wer ist this?"
+  ],
+  "chapters": [
+    "Wessen Theke?",
+    "Etwas Neues bauen",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Auf dem Zettel steht: Leg die Pizza auf meine Theke. Aber wessen Theke ist das?",
+    "card": "Auf dieser Rezeptkarte ist mit „meine“ immer der gemeint, der sie hält. Leo hat sie? Dann ist es Leos Theke.",
+    "note": "Ada schreibt auch kleine Klebezettel. Auf denen ist mit „meine“ immer Ada gemeint, egal, wer den Zettel hält.",
+    "build": "Jetzt wollen wir eine neue Theke. Auf der Karte heißt „meine“ nun: die neue Theke. Sie bekommt ihren Ofen und ihr Schild.",
+    "fail": "Mit dem Klebezettel klappt das nicht. „Meine“ heißt immer noch: Adas Theke. Die neue Theke meint niemand.",
+    "name": "Die Karte ist eine Function (Funktion), und ihr „meine“ heißt this. Der Klebezettel ist eine Arrow Function: Sie hat kein eigenes this.",
+    "new": "Das Wort new macht ein leeres Objekt und gibt es der Function als this. Eine Arrow Function kann es nicht annehmen, also gibt es einen Fehler.",
+    "proto": "Eine Arrow Function hat auch keinen Prototype: die gemeinsame Schublade für alles, was mit derselben Karte gebaut wurde.",
+    "good": "Das ist kein Mangel. Genau dafür nimmt man Arrow Functions: Ein kleiner Helfer soll oft das this behalten, das um ihn herum gilt.",
+    "class": "Und um viele Dinge derselben Art zu bauen, schreiben wir heute meistens eine Class.",
+    "recap": "In einem Satz: Eine Arrow Function leiht sich this von dort, wo sie geschrieben wurde. Darum kann new nichts mit ihr anfangen."
+  },
+  "words": {
+    "my": "meine Theke",
+    "mine": "meine",
+    "whose": "Wessen?",
+    "adaHas": "bei Ada",
+    "leoHas": "bei Leo",
+    "adas": "Adas Theke",
+    "leos": "Leos Theke",
+    "place": "leerer Platz",
+    "isHere": "„meine“ = hier",
+    "oven": "Ofen",
+    "sign": "Schild",
+    "newOne": "neue Theke",
+    "nobody": "niemand meint sie",
+    "own": "eigenes this",
+    "later": "in einer Minute",
+    "still": "bleibt Ada",
+    "borrowed": "this kommt von hier"
+  }
+}

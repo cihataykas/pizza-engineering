@@ -1,0 +1,49 @@
+{
+  "question": "Quem põe 300 potes em poucas caixas?",
+  "code": [
+    "Quase nada para configurar"
+  ],
+  "chapters": [
+    "300 potes pequenos",
+    "Dois empacotadores",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Nosso menu é feito de 300 peças pequenas, cada uma no seu pote. Se a gente buscar uma por uma, são 300 viagens.",
+    "pack": "Então, antes de abrir, um empacotador põe os potes em poucas caixas. Os que ninguém usa ficam de fora.",
+    "first": "Enquanto a gente ainda está testando, existem dois jeitos. O primeiro empacotador empacota tudo e só depois abre a porta.",
+    "second": "O segundo abre a porta na hora e traz só os potes que alguém pede.",
+    "change": "Mudou uma receita? O primeiro empacota aquela caixa de novo. O segundo troca um pote só.",
+    "name": "Um empacotador desses se chama bundler. O primeiro é o Webpack, o segundo é o Vite.",
+    "why": "Quando o Webpack nasceu, em 2012, os navegadores não conseguiam carregar modules sozinhos. Hoje conseguem, e o Vite aproveita isso.",
+    "live": "Mas para os clientes de verdade, o Vite também empacota tudo. Pela internet, 300 viagens seriam lentas.",
+    "choose": "Qual escolher? Projetos novos costumam começar com o Vite, porque tem pouco para configurar. Muitos projetos grandes e antigos vão bem com o Webpack.",
+    "tools": "Essas ferramentas mudam todo ano. A ideia fica: potes pequenos para a gente, poucas caixas para os clientes.",
+    "recap": "Em uma frase: o Webpack empacota e depois abre, o Vite abre primeiro, e os dois empacotam para os clientes."
+  },
+  "words": {
+    "trips": "{n} viagens",
+    "parts": "300 peças pequenas",
+    "boxes": "poucas caixas",
+    "unused": "ninguém usa",
+    "packs": "empacota tudo",
+    "opens": "abre",
+    "asked": "traz o que pedem",
+    "first": "empacotador 1",
+    "second": "empacotador 2",
+    "again": "empacota a caixa de novo",
+    "swap": "troca um pote só",
+    "could": "não carrega modules",
+    "can": "carrega modules",
+    "today": "hoje",
+    "guests": "para os clientes",
+    "build": "quando testamos",
+    "newer": "projeto novo",
+    "older": "grande e antigo",
+    "little": "pouco a configurar",
+    "well": "vai bem",
+    "us": "a gente",
+    "small": "potes pequenos"
+  }
+}

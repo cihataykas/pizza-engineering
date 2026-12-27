@@ -1,0 +1,53 @@
+{
+  "question": "¿Quién puede trabajar en nuestra cocina?",
+  "code": [
+    "La lista de la puerta"
+  ],
+  "chapters": [
+    "Entra cualquiera",
+    "Una lista en la puerta",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Tenemos ayudantes de fuera: uno trae fotos, otro pone música y otro cuenta a los clientes.",
+    "stranger": "Un día, un extraño con delantal entra en la cocina. Nadie pregunta nada. Todos piensan que alguien más lo conoce.",
+    "list": "Así que colgamos una lista en la puerta: quién puede cocinar aquí, de dónde pueden venir las fotos, adónde pueden ir las cartas.",
+    "stop": "El extraño no está en la lista. El guardia no le abre la puerta y nos deja una nota.",
+    "name": "Esta lista es una Content Security Policy, CSP. Nuestro servidor la manda junto con la página, y el guardia es el navegador.",
+    "nonce": "Nuestros propios scripts llevan un nonce: un número nuevo en cada visita. Sin el número correcto, nadie cocina.",
+    "second": "CSP es la segunda cerradura, no la primera. El texto de los clientes debe seguir detrás del vidrio.",
+    "habits": "Tres costumbres más: actualiza tus paquetes, no pongas ninguna llave secreta en la página y revisa todo otra vez en el servidor.",
+    "browser": "Porque la página está en manos del cliente. Puede abrirla, leerla y cambiarla.",
+    "recap": "CSP en una frase: en nuestra página solo trabaja quien está en la lista."
+  },
+  "words": {
+    "pictures": "fotos",
+    "music": "música",
+    "count": "cuenta clientes",
+    "who": "¿Quién es?",
+    "you": "¿No lo sabes tú?",
+    "list": "Pueden entrar",
+    "cook": "cocinar",
+    "letters": "cartas",
+    "kitchen": "nuestra cocina",
+    "studio": "el fotógrafo",
+    "post": "nuestro correo",
+    "stranger": "extraño",
+    "notListed": "fuera de la lista",
+    "note": "queda anotado",
+    "page": "página",
+    "keeper": "el navegador revisa",
+    "every": "nuevo en cada visita",
+    "first": "cerradura 1",
+    "second": "cerradura 2",
+    "glass": "tras el vidrio",
+    "update": "actualiza paquetes",
+    "key": "sin llaves secretas",
+    "check": "revisa en el servidor",
+    "edited": "cambiado por el cliente",
+    "trust": "no confíes",
+    "only": "solo los de la lista",
+    "price": "Precio"
+  }
+}

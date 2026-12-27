@@ -1,0 +1,55 @@
+{
+  "question": "O que deu errado, exatamente?",
+  "code": [
+    "Quatro erros, e mais um só nosso"
+  ],
+  "chapters": [
+    "Algo deu errado",
+    "Quatro tipos de erro",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Um pedido volta da cozinha. Na comanda só está escrito: algo deu errado.",
+    "better": "Isso não ajuda ninguém. Uma boa cozinha diz que tipo de erro foi. Aqui estão os quatro mais conhecidos.",
+    "syntax": "Esta comanda para no meio da frase. A cozinha não consegue ler e nem começa: SyntaxError.",
+    "reference": "Leve isto para a Zoe. Mas aqui ninguém se chama Zoe: ReferenceError.",
+    "type": "Corte o suco em fatias. Suco a gente tem, mas não dá para cortar: TypeError.",
+    "range": "Menos 3 pizzas, por favor. Isso é um número, mas um número impossível: RangeError.",
+    "name": "Cada um deles é um objeto Error. Ele tem um nome, uma mensagem e o lugar onde aconteceu.",
+    "throw": "Um erro é lançado, como uma bola: throw. Se tem um catch atrás, a pizzaria continua. Se não tem, o trabalho para ali.",
+    "own": "Você também pode criar os seus próprios tipos, por exemplo OvenTooHotError.",
+    "salt": "O pior engano não dá erro nenhum: sal no lugar do açúcar. Tudo funciona, mas o bolo fica horrível. Só um teste descobre isso.",
+    "recap": "Error types em uma frase: o nome do erro diz onde olhar primeiro."
+  },
+  "words": {
+    "wrong": "Algo deu\nerrado",
+    "what": "Mas o quê?",
+    "half": "Por favor, traga a pi",
+    "cannotRead": "Não dá para ler isto!",
+    "bring": "Leve isto\npara a Zoe",
+    "whoZoe": "Zoe? Quem é?",
+    "slice": "Corte o suco\nem fatias",
+    "cannotSlice": "Isso não dá para cortar!",
+    "minus": "−3 pizzas",
+    "cannotCount": "E como se faz isso?",
+    "unreadable": "não dá para ler",
+    "unknown": "ninguém conhece",
+    "cannot": "com isto, não",
+    "tooFar": "número impossível",
+    "message": "suco não dá para cortar",
+    "place": "cozinha, linha 12",
+    "on": "a pizzaria continua",
+    "stop": "o trabalho acaba",
+    "tooHot": "muito quente",
+    "noError": "sem erro",
+    "taste": "Eca!",
+    "salt": "sal",
+    "test": "Teste",
+    "look": "Olhe aqui primeiro",
+    "theText": "o texto",
+    "theName": "o nome",
+    "theThing": "a coisa",
+    "theNumber": "o número"
+  }
+}

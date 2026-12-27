@@ -1,0 +1,47 @@
+{
+  "question": "Und wenn jede Kiste zehn Minuten braucht?",
+  "code": [
+    "Seite für Seite, nur so viele wie nötig"
+  ],
+  "chapters": [
+    "Jede Kiste braucht Zeit",
+    "Bestellen, warten, kochen",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Wir brauchen Tomaten vom Bauernhof. Der Laster bringt pro Fahrt eine Kiste, und eine Fahrt dauert 10 Minuten.",
+    "all": "Warten wir erst auf alle 5 Kisten, steht die Küche 50 Minuten lang still.",
+    "ask": "Also bestellt der Koch nur eine: Nächste Kiste, bitte! Als Antwort kommt ein Pieper, denn die Kiste ist noch unterwegs.",
+    "use": "Nach 10 Minuten piept er. Der Koch macht aus dieser Kiste Soße und bestellt erst dann die nächste.",
+    "enough": "Nach 3 Kisten ist der Topf voll. Der Koch bestellt nichts mehr, und kein Laster fährt umsonst.",
+    "name": "Das ist ein Async Generator. Du sagst next und bekommst eine Promise für ein einziges Stück.",
+    "loop": "Die Schleife for await macht das für dich: auf ein Stück warten, damit arbeiten, das nächste bestellen.",
+    "pages": "Das passt gut zu einem Server, der seine Antworten Seite für Seite schickt. Seite 2 lädst du nur, wenn du sie brauchst.",
+    "slow": "Eine nach der anderen ist langsam, wenn du sowieso alle brauchst. Dann schick fünf Laster auf einmal los: Promise.all.",
+    "family": "Übrigens: async und await kommen von derselben Idee, einer Funktion, die Pause macht, bis der Pieper piept.",
+    "recap": "In einem Satz: Bestell ein Stück, warte darauf, benutze es, und bestell erst dann das nächste."
+  },
+  "words": {
+    "farm": "Bauernhof",
+    "trip": "1 Fahrt = 10 min",
+    "idle": "die Küche steht still",
+    "road": "Straße",
+    "kitchen": "Küche",
+    "cooks": "kocht",
+    "next": "Nächste Kiste, bitte!",
+    "full": "voll!",
+    "enough": "nicht nötig",
+    "wait": "warten",
+    "work": "damit arbeiten",
+    "ask": "mehr bestellen",
+    "page": "Seite {n}",
+    "later": "nur wenn nötig",
+    "oneByOne": "nacheinander",
+    "atOnce": "gleichzeitig",
+    "piece": "ein Stück",
+    "pause": "macht Pause",
+    "use": "benutzen",
+    "take": "eins bestellen"
+  }
+}

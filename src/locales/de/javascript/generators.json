@@ -1,0 +1,43 @@
+{
+  "question": "Müssen wir schon morgens alle Nummern schreiben?",
+  "code": [
+    "Immer nur eine Nummer"
+  ],
+  "chapters": [
+    "Alles auf einmal",
+    "Eine, wenn du fragst",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Jeder Gast bekommt eine Nummer. Also schreibt der Koch sie morgens alle auf: 1, 2, 3, bis 10.000.",
+    "waste": "Heute kommen nur drei Gäste. Die anderen 9.997 Nummern waren umsonst.",
+    "ask": "Jetzt andersherum: Der Koch schreibt eine Nummer erst, wenn jemand danach fragt. Die nächste? 1.",
+    "pause": "Dann hält der Koch an, mit dem Stift in der Hand, und merkt sich: Zuletzt kam die 1.",
+    "more": "Die nächste? 2. Die nächste? 3. Das kann ewig so weitergehen, und nie liegt da ein Berg Papier.",
+    "name": "So ein Koch ist eine Generator Function. Im Code erkennst du sie an dem kleinen Stern hinter dem Wort function.",
+    "yield": "Beim Wort yield gibt sie dir etwas und macht Pause. Rufst du next auf, macht sie genau dort weiter.",
+    "use": "Das hilft bei einer riesigen Datei, bei einer langen Liste, die du vielleicht nie zu Ende liest, oder bei Zahlen ohne Ende.",
+    "turns": "Ein Koch könnte schreiben, während du isst. Ein Generator nicht: Wenn er arbeitet, wartest du, und wenn du arbeitest, steht er still.",
+    "back": "Und er geht nur vorwärts. Willst du noch mal von vorn anfangen, brauchst du einen neuen.",
+    "recap": "Generator in einem Satz: eine Funktion, die Pause machen kann und dir immer nur eine Sache gibt."
+  },
+  "words": {
+    "next": "Die nächste?",
+    "last": "zuletzt: {n}",
+    "used": "benutzt",
+    "waste": "umsonst",
+    "pile": "kein Berg",
+    "write": "eine schreiben",
+    "stop": "Pause",
+    "file": "Riesendatei",
+    "list": "lange Liste",
+    "endless": "endlose Zahlen",
+    "you": "du",
+    "works": "Arbeit",
+    "waits": "Warten",
+    "again": "noch mal von vorn?",
+    "fresh": "ein neuer",
+    "forever": "immer weiter…"
+  }
+}

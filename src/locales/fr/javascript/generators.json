@@ -1,0 +1,43 @@
+{
+  "question": "Faut-il écrire tous les numéros dès le matin ?",
+  "code": [
+    "Un numéro à la fois"
+  ],
+  "chapters": [
+    "Tout d’un coup",
+    "Un seul, quand tu demandes",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Chaque client reçoit un numéro. Alors le matin, le chef les écrit tous : 1, 2, 3, jusqu’à 10 000.",
+    "waste": "Aujourd’hui, seulement trois clients viennent. Les 9 997 autres numéros n’ont servi à rien.",
+    "ask": "Faisons autrement : le chef écrit un numéro seulement quand quelqu’un le demande. Le suivant ? 1.",
+    "pause": "Puis le chef s’arrête, le stylo à la main, et retient : le dernier, c’était 1.",
+    "more": "Le suivant ? 2. Le suivant ? 3. Ça peut continuer sans fin, et il n’y a jamais de tas de papier.",
+    "name": "Un chef comme ça est une generator function. Dans le code, tu la reconnais à la petite étoile derrière le mot function.",
+    "yield": "Au mot yield, elle te donne quelque chose et fait une pause. Quand tu appelles next, elle reprend là où elle en était.",
+    "use": "C’est utile pour un énorme fichier, une longue liste que tu ne finiras peut-être pas, ou des nombres sans fin.",
+    "turns": "Un chef pourrait écrire pendant que tu manges. Un generator, non : quand il travaille, tu attends, et quand tu travailles, il ne bouge pas.",
+    "back": "Et il ne va que vers l’avant. Pour repartir du début, il t’en faut un nouveau.",
+    "recap": "Generator en une phrase : une fonction qui sait faire une pause et te donne une chose à la fois."
+  },
+  "words": {
+    "next": "Le suivant ?",
+    "last": "dernier : {n}",
+    "used": "utilisés",
+    "waste": "pour rien",
+    "pile": "pas de tas",
+    "write": "en écrire un",
+    "stop": "pause",
+    "file": "gros fichier",
+    "list": "longue liste",
+    "endless": "nombres sans fin",
+    "you": "toi",
+    "works": "travail",
+    "waits": "attente",
+    "again": "depuis le début ?",
+    "fresh": "un nouveau",
+    "forever": "et la suite…"
+  }
+}

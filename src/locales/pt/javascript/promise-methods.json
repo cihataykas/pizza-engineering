@@ -1,0 +1,48 @@
+{
+  "question": "Esperar todas ou só a primeira?",
+  "code": [
+    "Quatro jeitos de esperar"
+  ],
+  "chapters": [
+    "Três bipes",
+    "Mais três jeitos de esperar",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Três pizzas estão no forno, e a gente tem um bipe para cada uma. O que a gente espera: todas ou só uma?",
+    "all": "Três amigos querem comer juntos, então a gente espera todas. Quem manda é a pizza mais lenta: 8 minutos.",
+    "burnt": "Mas se uma pizza queima, o plano acaba naquele momento. A gente não espera as outras.",
+    "settled": "Para o caderno da noite, a gente quer saber tudo. Então espera cada uma terminar, pronta ou queimada.",
+    "race": "Ou só vale o primeiro bipe, bom ou ruim. Com um despertador isso é ótimo: depois de 10 minutos, a gente para de esperar.",
+    "any": "E se o manjericão acabou? A gente pergunta a três vizinhos. O primeiro sim já basta. Se alguém diz não, tudo bem.",
+    "name": "O bipe é uma Promise. Ela está pending, depois fulfilled ou rejected. Aí não muda nunca mais.",
+    "four": "E os quatro jeitos de esperar são Promise.all, allSettled, race e any.",
+    "start": "Nenhum dos quatro acende o forno. As pizzas já estão assando. A gente só escolhe como esperar.",
+    "cancel": "E ninguém para as outras. Quando a corrida acaba, a pizza lenta continua assando.",
+    "recap": "Em uma frase: all quer todas, allSettled escuta todas, race pega a primeira, any pega a primeira boa."
+  },
+  "words": {
+    "allOf": "Todas?",
+    "oneOf": "Só uma?",
+    "here": "todas prontas",
+    "off": "plano cancelado",
+    "known": "já se sabe tudo",
+    "up": "deu a hora",
+    "yes": "sim",
+    "no": "não",
+    "basil": "tem manjericão",
+    "alarm": "despertador",
+    "neighbor": "vizinho {n}",
+    "once": "não muda nunca mais",
+    "everyone": "quer\ntodas",
+    "hears": "escuta\ntodas",
+    "first": "pega a\nprimeira",
+    "good": "pega a\nprimeira boa",
+    "wait": "como a gente espera",
+    "light": "acender o forno",
+    "goes": "continua assando",
+    "over": "fim da corrida",
+    "book": "Noite"
+  }
+}

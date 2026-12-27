@@ -1,0 +1,55 @@
+{
+  "question": "E se a cozinha esconder os seus erros?",
+  "code": [
+    "Dois erros quietos fazem barulho"
+  ],
+  "chapters": [
+    "A cozinha que não diz nada",
+    "A cozinha rigorosa",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "O Leo quer anotar que ainda sobram 5 Napoli. Mas escreve Napoil.",
+    "quiet": "Ninguém diz nada. A cozinha só pendura uma placa nova para Napoil e segue em frente.",
+    "late": "À noite, as contas não batem. E ninguém sabe onde tudo começou.",
+    "rule": "Então a gente pendura uma regra na porta: se algo está errado, toque o sino na hora.",
+    "bell": "O Leo escreve Napoil de novo. Desta vez, o sino toca: não existe pizza com esse nome!",
+    "glass": "Ou o preço atrás do vidro. Pintar no vidro nunca mudou o preço, mas ninguém avisava. Agora o sino toca.",
+    "name": "No JavaScript, essa regra é uma linha no topo do arquivo: use strict.",
+    "loud": "Ela transforma falhas quietas em erros que aparecem. E uma função solta não recebe mais a pizzaria inteira como this.",
+    "auto": "Hoje, isso quase sempre já vem pronto. Dentro de um module ou de uma class, o strict mode está sempre ligado.",
+    "first": "Num script velho, é você quem escreve. E tem que vir primeiro: depois de outro código, não faz nada.",
+    "recap": "Strict mode em uma frase: melhor um erro barulhento agora do que um quieto à noite."
+  },
+  "words": {
+    "left": "sobram 5",
+    "sign": "Na placa",
+    "fridge": "Na geladeira",
+    "why": "Por quê?",
+    "rule": "Avise\nna hora!",
+    "unknown": "Não conheço\n“Napoil”!",
+    "known": "Na lista",
+    "price": "Preço",
+    "before": "Antes",
+    "now": "Agora",
+    "silence": "ninguém diz nada",
+    "rings": "o sino toca",
+    "without": "sem a regra",
+    "wrongName": "nome errado",
+    "frozen": "preço travado",
+    "alone": "this, função solta",
+    "newSign": "placa nova",
+    "nothing": "nada",
+    "error": "erro",
+    "wholeShop": "a pizzaria toda",
+    "always": "sempre ligado",
+    "yourself": "você escreve",
+    "old": "script velho",
+    "works": "funciona",
+    "noUse": "não faz nada",
+    "loud": "barulho agora",
+    "quiet": "quieto à noite",
+    "other": "outro código"
+  }
+}

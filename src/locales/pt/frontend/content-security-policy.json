@@ -1,0 +1,53 @@
+{
+  "question": "Quem pode trabalhar na nossa cozinha?",
+  "code": [
+    "A lista na porta"
+  ],
+  "chapters": [
+    "Qualquer um entra",
+    "Uma lista na porta",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "A gente tem ajudantes de fora: um traz fotos, outro toca música e outro conta os clientes.",
+    "stranger": "Um dia, um estranho de avental entra na cozinha. Ninguém pergunta nada. Todo mundo pensa: alguém deve conhecer essa pessoa.",
+    "list": "Então a gente pendura uma lista na porta: quem pode cozinhar aqui, de onde podem vir as fotos, para onde podem ir as cartas.",
+    "stop": "O estranho não está na lista. O segurança não deixa entrar e anota tudo para a gente.",
+    "name": "Essa lista é uma Content Security Policy, CSP. Nosso servidor manda a lista junto com a página, e o segurança é o navegador.",
+    "nonce": "Nossos próprios scripts usam um nonce: um número novo a cada visita. Sem o número certo, ninguém cozinha.",
+    "second": "A CSP é a segunda fechadura, não a primeira. O texto dos clientes ainda tem que ficar atrás do vidro.",
+    "habits": "Mais três hábitos: atualize os seus pacotes, não ponha nenhuma chave secreta na página e confira tudo de novo no servidor.",
+    "browser": "Porque a página está nas mãos do cliente. Dá para abrir, ler e mudar tudo.",
+    "recap": "CSP em uma frase: na nossa página só trabalha quem está na lista."
+  },
+  "words": {
+    "pictures": "fotos",
+    "music": "música",
+    "count": "conta clientes",
+    "who": "Quem é?",
+    "you": "Você não sabe?",
+    "list": "Pode entrar",
+    "cook": "cozinhar",
+    "letters": "cartas",
+    "kitchen": "nossa cozinha",
+    "studio": "o fotógrafo",
+    "post": "nosso correio",
+    "stranger": "estranho",
+    "notListed": "não está na lista",
+    "note": "fica anotado",
+    "page": "página",
+    "keeper": "o navegador confere",
+    "every": "novo a cada visita",
+    "first": "fechadura 1",
+    "second": "fechadura 2",
+    "glass": "atrás do vidro",
+    "update": "atualize os pacotes",
+    "key": "sem chave secreta",
+    "check": "confira no servidor",
+    "edited": "mudado pelo cliente",
+    "trust": "não confie",
+    "only": "só quem está na lista",
+    "price": "Preço"
+  }
+}

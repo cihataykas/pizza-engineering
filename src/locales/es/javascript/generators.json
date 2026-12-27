@@ -1,0 +1,43 @@
+{
+  "question": "¿Hay que escribir todos los números por la mañana?",
+  "code": [
+    "Un número a la vez"
+  ],
+  "chapters": [
+    "Todo de golpe",
+    "Uno cuando lo pides",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Cada cliente recibe un número. Así que, por la mañana, el chef los escribe todos: 1, 2, 3, hasta 10.000.",
+    "waste": "Hoy solo vienen tres clientes. Los otros 9.997 números no sirvieron de nada.",
+    "ask": "Ahora de otra manera: el chef escribe un número solo cuando alguien lo pide. ¿El siguiente, por favor? 1.",
+    "pause": "Luego el chef se detiene, con el lápiz en la mano, y recuerda: el último fue el 1.",
+    "more": "¿El siguiente? 2. ¿El siguiente? 3. Podría seguir así para siempre, y nunca se junta un montón de papeles.",
+    "name": "Un chef así es una generator function. En el código la reconoces por la estrellita detrás de la palabra function.",
+    "yield": "Al llegar a la palabra yield, te entrega algo y hace una pausa. Cuando llamas a next, sigue desde ahí.",
+    "use": "Eso ayuda con un archivo enorme, con una lista larga que quizá no termines o con números que nunca se acaban.",
+    "turns": "Un chef podría escribir mientras comes. Un generator no: mientras él trabaja, tú esperas, y mientras tú trabajas, él se queda quieto.",
+    "back": "Y solo va hacia adelante. Para empezar otra vez desde el principio, necesitas uno nuevo.",
+    "recap": "Generator en una frase: una función que puede hacer una pausa y te da una cosa a la vez."
+  },
+  "words": {
+    "next": "¿El siguiente?",
+    "last": "el último: {n}",
+    "used": "usados",
+    "waste": "para nada",
+    "pile": "sin montón",
+    "write": "escribe uno",
+    "stop": "pausa",
+    "file": "gran archivo",
+    "list": "lista larga",
+    "endless": "números sin fin",
+    "you": "tú",
+    "works": "trabaja",
+    "waits": "espera",
+    "again": "¿desde el inicio?",
+    "fresh": "uno nuevo",
+    "forever": "y así …"
+  }
+}

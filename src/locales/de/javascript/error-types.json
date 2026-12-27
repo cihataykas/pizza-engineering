@@ -1,0 +1,55 @@
+{
+  "question": "Was genau ist schiefgegangen?",
+  "code": [
+    "Vier Fehler und ein eigener"
+  ],
+  "chapters": [
+    "Etwas ging schief",
+    "Vier Arten von Fehlern",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Eine Bestellung kommt aus der Küche zurück. Auf dem Zettel steht nur: Etwas ging schief.",
+    "better": "Das hilft keinem. Eine gute Küche sagt, was für ein Fehler es war. Hier sind die vier bekanntesten.",
+    "syntax": "Dieser Zettel hört mitten im Satz auf. Die Küche kann ihn nicht lesen und fängt gar nicht erst an: SyntaxError.",
+    "reference": "Bring das zu Zoe. Aber hier heißt niemand Zoe: ReferenceError.",
+    "type": "Schneide den Saft in Scheiben. Saft haben wir, aber schneiden kann man ihn nicht: TypeError.",
+    "range": "Minus 3 Pizzen, bitte. Das ist zwar eine Zahl, aber keine, die hier möglich ist: RangeError.",
+    "name": "Jeder davon ist ein Error-Objekt. Darin stehen ein Name, eine Nachricht und die Stelle, an der es passiert ist.",
+    "throw": "Ein Fehler wird geworfen wie ein Ball: throw. Steht ein catch dahinter, läuft der Laden weiter. Wenn nicht, bleibt die Arbeit dort stehen.",
+    "own": "Du kannst auch eigene Arten machen, zum Beispiel OvenTooHotError.",
+    "salt": "Der schlimmste Fehler meldet sich gar nicht: Salz statt Zucker. Alles läuft, aber der Kuchen schmeckt furchtbar. Das findet nur ein Test.",
+    "recap": "Error Types in einem Satz: Der Name des Fehlers sagt dir, wo du zuerst nachsehen musst."
+  },
+  "words": {
+    "wrong": "Etwas ging\nschief",
+    "what": "Und was?",
+    "half": "Bitte bring die Pi",
+    "cannotRead": "Kann ich nicht lesen!",
+    "bring": "Bring das\nzu Zoe",
+    "whoZoe": "Zoe? Wer ist das?",
+    "slice": "Schneide\nden Saft",
+    "cannotSlice": "Das geht doch nicht!",
+    "minus": "−3 Pizzen",
+    "cannotCount": "Wie soll das gehen?",
+    "unreadable": "nicht lesbar",
+    "unknown": "Name unbekannt",
+    "cannot": "damit nicht",
+    "tooFar": "unmögliche Zahl",
+    "message": "Saft nicht schneidbar",
+    "place": "Küche, Zeile 12",
+    "on": "der Laden läuft",
+    "stop": "die Arbeit steht",
+    "tooHot": "zu heiß!",
+    "noError": "kein Error",
+    "taste": "Igitt!",
+    "salt": "Salz",
+    "test": "Test",
+    "look": "Schau zuerst hier",
+    "theText": "der Text",
+    "theName": "der Name",
+    "theThing": "das Ding",
+    "theNumber": "die Zahl"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "question": "Qui range 300 bocaux dans quelques cartons ?",
+  "code": [
+    "Presque rien à régler"
+  ],
+  "chapters": [
+    "300 petits bocaux",
+    "Deux emballeurs",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Notre menu est fait de 300 petites pièces, chacune dans son bocal. Si on les apporte une par une, ça fait 300 trajets.",
+    "pack": "Alors, avant l’ouverture, un emballeur les met dans quelques cartons. Les bocaux dont personne ne se sert restent là.",
+    "first": "Pendant qu’on fait encore des essais, il y a deux façons de faire. Le premier emballeur emballe tout, puis ouvre la porte.",
+    "second": "Le deuxième ouvre la porte tout de suite, et n’apporte que les bocaux qu’on lui demande.",
+    "change": "Tu changes une recette ? Le premier refait tout le carton. Le deuxième change un seul bocal.",
+    "name": "Un emballeur, ça s’appelle un bundler. Le premier, c’est Webpack, le deuxième, c’est Vite.",
+    "why": "Quand Webpack est né, en 2012, les navigateurs ne savaient pas charger des modules tout seuls. Aujourd’hui, ils savent le faire, et Vite en profite.",
+    "live": "Mais pour tes vrais clients, Vite emballe tout, lui aussi. Par internet, 300 trajets, ce serait lent.",
+    "choose": "Lequel choisir ? Un nouveau projet démarre souvent avec Vite, car il y a peu à régler. Beaucoup de gros projets plus anciens tournent bien avec Webpack.",
+    "tools": "Ces outils changent chaque année. L’idée reste : des petits bocaux pour nous, quelques cartons pour les clients.",
+    "recap": "En une phrase : Webpack emballe puis ouvre, Vite ouvre d’abord, et les deux emballent pour les clients."
+  },
+  "words": {
+    "trips": "{n} trajets",
+    "parts": "300 petites pièces",
+    "boxes": "des cartons",
+    "unused": "jamais utilisé",
+    "packs": "tout emballer",
+    "opens": "ouvrir",
+    "asked": "apporter ce qu’on demande",
+    "first": "1er emballeur",
+    "second": "2e emballeur",
+    "again": "refaire le carton",
+    "swap": "changer un seul bocal",
+    "could": "ne lit pas les modules",
+    "can": "lit les modules",
+    "today": "aujourd’hui",
+    "guests": "aux clients",
+    "build": "en travaillant",
+    "newer": "projet récent",
+    "older": "gros projet ancien",
+    "little": "peu à régler",
+    "well": "tourne bien",
+    "us": "à nous",
+    "small": "petits bocaux"
+  }
+}

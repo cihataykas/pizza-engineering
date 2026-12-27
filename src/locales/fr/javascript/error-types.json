@@ -1,0 +1,55 @@
+{
+  "question": "Qu’est-ce qui n’a pas marché, exactement ?",
+  "code": [
+    "Quatre erreurs, et une à nous"
+  ],
+  "chapters": [
+    "Ça n’a pas marché",
+    "Quatre sortes d’erreurs",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Une commande revient de la cuisine. Le ticket dit seulement : ça n’a pas marché.",
+    "better": "Ça n’aide personne. Une bonne cuisine dit quelle sorte d’erreur c’est. Voici les quatre plus connues.",
+    "syntax": "Ce ticket s’arrête au milieu d’une phrase. La cuisine n’arrive pas à le lire, et ne commence même pas : SyntaxError.",
+    "reference": "Apporte ça à Zoe. Mais ici, personne ne s’appelle Zoe : ReferenceError.",
+    "type": "Coupe le jus en tranches. On a bien du jus, mais ça ne se coupe pas : TypeError.",
+    "range": "Moins 3 pizzas, s’il te plaît. C’est bien un nombre, mais un nombre impossible : RangeError.",
+    "name": "Chacune est un objet Error. Il a un nom, un message, et l’endroit où ça s’est passé.",
+    "throw": "Une erreur se lance, comme un ballon : c’est throw. S’il y a un catch derrière, la pizzeria continue. Sinon, tout s’arrête là.",
+    "own": "Tu peux aussi créer tes propres sortes d’erreurs, par exemple OvenTooHotError.",
+    "salt": "La pire faute ne donne aucune erreur : du sel à la place du sucre. Tout marche, mais le gâteau est raté. Seul un test la trouve.",
+    "recap": "Error types en une phrase : le nom de l’erreur te dit où regarder en premier."
+  },
+  "words": {
+    "wrong": "Ça n’a pas\nmarché",
+    "what": "Mais quoi ?",
+    "half": "Apporte-moi la piz",
+    "cannotRead": "C’est illisible !",
+    "bring": "Apporte ça\nà Zoe",
+    "whoZoe": "Zoe ? C’est qui ?",
+    "slice": "Coupe le jus\nen tranches",
+    "cannotSlice": "Ça ne se coupe pas !",
+    "minus": "−3 pizzas",
+    "cannotCount": "Et on fait comment ?",
+    "unreadable": "illisible",
+    "unknown": "nom inconnu",
+    "cannot": "pas avec ça",
+    "tooFar": "nombre impossible",
+    "message": "le jus ne se coupe pas",
+    "place": "cuisine, ligne 12",
+    "on": "la pizzeria continue",
+    "stop": "tout s’arrête",
+    "tooHot": "trop chaud !",
+    "noError": "0 erreur",
+    "taste": "Beurk !",
+    "salt": "sel",
+    "test": "Test",
+    "look": "Regarde d’abord :",
+    "theText": "le texte",
+    "theName": "le nom",
+    "theThing": "la chose",
+    "theNumber": "le nombre"
+  }
+}

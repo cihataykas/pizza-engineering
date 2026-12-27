@@ -1,0 +1,55 @@
+{
+  "question": "¿Y si la cocina te esconde tus errores?",
+  "code": [
+    "Dos errores callados hacen ruido"
+  ],
+  "chapters": [
+    "La cocina que no dice nada",
+    "La cocina estricta",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Leo quiere anotar que quedan 5 Napoli. Pero escribe Napoil.",
+    "quiet": "Nadie dice nada. La cocina cuelga un letrero nuevo para Napoil y sigue como si nada.",
+    "late": "Por la noche, las cuentas no cuadran. Y nadie sabe dónde empezó todo.",
+    "rule": "Así que colgamos una regla en la puerta: si algo está mal, toca la campana enseguida.",
+    "bell": "Leo vuelve a escribir Napoil. Esta vez suena la campana: ¡no hay ninguna pizza con ese nombre!",
+    "glass": "O el precio detrás del vidrio. Pintar en el vidrio nunca lo cambió, pero nadie avisaba. Ahora suena la campana.",
+    "name": "En JavaScript, esta regla es una línea al principio del archivo: use strict.",
+    "loud": "Convierte los fallos callados en errores que se ven. Y una función suelta ya no recibe toda la pizzería como this.",
+    "auto": "Hoy casi siempre viene incluido. Dentro de un module o de una class, strict mode está siempre activo.",
+    "first": "En un script viejo, lo escribes tú. Y tiene que ir primero: después de otro código, no hace nada.",
+    "recap": "Strict mode en una frase: mejor un error ruidoso ahora que uno callado esta noche."
+  },
+  "words": {
+    "left": "quedan 5",
+    "sign": "En el letrero",
+    "fridge": "Refrigerador",
+    "why": "¿Y eso?",
+    "rule": "¡Avisa\nenseguida!",
+    "unknown": "¡No conozco\n“Napoil”!",
+    "known": "En la lista",
+    "price": "Precio",
+    "before": "Antes",
+    "now": "Ahora",
+    "silence": "nadie dice nada",
+    "rings": "suena la campana",
+    "without": "sin la regla",
+    "wrongName": "mal escrito",
+    "frozen": "precio fijo",
+    "alone": "this, función suelta",
+    "newSign": "letrero nuevo",
+    "nothing": "nada",
+    "error": "error",
+    "wholeShop": "toda la pizzería",
+    "always": "siempre activo",
+    "yourself": "lo escribes tú",
+    "old": "script viejo",
+    "works": "funciona",
+    "noUse": "no hace nada",
+    "loud": "ruidoso ahora",
+    "quiet": "callado y tarde",
+    "other": "otro código"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "question": "Wer hat diese Bestellung wirklich geschickt?",
+  "code": [
+    "Kommt die Bestellung von unserer Seite?"
+  ],
+  "chapters": [
+    "Echte Karte, falsche Bestellung",
+    "Woher kommt sie?",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Mia hat eine Gästekarte. Ihr Bote zeigt sie bei jeder Bestellung, die er in unseren Laden bringt.",
+    "trap": "In einer fremden Straße sieht Mia einen Knopf: Gratis-Ballon! Mia drückt drauf.",
+    "order": "Aber hinter dem Knopf steckt eine Bestellung für unseren Laden: 50 Pizzen für Fremde. Und der Bote zeigt die Karte, wie immer.",
+    "believe": "Die Karte ist echt, also backen wir. Und zahlen muss Mia.",
+    "word": "Also drucken wir ein geheimes Wort auf unsere eigenen Bestellzettel. Fremde können es nicht kennen.",
+    "check": "Eine Bestellung ohne das Wort? Die nehmen wir nicht an, auch nicht mit echter Karte.",
+    "name": "Dieser Trick heißt CSRF, Cross-Site Request Forgery. Das geheime Wort ist ein CSRF Token.",
+    "samesite": "Der Browser hilft auch. Die Karte ist ein Cookie, und mit SameSite bleibt es zu Hause, wenn die Bestellung von einer anderen Seite kommt.",
+    "links": "Einfache Links können die Karte trotzdem mitnehmen. Ein Link darf also nur etwas zeigen und nie etwas kaufen oder löschen.",
+    "xss": "CSRF benutzt deine Karte, ohne sie je zu sehen. XSS steckt in unserer Seite und könnte dort sogar das geheime Wort lesen.",
+    "recap": "CSRF in einem Satz: Eine echte Karte reicht nicht, die Bestellung muss auch von unserer Seite kommen."
+  },
+  "words": {
+    "card": "Gästekarte",
+    "win": "Gratis-Ballon!",
+    "order": "50 Pizzen",
+    "to": "für Fremde",
+    "real": "die Karte ist echt",
+    "pay": "Mia zahlt",
+    "secret": "geheimes Wort",
+    "word": "Basilikum 739",
+    "none": "kein Wort",
+    "ours": "unsere Seite",
+    "other": "andere Seite",
+    "browser": "Mias Browser",
+    "shop": "unser Laden",
+    "along": "die Karte kommt mit",
+    "home": "Karte bleibt zu Hause",
+    "link": "Link",
+    "show": "etwas zeigen",
+    "buy": "kaufen, löschen",
+    "where": "Wo?",
+    "outside": "draußen",
+    "inside": "in unserer Seite",
+    "reads": "Geheimes Wort",
+    "cannot": "nicht lesbar",
+    "can": "lesbar",
+    "form": "Bestellen"
+  }
+}

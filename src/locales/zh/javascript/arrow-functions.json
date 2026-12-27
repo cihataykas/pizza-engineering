@@ -1,0 +1,44 @@
+{
+  "question": "“我的柜台”，到底是谁的柜台？",
+  "code": [
+    "this 是谁？"
+  ],
+  "chapters": [
+    "谁的柜台？",
+    "搭个新柜台",
+    "它真正的名字",
+    "披萨比喻不灵的地方"
+  ],
+  "lines": {
+    "open": "便条上写着：把披萨放到我的柜台上。可这是谁的柜台呢？",
+    "card": "在这张配方卡上，谁拿着卡，“我的”就是谁的。Leo 拿着？那就是 Leo 的柜台。",
+    "note": "Ada 还会写小小的便利贴。上面的“我的”永远是 Ada 的，不管便利贴在谁手里。",
+    "build": "现在我们要搭一个新柜台。用配方卡，“我的”就是这个新柜台，烤炉和牌子都给它装上了。",
+    "fail": "用便利贴就不行了。“我的”还是 Ada 的，谁也没提到新柜台。",
+    "name": "配方卡是 function（函数），“我的”叫 this。便利贴是 arrow function（箭头函数），没有自己的 this。",
+    "new": "new 会造出一个空对象，当作 this 交给函数。arrow function 接不住它，所以会报错。",
+    "proto": "arrow function 也没有 prototype（原型）：那是个共用的抽屉，同一张卡做出来的东西都能用。",
+    "good": "这不是毛病，正是用 arrow function 的理由。帮小忙的函数，往往就该沿用外面的 this。",
+    "class": "要做很多同一类的东西，现在我们大多会写一个 class（类）。",
+    "recap": "一句话总结：arrow function 的 this，是从写下它的地方借来的，所以不能对它用 new。"
+  },
+  "words": {
+    "my": "我的柜台",
+    "mine": "我的",
+    "whose": "谁的？",
+    "adaHas": "Ada 拿着",
+    "leoHas": "Leo 拿着",
+    "adas": "Ada 的柜台",
+    "leos": "Leo 的柜台",
+    "place": "空地方",
+    "isHere": "“我的” = 这里",
+    "oven": "烤炉",
+    "sign": "牌子",
+    "newOne": "新柜台",
+    "nobody": "没人提到它",
+    "own": "自己的 this",
+    "later": "一分钟后",
+    "still": "还是 Ada",
+    "borrowed": "this 从这里来"
+  }
+}

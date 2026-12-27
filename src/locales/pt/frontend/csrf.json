@@ -1,0 +1,52 @@
+{
+  "question": "Quem mandou este pedido de verdade?",
+  "code": [
+    "Este pedido veio da nossa página?"
+  ],
+  "chapters": [
+    "Cartão verdadeiro, pedido falso",
+    "De onde ele vem?",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "A Mia tem um cartão de cliente. O entregador dela mostra esse cartão em cada pedido que vai para a nossa pizzaria.",
+    "trap": "Numa rua desconhecida, a Mia vê um botão: ganhe um balão! E aperta.",
+    "order": "Mas atrás do botão tem um pedido para a nossa pizzaria: 50 pizzas para um estranho. E o entregador mostra o cartão, como sempre.",
+    "believe": "O cartão é verdadeiro, então a gente assa. E a Mia tem que pagar.",
+    "word": "Então a gente imprime uma senha secreta nas nossas comandas. Um estranho não tem como saber qual é.",
+    "check": "Um pedido sem a senha? A gente não aceita, nem com um cartão verdadeiro.",
+    "name": "Esse truque se chama CSRF, cross-site request forgery. A senha secreta é um CSRF token.",
+    "samesite": "O navegador também ajuda. O cartão é um cookie, e com SameSite ele fica em casa quando o pedido vem de outro site.",
+    "links": "Um link comum ainda pode levar o cartão junto. Então um link só deve mostrar alguma coisa, nunca comprar nem apagar.",
+    "xss": "O CSRF usa o seu cartão sem nunca olhar para ele. O XSS fica dentro da nossa página, e ali poderia ler a senha secreta também.",
+    "recap": "CSRF em uma frase: um cartão verdadeiro não basta, o pedido também tem que vir da nossa página."
+  },
+  "words": {
+    "card": "cartão",
+    "win": "Ganhe um balão!",
+    "order": "50 pizzas",
+    "to": "para um estranho",
+    "real": "cartão verdadeiro",
+    "pay": "a Mia paga",
+    "secret": "senha secreta",
+    "word": "manjericão 739",
+    "none": "sem senha",
+    "ours": "nossa página",
+    "other": "outro site",
+    "browser": "navegador da Mia",
+    "shop": "nossa pizzaria",
+    "along": "o cartão vai junto",
+    "home": "o cartão fica em casa",
+    "link": "link",
+    "show": "mostrar algo",
+    "buy": "comprar, apagar",
+    "where": "Onde?",
+    "outside": "fora",
+    "inside": "na nossa página",
+    "reads": "Senha secreta",
+    "cannot": "não consegue ler",
+    "can": "consegue ler",
+    "form": "Pedido"
+  }
+}

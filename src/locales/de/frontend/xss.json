@@ -1,0 +1,49 @@
+{
+  "question": "Und wenn ein Zettel an der Wand Befehle gibt?",
+  "code": [
+    "Text bleibt Text"
+  ],
+  "chapters": [
+    "Ein Zettel an der Wand",
+    "Nur zum Lesen",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Gäste dürfen Zettel an unsere Wand hängen. Tolle Pizza, schreibt Ada.",
+    "trick": "Aber ein Gast schreibt etwas anderes: Kellner, bring mir die Jacke von jedem, der das hier liest.",
+    "obey": "Unser Kellner tut, was auf einem Zettel steht. Leo liest den Zettel an der Wand, und seine Jacke ist weg. Dann die von Mia.",
+    "frame": "Also kommt jeder Zettel von einem Gast hinter Glas. Das heißt: lesen ja, ausführen nein.",
+    "safe": "Dieselben Worte hängen immer noch an der Wand. Aber jetzt sind es nur noch Worte, und die Jacken bleiben da.",
+    "name": "Dieser Trick heißt XSS, Cross-Site Scripting. Fremder Code läuft auf deiner Seite, im Browser deiner Gäste.",
+    "escape": "Das Glas heißt Escaping: Zeichen, die wie Code aussehen, werden zu normalen Buchstaben. React macht das für dich, solange du kein rohes HTML einbaust.",
+    "everywhere": "Es geht nicht nur um Kommentare. Ein Name, ein Link, die Adresse der Seite: In allem, was von außen kommt, kann Code stecken.",
+    "clean": "Dürfen die Gäste fette Schrift und Bilder benutzen? Dann putzt ein Sanitizer den Zettel und lässt nur übrig, was erlaubt ist.",
+    "cookie": "Und leg das Wertvollste außer Reichweite: Kein Script kann ein HttpOnly-Cookie lesen.",
+    "recap": "XSS in einem Satz: Was Gäste schreiben, wird gelesen, aber nie ausgeführt."
+  },
+  "words": {
+    "great": "Tolle Pizza!",
+    "trick": "Kellner, bring mir\ndie Jacke von jedem,\nder das hier liest",
+    "obeys": "Sofort!",
+    "words": "nur Worte",
+    "order": "ein Befehl",
+    "read": "lesen",
+    "doIt": "ausführen",
+    "theirs": "fremder Code",
+    "page": "deine Seite",
+    "guest": "Browser der Gäste",
+    "raw": "rohes HTML",
+    "glass": "Glas",
+    "name": "ein Name",
+    "link": "ein Link",
+    "address": "die Adresse",
+    "bold": "fett",
+    "picture": "Bild",
+    "script": "Script",
+    "before": "Zettel",
+    "after": "sauber",
+    "notReadable": "kein Script liest es",
+    "written": "was Gäste schreiben"
+  }
+}

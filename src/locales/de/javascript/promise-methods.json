@@ -1,0 +1,48 @@
+{
+  "question": "Warten wir auf alle Pieper oder nur auf den ersten?",
+  "code": [
+    "Vier Arten zu warten"
+  ],
+  "chapters": [
+    "Drei Pieper",
+    "Noch drei Arten zu warten",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Drei Pizzen sind im Ofen, und für jede haben wir einen Pieper. Worauf warten wir: auf alle oder nur auf eine?",
+    "all": "Drei Freunde wollen zusammen essen, also warten wir auf alle Pizzen. Die langsamste entscheidet: 8 Minuten.",
+    "burnt": "Aber wenn eine Pizza verbrennt, ist der Plan sofort geplatzt. Auf die anderen warten wir nicht mehr.",
+    "settled": "Für das Buch am Abend wollen wir alles wissen. Wir warten, bis jede fertig ist, gelungen oder verbrannt.",
+    "race": "Oder es zählt nur der erste Pieper, gut oder schlecht. Das ist praktisch mit einem Wecker: Nach 10 Minuten hören wir auf zu warten.",
+    "any": "Und wenn das Basilikum alle ist? Wir fragen drei Nachbarn. Das erste Ja reicht, ein Nein macht nichts.",
+    "name": "Ein Pieper ist eine Promise. Sie ist pending, dann fulfilled oder rejected. Danach ändert sie sich nie wieder.",
+    "four": "Und die vier Arten zu warten heißen Promise.all, allSettled, race und any.",
+    "start": "Keine der vier macht den Ofen an. Die Pizzen backen schon. Wir entscheiden nur, wie wir warten.",
+    "cancel": "Und niemand stoppt die anderen. Auch wenn das Rennen vorbei ist, backt die langsame Pizza weiter.",
+    "recap": "In einem Satz: all braucht jede, allSettled hört sich jede an, race nimmt die erste, any nimmt die erste gute."
+  },
+  "words": {
+    "allOf": "Auf alle?",
+    "oneOf": "Nur auf eine?",
+    "here": "alle fertig",
+    "off": "Plan geplatzt",
+    "known": "alle bekannt",
+    "up": "Zeit ist um",
+    "yes": "ja",
+    "no": "nein",
+    "basil": "Basilikum da",
+    "alarm": "Wecker",
+    "neighbor": "Nachbar {n}",
+    "once": "ändert sich nie mehr",
+    "everyone": "braucht\njede",
+    "hears": "hört sich\njede an",
+    "first": "nimmt\ndie erste",
+    "good": "nimmt die\nerste gute",
+    "wait": "wie wir warten",
+    "light": "Ofen anmachen",
+    "goes": "backt weiter",
+    "over": "Rennen vorbei",
+    "book": "Abend"
+  }
+}

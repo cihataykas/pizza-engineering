@@ -1,0 +1,50 @@
+{
+  "question": "Pourquoi la pizzeria est-elle pleine de vieux trucs ?",
+  "code": [
+    "Détacher ce qu’on a attaché"
+  ],
+  "chapters": [
+    "Le ramasseur",
+    "Qui tient encore la ficelle ?",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Toute la journée, un ramasseur fait le tour de la pizzeria et emporte ce dont personne n’a plus besoin.",
+    "string": "Mais comment le sait-il ? Facile : s’il y a encore une ficelle dessus, quelqu’un tient cette chose. Alors elle reste.",
+    "full": "Les clients rentrent chez eux, mais certaines ficelles restent attachées. Jour après jour, la pizzeria se remplit et ralentit.",
+    "timer": "Il y a un réveil que personne n’a éteint. Chaque minute, il sonne pour un client parti depuis longtemps.",
+    "bell": "Il y a une cloche, avec un fil vers une table qui n’est même plus là.",
+    "drawer": "Et il y a un tiroir où tous les tickets entrent, mais d’où aucun ne ressort.",
+    "name": "Le ramasseur, c’est le garbage collector. Ce qui reste sans servir à personne, c’est un memory leak, une fuite de mémoire.",
+    "untie": "Qui attache une ficelle doit aussi la détacher : arrête le timer, enlève l’event listener, donne une limite au cache.",
+    "find": "Comment trouver un leak ? Ouvre et ferme la même page dix fois. Si la mémoire grossit à chaque fois, quelque chose reste derrière.",
+    "snap": "Puis prends deux photos de la mémoire dans le navigateur, avant et après. Ce sont des heap snapshots, et on y voit qui tient la ficelle.",
+    "recap": "Memory leak en une phrase : ce que tu ne lâches pas, personne ne peut l’enlever."
+  },
+  "words": {
+    "string": "avec ficelle",
+    "free": "sans ficelle",
+    "stays": "reste",
+    "away": "s’en va",
+    "day": "Jour {n}",
+    "slow": "plus pleine, plus lente",
+    "left": "déjà parti",
+    "noTable": "sans table",
+    "slips": "entre, ne sort jamais",
+    "timer": "arrête-le",
+    "listener": "enlève-le",
+    "cache": "limite-le",
+    "open": "ouvre",
+    "close": "ferme",
+    "memory": "mémoire",
+    "before": "avant",
+    "after": "après",
+    "who": "qui la tient ?",
+    "keep": "tenu",
+    "let": "lâché",
+    "cleaned": "enlevé",
+    "collects": "prend ce qui est lâché",
+    "leaks": "reste pour rien"
+  }
+}

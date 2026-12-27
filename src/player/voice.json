@@ -4546,6 +4546,405 @@
    "text": "In one line: many orders at once, and none waits for the lost box of another."
   }
  ],
+ "javascript/arrow-functions": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The note says: put the pizza on my counter. But whose counter is that?"
+  },
+  {
+   "id": "card",
+   "start": 6.0,
+   "text": "On this recipe card, “my” is whoever holds it. Leo has it? Then it is Leo’s counter."
+  },
+  {
+   "id": "note",
+   "start": 13.0,
+   "text": "Ada also writes small sticky notes. On them, “my” is always Ada, whoever holds the note."
+  },
+  {
+   "id": "build",
+   "start": 20.5,
+   "text": "Now we want a new counter. With the card, “my” is the new counter, and it gets its oven and its sign."
+  },
+  {
+   "id": "fail",
+   "start": 29.0,
+   "text": "With the sticky note, it does not work. “My” is still Ada. Nobody means the new counter."
+  },
+  {
+   "id": "name",
+   "start": 36.5,
+   "text": "The card is a function, and its “my” is called this. The sticky note is an arrow function: it has no this of its own."
+  },
+  {
+   "id": "new",
+   "start": 46.0,
+   "text": "The word new makes an empty object and gives it to the function as this. An arrow cannot take it, so you get an error."
+  },
+  {
+   "id": "proto",
+   "start": 55.5,
+   "text": "An arrow has no prototype either: the shared drawer for everything that was built from one card."
+  },
+  {
+   "id": "good",
+   "start": 63.5,
+   "text": "That is not a mistake, it is the reason to use arrows. A small helper should often keep the this around it."
+  },
+  {
+   "id": "class",
+   "start": 72.0,
+   "text": "And to build many things of one kind, we mostly write a class today."
+  },
+  {
+   "id": "recap",
+   "start": 78.0,
+   "text": "In one line: an arrow function borrows this from the place where it was written, so new cannot use it."
+  }
+ ],
+ "javascript/strict-mode": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Leo wants to write that 5 Napoli are left. But he writes Napoil."
+  },
+  {
+   "id": "quiet",
+   "start": 5.5,
+   "text": "Nobody says a word. The kitchen just hangs up a new sign for Napoil and goes on."
+  },
+  {
+   "id": "late",
+   "start": 12.5,
+   "text": "In the evening, the numbers are wrong. And nobody knows where it began."
+  },
+  {
+   "id": "rule",
+   "start": 18.5,
+   "text": "So we hang a rule at the door: if something is wrong, ring the bell at once."
+  },
+  {
+   "id": "bell",
+   "start": 25.0,
+   "text": "Leo writes Napoil again. This time, the bell rings: there is no pizza with that name!"
+  },
+  {
+   "id": "glass",
+   "start": 32.0,
+   "text": "Or the price behind glass. Painting on the glass never changed it, but nobody said so. Now the bell rings."
+  },
+  {
+   "id": "name",
+   "start": 40.5,
+   "text": "In JavaScript, this rule is a line at the top of the file: use strict."
+  },
+  {
+   "id": "loud",
+   "start": 46.5,
+   "text": "It turns quiet mistakes into errors. And a function that is called alone no longer gets the whole shop as its this."
+  },
+  {
+   "id": "auto",
+   "start": 56.0,
+   "text": "Today, you often get it for free. In modules and in classes, strict mode is always on."
+  },
+  {
+   "id": "first",
+   "start": 63.0,
+   "text": "In an old kind of script, you write it yourself. It must come first: after other code, it does nothing."
+  },
+  {
+   "id": "recap",
+   "start": 71.5,
+   "text": "Strict mode in one line: better a loud mistake now than a quiet one tonight."
+  }
+ ],
+ "javascript/error-types": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "An order comes back from the kitchen. The slip says only: something went wrong."
+  },
+  {
+   "id": "better",
+   "start": 6.5,
+   "text": "That helps nobody. A good kitchen says what kind of mistake it was. Here are the four best known."
+  },
+  {
+   "id": "syntax",
+   "start": 14.5,
+   "text": "This slip stops in the middle of a sentence. The kitchen cannot read it and does not even start: SyntaxError."
+  },
+  {
+   "id": "reference",
+   "start": 23.5,
+   "text": "Bring this to Zoe. But nobody here is called Zoe: ReferenceError."
+  },
+  {
+   "id": "type",
+   "start": 29.0,
+   "text": "Cut the juice into slices. We do have juice, but it cannot be sliced: TypeError."
+  },
+  {
+   "id": "range",
+   "start": 36.0,
+   "text": "Minus 3 pizzas, please. That is a number, but not one that can work: RangeError."
+  },
+  {
+   "id": "name",
+   "start": 43.0,
+   "text": "Each of them is an Error object. It has a name, a message, and the place where it happened."
+  },
+  {
+   "id": "throw",
+   "start": 50.5,
+   "text": "An error is thrown, like a ball. If a catch stands behind it, the shop goes on. If not, the work stops there."
+  },
+  {
+   "id": "own",
+   "start": 59.5,
+   "text": "You can also make your own kinds, for example OvenTooHotError."
+  },
+  {
+   "id": "salt",
+   "start": 65.0,
+   "text": "The worst mistake gives no error at all: salt instead of sugar. Everything runs, but the cake is bad. Only a test finds that."
+  },
+  {
+   "id": "recap",
+   "start": 75.0,
+   "text": "Error types in one line: the name of the error tells you where to look first."
+  }
+ ],
+ "javascript/promise-methods": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Three pizzas are in the oven, and we have a buzzer for each. What are we waiting for: all of them, or only one?"
+  },
+  {
+   "id": "all",
+   "start": 9.0,
+   "text": "Three friends want to eat together, so we wait for all. The slowest pizza decides: 8 minutes."
+  },
+  {
+   "id": "burnt",
+   "start": 17.0,
+   "text": "But if one pizza burns, the plan is off at that moment. We do not wait for the others."
+  },
+  {
+   "id": "settled",
+   "start": 24.0,
+   "text": "For the book in the evening, we want to know everything. We wait until each one is done, good or burnt."
+  },
+  {
+   "id": "race",
+   "start": 32.5,
+   "text": "Or only the first buzzer counts, good or bad. That is handy with an alarm clock: after 10 minutes, we stop waiting."
+  },
+  {
+   "id": "any",
+   "start": 42.0,
+   "text": "And when the basil is gone? We ask three neighbors. The first yes is enough, a no does not matter."
+  },
+  {
+   "id": "name",
+   "start": 50.0,
+   "text": "A buzzer is a Promise. It is pending, and then fulfilled or rejected. After that, it never changes again."
+  },
+  {
+   "id": "four",
+   "start": 58.5,
+   "text": "And the four ways to wait are Promise.all, allSettled, race and any."
+  },
+  {
+   "id": "start",
+   "start": 64.5,
+   "text": "None of the four lights the oven. The pizzas are already baking. We only choose how we wait."
+  },
+  {
+   "id": "cancel",
+   "start": 72.0,
+   "text": "And nobody stops the others. When the race is over, the slow pizza goes on baking."
+  },
+  {
+   "id": "recap",
+   "start": 79.0,
+   "text": "In one line: all needs every one, allSettled hears every one out, race takes the first, any takes the first good one."
+  }
+ ],
+ "javascript/generators": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Every guest gets a number. So in the morning, the cook writes them all: 1, 2, 3, up to 10,000."
+  },
+  {
+   "id": "waste",
+   "start": 8.0,
+   "text": "Today, only three guests come. The other 9,997 numbers were for nothing."
+  },
+  {
+   "id": "ask",
+   "start": 15.0,
+   "text": "Now the other way: the cook writes a number only when somebody asks. Next, please? 1."
+  },
+  {
+   "id": "pause",
+   "start": 22.0,
+   "text": "Then the cook stops, with the pen in the hand, and remembers: 1 was the last one."
+  },
+  {
+   "id": "more",
+   "start": 29.0,
+   "text": "Next, please? 2. Next? 3. This could go on forever, and there is never a pile of paper."
+  },
+  {
+   "id": "name",
+   "start": 36.5,
+   "text": "Such a cook is a generator function. In the code, you see it by the little star behind the word function."
+  },
+  {
+   "id": "yield",
+   "start": 45.0,
+   "text": "At the word yield, it hands you something and pauses. When you call next, it goes on from there."
+  },
+  {
+   "id": "use",
+   "start": 53.0,
+   "text": "That helps with a huge file, with a long list that you may not finish, or with numbers that never end."
+  },
+  {
+   "id": "turns",
+   "start": 61.5,
+   "text": "A cook could write while you eat. A generator cannot: while it works, you wait, and while you work, it stands still."
+  },
+  {
+   "id": "back",
+   "start": 71.0,
+   "text": "And it only goes forward. For a second time from the start, you need a new one."
+  },
+  {
+   "id": "recap",
+   "start": 77.5,
+   "text": "A generator in one line: a function that can pause and gives you one thing at a time."
+  }
+ ],
+ "javascript/async-generators": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "We need tomatoes from the farm. The truck brings one crate per trip, and a trip takes 10 minutes."
+  },
+  {
+   "id": "all",
+   "start": 8.0,
+   "text": "If we wait for all 5 crates before we start, the kitchen stands still for 50 minutes."
+  },
+  {
+   "id": "ask",
+   "start": 15.0,
+   "text": "So the cook asks for just one: next crate, please. The answer is a buzzer, because the crate is still on the road."
+  },
+  {
+   "id": "use",
+   "start": 24.0,
+   "text": "After 10 minutes, it rings. The cook makes sauce from this crate, and only then asks for the next one."
+  },
+  {
+   "id": "enough",
+   "start": 32.5,
+   "text": "After 3 crates, the pot is full. The cook stops asking, and no truck drives for nothing."
+  },
+  {
+   "id": "name",
+   "start": 40.0,
+   "text": "This is an async generator. You say next, and you get a Promise for one single piece."
+  },
+  {
+   "id": "loop",
+   "start": 47.0,
+   "text": "The loop for await does this for you: wait for a piece, work with it, ask for the next one."
+  },
+  {
+   "id": "pages",
+   "start": 54.5,
+   "text": "That fits a server that sends its answers page by page. You load page 2 only if you need it."
+  },
+  {
+   "id": "slow",
+   "start": 62.0,
+   "text": "One after the other is slow, if you need all of them anyway. Then send five trucks at once: Promise.all."
+  },
+  {
+   "id": "family",
+   "start": 70.5,
+   "text": "By the way, async and await grew from the same idea: a function that pauses until the buzzer rings."
+  },
+  {
+   "id": "recap",
+   "start": 78.5,
+   "text": "In one line: ask for one piece, wait for it, use it, and only then ask for more."
+  }
+ ],
+ "javascript/memory-leaks": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "All day long, a cleaner walks through the shop and takes away what nobody needs any more."
+  },
+  {
+   "id": "string",
+   "start": 7.5,
+   "text": "But how does the cleaner know? Easy: if there is still a string on it, somebody holds it. Then it stays."
+  },
+  {
+   "id": "full",
+   "start": 16.0,
+   "text": "The guests go home, but some strings stay tied. Day after day, the shop gets fuller and slower."
+  },
+  {
+   "id": "timer",
+   "start": 24.0,
+   "text": "There is an alarm clock that nobody turned off. Every minute, it rings for a guest who left long ago."
+  },
+  {
+   "id": "bell",
+   "start": 32.5,
+   "text": "There is a bell with a wire to a table that is not even there any more."
+  },
+  {
+   "id": "drawer",
+   "start": 38.5,
+   "text": "And there is a drawer where every slip goes in, but none ever comes out."
+  },
+  {
+   "id": "name",
+   "start": 44.5,
+   "text": "The cleaner is the garbage collector. Things that stay although nobody needs them are a memory leak."
+  },
+  {
+   "id": "untie",
+   "start": 52.5,
+   "text": "So whoever ties a string must also untie it: stop the timer, remove the event listener, give the cache a limit."
+  },
+  {
+   "id": "find",
+   "start": 61.5,
+   "text": "How do you find a leak? Open and close the same page ten times. If the memory grows every time, something stays behind."
+  },
+  {
+   "id": "snap",
+   "start": 71.0,
+   "text": "Then take two photos of the memory in the browser, before and after. They are called heap snapshots, and they show who holds the string."
+  },
+  {
+   "id": "recap",
+   "start": 82.0,
+   "text": "Memory leaks in one line: what you do not let go, nobody can clean up."
+  }
+ ],
  "frontend/component": [
   {
    "id": "open",
@@ -5305,6 +5704,286 @@
    "id": "recap",
    "start": 69.0,
    "text": "Virtual scrolling in one line: draw only what people can see."
+  }
+ ],
+ "frontend/performance-profiling": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "The guests complain: one pizza takes 20 minutes. What should we do?"
+  },
+  {
+   "id": "guess",
+   "start": 6.0,
+   "text": "Buy a faster oven, says the owner. It costs a fortune, and saves 2 minutes. Hardly anybody would notice."
+  },
+  {
+   "id": "measure",
+   "start": 14.5,
+   "text": "So we follow one pizza with a stopwatch, and draw a bar for every step."
+  },
+  {
+   "id": "longest",
+   "start": 21.0,
+   "text": "Look: the oven needs only 4 minutes. The longest bar is the way to the cheese, down in the cellar: 12 minutes."
+  },
+  {
+   "id": "fix",
+   "start": 30.0,
+   "text": "So the cheese moves next to the counter. 12 minutes become 1, and the pizza is ready after 9."
+  },
+  {
+   "id": "name",
+   "start": 37.5,
+   "text": "This is called profiling. In your browser, the Performance tab draws such bars for every page."
+  },
+  {
+   "id": "vitals",
+   "start": 45.5,
+   "text": "Three numbers say how a page feels. LCP: when do I see the main thing? INP: how fast does it answer? CLS: does it jump around?"
+  },
+  {
+   "id": "usual",
+   "start": 56.0,
+   "text": "Often, the longest bar is one of these: too much JavaScript, huge pictures, or a list that is drawn again and again."
+  },
+  {
+   "id": "phone",
+   "start": 65.5,
+   "text": "Your own computer is a fast kitchen. Your guests may have an old phone and a slow line, so measure there, too."
+  },
+  {
+   "id": "budget",
+   "start": 74.5,
+   "text": "A big app gets slow in small steps. So set a limit, and let a robot check it at every change."
+  },
+  {
+   "id": "recap",
+   "start": 83.0,
+   "text": "In one line: measure first, shorten the longest bar, and measure again."
+  }
+ ],
+ "frontend/bundlers": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Our menu is made of 300 small parts, each in its own jar. If we fetch them one by one, that is 300 trips."
+  },
+  {
+   "id": "pack",
+   "start": 8.5,
+   "text": "So before we open, a packer puts them into a few boxes. Jars that nobody uses stay behind."
+  },
+  {
+   "id": "first",
+   "start": 17.5,
+   "text": "While we are still trying things out, there are two ways. The first packer packs everything, and then opens the door."
+  },
+  {
+   "id": "second",
+   "start": 27.0,
+   "text": "The second one opens the door at once, and brings only the jars that somebody asks for."
+  },
+  {
+   "id": "change",
+   "start": 34.5,
+   "text": "You change one recipe? The first one packs that box again. The second one swaps a single jar."
+  },
+  {
+   "id": "name",
+   "start": 42.5,
+   "text": "A packer is called a bundler. The first one is Webpack, the second one is Vite."
+  },
+  {
+   "id": "why",
+   "start": 49.0,
+   "text": "When Webpack was born in 2012, browsers could not load modules on their own. Today they can, and Vite uses that."
+  },
+  {
+   "id": "live",
+   "start": 58.5,
+   "text": "But for your real guests, Vite packs everything, too. Over the internet, 300 trips would be slow."
+  },
+  {
+   "id": "choose",
+   "start": 66.5,
+   "text": "Which one? New projects often start with Vite, because there is little to set up. Many big, older ones run well with Webpack."
+  },
+  {
+   "id": "tools",
+   "start": 76.5,
+   "text": "These tools change every year. The idea stays: small jars for us, a few boxes for the guests."
+  },
+  {
+   "id": "recap",
+   "start": 84.0,
+   "text": "In one line: Webpack packs and then opens, Vite opens first, and both pack for the guests."
+  }
+ ],
+ "frontend/xss": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Guests may pin notes on our wall. Great pizza, writes Ada."
+  },
+  {
+   "id": "trick",
+   "start": 5.0,
+   "text": "But one guest writes something else: waiter, bring me the coat of everyone who reads this."
+  },
+  {
+   "id": "obey",
+   "start": 12.5,
+   "text": "Our waiter does what is written on a slip. Leo reads the wall, and his coat is gone. Then Mia’s."
+  },
+  {
+   "id": "frame",
+   "start": 20.5,
+   "text": "So every note from a guest goes behind glass. That means: this is to read, not to do."
+  },
+  {
+   "id": "safe",
+   "start": 27.5,
+   "text": "The same words still hang on the wall. But now they are only words, and the coats stay."
+  },
+  {
+   "id": "name",
+   "start": 35.0,
+   "text": "This trick is called XSS, cross-site scripting. Somebody else’s code runs in your page, in the browser of your guests."
+  },
+  {
+   "id": "escape",
+   "start": 44.5,
+   "text": "The glass is called escaping: signs that look like code become plain letters. React does it for you, as long as you add no raw HTML."
+  },
+  {
+   "id": "everywhere",
+   "start": 55.0,
+   "text": "It is not only about comments. A name, a link, the address of the page: everything from outside can carry code."
+  },
+  {
+   "id": "clean",
+   "start": 64.0,
+   "text": "May the guests use bold text and pictures? Then a sanitizer cleans the note and keeps only what is allowed."
+  },
+  {
+   "id": "cookie",
+   "start": 73.0,
+   "text": "And keep the most precious thing out of reach: no script can read an HttpOnly cookie."
+  },
+  {
+   "id": "recap",
+   "start": 80.0,
+   "text": "XSS in one line: what guests write is there to be read, never to be done."
+  }
+ ],
+ "frontend/csrf": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "Mia has a guest card. Her messenger shows it with every order that goes to our shop."
+  },
+  {
+   "id": "trap",
+   "start": 7.5,
+   "text": "In a strange street, she sees a button: win a balloon! Mia presses it."
+  },
+  {
+   "id": "order",
+   "start": 13.5,
+   "text": "But behind the button, there is an order for our shop: 50 pizzas for a stranger. And the messenger shows the card, as always."
+  },
+  {
+   "id": "believe",
+   "start": 23.5,
+   "text": "The card is real, so we bake. And Mia has to pay."
+  },
+  {
+   "id": "word",
+   "start": 28.5,
+   "text": "So we print a secret word on our own order forms. A stranger cannot know it."
+  },
+  {
+   "id": "check",
+   "start": 35.5,
+   "text": "An order without the word? We do not take it, even with a real card."
+  },
+  {
+   "id": "name",
+   "start": 41.5,
+   "text": "This trick is called CSRF, cross-site request forgery. The secret word is a CSRF token."
+  },
+  {
+   "id": "samesite",
+   "start": 49.0,
+   "text": "The browser helps, too. The card is a cookie, and with SameSite it stays home when the order comes from another site."
+  },
+  {
+   "id": "links",
+   "start": 58.5,
+   "text": "Simple links may still take the card along. So a link must only show something, and never buy or delete."
+  },
+  {
+   "id": "xss",
+   "start": 68.0,
+   "text": "CSRF uses your card without ever seeing it. XSS sits inside our page, and there it could read the secret word, too."
+  },
+  {
+   "id": "recap",
+   "start": 77.5,
+   "text": "CSRF in one line: a real card is not enough, the order must also come from our own page."
+  }
+ ],
+ "frontend/content-security-policy": [
+  {
+   "id": "open",
+   "start": 0.0,
+   "text": "We have helpers from outside: one brings pictures, one plays music, one counts the guests."
+  },
+  {
+   "id": "stranger",
+   "start": 7.5,
+   "text": "One day, a stranger in an apron walks into the kitchen. Nobody asks. Everyone thinks somebody else knows them."
+  },
+  {
+   "id": "list",
+   "start": 16.5,
+   "text": "So we hang a list at the door: who may cook here, where pictures may come from, where letters may go."
+  },
+  {
+   "id": "stop",
+   "start": 25.0,
+   "text": "The stranger is not on the list. The doorkeeper does not let them in, and writes it down for us."
+  },
+  {
+   "id": "name",
+   "start": 33.0,
+   "text": "This list is a Content Security Policy, CSP. Our server sends it along with the page, and the browser is the doorkeeper."
+  },
+  {
+   "id": "nonce",
+   "start": 42.5,
+   "text": "Our own scripts wear a nonce: a number that is new on every visit. Without the right number, nobody cooks."
+  },
+  {
+   "id": "second",
+   "start": 51.0,
+   "text": "CSP is the second lock, not the first. Text from guests must still stay behind glass."
+  },
+  {
+   "id": "habits",
+   "start": 58.0,
+   "text": "Three more habits: update your packages, put no secret key into the page, and check everything again on the server."
+  },
+  {
+   "id": "browser",
+   "start": 67.5,
+   "text": "Because the page is in the hands of the guest. They can open it, read it and change it."
+  },
+  {
+   "id": "recap",
+   "start": 75.0,
+   "text": "CSP in one line: only those on the list may work in our page."
   }
  ],
  "react/jsx": [

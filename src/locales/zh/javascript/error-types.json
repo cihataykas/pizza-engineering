@@ -1,0 +1,55 @@
+{
+  "question": "到底是哪里不对？",
+  "code": [
+    "四种错误，再加一种自己的"
+  ],
+  "chapters": [
+    "出了点问题",
+    "四种错误",
+    "它真正的名字",
+    "披萨比喻不灵的地方"
+  ],
+  "lines": {
+    "open": "厨房退回来一份订单。小票上只写着：出了点问题。",
+    "better": "这么说，对谁都没用。好的厨房会说清楚是哪一种错误。最有名的，是下面这四种。",
+    "syntax": "这张小票，话说到一半就断了。厨房看不懂，根本没法开始：SyntaxError。",
+    "reference": "把这个端给 Zoe。可这里没人叫 Zoe：ReferenceError。",
+    "type": "把果汁切成片。果汁倒是有，可它切不了：TypeError。",
+    "range": "请来负 3 个披萨。这确实是个数，可谁也做不出来：RangeError。",
+    "name": "它们每一个都是 Error 对象，里面有名字、消息，还有出错的地方。",
+    "throw": "错误会像球一样被扔出来，这叫 throw。后面有 catch 接住，店就照常开。没有的话，活儿就停在那儿。",
+    "own": "你也可以自己造新的种类，比如 OvenTooHotError。",
+    "salt": "最糟的错误，根本不会报错：该放糖，却放了盐。一切照常运行，蛋糕却很难吃。只有测试才能发现。",
+    "recap": "一句话总结 error types：错误的名字，会告诉你先去看哪里。"
+  },
+  "words": {
+    "wrong": "出了点\n问题",
+    "what": "什么问题？",
+    "half": "请给我拿一个披",
+    "cannotRead": "这个看不懂！",
+    "bring": "把这个端\n给 Zoe",
+    "whoZoe": "Zoe？那是谁？",
+    "slice": "把果汁\n切成片",
+    "cannotSlice": "这个切不了！",
+    "minus": "−3 个披萨",
+    "cannotCount": "这怎么做呀？",
+    "unreadable": "看不懂",
+    "unknown": "没有这个名字",
+    "cannot": "这东西不行",
+    "tooFar": "不可能的数",
+    "message": "果汁不能切片",
+    "place": "厨房，第 12 行",
+    "on": "店照常开",
+    "stop": "活儿停了",
+    "tooHot": "太烫了！",
+    "noError": "没报错",
+    "taste": "好咸！",
+    "salt": "盐",
+    "test": "测试",
+    "look": "先看这里",
+    "theText": "文字",
+    "theName": "名字",
+    "theThing": "东西",
+    "theNumber": "数字"
+  }
+}
