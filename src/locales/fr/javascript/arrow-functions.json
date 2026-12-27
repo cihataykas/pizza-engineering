@@ -1,0 +1,44 @@
+{
+  "question": "« Mon comptoir », c’est le comptoir de qui ?",
+  "code": [
+    "Qui est this ?"
+  ],
+  "chapters": [
+    "À qui est ce comptoir ?",
+    "Construire du neuf",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Sur la note, il y a écrit : pose la pizza sur mon comptoir. Mais c’est le comptoir de qui ?",
+    "card": "Sur cette fiche recette, « mon », c’est celui qui la tient. Leo la tient ? Alors c’est le comptoir de Leo.",
+    "note": "Ada écrit aussi des petites notes collantes. Là, « mon », c’est toujours Ada, même si quelqu’un d’autre tient la note.",
+    "build": "Maintenant, on veut un nouveau comptoir. Avec la fiche, « mon », c’est le nouveau comptoir : il reçoit son four et son panneau.",
+    "fail": "Avec la note collante, ça ne marche pas. « Mon », c’est encore Ada. Personne ne parle du nouveau comptoir.",
+    "name": "La fiche est une function (fonction), et son « mon » s’appelle this. La note collante est une arrow function : elle n’a pas de this à elle.",
+    "new": "Le mot new crée un objet vide et le donne à la function : ce sera son this. Une arrow function ne peut pas le prendre, alors tu as une erreur.",
+    "proto": "Une arrow function n’a pas non plus de prototype : le tiroir commun à tout ce qu’on a construit avec la même fiche.",
+    "good": "Ce n’est pas un défaut, c’est justement pour ça qu’on s’en sert. Une petite fonction d’aide doit souvent garder le this autour d’elle.",
+    "class": "Et pour construire plein de choses du même genre, aujourd’hui, on écrit surtout une class.",
+    "recap": "En une phrase : une arrow function emprunte le this de l’endroit où elle est écrite, alors new ne peut pas s’en servir."
+  },
+  "words": {
+    "my": "mon comptoir",
+    "mine": "mon",
+    "whose": "À qui ?",
+    "adaHas": "Ada la tient",
+    "leoHas": "Leo la tient",
+    "adas": "comptoir d’Ada",
+    "leos": "comptoir de Leo",
+    "place": "place vide",
+    "isHere": "« mon » = ici",
+    "oven": "four",
+    "sign": "panneau",
+    "newOne": "le nouveau",
+    "nobody": "personne n’en parle",
+    "own": "a son this",
+    "later": "dans une minute",
+    "still": "encore Ada",
+    "borrowed": "this vient d’ici"
+  }
+}

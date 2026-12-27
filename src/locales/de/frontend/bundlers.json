@@ -1,0 +1,49 @@
+{
+  "question": "Wer packt 300 Gläser in ein paar Kisten?",
+  "code": [
+    "Fast nichts einzustellen"
+  ],
+  "chapters": [
+    "300 kleine Gläser",
+    "Zwei Packer",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Unsere Speisekarte besteht aus 300 kleinen Teilen, jedes in einem eigenen Glas. Holen wir sie einzeln, sind das 300 Fahrten.",
+    "pack": "Also steckt ein Packer sie vor dem Öffnen in ein paar Kisten. Gläser, die keiner benutzt, bleiben zurück.",
+    "first": "Solange wir noch ausprobieren, gibt es zwei Wege. Der erste Packer packt alles ein und macht dann die Tür auf.",
+    "second": "Der zweite macht die Tür sofort auf und bringt nur die Gläser, nach denen jemand fragt.",
+    "change": "Du änderst ein Rezept? Der erste packt die ganze Kiste neu. Der zweite tauscht ein einziges Glas aus.",
+    "name": "So ein Packer heißt Bundler. Der erste ist Webpack, der zweite ist Vite.",
+    "why": "Als Webpack 2012 auf die Welt kam, konnten Browser Modules noch nicht selbst laden. Heute können sie es, und Vite nutzt das.",
+    "live": "Aber für deine echten Gäste packt auch Vite alles ein. Übers Internet wären 300 Fahrten langsam.",
+    "choose": "Welchen sollst du nehmen? Neue Projekte starten oft mit Vite, weil man wenig einstellen muss. Viele große, ältere laufen gut mit Webpack.",
+    "tools": "Diese Werkzeuge ändern sich jedes Jahr. Die Idee bleibt: kleine Gläser für uns, ein paar Kisten für die Gäste.",
+    "recap": "In einem Satz: Webpack packt und öffnet dann, Vite öffnet zuerst, und für die Gäste packen beide."
+  },
+  "words": {
+    "trips": "{n} Fahrten",
+    "parts": "300 kleine Teile",
+    "boxes": "wenige Kisten",
+    "unused": "keiner benutzt es",
+    "packs": "alles einpacken",
+    "opens": "öffnen",
+    "asked": "bringen, was gefragt ist",
+    "first": "erster Packer",
+    "second": "zweiter Packer",
+    "again": "Kiste neu packen",
+    "swap": "ein Glas tauschen",
+    "could": "lädt keine Modules",
+    "can": "lädt Modules",
+    "today": "heute",
+    "guests": "für die Gäste",
+    "build": "beim Bauen",
+    "newer": "neues Projekt",
+    "older": "großes, altes Projekt",
+    "little": "wenig einstellen",
+    "well": "läuft gut",
+    "us": "für uns",
+    "small": "kleine Gläser"
+  }
+}

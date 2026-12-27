@@ -1,0 +1,52 @@
+{
+  "question": "Qui a vraiment envoyé cette commande ?",
+  "code": [
+    "Cette commande vient-elle de notre page ?"
+  ],
+  "chapters": [
+    "Une vraie carte, une fausse commande",
+    "D’où vient-elle ?",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Mia a une carte client. Son livreur la montre avec chaque commande qui part vers notre pizzeria.",
+    "trap": "Dans une rue inconnue, Mia voit un bouton : ballon gratuit ! Mia appuie dessus.",
+    "order": "Mais derrière le bouton, il y a une commande pour notre pizzeria : 50 pizzas pour un inconnu. Et le livreur montre la carte, comme toujours.",
+    "believe": "La carte est vraie, alors on fait les pizzas. Et c’est Mia qui doit payer.",
+    "word": "Alors on imprime un mot secret sur nos propres bons de commande. Un inconnu ne peut pas le connaître.",
+    "check": "Une commande sans le mot ? On ne la prend pas, même avec une vraie carte.",
+    "name": "Cette ruse s’appelle CSRF, cross-site request forgery. Le mot secret est un CSRF token.",
+    "samesite": "Le navigateur aide aussi. La carte est un cookie, et avec SameSite, il reste à la maison quand la commande vient d’un autre site.",
+    "links": "Un simple lien peut quand même emporter la carte. Alors un lien doit juste montrer quelque chose, jamais acheter ni supprimer.",
+    "xss": "CSRF se sert de ta carte sans jamais la voir. XSS est dans notre page, et là, il pourrait même lire le mot secret.",
+    "recap": "CSRF en une phrase : une vraie carte ne suffit pas, la commande doit aussi venir de notre page."
+  },
+  "words": {
+    "card": "carte client",
+    "win": "Ballon gratuit !",
+    "order": "50 pizzas",
+    "to": "pour un inconnu",
+    "real": "la carte est vraie",
+    "pay": "Mia paie",
+    "secret": "mot secret",
+    "word": "basilic 739",
+    "none": "pas de mot",
+    "ours": "notre page",
+    "other": "autre site",
+    "browser": "navigateur de Mia",
+    "shop": "notre pizzeria",
+    "along": "la carte vient avec",
+    "home": "carte à la maison",
+    "link": "lien",
+    "show": "juste montrer",
+    "buy": "acheter, supprimer",
+    "where": "Où ?",
+    "outside": "dehors",
+    "inside": "dans notre page",
+    "reads": "Mot secret",
+    "cannot": "ne le lit pas",
+    "can": "peut le lire",
+    "form": "Commande"
+  }
+}

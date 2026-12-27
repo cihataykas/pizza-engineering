@@ -1,0 +1,7 @@
+import { labels } from '../../../engine/language'
+
+/** The words drawn in the scene. */
+export const words = labels({
+  en: { wrong: 'Something\nwent wrong', what: 'And what?', half: 'Please bring the pi', cannotRead: 'I can’t read this!', bring: 'Bring this\nto Zoe', whoZoe: 'Zoe? Who is that?', slice: 'Slice\nthe juice', cannotSlice: 'That can’t be sliced!', minus: '−3 pizzas', cannotCount: 'How would that work?', unreadable: 'can’t be read', unknown: 'unknown name', cannot: 'not with this', tooFar: 'impossible number', message: 'juice can’t be sliced', place: 'kitchen, line 12', on: 'the shop goes on', stop: 'the work stops', tooHot: 'too hot!', noError: 'no error', taste: 'Yuck!', salt: 'salt', test: 'Test', look: 'Look here first', theText: 'the text', theName: 'the name', theThing: 'the thing', theNumber: 'the number' },
+  tr: { wrong: 'Bir şeyler\nters gitti', what: 'Peki ne?', half: 'Lütfen şu pizzayı gö', cannotRead: 'Bunu okuyamıyorum!', bring: 'Bunu Zoe’ye\ngötür', whoZoe: 'Zoe mi? O kim?', slice: 'Meyve suyunu\ndilimle', cannotSlice: 'Bu dilimlenmez ki!', minus: '−3 pizza', cannotCount: 'O nasıl olacak?', unreadable: 'okunmuyor', unknown: 'bilinmeyen ad', cannot: 'bununla olmaz', tooFar: 'olmayacak sayı', message: 'meyve suyu dilimlenmez', place: 'mutfak, 12. satır', on: 'dükkân devam eder', stop: 'iş durur', tooHot: 'çok sıcak!', noError: 'hata yok', taste: 'Iyy!', salt: 'tuz', test: 'Test', look: 'Önce buraya bak', theText: 'yazıya', theName: 'ada', theThing: 'nesneye', theNumber: 'sayıya' },
+})

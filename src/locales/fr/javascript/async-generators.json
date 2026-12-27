@@ -1,0 +1,47 @@
+{
+  "question": "Et si chaque cagette met dix minutes à arriver ?",
+  "code": [
+    "Page après page, et seulement ce qu’il te faut"
+  ],
+  "chapters": [
+    "Chaque cagette prend du temps",
+    "Demander, attendre, cuisiner",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Il nous faut des tomates de la ferme. Le camion apporte une cagette par trajet, et un trajet dure 10 minutes.",
+    "all": "Si on attend les 5 cagettes avant de commencer, la cuisine ne fait rien pendant 50 minutes.",
+    "ask": "Alors le chef en demande une seule : cagette suivante ! La réponse est un bipeur, car la cagette est encore en route.",
+    "use": "Après 10 minutes, il sonne. Le chef fait de la sauce avec cette cagette, et seulement après, il demande la suivante.",
+    "enough": "Après 3 cagettes, la marmite est pleine. Le chef ne demande plus rien, et aucun camion ne roule pour rien.",
+    "name": "C’est un async generator. Tu dis next, et tu reçois une Promise pour un seul morceau.",
+    "loop": "La boucle for await fait ça pour toi : attendre un morceau, l’utiliser, demander le suivant.",
+    "pages": "C’est parfait pour un serveur qui envoie ses réponses page par page. Tu charges la page 2 seulement si tu en as besoin.",
+    "slow": "L’une après l’autre, c’est lent, s’il te les faut toutes de toute façon. Alors envoie cinq camions d’un coup : Promise.all.",
+    "family": "Au fait, async et await sont nés de la même idée : une fonction qui fait une pause jusqu’à ce que le bipeur sonne.",
+    "recap": "En une phrase : demande un morceau, attends-le, utilise-le, et seulement après, demande le suivant."
+  },
+  "words": {
+    "farm": "Ferme",
+    "trip": "1 trajet = 10 min",
+    "idle": "la cuisine ne fait rien",
+    "road": "route",
+    "kitchen": "cuisine",
+    "cooks": "sauce",
+    "next": "Cagette suivante !",
+    "full": "pleine !",
+    "enough": "pas besoin",
+    "wait": "attends",
+    "work": "utilise-le",
+    "ask": "demande encore",
+    "page": "page {n}",
+    "later": "seulement si besoin",
+    "oneByOne": "une par une",
+    "atOnce": "d’un coup",
+    "piece": "un morceau",
+    "pause": "en pause",
+    "use": "utilise",
+    "take": "demandes-en un"
+  }
+}

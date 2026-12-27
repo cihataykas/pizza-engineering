@@ -1,0 +1,55 @@
+{
+  "question": "Und wenn die Küche dir deine Fehler verschweigt?",
+  "code": [
+    "Zwei leise Fehler werden laut"
+  ],
+  "chapters": [
+    "Die Küche, die nichts sagt",
+    "Die strenge Küche",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Leo will aufschreiben, dass noch 5 Napoli da sind. Aber er schreibt Napoil.",
+    "quiet": "Keiner sagt ein Wort. Die Küche hängt einfach ein neues Schild für Napoil auf und macht weiter.",
+    "late": "Am Abend stimmen die Zahlen nicht. Und niemand weiß, wo es angefangen hat.",
+    "rule": "Also hängen wir eine Regel an die Tür: Wenn etwas nicht stimmt, läute sofort die Glocke.",
+    "bell": "Leo schreibt wieder Napoil. Diesmal läutet die Glocke: Eine Pizza mit diesem Namen gibt es nicht!",
+    "glass": "Oder der Preis hinter Glas. Auf das Glas zu malen hat ihn noch nie geändert, aber keiner hat es gesagt. Jetzt läutet die Glocke.",
+    "name": "In JavaScript ist diese Regel eine Zeile ganz oben in der Datei: use strict.",
+    "loud": "Sie macht aus leisen Fehlern laute. Und eine Funktion, die allein aufgerufen wird, bekommt nicht mehr den ganzen Laden als this.",
+    "auto": "Heute bekommst du das oft geschenkt. In Modules und Classes ist der Strict Mode immer an.",
+    "first": "In einem Script der alten Art schreibst du die Zeile selbst. Sie muss ganz vorn stehen: Hinter anderem Code wirkt sie nicht.",
+    "recap": "Strict Mode in einem Satz: lieber jetzt ein lauter Fehler als heute Abend ein leiser."
+  },
+  "words": {
+    "left": "noch 5",
+    "sign": "Laut Schild",
+    "fridge": "Im Kühlschrank",
+    "why": "Warum?",
+    "rule": "Sag es\nsofort!",
+    "unknown": "„Napoil“?\nKenn ich nicht!",
+    "known": "Auf der Liste",
+    "price": "Preis",
+    "before": "Vorher",
+    "now": "Jetzt",
+    "silence": "keiner sagt ein Wort",
+    "rings": "Glocke läutet",
+    "without": "ohne",
+    "wrongName": "Tippfehler",
+    "frozen": "fester Preis",
+    "alone": "this, allein gerufen",
+    "newSign": "neues Schild",
+    "nothing": "nichts",
+    "error": "Fehler",
+    "wholeShop": "der ganze Laden",
+    "always": "immer streng",
+    "yourself": "selbst schreiben",
+    "old": "altes Script",
+    "works": "wirkt",
+    "noUse": "wirkt nicht",
+    "loud": "jetzt, laut",
+    "quiet": "abends, leise",
+    "other": "anderer Code"
+  }
+}

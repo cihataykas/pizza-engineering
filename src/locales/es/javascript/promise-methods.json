@@ -1,0 +1,48 @@
+{
+  "question": "¿Esperar a todas o solo a la primera?",
+  "code": [
+    "Cuatro formas de esperar"
+  ],
+  "chapters": [
+    "Tres avisadores",
+    "Tres formas más de esperar",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Hay tres pizzas en el horno y un avisador para cada una. ¿Qué esperamos: todas o solo una?",
+    "all": "Tres amigos quieren comer juntos, así que las esperamos todas. Manda la pizza más lenta: 8 minutos.",
+    "burnt": "Pero si una pizza se quema, el plan se cancela en ese momento. No esperamos a las demás.",
+    "settled": "Para el cuaderno de la noche, queremos saberlo todo. Esperamos hasta que cada una termine, lista o quemada.",
+    "race": "O cuenta solo el primer avisador, bueno o malo. Con un despertador es muy útil: a los 10 minutos dejamos de esperar.",
+    "any": "¿Y si se acabó la albahaca? Preguntamos a tres vecinos. Con el primer sí nos basta, y si alguien dice que no, da igual.",
+    "name": "Un avisador es una Promise. Está pending, y luego fulfilled o rejected. Después ya no cambia nunca.",
+    "four": "Y las cuatro formas de esperar son Promise.all, allSettled, race y any.",
+    "start": "Ninguna de las cuatro prende el horno. Las pizzas ya están adentro. Solo elegimos cómo esperar.",
+    "cancel": "Y nadie detiene a las demás. Cuando la carrera termina, la pizza lenta sigue en el horno.",
+    "recap": "En una frase: all las quiere todas, allSettled escucha a todas, race toma la primera y any, la primera buena."
+  },
+  "words": {
+    "allOf": "¿Todas?",
+    "oneOf": "¿Solo una?",
+    "here": "todas listas",
+    "off": "plan cancelado",
+    "known": "ya se sabe todo",
+    "up": "¡tiempo!",
+    "yes": "sí",
+    "no": "no",
+    "basil": "hay albahaca",
+    "alarm": "despertador",
+    "neighbor": "vecino {n}",
+    "once": "ya no cambia nunca",
+    "everyone": "las quiere\ntodas",
+    "hears": "escucha\na todas",
+    "first": "toma\nla primera",
+    "good": "toma la\nprimera buena",
+    "wait": "cómo esperamos",
+    "light": "prender el horno",
+    "goes": "sigue adentro",
+    "over": "ya hay ganador",
+    "book": "Noche"
+  }
+}

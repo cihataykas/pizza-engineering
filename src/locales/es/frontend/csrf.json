@@ -1,0 +1,52 @@
+{
+  "question": "¿Quién mandó de verdad este pedido?",
+  "code": [
+    "¿Este pedido viene de nuestra página?"
+  ],
+  "chapters": [
+    "Tarjeta verdadera, pedido falso",
+    "¿De dónde viene?",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Mia tiene una tarjeta de cliente. Su repartidor la enseña con cada pedido que va a nuestra pizzería.",
+    "trap": "En una calle desconocida, Mia ve un botón: ¡gana un globo! Y lo aprieta.",
+    "order": "Pero detrás del botón hay un pedido para nuestra pizzería: 50 pizzas para un extraño. Y el repartidor enseña la tarjeta, como siempre.",
+    "believe": "La tarjeta es verdadera, así que horneamos. Y Mia tiene que pagar.",
+    "word": "Así que imprimimos una clave secreta en nuestras hojas de pedido. Un extraño no puede saberla.",
+    "check": "¿Un pedido sin la clave? No lo aceptamos, ni siquiera con una tarjeta verdadera.",
+    "name": "Este truco se llama CSRF, cross-site request forgery. La clave secreta es un CSRF token.",
+    "samesite": "El navegador también ayuda. La tarjeta es una cookie, y con SameSite se queda en casa cuando el pedido viene de otro sitio.",
+    "links": "Un enlace normal todavía puede llevar la tarjeta. Por eso un enlace solo debe mostrar algo, nunca comprar ni borrar.",
+    "xss": "CSRF usa tu tarjeta sin verla nunca. XSS está dentro de nuestra página, y ahí también podría leer la clave secreta.",
+    "recap": "CSRF en una frase: una tarjeta verdadera no basta, el pedido también tiene que venir de nuestra página."
+  },
+  "words": {
+    "card": "tarjeta",
+    "win": "¡Gana un globo!",
+    "order": "50 pizzas",
+    "to": "para un extraño",
+    "real": "tarjeta verdadera",
+    "pay": "paga Mia",
+    "secret": "clave secreta",
+    "word": "albahaca 739",
+    "none": "sin clave",
+    "ours": "nuestro sitio",
+    "other": "otro sitio",
+    "browser": "navegador de Mia",
+    "shop": "la pizzería",
+    "along": "la tarjeta va también",
+    "home": "la tarjeta se queda",
+    "link": "enlace",
+    "show": "mostrar algo",
+    "buy": "comprar, borrar",
+    "where": "¿Dónde?",
+    "outside": "fuera",
+    "inside": "en nuestra página",
+    "reads": "Clave secreta",
+    "cannot": "no puede leerla",
+    "can": "puede leerla",
+    "form": "Pedido"
+  }
+}

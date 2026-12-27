@@ -1,0 +1,49 @@
+{
+  "question": "E se um recado na parede der ordens?",
+  "code": [
+    "Texto continua sendo texto"
+  ],
+  "chapters": [
+    "Um recado na parede",
+    "Só para ler",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Os clientes podem colar recados na nossa parede. A Ada escreve: que delícia!",
+    "trick": "Mas um cliente escreve outra coisa: garçom, me traga o casaco de todos que lerem isto.",
+    "obey": "Nosso garçom faz tudo o que está escrito num papel. O Leo lê a parede e fica sem casaco. Depois, a Mia.",
+    "frame": "Então todo recado de cliente vai para trás de um vidro. Isso quer dizer: é para ler, não para fazer.",
+    "safe": "As mesmas palavras continuam na parede. Mas agora são só palavras, e os casacos ficam.",
+    "name": "Esse truque se chama XSS, cross-site scripting. O código de outra pessoa roda na sua página, no navegador dos seus clientes.",
+    "escape": "O vidro se chama escaping: sinais que parecem código viram simples letras. O React faz isso por você, se você não colocar HTML cru.",
+    "everywhere": "Não é só nos comentários. Um nome, um link, o endereço da página: tudo o que vem de fora pode trazer código.",
+    "clean": "Os clientes podem usar negrito e imagens? Então um sanitizer limpa o recado e deixa só o que é permitido.",
+    "cookie": "E deixe o mais valioso fora de alcance: nenhum script consegue ler um cookie HttpOnly.",
+    "recap": "XSS em uma frase: o que os clientes escrevem é para ler, nunca para fazer."
+  },
+  "words": {
+    "great": "Que delícia!",
+    "trick": "Garçom, me traga\no casaco de todos\nque lerem isto",
+    "obeys": "É pra já!",
+    "words": "só palavras",
+    "order": "uma ordem",
+    "read": "ler",
+    "doIt": "fazer",
+    "theirs": "código de estranho",
+    "page": "sua página",
+    "guest": "navegador do cliente",
+    "raw": "HTML cru",
+    "glass": "vidro",
+    "name": "nome",
+    "link": "link",
+    "address": "endereço",
+    "bold": "negrito",
+    "picture": "imagem",
+    "script": "script",
+    "before": "recado",
+    "after": "limpo",
+    "notReadable": "nenhum script consegue ler",
+    "written": "recado de um cliente"
+  }
+}

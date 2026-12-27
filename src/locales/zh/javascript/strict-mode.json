@@ -1,0 +1,55 @@
+{
+  "question": "要是厨房瞒着你的错误不说呢？",
+  "code": [
+    "两个悄悄的错误，现在会出声"
+  ],
+  "chapters": [
+    "什么都不说的厨房",
+    "严格的厨房",
+    "它真正的名字",
+    "披萨比喻不灵的地方"
+  ],
+  "lines": {
+    "open": "Leo 想写 Napoli 还剩 5 个，结果写成了 Napoil。",
+    "quiet": "谁也没说什么。厨房给 Napoil 挂了块新牌子，就接着干活了。",
+    "late": "到了晚上，数目对不上。是从哪儿开始错的，谁也不知道。",
+    "rule": "所以，我们在门口挂一条规则：发现不对，马上摇铃。",
+    "bell": "Leo 又写了 Napoil。这次铃响了：没有叫这个名字的披萨！",
+    "glass": "还有玻璃后面的价格。在玻璃上乱画，从来改不了它，只是没人告诉你。现在，铃会响。",
+    "name": "在 JavaScript 里，这条规则就是文件最上面的一行：use strict。",
+    "loud": "它把悄悄的错误变成报错。还有，单独调用的函数，不会再把整家店当成自己的 this。",
+    "auto": "如今常常不用写。在 module 和 class 里，总是 strict mode（严格模式）。",
+    "first": "老式的 script 里，要你自己写。它必须放在最前面：要是前面有别的代码，它就不起作用。",
+    "recap": "一句话总结 strict mode：错误现在就大声说出来，好过晚上才发现。"
+  },
+  "words": {
+    "left": "剩 5 个",
+    "sign": "牌子上",
+    "fridge": "冰箱里",
+    "why": "为什么？",
+    "rule": "马上\n说出来！",
+    "unknown": "没有“Napoil”\n这种披萨！",
+    "known": "清单上有",
+    "price": "价格",
+    "before": "以前",
+    "now": "现在",
+    "silence": "没人说话",
+    "rings": "铃响了",
+    "without": "不写它",
+    "wrongName": "名字写错",
+    "frozen": "锁住的价格",
+    "alone": "单独调用的 this",
+    "newSign": "新牌子",
+    "nothing": "没动静",
+    "error": "报错",
+    "wholeShop": "整家店",
+    "always": "一直严格",
+    "yourself": "自己写上",
+    "old": "老式 script",
+    "works": "有用",
+    "noUse": "不起作用",
+    "loud": "现在就响",
+    "quiet": "晚上才发现",
+    "other": "别的代码"
+  }
+}

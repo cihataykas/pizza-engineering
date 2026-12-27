@@ -1,0 +1,50 @@
+{
+  "question": "Por que a pizzaria está cheia de coisas velhas?",
+  "code": [
+    "Desamarre o que você amarrou"
+  ],
+  "chapters": [
+    "O faxineiro",
+    "Quem ainda está segurando?",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "O dia inteiro, um faxineiro anda pela pizzaria e leva embora o que não serve mais para ninguém.",
+    "string": "Mas como ele sabe? Fácil: se ainda tem um barbante amarrado, alguém está segurando. Então a coisa fica.",
+    "full": "Os clientes vão para casa, mas alguns barbantes continuam amarrados. A cada dia, a pizzaria fica mais cheia e mais lenta.",
+    "timer": "Tem um despertador que ninguém desligou. A cada minuto, ele toca para um cliente que foi embora faz tempo.",
+    "bell": "Tem um sino com um fio que vai até uma mesa que nem existe mais.",
+    "drawer": "E tem uma gaveta onde toda comanda entra, mas nenhuma sai.",
+    "name": "O faxineiro é o garbage collector. O que fica guardado sem ninguém precisar é um memory leak.",
+    "untie": "Então quem amarra um barbante também tem que desamarrar: pare o timer, tire o event listener, dê um limite ao cache.",
+    "find": "Como achar um leak? Abra e feche a mesma página dez vezes. Se a memória cresce toda vez, alguma coisa está ficando para trás.",
+    "snap": "Depois tire duas fotos da memória no navegador, antes e depois. Elas se chamam heap snapshots e mostram quem segura o barbante.",
+    "recap": "Memory leak em uma frase: o que você não solta, ninguém consegue limpar."
+  },
+  "words": {
+    "string": "com barbante",
+    "free": "sem barbante",
+    "stays": "fica",
+    "away": "vai embora",
+    "day": "Dia {n}",
+    "slow": "mais cheia e mais lenta",
+    "left": "já foi embora",
+    "noTable": "sem mesa",
+    "slips": "só entra, nunca sai",
+    "timer": "pare",
+    "listener": "tire",
+    "cache": "dê um limite",
+    "open": "abra",
+    "close": "feche",
+    "memory": "memória",
+    "before": "antes",
+    "after": "depois",
+    "who": "quem segura?",
+    "keep": "amarrado",
+    "let": "solto",
+    "cleaned": "vai embora",
+    "collects": "leva o que ninguém segura",
+    "leaks": "fica à toa"
+  }
+}

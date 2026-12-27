@@ -1,0 +1,7 @@
+import { labels } from '../../../engine/language'
+
+/** The words drawn in the scene. */
+export const words = labels({
+  en: { pictures: 'pictures', music: 'music', count: 'counts guests', who: 'Who is that?', you: 'Don’t you know?', list: 'May come in', cook: 'cooking', letters: 'letters', kitchen: 'our kitchen', studio: 'photo studio', post: 'our post office', stranger: 'stranger', notListed: 'not on the list', note: 'written down', page: 'page', keeper: 'the browser checks', every: 'new on every visit', first: 'first lock', second: 'second lock', glass: 'behind glass', update: 'update packages', key: 'no secret key', check: 'check on the server', edited: 'changed by the guest', trust: 'do not trust it', only: 'only those on the list', price: 'Price' },
+  tr: { pictures: 'resimler', music: 'müzik', count: 'müşteri sayar', who: 'Bu kim?', you: 'Sen tanımıyor musun?', list: 'Girebilir', cook: 'pişirme', letters: 'mektuplar', kitchen: 'bizim mutfak', studio: 'fotoğrafçı', post: 'bizim postane', stranger: 'yabancı', notListed: 'listede yok', note: 'not edildi', page: 'sayfa', keeper: 'tarayıcı bakar', every: 'her ziyarette yeni', first: 'birinci kilit', second: 'ikinci kilit', glass: 'cam arkasında', update: 'paketleri güncelle', key: 'gizli anahtar yok', check: 'server’da kontrol et', edited: 'müşteri değiştirmiş', trust: 'ona güvenme', only: 'yalnızca listedekiler', price: 'Fiyat' },
+})

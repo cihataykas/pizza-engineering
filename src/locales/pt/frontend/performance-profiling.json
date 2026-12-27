@@ -1,0 +1,50 @@
+{
+  "question": "Para onde vão os 20 minutos?",
+  "code": [
+    "Quanto tempo levou?"
+  ],
+  "chapters": [
+    "Adivinhar",
+    "Medir",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "Os clientes reclamam: uma pizza leva 20 minutos. O que a gente faz?",
+    "guess": "Vamos comprar um forno mais rápido, diz o dono. Custa uma fortuna e economiza 2 minutos. Quase ninguém ia notar.",
+    "measure": "Então a gente segue uma pizza com um cronômetro e desenha uma barra para cada passo.",
+    "longest": "Olhe: o forno só precisa de 4 minutos. A barra mais longa é buscar o queijo, lá no porão: 12 minutos.",
+    "fix": "Então o queijo vem para perto do balcão. Os 12 minutos viram 1, e a pizza fica pronta em 9.",
+    "name": "Isso se chama profiling. No seu navegador, a aba Performance desenha barras assim para qualquer página.",
+    "vitals": "Três números dizem como é usar uma página. LCP: quando eu vejo o principal? INP: em quanto tempo ela responde? CLS: as coisas pulam de lugar?",
+    "usual": "Muitas vezes, a barra mais longa é uma destas: JavaScript demais, imagens enormes ou uma lista que é desenhada toda hora.",
+    "phone": "O seu computador é uma cozinha rápida. Seus clientes podem ter um celular velho e uma internet lenta, então meça lá também.",
+    "budget": "Um app grande vai ficando lento aos pouquinhos. Então ponha um limite e deixe um robô conferir a cada mudança.",
+    "recap": "Em uma frase: meça primeiro, encurte a barra mais longa e meça de novo."
+  },
+  "words": {
+    "hungry": "Cadê minha pizza?",
+    "faster": "Forno novo!",
+    "now": "agora",
+    "newOven": "forno novo",
+    "slip": "pedido",
+    "dough": "massa",
+    "cheese": "queijo",
+    "oven": "forno",
+    "serve": "servir",
+    "cellar": "porão",
+    "main": "vejo o principal",
+    "answer": "responde",
+    "jump": "nada pula",
+    "script": "JavaScript demais",
+    "pictures": "imagens enormes",
+    "list": "lista redesenhada",
+    "yours": "seu computador",
+    "theirs": "um celular velho",
+    "limit": "limite",
+    "change": "cada mudança",
+    "measure": "meça",
+    "shorten": "encurte",
+    "again": "meça de novo"
+  }
+}

@@ -12,11 +12,11 @@
 
 </div>
 
-Software engineering, data and AI concepts, explained in a pizza shop. Pick a topic from Algorithms, Data Structures, Math, Software Engineering, Internet, Frontend, React, Mobile, Swift, iOS, Android, Backend, Node.js, .NET, DevOps, Data Science & ML or AI Engineering, press play, and watch a short episode that a 12-year-old can follow.
+Software engineering, data and AI concepts, explained in a pizza shop. Pick a topic from Algorithms, Data Structures, Math, Software Engineering, Internet, JavaScript, Frontend, React, Mobile, Swift, iOS, Android, Backend, Node.js, .NET, DevOps, Data Science & ML or AI Engineering, press play, and watch a short episode that a 12-year-old can follow.
 
 There are no videos here. Every drawing and every movement is code. Every episode can be watched in ten languages: English, Chinese, Hindi, Spanish, Arabic, French, Portuguese, German, Japanese and Turkish. The voice is English in all of them, and can be turned off.
 
-**Türkçe:** Yazılım mühendisliği, veri ve yapay zekâ kavramlarını bir pizzacı üzerinden anlatan kısa bölümler. Algorithms, Data Structures, Math, Software Engineering, Internet, Frontend, React, Mobile, Swift, iOS, Android, Backend, Node.js, .NET, DevOps, Data Science & ML veya AI Engineering kategorisinden bir konu seç, oynat ve izle. Bütün çizimler ve animasyonlar koddur. Bölümler Türkçe ve İngilizce dahil on dilde izlenebilir. Seslendirme her dilde İngilizcedir ve kapatılabilir.
+**Türkçe:** Yazılım mühendisliği, veri ve yapay zekâ kavramlarını bir pizzacı üzerinden anlatan kısa bölümler. Algorithms, Data Structures, Math, Software Engineering, Internet, JavaScript, Frontend, React, Mobile, Swift, iOS, Android, Backend, Node.js, .NET, DevOps, Data Science & ML veya AI Engineering kategorisinden bir konu seç, oynat ve izle. Bütün çizimler ve animasyonlar koddur. Bölümler Türkçe ve İngilizce dahil on dilde izlenebilir. Seslendirme her dilde İngilizcedir ve kapatılabilir.
 
 ## Episodes
 
@@ -74,21 +74,26 @@ There are no videos here. Every drawing and every movement is code. Every episod
 | Neural network | Prompt injection |
 | Data drift | Fine-tuning |
 
-| Frontend | React | Mobile |
-| --- | --- | --- |
-| Component | JSX | Native vs cross-platform |
-| Props | Render & commit | App lifecycle |
-| State | Virtual DOM | Navigation stack |
-| Event | Keys | View recycling |
-| Rendering | Hooks | Offline first |
-| Form validation | useEffect | Push notification |
-| Routing | Lifting state up | Permissions |
-| Responsive design | Context | App release |
-| Accessibility | Memoization |  |
-| Async data | Server Components |  |
-| Lazy loading |  |  |
-| Infinite loading |  |  |
-| Virtual scrolling |  |  |
+| JavaScript | Frontend | React | Mobile |
+| --- | --- | --- | --- |
+| Arrow functions & this | Component | JSX | Native vs cross-platform |
+| Strict mode | Props | Render & commit | App lifecycle |
+| Error types | State | Virtual DOM | Navigation stack |
+| Promise methods | Event | Keys | View recycling |
+| Generators | Rendering | Hooks | Offline first |
+| Async generators | Form validation | useEffect | Push notification |
+| Memory leaks | Routing | Lifting state up | Permissions |
+|  | Responsive design | Context | App release |
+|  | Accessibility | Memoization |  |
+|  | Async data | Server Components |  |
+|  | Lazy loading |  |  |
+|  | Infinite loading |  |  |
+|  | Virtual scrolling |  |  |
+|  | Performance profiling |  |  |
+|  | Vite & Webpack |  |  |
+|  | XSS |  |  |
+|  | CSRF |  |  |
+|  | Content Security Policy |  |  |
 
 | Swift | iOS | Android |
 | --- | --- | --- |

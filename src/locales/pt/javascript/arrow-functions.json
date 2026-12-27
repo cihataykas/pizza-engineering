@@ -1,0 +1,44 @@
+{
+  "question": "De quem é o “meu balcão”?",
+  "code": [
+    "Quem é this?"
+  ],
+  "chapters": [
+    "Balcão de quem?",
+    "Montar algo novo",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "O bilhete diz: ponha a pizza no meu balcão. Mas de quem é esse balcão?",
+    "card": "Neste cartão de receita, “meu” é de quem está com ele na mão. Está com o Leo? Então é o balcão do Leo.",
+    "note": "A Ada também escreve bilhetinhos adesivos. Neles, “meu” é sempre da Ada, não importa quem segura.",
+    "build": "Agora a gente quer um balcão novo. Com o cartão, “meu” é o balcão novo, e ele ganha um forno e uma placa.",
+    "fail": "Com o bilhete, não dá certo. “Meu” continua sendo da Ada. Ninguém está falando do balcão novo.",
+    "name": "O cartão é uma function, ou seja, uma função, e o “meu” dele se chama this. O bilhete é uma arrow function: não tem um this próprio.",
+    "new": "A palavra new cria um objeto vazio e entrega para a função como this. A arrow function não consegue receber, então dá erro.",
+    "proto": "A arrow function também não tem prototype: a gaveta comum de tudo o que foi montado com o mesmo cartão.",
+    "good": "Isso não é defeito, é o motivo para usar arrow functions. Uma função pequena, que só ajuda, costuma precisar do this em volta dela.",
+    "class": "E para criar muitas coisas do mesmo tipo, hoje a gente quase sempre escreve uma class.",
+    "recap": "Em uma frase: a arrow function pega emprestado o this do lugar onde foi escrita, por isso o new não consegue usá-la."
+  },
+  "words": {
+    "my": "meu balcão",
+    "mine": "meu",
+    "whose": "De quem?",
+    "adaHas": "com a Ada",
+    "leoHas": "com o Leo",
+    "adas": "balcão da Ada",
+    "leos": "balcão do Leo",
+    "place": "lugar vazio",
+    "isHere": "“meu” = aqui",
+    "oven": "forno",
+    "sign": "placa",
+    "newOne": "balcão novo",
+    "nobody": "ninguém fala dele",
+    "own": "this próprio",
+    "later": "daqui a pouco",
+    "still": "ainda a Ada",
+    "borrowed": "this vem daqui"
+  }
+}

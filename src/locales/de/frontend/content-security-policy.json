@@ -1,0 +1,53 @@
+{
+  "question": "Wer darf in unserer Küche arbeiten?",
+  "code": [
+    "Die Liste an der Tür"
+  ],
+  "chapters": [
+    "Jeder kann einfach rein",
+    "Eine Liste an der Tür",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Wir haben Hilfe von außen: Jemand bringt Bilder, jemand macht Musik, jemand zählt die Gäste.",
+    "stranger": "Eines Tages kommt jemand Fremdes mit Schürze in die Küche. Keiner fragt nach. Alle denken, irgendwer wird die Person schon kennen.",
+    "list": "Also hängen wir eine Liste an die Tür: wer hier kochen darf, woher Bilder kommen dürfen und wohin Briefe gehen dürfen.",
+    "stop": "Die fremde Person steht nicht auf der Liste. Der Türsteher lässt sie nicht rein und schreibt es für uns auf.",
+    "name": "Diese Liste ist eine Content Security Policy, CSP. Unser Server schickt sie mit der Seite mit, und der Browser ist der Türsteher.",
+    "nonce": "Unsere eigenen Scripts tragen eine Nonce: eine Nummer, die bei jedem Besuch neu ist. Ohne die richtige Nummer kocht hier keiner.",
+    "second": "Die CSP ist das zweite Schloss, nicht das erste. Text von Gästen muss trotzdem hinter Glas bleiben.",
+    "habits": "Noch drei Gewohnheiten: Halte deine Packages aktuell, schreib keinen geheimen Schlüssel in die Seite, und prüf alles noch mal auf dem Server.",
+    "browser": "Denn die Seite ist in den Händen der Gäste. Sie können sie öffnen, lesen und verändern.",
+    "recap": "CSP in einem Satz: Nur wer auf der Liste steht, darf auf unserer Seite arbeiten."
+  },
+  "words": {
+    "pictures": "Bilder",
+    "music": "Musik",
+    "count": "zählt Gäste",
+    "who": "Wer ist das?",
+    "you": "Weißt du das nicht?",
+    "list": "Darf rein",
+    "cook": "kochen",
+    "letters": "Briefe",
+    "kitchen": "unsere Küche",
+    "studio": "Fotostudio",
+    "post": "unsere Post",
+    "stranger": "Unbekannt",
+    "notListed": "steht nicht drauf",
+    "note": "aufgeschrieben",
+    "page": "Seite",
+    "keeper": "der Browser prüft",
+    "every": "bei jedem Besuch neu",
+    "first": "1. Schloss",
+    "second": "2. Schloss",
+    "glass": "hinter Glas",
+    "update": "Packages updaten",
+    "key": "kein Schlüssel",
+    "check": "auf dem Server prüfen",
+    "edited": "vom Gast geändert",
+    "trust": "trau dem nicht",
+    "only": "nur wer draufsteht",
+    "price": "Preis"
+  }
+}

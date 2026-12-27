@@ -1,0 +1,50 @@
+{
+  "question": "Où passent les 20 minutes ?",
+  "code": [
+    "Combien de temps ça a pris ?"
+  ],
+  "chapters": [
+    "Deviner",
+    "Mesurer",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Les clients se plaignent : une pizza prend 20 minutes. Qu’est-ce qu’on fait ?",
+    "guess": "Achetons un four plus rapide, dit le patron. Ça coûte une fortune et fait gagner 2 minutes. Presque personne ne le verrait.",
+    "measure": "Alors on suit une pizza, chronomètre en main, et on dessine une barre pour chaque étape.",
+    "longest": "Regarde : le four ne prend que 4 minutes. La plus longue barre, c’est le chemin jusqu’au fromage, en bas à la cave : 12 minutes.",
+    "fix": "Alors on met le fromage à côté du comptoir. De 12 minutes, on passe à 1, et la pizza est prête en 9.",
+    "name": "Ça s’appelle le profiling. Dans ton navigateur, l’onglet Performance dessine ces barres pour chaque page.",
+    "vitals": "Trois nombres disent si une page est agréable. LCP : quand est-ce que je vois l’essentiel ? INP : est-ce qu’elle répond vite ? CLS : est-ce qu’elle bouge partout ?",
+    "usual": "Souvent, la plus longue barre, c’est trop de JavaScript, des images énormes, ou une liste redessinée sans arrêt.",
+    "phone": "Ton ordinateur est une cuisine rapide. Tes clients ont peut-être un vieux téléphone et une connexion lente, alors mesure aussi là.",
+    "budget": "Une grosse appli ralentit petit à petit. Alors fixe une limite, et laisse un robot la vérifier à chaque changement.",
+    "recap": "En une phrase : mesure d’abord, réduis la plus longue barre, puis mesure encore."
+  },
+  "words": {
+    "hungry": "Et ma pizza ?",
+    "faster": "Four neuf !",
+    "now": "actuel",
+    "newOven": "four neuf",
+    "slip": "commande",
+    "dough": "pâte",
+    "cheese": "fromage",
+    "oven": "four",
+    "serve": "service",
+    "cellar": "cave",
+    "main": "je vois l’essentiel",
+    "answer": "elle répond",
+    "jump": "elle ne bouge pas",
+    "script": "trop de JavaScript",
+    "pictures": "images énormes",
+    "list": "liste redessinée",
+    "yours": "ton ordinateur",
+    "theirs": "un vieux téléphone",
+    "limit": "limite",
+    "change": "chaque modif",
+    "measure": "mesure",
+    "shorten": "réduis",
+    "again": "mesure encore"
+  }
+}

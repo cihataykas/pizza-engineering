@@ -1,0 +1,48 @@
+{
+  "question": "Attendre tous les bipeurs, ou juste le premier ?",
+  "code": [
+    "Quatre façons d’attendre"
+  ],
+  "chapters": [
+    "Trois bipeurs",
+    "Trois autres façons d’attendre",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Trois pizzas sont au four, avec un bipeur pour chacune. Qu’est-ce qu’on attend : toutes, ou une seule ?",
+    "all": "Trois amis veulent manger ensemble, alors on attend toutes les pizzas. La plus lente décide : 8 minutes.",
+    "burnt": "Mais si une pizza brûle, le plan tombe à l’eau tout de suite. On n’attend pas les autres.",
+    "settled": "Pour le cahier du soir, on veut tout savoir. On attend que chacune soit finie, réussie ou brûlée.",
+    "race": "Ou bien seul le premier bipeur compte, bon ou mauvais. C’est pratique avec un réveil : après 10 minutes, on arrête d’attendre.",
+    "any": "Et s’il n’y a plus de basilic ? On demande à trois voisins. Le premier oui suffit, un non ne compte pas.",
+    "name": "Un bipeur est une Promise. Elle est pending, puis fulfilled ou rejected. Après ça, elle ne change plus jamais.",
+    "four": "Et les quatre façons d’attendre s’appellent Promise.all, allSettled, race et any.",
+    "start": "Aucune des quatre n’allume le four. Les pizzas cuisent déjà. On choisit seulement comment on attend.",
+    "cancel": "Et personne n’arrête les autres. La course est finie, mais la pizza lente continue de cuire.",
+    "recap": "En une phrase : all les veut toutes, allSettled les écoute toutes, race prend la première, any prend la première réussie."
+  },
+  "words": {
+    "allOf": "Toutes ?",
+    "oneOf": "Une seule ?",
+    "here": "toutes prêtes",
+    "off": "plan à l’eau",
+    "known": "on sait tout",
+    "up": "temps écoulé",
+    "yes": "oui",
+    "no": "non",
+    "basil": "on a du basilic",
+    "alarm": "réveil",
+    "neighbor": "voisin {n}",
+    "once": "ne change plus jamais",
+    "everyone": "les veut\ntoutes",
+    "hears": "les écoute\ntoutes",
+    "first": "prend la\npremière",
+    "good": "prend la\n1re réussie",
+    "wait": "comment attendre",
+    "light": "allumer le four",
+    "goes": "cuit encore",
+    "over": "course finie",
+    "book": "Soir"
+  }
+}

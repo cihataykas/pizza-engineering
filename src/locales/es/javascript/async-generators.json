@@ -1,0 +1,47 @@
+{
+  "question": "¿Y si cada caja tarda diez minutos?",
+  "code": [
+    "Página por página, solo las que necesitas"
+  ],
+  "chapters": [
+    "Cada caja toma su tiempo",
+    "Pide, espera, cocina",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Necesitamos tomates de la granja. El camión trae una caja por viaje, y cada viaje tarda 10 minutos.",
+    "all": "Si esperamos las 5 cajas antes de empezar, la cocina se queda parada 50 minutos.",
+    "ask": "Así que el chef pide solo una: la siguiente caja, por favor. Recibe un avisador, porque la caja todavía viene en camino.",
+    "use": "A los 10 minutos, suena. El chef hace salsa con esa caja, y solo entonces pide la siguiente.",
+    "enough": "Con 3 cajas, la olla está llena. El chef deja de pedir, y ningún camión viaja para nada.",
+    "name": "Esto es un async generator. Dices next y recibes una Promise para una sola parte.",
+    "loop": "El bucle for await lo hace por ti: espera una parte, trabaja con ella y pide la siguiente.",
+    "pages": "Va muy bien con un servidor que manda sus respuestas página por página. Cargas la página 2 solo si te hace falta.",
+    "slow": "Traerlas una por una es lento si de todos modos las necesitas todas. En ese caso, manda cinco camiones a la vez: Promise.all.",
+    "family": "Por cierto, async y await nacieron de la misma idea: una función que hace una pausa hasta que suena el avisador.",
+    "recap": "En una frase: pide una parte, espérala, úsala, y solo entonces pide otra."
+  },
+  "words": {
+    "farm": "Granja",
+    "trip": "1 viaje = 10 min",
+    "idle": "la cocina está parada",
+    "road": "camino",
+    "kitchen": "cocina",
+    "cooks": "cuece",
+    "next": "¡La siguiente, por favor!",
+    "full": "¡llena!",
+    "enough": "ya basta",
+    "wait": "espera",
+    "work": "trabaja",
+    "ask": "pide otra",
+    "page": "página {n}",
+    "later": "solo si hace falta",
+    "oneByOne": "una por una",
+    "atOnce": "todas a la vez",
+    "piece": "una parte",
+    "pause": "hace pausa",
+    "use": "úsala",
+    "take": "pide una"
+  }
+}

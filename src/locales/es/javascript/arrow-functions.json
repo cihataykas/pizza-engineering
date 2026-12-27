@@ -1,0 +1,44 @@
+{
+  "question": "¿De quién es “mi mostrador”?",
+  "code": [
+    "¿Quién es this?"
+  ],
+  "chapters": [
+    "¿De quién es?",
+    "Armar algo nuevo",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "La nota dice: pon la pizza en mi mostrador. Pero ¿de quién es ese mostrador?",
+    "card": "En esta ficha de receta, “mi” es de quien la tiene en la mano. ¿La tiene Leo? Entonces es el mostrador de Leo.",
+    "note": "Ada también escribe notitas adhesivas. En ellas, “mi” siempre es de Ada, las tenga quien las tenga.",
+    "build": "Ahora queremos un mostrador nuevo. Con la ficha, “mi” es el mostrador nuevo, y recibe su horno y su letrero.",
+    "fail": "Con la nota adhesiva no funciona. “Mi” sigue siendo de Ada. Nadie habla del mostrador nuevo.",
+    "name": "La ficha es una function, o sea, una función, y su “mi” se llama this. La nota adhesiva es una arrow function: no tiene un this propio.",
+    "new": "La palabra new crea un objeto vacío y se lo da a la función como this. Una arrow function no puede recibirlo, así que sale un error.",
+    "proto": "Una arrow function tampoco tiene prototype: el cajón común de todo lo que se armó con la misma ficha.",
+    "good": "Eso no es un fallo, es la razón para usarlas. Una función pequeña que solo ayuda suele necesitar el this que hay a su alrededor.",
+    "class": "Y para crear muchas cosas del mismo tipo, hoy casi siempre escribimos una class.",
+    "recap": "En una frase: una arrow function toma prestado el this del lugar donde se escribió, y por eso new no puede usarla."
+  },
+  "words": {
+    "my": "mi mostrador",
+    "mine": "mi",
+    "whose": "¿Cuál?",
+    "adaHas": "La tiene Ada",
+    "leoHas": "La tiene Leo",
+    "adas": "mostrador de Ada",
+    "leos": "mostrador de Leo",
+    "place": "lugar vacío",
+    "isHere": "“mi” = aquí",
+    "oven": "horno",
+    "sign": "letrero",
+    "newOne": "el nuevo",
+    "nobody": "nadie habla de él",
+    "own": "this propio",
+    "later": "en un minuto",
+    "still": "todavía Ada",
+    "borrowed": "this viene de aquí"
+  }
+}

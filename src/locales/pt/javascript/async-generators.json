@@ -1,0 +1,47 @@
+{
+  "question": "E se cada caixa demorar dez minutos?",
+  "code": [
+    "Página por página, só o necessário"
+  ],
+  "chapters": [
+    "Cada caixa leva tempo",
+    "Peça, espere, cozinhe",
+    "O nome de verdade",
+    "Até onde a pizza ajuda"
+  ],
+  "lines": {
+    "open": "A gente precisa de tomates da fazenda. O caminhão traz uma caixa por viagem, e cada viagem leva 10 minutos.",
+    "all": "Se a gente esperar as 5 caixas para começar, a cozinha fica parada por 50 minutos.",
+    "ask": "Então o chef pede só uma: a próxima caixa, por favor. A resposta é um bipe, porque a caixa ainda está na estrada.",
+    "use": "Depois de 10 minutos, ele toca. O chef faz molho com essa caixa e só então pede a próxima.",
+    "enough": "Depois de 3 caixas, a panela está cheia. O chef para de pedir, e nenhum caminhão viaja à toa.",
+    "name": "Isso é um async generator. Você diz next e recebe uma Promise para um pedaço só.",
+    "loop": "O loop for await faz isso por você: espera um pedaço, trabalha com ele e pede o próximo.",
+    "pages": "Isso combina com um servidor que manda as respostas página por página. Você só carrega a página 2 se precisar.",
+    "slow": "Buscar uma por uma é lento, se você precisa de todas mesmo. Aí mande cinco caminhões de uma vez: Promise.all.",
+    "family": "Aliás, async e await nasceram da mesma ideia: uma função que faz uma pausa até o bipe tocar.",
+    "recap": "Em uma frase: peça um pedaço, espere, use, e só então peça mais."
+  },
+  "words": {
+    "farm": "Fazenda",
+    "trip": "1 viagem = 10 min",
+    "idle": "a cozinha fica parada",
+    "road": "viagem",
+    "kitchen": "cozinha",
+    "cooks": "molho",
+    "next": "A próxima, por favor!",
+    "full": "cheia!",
+    "enough": "já chega",
+    "wait": "espere",
+    "work": "trabalhe",
+    "ask": "peça mais",
+    "page": "página {n}",
+    "later": "só se precisar",
+    "oneByOne": "uma por uma",
+    "atOnce": "todas juntas",
+    "piece": "um pedaço",
+    "pause": "faz pausa",
+    "use": "use",
+    "take": "peça um"
+  }
+}

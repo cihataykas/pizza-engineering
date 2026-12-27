@@ -101,17 +101,22 @@ import { taskAsyncAwait } from './dotnet/task-async-await'
 import { valueReferenceTypes } from './dotnet/value-reference-types'
 import { accessibility } from './frontend/accessibility'
 import { asyncData } from './frontend/async-data'
+import { bundlers } from './frontend/bundlers'
 import { component } from './frontend/component'
+import { contentSecurityPolicy } from './frontend/content-security-policy'
+import { csrf } from './frontend/csrf'
 import { event } from './frontend/event'
 import { formValidation } from './frontend/form-validation'
 import { infiniteLoading } from './frontend/infinite-loading'
 import { lazyLoading } from './frontend/lazy-loading'
+import { performanceProfiling } from './frontend/performance-profiling'
 import { props } from './frontend/props'
 import { rendering } from './frontend/rendering'
 import { responsiveDesign } from './frontend/responsive-design'
 import { routing } from './frontend/routing'
 import { state } from './frontend/state'
 import { virtualScrolling } from './frontend/virtual-scrolling'
+import { xss } from './frontend/xss'
 import { cookiesSessions } from './internet/cookies-sessions'
 import { http } from './internet/http'
 import { http2Http3 } from './internet/http2-http3'
@@ -137,6 +142,13 @@ import { stateBinding } from './ios/state-binding'
 import { swiftData } from './ios/swiftdata'
 import { swiftui } from './ios/swiftui'
 import { viewController } from './ios/view-controller'
+import { arrowFunctions } from './javascript/arrow-functions'
+import { asyncGenerators } from './javascript/async-generators'
+import { errorTypes } from './javascript/error-types'
+import { generators } from './javascript/generators'
+import { memoryLeaks } from './javascript/memory-leaks'
+import { promiseMethods } from './javascript/promise-methods'
+import { strictMode } from './javascript/strict-mode'
 import { areaScaling } from './math/area-scaling'
 import { bayes } from './math/bayes'
 import { bezierCurves } from './math/bezier-curves'
@@ -336,6 +348,19 @@ export const catalog: Category[] = [
     ],
   },
   {
+    slug: 'javascript',
+    title: 'JavaScript',
+    concepts: [
+      { slug: 'arrow-functions', title: 'Arrow functions & this', question: { en: 'Whose counter is “my counter”?', tr: '“Benim tezgâhım” kimin tezgâhı?' }, episode: arrowFunctions },
+      { slug: 'strict-mode', title: 'Strict mode', question: { en: 'What if the kitchen hides your mistakes?', tr: 'Mutfak hatanı senden saklarsa?' }, episode: strictMode },
+      { slug: 'error-types', title: 'Error types', question: { en: 'What exactly went wrong?', tr: 'Tam olarak ne ters gitti?' }, episode: errorTypes },
+      { slug: 'promise-methods', title: 'Promise methods', question: { en: 'Wait for all of them, or only for the first?', tr: 'Hepsini mi bekleyelim, ilkini mi?' }, episode: promiseMethods },
+      { slug: 'generators', title: 'Generators', question: { en: 'Must we write all the numbers in the morning?', tr: 'Bütün numaraları sabahtan mı yazalım?' }, episode: generators },
+      { slug: 'async-generators', title: 'Async generators', question: { en: 'What if every crate takes ten minutes?', tr: 'Her kasa on dakika sürüyorsa?' }, episode: asyncGenerators },
+      { slug: 'memory-leaks', title: 'Memory leaks', question: { en: 'Why is the shop full of old things?', tr: 'Dükkân neden eski eşyayla dolu?' }, episode: memoryLeaks },
+    ],
+  },
+  {
     slug: 'frontend',
     title: 'Frontend',
     concepts: [
@@ -352,6 +377,11 @@ export const catalog: Category[] = [
       { slug: 'lazy-loading', title: 'Lazy loading', question: { en: 'Must we bring every menu before we open?', tr: 'Açılmadan önce bütün menüleri taşımalı mıyız?' }, episode: lazyLoading },
       { slug: 'infinite-loading', title: 'Infinite loading', question: { en: 'When do we bring the next ten pizzas?', tr: 'Sonraki on pizzayı ne zaman getirelim?' }, episode: infiniteLoading },
       { slug: 'virtual-scrolling', title: 'Virtual scrolling', question: { en: 'Must we hang all 10,000 cards?', tr: '10.000 kartın hepsini asmak zorunda mıyız?' }, episode: virtualScrolling },
+      { slug: 'performance-profiling', title: 'Performance profiling', question: { en: 'Where do the 20 minutes go?', tr: '20 dakika nereye gidiyor?' }, episode: performanceProfiling },
+      { slug: 'bundlers', title: 'Vite & Webpack', question: { en: 'Who packs 300 jars into a few boxes?', tr: '300 kavanozu birkaç kutuya kim koyar?' }, episode: bundlers },
+      { slug: 'xss', title: 'XSS', question: { en: 'What if a note on the wall gives orders?', tr: 'Duvardaki not emir verirse?' }, episode: xss },
+      { slug: 'csrf', title: 'CSRF', question: { en: 'Who really sent this order?', tr: 'Bu siparişi gerçekte kim verdi?' }, episode: csrf },
+      { slug: 'content-security-policy', title: 'Content Security Policy', question: { en: 'Who may work in our kitchen?', tr: 'Mutfağımızda kim çalışabilir?' }, episode: contentSecurityPolicy },
     ],
   },
   {

@@ -1,0 +1,49 @@
+{
+  "question": "Et si une note au mur donnait des ordres ?",
+  "code": [
+    "Un texte reste un texte"
+  ],
+  "chapters": [
+    "Une note au mur",
+    "Juste pour lire",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Les clients peuvent accrocher des notes à notre mur. Super pizza, écrit Ada.",
+    "trick": "Mais un client écrit autre chose : serveuse, apporte-moi le manteau de tous ceux qui lisent ça.",
+    "obey": "Notre serveuse fait ce qui est écrit sur un ticket. Leo lit le mur, et son manteau disparaît. Puis celui de Mia.",
+    "frame": "Alors chaque note d’un client passe sous verre. Ça veut dire : c’est à lire, pas à faire.",
+    "safe": "Les mêmes mots sont toujours au mur. Mais maintenant, ce sont juste des mots, et les manteaux restent là.",
+    "name": "Cette ruse s’appelle XSS, cross-site scripting. Le code de quelqu’un d’autre tourne dans ta page, dans le navigateur de tes clients.",
+    "escape": "Le verre s’appelle escaping : les signes qui ressemblent à du code deviennent de simples lettres. React le fait pour toi, tant que tu n’ajoutes pas de HTML brut.",
+    "everywhere": "Il n’y a pas que les commentaires. Un nom, un lien, l’adresse de la page : tout ce qui vient de dehors peut cacher du code.",
+    "clean": "Les clients veulent du texte en gras et des images ? Alors un sanitizer nettoie la note et ne garde que ce qui est permis.",
+    "cookie": "Et garde le plus précieux hors de portée : aucun script ne peut lire un cookie HttpOnly.",
+    "recap": "XSS en une phrase : ce qu’écrit un client, on le lit, mais on ne le fait jamais."
+  },
+  "words": {
+    "great": "Super pizza !",
+    "trick": "Serveuse, apporte-moi\nle manteau de tous\nceux qui lisent ça",
+    "obeys": "D’accord !",
+    "words": "juste des mots",
+    "order": "un ordre",
+    "read": "à lire",
+    "doIt": "à faire",
+    "theirs": "code d’un inconnu",
+    "page": "ta page",
+    "guest": "navigateur des clients",
+    "raw": "HTML brut",
+    "glass": "verre",
+    "name": "un nom",
+    "link": "un lien",
+    "address": "l’adresse",
+    "bold": "gras",
+    "picture": "image",
+    "script": "script",
+    "before": "note",
+    "after": "nettoyée",
+    "notReadable": "aucun script ne le lit",
+    "written": "écrit par un client"
+  }
+}

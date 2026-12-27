@@ -1,0 +1,55 @@
+{
+  "question": "Et si la cuisine te cachait tes erreurs ?",
+  "code": [
+    "Deux erreurs muettes se font entendre"
+  ],
+  "chapters": [
+    "La cuisine qui ne dit rien",
+    "La cuisine stricte",
+    "Son vrai nom",
+    "Là où la pizza ne suffit plus"
+  ],
+  "lines": {
+    "open": "Leo veut écrire qu’il reste 5 Napoli. Mais il écrit Napoil.",
+    "quiet": "Personne ne dit rien. La cuisine accroche juste un nouveau panneau pour Napoil, et continue.",
+    "late": "Le soir, les nombres sont faux. Et personne ne sait où ça a commencé.",
+    "rule": "Alors on accroche une règle à la porte : si quelque chose ne va pas, sonne la cloche aussitôt.",
+    "bell": "Leo écrit encore Napoil. Cette fois, la cloche sonne : aucune pizza ne s’appelle comme ça !",
+    "glass": "Ou le prix derrière la vitre. Peindre sur la vitre ne l’a jamais changé, mais personne ne le disait. Maintenant, la cloche sonne.",
+    "name": "En JavaScript, cette règle est une ligne tout en haut du fichier : use strict.",
+    "loud": "Elle transforme les fautes muettes en erreurs. Et une fonction appelée toute seule ne reçoit plus la pizzeria entière comme this.",
+    "auto": "Aujourd’hui, tu l’as souvent sans rien faire. Dans les modules et les classes, le strict mode est toujours actif.",
+    "first": "Dans un script à l’ancienne, tu l’écris toi-même. La ligne doit être la première : après un autre code, elle ne sert à rien.",
+    "recap": "Strict mode en une phrase : mieux vaut une erreur bruyante maintenant qu’une erreur muette ce soir."
+  },
+  "words": {
+    "left": "reste 5",
+    "sign": "Affiché",
+    "fridge": "Au frigo",
+    "why": "Hein ?",
+    "rule": "Dis-le\naussitôt !",
+    "unknown": "« Napoil » ?\nConnais pas !",
+    "known": "Sur la liste",
+    "price": "Prix",
+    "before": "Avant",
+    "now": "Après",
+    "silence": "personne ne dit rien",
+    "rings": "la cloche sonne",
+    "without": "sans",
+    "wrongName": "mauvais nom",
+    "frozen": "prix verrouillé",
+    "alone": "this, fonction seule",
+    "newSign": "panneau neuf",
+    "nothing": "rien",
+    "error": "erreur",
+    "wholeShop": "pizzeria entière",
+    "always": "toujours strict",
+    "yourself": "à écrire toi-même",
+    "old": "vieux script",
+    "works": "ça marche",
+    "noUse": "ne sert à rien",
+    "loud": "vite et fort",
+    "quiet": "tard et muet",
+    "other": "autre code"
+  }
+}

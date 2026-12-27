@@ -1,0 +1,50 @@
+{
+  "question": "Wo bleiben die 20 Minuten?",
+  "code": [
+    "Wie lange hat es gedauert?"
+  ],
+  "chapters": [
+    "Raten",
+    "Messen",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Die Gäste beschweren sich: Eine Pizza dauert 20 Minuten. Was sollen wir tun?",
+    "guess": "Kaufen wir einen schnelleren Ofen, sagt die Chefin. Der kostet ein Vermögen und spart 2 Minuten. Das würde kaum jemand merken.",
+    "measure": "Also begleiten wir eine Pizza mit der Stoppuhr und malen für jeden Schritt einen Balken.",
+    "longest": "Schau: Der Ofen braucht nur 4 Minuten. Der längste Balken ist der Weg zum Käse, unten im Keller: 12 Minuten.",
+    "fix": "Also kommt der Käse direkt neben die Theke. Aus 12 Minuten wird 1, und die Pizza ist nach 9 fertig.",
+    "name": "Das heißt Profiling. In deinem Browser malt der Performance-Tab solche Balken für jede Seite.",
+    "vitals": "Drei Zahlen sagen, wie sich eine Seite anfühlt. LCP: Wann sehe ich das Wichtigste? INP: Wie schnell reagiert sie? CLS: Springt sie herum?",
+    "usual": "Oft ist der längste Balken einer von diesen: zu viel JavaScript, riesige Bilder oder eine Liste, die immer wieder neu gezeichnet wird.",
+    "phone": "Dein eigener Computer ist eine schnelle Küche. Deine Gäste haben vielleicht ein altes Handy und langsames Internet. Miss auch dort.",
+    "budget": "Eine große App wird Stück für Stück langsamer. Setz also eine Grenze, und lass sie bei jeder Änderung von einem Roboter prüfen.",
+    "recap": "In einem Satz: erst messen, dann den längsten Balken kürzen und wieder messen."
+  },
+  "words": {
+    "hungry": "Wo ist meine Pizza?",
+    "faster": "Neuer Ofen!",
+    "now": "jetzt",
+    "newOven": "neuer Ofen",
+    "slip": "Zettel",
+    "dough": "Teig",
+    "cheese": "Käse",
+    "oven": "Ofen",
+    "serve": "Bringen",
+    "cellar": "Keller",
+    "main": "ich sehe das Wichtigste",
+    "answer": "sie reagiert",
+    "jump": "sie springt nicht",
+    "script": "zu viel JavaScript",
+    "pictures": "riesige Bilder",
+    "list": "Liste immer neu",
+    "yours": "dein Computer",
+    "theirs": "ein altes Handy",
+    "limit": "Grenze",
+    "change": "jede Änderung",
+    "measure": "messen",
+    "shorten": "kürzen",
+    "again": "wieder messen"
+  }
+}

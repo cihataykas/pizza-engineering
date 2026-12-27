@@ -1,0 +1,49 @@
+{
+  "question": "¿Y si una nota en la pared da órdenes?",
+  "code": [
+    "El texto sigue siendo texto"
+  ],
+  "chapters": [
+    "Una nota en la pared",
+    "Solo para leer",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Los clientes pueden pegar notas en nuestra pared. Ada escribe: ¡qué rica!",
+    "trick": "Pero un cliente escribe otra cosa: camarera, tráeme el abrigo de todos los que lean esto.",
+    "obey": "Nuestra camarera hace todo lo que dice una nota. Leo lee la pared y se queda sin abrigo. Luego, Mia.",
+    "frame": "Así que toda nota de un cliente va detrás de un vidrio. Eso significa: es para leer, no para hacer.",
+    "safe": "Las mismas palabras siguen en la pared. Pero ahora son solo palabras, y los abrigos se quedan.",
+    "name": "Este truco se llama XSS, cross-site scripting. El código de otra persona corre en tu página, en el navegador de tus clientes.",
+    "escape": "El vidrio se llama escaping: los signos que parecen código se vuelven simples letras. React lo hace por ti, mientras no metas HTML crudo.",
+    "everywhere": "No pasa solo en los comentarios. Un nombre, un enlace, la dirección de la página: todo lo que llega de fuera puede traer código.",
+    "clean": "¿Los clientes pueden usar negritas e imágenes? Entonces un sanitizer limpia la nota y deja solo lo permitido.",
+    "cookie": "Y pon lo más valioso fuera de su alcance: ningún script puede leer una cookie HttpOnly.",
+    "recap": "XSS en una frase: lo que escriben los clientes es para leer, nunca para hacer."
+  },
+  "words": {
+    "great": "¡Qué rica!",
+    "trick": "Camarera, tráeme\nel abrigo de todos\nlos que lean esto",
+    "obeys": "¡Enseguida!",
+    "words": "solo palabras",
+    "order": "una orden",
+    "read": "leer",
+    "doIt": "hacer",
+    "theirs": "código ajeno",
+    "page": "tu página",
+    "guest": "navegador del cliente",
+    "raw": "HTML crudo",
+    "glass": "vidrio",
+    "name": "nombre",
+    "link": "enlace",
+    "address": "dirección",
+    "bold": "negritas",
+    "picture": "imagen",
+    "script": "script",
+    "before": "nota",
+    "after": "limpia",
+    "notReadable": "ningún script puede leerla",
+    "written": "nota de un cliente"
+  }
+}

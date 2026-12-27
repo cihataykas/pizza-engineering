@@ -1,0 +1,49 @@
+{
+  "question": "¿Quién mete 300 frascos en unas pocas cajas?",
+  "code": [
+    "Casi nada que configurar"
+  ],
+  "chapters": [
+    "300 frascos pequeños",
+    "Dos empacadores",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Nuestro menú está hecho de 300 piezas pequeñas, cada una en su frasco. Si las traemos una por una, son 300 viajes.",
+    "pack": "Así que, antes de abrir, un empacador mete los frascos en unas pocas cajas. Los que nadie usa se quedan fuera.",
+    "first": "Mientras todavía probamos cosas, hay dos maneras. El primer empacador lo empaca todo y después abre la puerta.",
+    "second": "El segundo abre la puerta enseguida y trae solo los frascos que alguien pide.",
+    "change": "¿Cambias una receta? El primero vuelve a empacar esa caja. El segundo cambia un solo frasco.",
+    "name": "Un empacador así se llama bundler. El primero es Webpack, el segundo es Vite.",
+    "why": "Cuando nació Webpack, en 2012, los navegadores no podían cargar modules por su cuenta. Hoy sí pueden, y Vite lo aprovecha.",
+    "live": "Pero para los clientes de verdad, Vite también lo empaca todo. Por internet, 300 viajes serían lentos.",
+    "choose": "¿Cuál elegir? Las apps nuevas suelen empezar con Vite, porque hay poco que configurar. A muchas grandes y más viejas les va muy bien con Webpack.",
+    "tools": "Estas herramientas cambian cada año. La idea se queda: frascos pequeños para nosotros, pocas cajas para los clientes.",
+    "recap": "En una frase: Webpack empaca y luego abre, Vite abre primero, y los dos empacan para los clientes."
+  },
+  "words": {
+    "trips": "{n} viajes",
+    "parts": "300 piezas",
+    "boxes": "pocas cajas",
+    "unused": "nadie lo usa",
+    "packs": "empaca todo",
+    "opens": "abre",
+    "asked": "trae lo que piden",
+    "first": "empacador 1",
+    "second": "empacador 2",
+    "again": "empaca la caja otra vez",
+    "swap": "cambia un solo frasco",
+    "could": "no carga modules",
+    "can": "carga modules",
+    "today": "hoy",
+    "guests": "para los clientes",
+    "build": "cuando probamos",
+    "newer": "app nueva",
+    "older": "app grande y vieja",
+    "little": "poco que configurar",
+    "well": "va muy bien",
+    "us": "nosotros",
+    "small": "frascos pequeños"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "question": "Warum ist der Laden voller alter Sachen?",
+  "code": [
+    "Losbinden, was du angebunden hast"
+  ],
+  "chapters": [
+    "Der Sammler",
+    "Wer hält da noch fest?",
+    "Der richtige Name",
+    "Wo die Pizza nicht weiterhilft"
+  ],
+  "lines": {
+    "open": "Den ganzen Tag geht ein Sammler durch den Laden und räumt weg, was niemand mehr braucht.",
+    "string": "Aber woher weiß er das? Ganz einfach: Hängt noch eine Schnur daran, dann hält es jemand fest. Also bleibt es da.",
+    "full": "Die Gäste gehen nach Hause, aber manche Schnüre bleiben dran. Tag für Tag wird der Laden voller und langsamer.",
+    "timer": "Da ist ein Wecker, den keiner ausgemacht hat. Jede Minute klingelt er für einen Gast, der längst weg ist.",
+    "bell": "Da ist eine Glocke, und ihr Draht führt zu einem Tisch, den es gar nicht mehr gibt.",
+    "drawer": "Und da ist eine Schublade, in die jeder Zettel kommt, aber keiner kommt je wieder heraus.",
+    "name": "Der Sammler ist der Garbage Collector. Bleibt etwas liegen, obwohl es keiner mehr braucht, heißt das Memory Leak.",
+    "untie": "Wer eine Schnur anbindet, muss sie auch losbinden: Stopp den Timer, entferne den Event Listener, gib dem Cache eine Grenze.",
+    "find": "Wie findest du ein Leak? Mach dieselbe Seite zehnmal auf und zu. Wird der Speicher jedes Mal voller, bleibt etwas zurück.",
+    "snap": "Dann mach im Browser zwei Fotos vom Speicher, vorher und nachher. Sie heißen Heap Snapshots und zeigen, wer die Schnur festhält.",
+    "recap": "Memory Leaks in einem Satz: Was du nicht loslässt, kann keiner wegräumen."
+  },
+  "words": {
+    "string": "mit Schnur",
+    "free": "ohne Schnur",
+    "stays": "bleibt",
+    "away": "kommt weg",
+    "day": "Tag {n}",
+    "slow": "voller und langsamer",
+    "left": "längst weg",
+    "noTable": "kein Tisch",
+    "slips": "nur rein, nie raus",
+    "timer": "stoppen",
+    "listener": "entfernen",
+    "cache": "begrenzen",
+    "open": "auf",
+    "close": "zu",
+    "memory": "Speicher",
+    "before": "vorher",
+    "after": "nachher",
+    "who": "wer hält fest?",
+    "keep": "gehalten",
+    "let": "losgelassen",
+    "cleaned": "weggeräumt",
+    "collects": "nimmt, was keiner hält",
+    "leaks": "bleibt unnötig"
+  }
+}

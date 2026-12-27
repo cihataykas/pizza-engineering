@@ -1,0 +1,50 @@
+{
+  "question": "¿Adónde se van los 20 minutos?",
+  "code": [
+    "¿Cuánto tardó?"
+  ],
+  "chapters": [
+    "Adivinar",
+    "Medir",
+    "Su verdadero nombre",
+    "Donde la pizza se queda corta"
+  ],
+  "lines": {
+    "open": "Los clientes se quejan: una pizza tarda 20 minutos. ¿Qué hacemos?",
+    "guess": "Compremos un horno más rápido, dice el dueño. Cuesta una fortuna y ahorra 2 minutos. Casi nadie lo notaría.",
+    "measure": "Así que seguimos una pizza con un cronómetro y dibujamos una barra para cada paso.",
+    "longest": "Mira: el horno solo necesita 4 minutos. La barra más larga es el viaje por el queso, hasta el sótano: 12 minutos.",
+    "fix": "Entonces ponemos el queso junto al mostrador. De 12 minutos pasamos a 1, y la pizza está lista en 9.",
+    "name": "Esto se llama profiling. En tu navegador, la pestaña Performance dibuja barras así para cualquier página.",
+    "vitals": "Tres números dicen cómo se siente una página. LCP: ¿cuándo veo lo principal? INP: ¿qué tan rápido responde? CLS: ¿las cosas saltan de lugar?",
+    "usual": "Muchas veces, la barra más larga es una de estas: demasiado JavaScript, imágenes enormes o una lista que se dibuja una y otra vez.",
+    "phone": "Tu computadora es una cocina rápida. Tus clientes quizá tengan un teléfono viejo y una conexión lenta, así que mide ahí también.",
+    "budget": "Una app grande se vuelve lenta poco a poco. Así que pon un límite, y que un robot lo revise con cada cambio.",
+    "recap": "En una frase: primero mide, acorta la barra más larga y mide otra vez."
+  },
+  "words": {
+    "hungry": "¿Y mi pizza?",
+    "faster": "¡Horno nuevo!",
+    "now": "ahora",
+    "newOven": "horno nuevo",
+    "slip": "pedido",
+    "dough": "masa",
+    "cheese": "queso",
+    "oven": "horno",
+    "serve": "servir",
+    "cellar": "sótano",
+    "main": "veo lo principal",
+    "answer": "responde",
+    "jump": "nada salta",
+    "script": "demasiado JavaScript",
+    "pictures": "imágenes enormes",
+    "list": "lista redibujada",
+    "yours": "tu computadora",
+    "theirs": "un teléfono viejo",
+    "limit": "límite",
+    "change": "cada cambio",
+    "measure": "mide",
+    "shorten": "acorta",
+    "again": "mide otra vez"
+  }
+}
